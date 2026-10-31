@@ -61,6 +61,30 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'A person may have every means of comfort and still be kept from enjoying them by some affliction of the soul. An article on what clouds the soul: where these disturbances creep in, how they differ from legitimate grief, and how clarity and tranquility are protected and recovered.',
       es: 'Una persona puede tener todo lo necesario para vivir bien y, aun así, no poder disfrutarlo porque algo le ha pasado a su alma. Un artículo sobre lo que enturbia el alma: por dónde entra, en qué se diferencia de la tristeza legítima, y cómo se cuida el alma y se recupera su claridad y su paz.',
       ur: 'کبھی انسان کے پاس خوشی کے سارے اسباب ہوتے ہیں، پھر بھی وہ ان سے فائدہ نہیں اٹھا پاتا کیونکہ اس کے دل کو کچھ ہو گیا ہوتا ہے۔ یہ مضمون بتاتا ہے کہ دل کو گدلا کرنے والی چیزیں کہاں سے آتی ہیں، جائز غم سے ان کا کیا فرق ہے، اور دل کی صفائی اور سکون کی حفاظت اور واپسی کیسے ہو۔',
+  {
+    slug: 'fatherhood-in-quran-ya-bunayya',
+    category: 'family',
+    isoDate: '2026-10-31',
+    date: { ar: '٣١ أكتوبر ٢٠٢٦', en: 'October 31, 2026', es: '31 de octubre de 2026', ur: '31 اکتوبر 2026' },
+    readingMinutes: 16,
+    title: { ar: 'يَا بُنَيَّ: الأبوة في القرآن', en: '“Dear Son”: Fatherhood in the Qurʾan' },
+    subtitle: { ar: 'من رعاية الأجساد إلى صناعة النفوس', en: 'From caring for bodies to shaping souls' },
+    excerpt: {
+      ar: 'من السهل أن يكون الإنسان أبًا بالميلاد، ولكن أن يكون أبًا بالرسالة والتربية والبناء، فذلك شأن آخر، ومسؤولية تتجاوز حدود الإنفاق والرعاية، وتمتد إلى عالم القلوب والعقول والمشاعر والضمائر.',
+      en: 'It is easy to be a father by birth; to be a father by mission, upbringing and formation is another matter: a responsibility that reaches beyond providing and caring into the world of hearts, minds, feelings and consciences.',
+    },
+  },
+  {
+    slug: 'motherhood-in-quran-a-good-growth',
+    category: 'family',
+    isoDate: '2026-10-31',
+    date: { ar: '٣١ أكتوبر ٢٠٢٦', en: 'October 31, 2026', es: '31 de octubre de 2026', ur: '31 اکتوبر 2026' },
+    readingMinutes: 16,
+    title: { ar: 'وَأَنبَتَهَا نَبَاتًا حَسَنًا: الأمومة في القرآن', en: '“And Made Her Grow in a Good Way”: Motherhood in the Qurʾan' },
+    subtitle: { ar: 'من آلام الحمل والوضع إلى بناء النفوس وصناعة الأجيال', en: 'From the pains of pregnancy and childbirth to building souls and shaping generations' },
+    excerpt: {
+      ar: 'ليست الأمومة مجرد رحلة تبدأ بالحمل وتنتهي بالولادة، ولا هي مسؤولية جسدية تنحصر في الإرضاع والإطعام والرعاية، وإنما هي علاقة إنسانية فريدة، تتداخل فيها الفطرة بالرحمة، والتضحية بالمحبة، والخوف بالرجاء، وتمتد آثارها من الجسد إلى النفس، ومن الطفولة إلى الكهولة، ومن حياة الأم إلى ما بعد رحيلها.',
+      en: 'Motherhood is not merely a journey that begins with pregnancy and ends with birth, nor a bodily duty confined to nursing and feeding; it is a unique human bond in which instinct meets mercy, sacrifice meets love, and fear meets hope.',
     },
   },
   // ===== بنك ٤: مفاهيم من سورة يوسف (سُجِّل 2026-10-07) =====
