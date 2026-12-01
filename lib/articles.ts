@@ -32,6 +32,29 @@ export interface ArticleMeta {
 
 export const articlesMeta: ArticleMeta[] = [
   ...lectureArticlesMeta,
+  // ===== مقال: مُعَكِّراتُ النُّفوس (سُجِّل 2026-12-01) =====
+  {
+    slug: 'muakkirat-al-nufus',
+    category: 'wisdom-insights',
+    isoDate: '2026-12-01',
+    date: {
+      ar: '١ ديسمبر ٢٠٢٦',
+      en: 'December 1, 2026',
+    },
+    readingMinutes: 12,
+    title: {
+      ar: 'مُعَكِّراتُ النُّفوس',
+      en: 'What Clouds the Soul',
+    },
+    subtitle: {
+      ar: 'في فقه صيانة الصفاء واسترداد السكينة',
+      en: 'On the fiqh of preserving inner clarity and recovering tranquility',
+    },
+    excerpt: {
+      ar: 'قد تتوافر للمرء أسباب النعيم ويُحال بينه وبين الانتفاع بها لعارضٍ أصاب نفسه. مقالٌ في معكِّرات النفوس: من أين تتسلل إليها، وما الفرق بينها وبين الحزن المشروع، وكيف تُصان النفس ويُستردّ صفاؤها وسكينتها.',
+      en: 'A person may have every means of comfort and still be kept from enjoying them by some affliction of the soul. An article on what clouds the soul: where these disturbances creep in, how they differ from legitimate grief, and how clarity and tranquility are protected and recovered.',
+    },
+  },
   // ===== بنك ٤: مفاهيم من سورة يوسف (سُجِّل 2026-10-07) =====
   {
     slug: 'murawadah-in-quran-drawing-a-person-away-from-himself',
