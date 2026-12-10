@@ -38,6 +38,43 @@ export interface QAMeta {
 
 export const qaMeta: QAMeta[] = [
   {
+    "slug": "contraceptive-implant-istihada",
+    "category": "worship",
+    "isoDate": "2026-12-10",
+    "date": {
+      "ar": "ديسمبر ٢٠٢٦",
+      "en": "December 2026",
+      "es": "Diciembre de 2026",
+      "ur": "دسمبر ۲۰۲۶ء"
+    },
+    "question": {
+      "ar": "هل يمنع النزيفُ المتقطّع بسبب شريحة منع الحمل الصلاةَ والصوم؟",
+      "en": "Does irregular bleeding caused by a contraceptive implant prevent prayer and fasting?",
+      "es": "¿El sangrado irregular causado por un implante anticonceptivo impide rezar y ayunar?",
+      "ur": "کیا مانع حمل امپلانٹ کی وجہ سے بے قاعدہ خون آنے سے نماز اور روزہ منع ہوجاتے ہیں؟"
+    },
+    "questionFull": {
+      "ar": "السلام عليكم\nبحال تركيب شريحة منع الحمل الأصل فيها أنها تمنع الدورة الشهرية، لكن ببعض الحالات يصير في تغيّر بالهرمونات بسببها، مع أخذ حبوب تنظيم هرمونات يوميًّا للسيطرة على التبقيع. والأطباء كلهم بيحكوا إنه ممكن تكون دورة شهرية وممكن تكون تغيّر هرمونات، لأنه خصائص النزيف مختلفة جدًّا، أقرب للتنقيط وليس للدورة، ولا يوجد وقت محدد، النزيف عشوائي وعدد الأيام في كل مرة مختلف. الآن ما الأصح: الصلاة والصوم واعتبار أي نزيف استحاضة، أو الانقطاع عن العبادات واعتباره عذرًا شرعيًّا؟\nوإذا كان يُعتبر استحاضة والمرأة انقطعت عن الصلاة بظنّها أنه عذر شرعي، تأثم؟\nما الأصح بهذه الحالة، خاصة مع اقتراب شهر رمضان؟",
+      "en": "Peace be upon you. A contraceptive implant normally prevents menstruation, but in some cases it causes hormonal changes. I take daily hormone-regulating pills to control spotting. Doctors say the bleeding could be menstruation or a hormonal change; its characteristics are very different from my period, it is more like spotting, it has no fixed time, and its duration varies. Should I pray and fast, treating the bleeding as istiḥāḍah, or stop these acts of worship and consider it a religious excuse? If it is istiḥāḍah and a woman has missed prayers believing she was excused, is she sinful? What is correct in this situation, especially with Ramadan approaching?"
+    },
+    "summary": {
+      "ar": "تعتبر المرأة أيام عادتها حيضًا، وما سوى ذلك من النزيف العشوائي استحاضةً لا تمنع الصلاة ولا الصوم، مع بيان حكم قضاء العبادات.",
+      "en": "The woman follows her established menstrual habit; other irregular bleeding is istiḥāḍah and does not prevent prayer or fasting. The answer also discusses making up missed worship.",
+      "es": "La mujer sigue su hábito menstrual establecido; el otro sangrado irregular es istiḥāḍah y no impide rezar ni ayunar.",
+      "ur": "عورت اپنی معروف ماہواری کی عادت کا لحاظ کرے؛ اس کے علاوہ بے قاعدہ خون استحاضہ ہے جو نماز اور روزے سے نہیں روکتا۔"
+    },
+    "tags": [
+      "استحاضة",
+      "حيض",
+      "شريحة منع الحمل",
+      "صلاة",
+      "صوم",
+      "رمضان",
+      "menstruation",
+      "implant"
+    ]
+  },
+  {
     slug: 'quran-from-phone',
     category: 'worship',
     isoDate: '2026-06-19',
