@@ -40,19 +40,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١ ديسمبر ٢٠٢٦',
       en: 'December 1, 2026',
+      es: '1 de diciembre de 2026',
+      ur: '1 دسمبر 2026',
     },
     readingMinutes: 12,
     title: {
       ar: 'مُعَكِّراتُ النُّفوس',
       en: 'What Clouds the Soul',
+      es: 'Lo que enturbia el alma',
+      ur: 'دل کو گدلا کرنے والی چیزیں',
     },
     subtitle: {
       ar: 'في فقه صيانة الصفاء واسترداد السكينة',
-      en: 'On the fiqh of preserving inner clarity and recovering tranquility',
+      en: 'On keeping the soul clear and getting its peace back',
+      es: 'Cómo mantener el alma clara y recuperar la paz',
+      ur: 'دل کی صفائی کی حفاظت اور اس کا سکون واپس پانے کی سمجھ',
     },
     excerpt: {
       ar: 'قد تتوافر للمرء أسباب النعيم ويُحال بينه وبين الانتفاع بها لعارضٍ أصاب نفسه. مقالٌ في معكِّرات النفوس: من أين تتسلل إليها، وما الفرق بينها وبين الحزن المشروع، وكيف تُصان النفس ويُستردّ صفاؤها وسكينتها.',
       en: 'A person may have every means of comfort and still be kept from enjoying them by some affliction of the soul. An article on what clouds the soul: where these disturbances creep in, how they differ from legitimate grief, and how clarity and tranquility are protected and recovered.',
+      es: 'Una persona puede tener todo lo necesario para vivir bien y, aun así, no poder disfrutarlo porque algo le ha pasado a su alma. Un artículo sobre lo que enturbia el alma: por dónde entra, en qué se diferencia de la tristeza legítima, y cómo se cuida el alma y se recupera su claridad y su paz.',
+      ur: 'کبھی انسان کے پاس خوشی کے سارے اسباب ہوتے ہیں، پھر بھی وہ ان سے فائدہ نہیں اٹھا پاتا کیونکہ اس کے دل کو کچھ ہو گیا ہوتا ہے۔ یہ مضمون بتاتا ہے کہ دل کو گدلا کرنے والی چیزیں کہاں سے آتی ہیں، جائز غم سے ان کا کیا فرق ہے، اور دل کی صفائی اور سکون کی حفاظت اور واپسی کیسے ہو۔',
     },
   },
   // ===== بنك ٤: مفاهيم من سورة يوسف (سُجِّل 2026-10-07) =====
