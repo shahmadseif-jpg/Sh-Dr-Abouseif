@@ -135,7 +135,7 @@ export const qaMeta: QAMeta[] = [
       en: "Peace be upon you. With a contraceptive implant, the norm is that it stops the monthly period, but in some cases it causes hormonal changes, along with taking hormone-regulating pills every day to control the spotting. All the doctors say it may be a period or it may be a hormonal change, because the bleeding is very different: closer to spotting than to a period. There is no set time; the bleeding is random, and the number of days differs each time. So what is more correct: to pray and fast and treat any bleeding as istiḥāḍah, or to stop acts of worship and treat it as a valid excuse? And if it counts as istiḥāḍah and the woman stopped praying thinking it was a valid excuse, is she sinful? What is more correct in this case, especially with Ramadan approaching?",
     },
     summary: {
-      ar: "[يُكتب بعد اعتماد الجواب]",
+      ar: "تَعتبر المرأة عادتها المعتادة في الدورة فتحسب أيامها، وما بقي من النزيف فهو وقت تعبّد.",
       en: "[To be written after the answer is approved]",
     },
     tags: ['الحيض', 'الاستحاضة', 'التبقيع', 'موانع الحمل', 'الطهارة', 'الصلاة', 'الصيام', 'رمضان'],
