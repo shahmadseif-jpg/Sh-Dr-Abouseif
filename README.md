@@ -1,6 +1,6 @@
 # Dr. Ahmed Mohamed Abouseif — Personal Website
 
-موقع رسمي لـ د. أحمد محمد أبوسيف (رئيس أكاديمية الأئمة الأمريكية).
+موقع رسمي للدكتور أحمد محمد أبوسيف (رئيس أكاديمية الأئمة الأمريكية).
 
 A bilingual (Arabic/English) personal website for Dr. Ahmed Mohamed Abouseif — Islamic scholar and President of the American Imams Academy.
 

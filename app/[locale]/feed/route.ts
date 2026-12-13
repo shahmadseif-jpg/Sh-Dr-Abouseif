@@ -35,7 +35,7 @@ const FEED_TITLE: Record<string, string> = {
   ur: 'ڈاکٹر احمد ابو سیف — تازہ ترین مواد',
 };
 const FEED_DESC: Record<string, string> = {
-  ar: 'أحدث المقالات والأبحاث والخواطر لـ د. أحمد محمد أبوسيف.',
+  ar: 'أحدث المقالات والأبحاث والخواطر للدكتور أحمد محمد أبوسيف.',
   en: 'Latest articles, research, and reflections by Dr. Ahmed Mohamed Abouseif.',
   es: 'Últimos artículos, investigaciones y reflexiones del Dr. Ahmed Mohamed Abouseif.',
   ur: 'ڈاکٹر احمد ابو سیف کے تازہ ترین مضامین، تحقیقات اور خواطر۔',
