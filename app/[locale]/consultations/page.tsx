@@ -14,7 +14,7 @@ export async function generateMetadata({
     path: '/consultations',
     description: site('description'),
     title: `${locale === 'ar' ? 'الاستشارات الأسرية' : locale === 'es' ? 'Consultas familiares' : locale === 'ur' ? 'خاندانی مشاورت' : 'Family Consultations'} — ${
-      locale === 'ar' ? 'د. أحمد أبو سيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Abouseif'
+      locale === 'ar' ? 'د. أحمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Abouseif'
     }`,
   });
 }
