@@ -116,8 +116,25 @@ export interface PageSeoOptions {
 }
 
 /** Full per-page metadata: canonical, hreflang, OG and Twitter for this URL. */
+/**
+ * Search results show roughly the first 155–160 characters of a description.
+ * Longer excerpts are cut at the last sentence or word boundary that fits and
+ * end with an ellipsis, so the snippet never stops mid-word.
+ */
+export function clampDescription(text: string | undefined, max = 160): string | undefined {
+  if (!text) return text;
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const sentenceEnd = Math.max(...['.', '؟', '?', '!', '۔', '،', ','].map((p) => cut.lastIndexOf(p)));
+  if (sentenceEnd >= max * 0.6) return cut.slice(0, sentenceEnd + 1).replace(/[،,]$/, '') + '…';
+  const space = cut.lastIndexOf(' ');
+  return (space > 0 ? cut.slice(0, space) : cut).replace(/[\s،,:;؛]+$/, '') + '…';
+}
+
 export function pageMetadata(opts: PageSeoOptions): Metadata {
   const policy = languagePolicy(opts);
+  opts = { ...opts, description: clampDescription(opts.description) };
   const image = opts.image || DEFAULT_OG_IMAGE;
   const author = authorName(opts.locale);
   const meta: Metadata = {
