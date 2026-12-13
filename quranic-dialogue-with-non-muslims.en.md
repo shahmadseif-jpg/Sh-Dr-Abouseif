@@ -7,7 +7,7 @@ slug: "quranic-dialogue-with-non-muslims"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a khatira delivered on 28 August 2020   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=EIJ8Q55D7Q0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=EIJ8Q55D7Q0)
 
 What is the Qur'anic dialogue like when the Lord of Might, glorified be He, speaks with non-Muslims? Come, let us listen to the saying of Allah, Mighty and Majestic: ﴿إِنَّ لِلْمُتَّقِينَ عِندَ رَبِّهِمْ جَنَّاتِ ٱلنَّعِيمِ﴾ (Indeed, for the righteous with their Lord are the Gardens of Bliss) [al-Qalam: 34].
 

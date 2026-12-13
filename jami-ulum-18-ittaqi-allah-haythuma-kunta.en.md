@@ -7,7 +7,7 @@ slug: "jami-ulum-18-ittaqi-allah-haythuma-kunta"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 20 September 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ydbH_UFxyJg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ydbH_UFxyJg)
 
 O Allah, set right for us our religion, our worldly life and our hereafter, and prepare for us right guidance in our affairs. O Allah, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the next, through mercy from You, good pleasure and generosity, O Lord of the worlds.
 

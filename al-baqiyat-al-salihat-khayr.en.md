@@ -7,7 +7,7 @@ slug: "al-baqiyat-al-salihat-khayr"
 readingMinutes: 9
 ---
 > Occasion: A summary of a Friday sermon delivered at the Imams Academy on May 13, 2022.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=7-6ZmeWqXzA).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=7-6ZmeWqXzA).
 > Editor's note: This material summarizes what could be established from the lecture; it is not a word-for-word transcript. No explanation absent from the lecture has been added.
 
 What did you eat yesterday? If you remember, where is it today? Think back a week: what did you eat, and where is that food now? Then think back a year, five years and ten. We have eaten an enormous amount of food, and it has all gone.

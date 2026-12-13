@@ -1,4 +1,4 @@
-*A structural reading in Sūrat al-Baqara unveiling the concept of the Message through the patterns of its reception: the classification of souls, then the models of its recipients (Adam, the Children of Israel, and Abraham), then the system of obligations upon which the believing community is built. By Dr. Ahmed Abouseif, President of the American Imams Academy.*
+*A structural reading in Sūrat al-Baqara unveiling the concept of the Message through the patterns of its reception: the classification of souls, then the models of its recipients (Adam, the Children of Israel, and Abraham), then the system of obligations upon which the believing community is built. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## Preface: The Qurʾan as an Extended Address to the Patterns of Its Recipients
 

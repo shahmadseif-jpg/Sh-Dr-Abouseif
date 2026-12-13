@@ -7,7 +7,7 @@ slug: "ikhtiyar-al-imam-limawdu-khutbat-al-jumua"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a khatira delivered on 4 September 2020   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nRlojPXXfJk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nRlojPXXfJk)
 
 All praise is due to Allah, and peace and blessings be upon the Messenger of Allah ﷺ, and upon his family and companions, and abundant peace. To proceed:
 

@@ -7,7 +7,7 @@ slug: "hajj-ruku-sujud-mujahada"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 5 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=a73PfDiKIWo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=a73PfDiKIWo)
 
 Dr. Ahmed began with a supplication: "Prepare for us right guidance in our affair, bless us, O Allah, in what You have provided us, protect us, O Allah, from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, through a mercy from You, and good pleasure, and gentleness and generosity, O Lord of the worlds."
 

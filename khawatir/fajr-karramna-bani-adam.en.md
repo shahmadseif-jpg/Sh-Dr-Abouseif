@@ -7,7 +7,7 @@ slug: "fajr-karramna-bani-adam"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 9 June 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UMjWGSkgw-g)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UMjWGSkgw-g)
 
 In the Fajr prayer we read the saying of Allah, Blessed and Exalted: ﴿وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ وَحَمَلْنَاهُمْ فِي الْبَرِّ وَالْبَحْرِ وَرَزَقْنَاهُم مِّنَ الطَّيِّبَاتِ وَفَضَّلْنَاهُمْ عَلَىٰ كَثِيرٍ مِّمَّنْ خَلَقْنَا تَفْضِيلًا﴾ (And We have certainly honored the children of Adam and carried them on land and sea and provided for them of the good things and preferred them over much of what We have created, with [definite] preference)[^1]. What is the significance of the term "honoring"?
 

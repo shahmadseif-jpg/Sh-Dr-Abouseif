@@ -7,7 +7,7 @@ slug: "fajr-taqwir-al-muflis-wa-aqliyyat-al-mudakhkhir"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 2025-09-23   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pDQCzHK45DQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pDQCzHK45DQ)
 
 ### Sūrat al-Takwīr and the Prelude to the Resurrection
 

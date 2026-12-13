@@ -7,7 +7,7 @@ slug: "raising-children-in-america-give-them-your-time"
 readingMinutes: 9
 ---
 > Occasion: Transcript of an Isha khatira delivered on August 10, 2026  
-> Source: Transcript of a recorded khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=JJzh4FwYbj8)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=JJzh4FwYbj8)
 
 I had prepared something related to the previous topic, but one of my students told me today that he is starting school tomorrow, and that school has already begun this week in different districts. So we have to deal with the circumstances in front of us, including the start of the school year. What does that mean? How many of us here have children in school? Not many of us, perhaps. Anyway, alhamdulillah.
 

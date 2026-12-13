@@ -7,7 +7,7 @@ slug: "victory-has-a-thousand-fathers"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a khatira delivered on 26 October 2019   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=m7bpd6HLBYw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=m7bpd6HLBYw)
 
 It is a well-known saying that «Victory has a thousand fathers, and defeat is an orphan». What is the meaning of this? When an accomplishment is achieved, you find every hand raised: I am the one who planned, I am the one who pointed the way, I am the one who said, I am the one who did, I am the one who on such-and-such a day was helping so-and-so. That is in cases of victory, and when success is achieved. And with children, you find the mother saying: I was the one who stayed up nights with the children, and the father says: I was the one who helped them and pushed them morally. But when there is a defeat, you find no one speaking, and no one raises his hand and says: I am the one responsible, or: I have this disaster on my hands.
 

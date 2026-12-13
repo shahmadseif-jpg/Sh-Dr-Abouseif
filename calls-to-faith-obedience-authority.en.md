@@ -7,7 +7,7 @@ slug: "calls-to-faith-obedience-authority"
 readingMinutes: 4
 ---
 > Occasion: A transcription of a lecture (the ʿIshāʾ lesson) delivered at AIA on July 28, 2026   
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=szQ3fPjTNIo)   
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=szQ3fPjTNIo)   
 > Editor's note: This text summarizes what could be established from the lecture, which consists mostly of recited verses; no explanation that was not in the lecture has been added.
 
 The Doctor began his lesson with the basmala, then Sūrat al-Nisāʾ, and recited the call around which the discussion revolves: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا﴾ (“O you who believe, obey Allah and obey the Messenger and those in authority among you. And if you dispute over anything, refer it to Allah and the Messenger, if you believe in Allah and the Last Day. That is best and fairest in outcome.”). He counted it as a distinct call among the calls of the sūrah.[^1]

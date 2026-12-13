@@ -7,7 +7,7 @@ slug: "educational-methods-quran"
 readingMinutes: 13
 ---
 > Occasion: a khatira delivered at Bayt Al-Karim on March 14, 2026
-> Source: transcript of a recorded khatira by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=EROLx4Xdpv8)
+> Source: transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=EROLx4Xdpv8)
 
 Tonight we speak about the methodology of the Quran, and how the Quran built the character of the Muslim.
 

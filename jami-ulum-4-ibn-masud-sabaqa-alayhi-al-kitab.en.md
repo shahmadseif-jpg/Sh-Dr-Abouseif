@@ -7,7 +7,7 @@ slug: "jami-ulum-4-ibn-masud-sabaqa-alayhi-al-kitab"
 readingMinutes: 9
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 19 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yLgPGN3k4Tg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yLgPGN3k4Tg)
 
 Our ḥadīth today is the fourth ḥadīth from the book «Jāmiʿ al-ʿUlūm wa-l-Ḥikam» by Imam Ibn Rajab al-Ḥanbalī, may Allah have mercy on all our scholars and be pleased with them, and with everyone who followed the footsteps of the Prophet ﷺ and walked his path.
 

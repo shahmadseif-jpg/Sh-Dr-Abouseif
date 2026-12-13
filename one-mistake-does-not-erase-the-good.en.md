@@ -1,13 +1,13 @@
 ---
 title: "One Mistake Does Not Erase a Lifetime of Good"
-subtitle: "Isha Khatira [ Objectives of Islamic Law ] — Dr. Ahmed AbouSeif"
+subtitle: "Isha Khatira [ Objectives of Islamic Law ] — Dr. Ahmed Mohamed Abouseif"
 date: "2026-09-09"
 locale: "en"
 slug: "one-mistake-does-not-erase-the-good"
 readingMinutes: 5
 ---
 > Occasion: A khatira delivered after Isha prayer, on September 9, 2026.
-> Source: Transcript of a recorded khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=yukPoZq9FZo)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=yukPoZq9FZo)
 
 Tonight, God willing, we speak about one of the stars among the Companions of the Prophet ﷺ. It is reported from him that his Companions are like the stars in the sky: whomever you take as your guide, you will be guided through him.[^1]
 

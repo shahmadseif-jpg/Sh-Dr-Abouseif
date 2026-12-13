@@ -7,7 +7,7 @@ slug: "al-haqq-ahaqqu-an-yuttaba"
 readingMinutes: 7
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en la AIA Masjid el 10 de julio de 2026
-> Fuente: Transcripción de una jutba en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=jp8_FlGEIUc)
+> Fuente: Transcripción de una jutba en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=jp8_FlGEIUc)
 
 Alabado sea Allah; Lo alabamos, buscamos Su ayuda, Le pedimos guía y Le pedimos perdón, y nos refugiamos en Allah del mal de nuestras almas y de las malas obras. Atestiguamos que no hay dios sino Allah, Único, sin asociado, y que nuestro señor Muḥammad es Su siervo y Mensajero ﷺ, que transmitió el mensaje, cumplió con la encomienda, aconsejó con sinceridad a la Umma y por medio de quien Allah disipó la aflicción. Y después.
 

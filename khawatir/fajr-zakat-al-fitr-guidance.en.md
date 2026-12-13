@@ -7,7 +7,7 @@ slug: "fajr-zakat-al-fitr-guidance"
 readingMinutes: 4
 ---
 > Occasion: Transcript of a Fajr khatira delivered on March 11, 2026  
-> Source: Transcript of a recorded khatira by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=rv2DPPzSy8M)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=rv2DPPzSy8M)
 
 A lot of questions are coming to us about Zakat al-Fitr. The foundation is the hadith in which the Companion said that the Prophet Muhammad ﷺ made it upon us as a mandatory obligation.[^1] That means we have no choice whether to give it or not. Some scholars said it is a sunnah, and some said it is not just a sunnah, but we go with the majority, who hold it obligatory.
 

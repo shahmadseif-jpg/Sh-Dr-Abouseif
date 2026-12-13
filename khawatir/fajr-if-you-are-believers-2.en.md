@@ -7,7 +7,7 @@ slug: "fajr-if-you-are-believers-2"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 13 October 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7-MeBhFDynk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7-MeBhFDynk)
 
 O Allah, set right for us our religion, our worldly life and our Hereafter; prepare for us right guidance in our affairs; bless us in what You have provided us; and protect us from the punishment of the Fire, O Lord of the worlds.
 

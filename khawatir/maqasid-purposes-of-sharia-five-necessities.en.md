@@ -7,7 +7,7 @@ slug: "maqasid-purposes-of-sharia-five-necessities"
 readingMinutes: 9
 ---
 > Occasion: Transcript of an Isha khatira delivered on July 13, 2026   
-> Source: Transcript of a video khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=6MIFjghrWEc)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=6MIFjghrWEc)
 
 Tonight, in sha Allah, we begin a series in earnest: the objectives of the Sharia. And we have to begin from scratch, from the very beginning. We need to understand the position we are in, and why we do what Allah has asked us to do.
 

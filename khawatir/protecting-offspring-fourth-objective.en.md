@@ -7,7 +7,7 @@ slug: "protecting-offspring-fourth-objective"
 readingMinutes: 9
 ---
 > Occasion: Transcript of an Isha khatira delivered on July 27, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=FTQRR1ygxgg)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=FTQRR1ygxgg)
 
 Tonight, God willing, we continue our journey through the purposes of the Sharia: its objectives, its aims, the reasons for which it came. What did the Sharia come to protect? What did it come to establish, so that it might set the rules of our life? We began with the first objective, and I think we need to memorize them: protecting the religion. Next comes protecting the soul, the human being, your body and your dignity; you must protect yourself. The third is protecting the mind.
 

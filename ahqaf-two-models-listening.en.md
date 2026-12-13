@@ -7,7 +7,7 @@ slug: "ahqaf-two-models-listening"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 7 January 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CrJIqn7VHe4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CrJIqn7VHe4)
 
 ### The Essence of Sūrat al-Aḥqāf
 

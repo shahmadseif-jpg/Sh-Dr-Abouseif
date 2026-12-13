@@ -7,7 +7,7 @@ slug: "surat-al-fajr-oppressors-big-and-small"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 13 July 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=99Bd-ztLpc0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=99Bd-ztLpc0)
 
 ### Finding good tidings in Sūrat al-Fajr
 

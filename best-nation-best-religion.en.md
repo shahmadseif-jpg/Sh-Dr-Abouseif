@@ -9,7 +9,7 @@ episode: 3
 readingMinutes: 12
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### An Opening: When the Verse Is a Condition, Not a Description
 

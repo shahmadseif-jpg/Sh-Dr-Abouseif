@@ -7,7 +7,7 @@ slug: "the-philosophy-of-reform-in-the-quran"
 readingMinutes: 6
 ---
 > Occasion: A summary of a Friday khuṭbah delivered at AIA Masjid on November 7, 2025.
-> Source: A transcription of a video khuṭbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=b3yYr-TNVQ8)
+> Source: A transcription of a video khuṭbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=b3yYr-TNVQ8)
 
 Praise be to Allah, in whose hand are the keys of the heavens and the earth, and He has power over all things. I bear witness that there is no god but Allah alone, without partner, and I bear witness that our master and Prophet Muhammad is His servant, His Prophet and His Messenger, may Allah bless him, his family, his Companions and all who follow his path until the Day of Judgment. To proceed:
 

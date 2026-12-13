@@ -7,7 +7,7 @@ slug: "storms-in-america"
 readingMinutes: 10
 ---
 > Occasion: Summary of a Friday sermon delivered on September 15, 2017
-> Source: A transcription of a video sermon by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=iSR6yJ-elaA)
+> Source: A transcription of a video sermon by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=iSR6yJ-elaA)
 
 Praise be to Allah; we praise Him, seek His help, seek His guidance and seek His forgiveness, and we seek refuge in Allah from the evils of our souls and from our bad deeds. Whomever Allah guides, none can lead astray, and whomever He leaves astray, none can guide. We bear witness that there is no god but Allah alone, with no partner, and that our master and Prophet Muhammad is His servant and Messenger; he conveyed the message, fulfilled the trust and gave sincere counsel to the community, so may Allah reward him on our behalf and on behalf of the community of Islam with the best of rewards. To proceed: I counsel you and myself to have taqwā of Allah and to prepare for meeting Him.
 

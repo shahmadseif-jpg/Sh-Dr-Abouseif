@@ -7,7 +7,7 @@ slug: "hawameem-meccan-stages-ghafir"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a khatira delivered on 19 February 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=jE5sSM_xhX0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=jE5sSM_xhX0)
 
 > Editor's note: The automatic transcript of this session is badly garbled, and most of it consists of recitation and side conversation with those present, so this article is limited to what could be established from it.
 

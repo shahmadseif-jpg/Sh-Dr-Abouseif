@@ -7,7 +7,7 @@ slug: "isha-al-balagh-al-mubin"
 readingMinutes: 3
 ---
 > Occasion: Transcription of an Isha khatira delivered on 3 December 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3vgRdTpxbjY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3vgRdTpxbjY)
 
 We open with a supplication: that Allah bless us in what He has provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by His mercy, good pleasure, kindness and generosity. Then the Doctor devoted his talk to "the clear delivery of the message" (al-balāgh al-mubīn).
 

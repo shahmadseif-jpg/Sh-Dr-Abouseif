@@ -7,7 +7,7 @@ slug: "quran-sura-anfal-factory-of-men"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 3 November 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5QednKwoTiA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5QednKwoTiA)
 
 Sūrat al-Anfāl remains a factory of men, reshaping the nation psychologically and morally before physical readiness in general. The opening of the surah is truly a miraculous matter, and that is the speech of Allah, glorified be He.
 

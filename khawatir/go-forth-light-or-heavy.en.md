@@ -7,7 +7,7 @@ slug: "go-forth-light-or-heavy"
 prayer: "fajr"
 videoUrl: "https://www.youtube.com/watch?v=IcmdcI2SQFk"
 readingMinutes: 4
-author: "Dr. Ahmed Abouseif"
+author: "Dr. Ahmed Mohamed Abouseif"
 ---
 
 The verses opened today with the saying of the Lord of the worlds, exalted is He:

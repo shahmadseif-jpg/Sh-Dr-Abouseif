@@ -7,7 +7,7 @@ slug: "dua-mukh-al-ibada"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 7 July 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=-ryXmDuGIWY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=-ryXmDuGIWY)
 
 We ask Allah, blessed and exalted, not to deprive us of beholding these blessed faces, to bless us in our companionship and brotherhood, to continue for us the Fajr prayer in safety and tranquility, not to distance our bodies from His houses, nor cut us off from the places of prostration to which we have grown accustomed, and to make them witnesses for us before Him on the Day of Resurrection. And I wanted us to reflect together on the concept of du'a before the Lord of the worlds, glorified and exalted.
 

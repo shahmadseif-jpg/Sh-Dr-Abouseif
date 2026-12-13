@@ -7,7 +7,7 @@ slug: "benefits-of-hajj-1"
 readingMinutes: 5
 ---
 > Occasion: A summary of a Friday sermon delivered on August 12, 2016.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=GMt9I8Ai1B0).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=GMt9I8Ai1B0).
 
 All praise belongs to Allah. We praise Him and seek His help, guidance and forgiveness. We seek refuge in Him from the evil within ourselves and from our wrongful deeds. We bear witness that there is no god but Allah alone, with no partner. His is all sovereignty and all praise. In His hand are the keys of the heavens and the earth, and He has power over all things. We bear witness that our master and Prophet Muhammad is His servant, Prophet and Messenger ﷺ. He conveyed the message, fulfilled the trust, sincerely counselled the community, and through him Allah lifted its distress. He strove for Allah as He should be striven for. May Allah reward him on our behalf and on behalf of the Muslim community with the finest reward. To continue:
 

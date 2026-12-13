@@ -7,7 +7,7 @@ slug: "fajr-al-furqan-abandoned-quran"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 6 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=af3v0rpfqp4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=af3v0rpfqp4)
 
 Dr. Ahmed paused at verses from Sūrat al-Furqān, and said: and what will make you know what Sūrat al-Furqān is!
 

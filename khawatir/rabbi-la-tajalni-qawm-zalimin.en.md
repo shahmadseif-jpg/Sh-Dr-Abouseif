@@ -7,7 +7,7 @@ slug: "rabbi-la-tajalni-qawm-zalimin"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 7 September 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=hSrArgh0_Ws)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=hSrArgh0_Ws)
 
 The Doctor opened his khatira with blessings upon our master and Prophet Muḥammad ﷺ, and upon his family and Companions, and then supplicated: O Allah, we ask You for well-being in our first things and our last, and we ask You for concealment in all our affairs, and we ask You to preserve for us what You have entrusted to us of good. O Allah, amen, O Lord of the worlds.
 

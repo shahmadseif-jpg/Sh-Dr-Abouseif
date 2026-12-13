@@ -7,7 +7,7 @@ slug: "blessings-of-dua-najashi-christians"
 readingMinutes: 1
 ---
 > Occasion: Transcript of a khāṭira delivered on September 23, 2026.   
-> Source: Transcript of a recorded khāṭira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=A2JUSCWoNvU)
+> Source: Transcript of a recorded khāṭira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=A2JUSCWoNvU)
 
 The talk begins with God’s words about the Christians: ﴿لَتَجِدَنَّ أَشَدَّ النَّاسِ عَدَاوَةً لِّلَّذِينَ آمَنُوا الْيَهُودَ وَالَّذِينَ أَشْرَكُوا ۖ وَلَتَجِدَنَّ أَقْرَبَهُمْ مَوَدَّةً لِّلَّذِينَ آمَنُوا الَّذِينَ قَالُوا إِنَّا نَصَارَىٰ﴾[^1]
 

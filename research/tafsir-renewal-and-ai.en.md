@@ -266,4 +266,4 @@ And while this paper is offered as a founding phase, it opens a horizon for a wi
 
 ---
 
-*We ask God for success and seek refuge in Him from failure. Written by: Dr. Ahmed Abouseif — in the precincts of the Sacred Mosque, Makkah al-Mukarramah.*
+*We ask God for success and seek refuge in Him from failure. Written by: Dr. Ahmed Mohamed Abouseif — in the precincts of the Sacred Mosque, Makkah al-Mukarramah.*

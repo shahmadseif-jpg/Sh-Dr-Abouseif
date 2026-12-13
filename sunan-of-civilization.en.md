@@ -9,7 +9,7 @@ episode: 4
 readingMinutes: 15
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## Prelude: Why Do We Pause Now?
 

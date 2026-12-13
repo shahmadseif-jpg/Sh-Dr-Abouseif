@@ -7,7 +7,7 @@ slug: "dhul-qarnayn-means-and-task"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 26 August 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=JXyWNYwTq0Q)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=JXyWNYwTq0Q)
 
 O Allah, make us firm with the firm word in the worldly life and in the Hereafter and on the day the witnesses stand, honor our lodging, ease our affairs, arrange our livelihoods, and fulfill our needs.
 

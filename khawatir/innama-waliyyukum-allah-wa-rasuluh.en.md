@@ -1,5 +1,5 @@
 ---
-title: "Fajr Khatira [Your Ally Is Only Allah, His Messenger and Those Who Believe] | Dr. Ahmed Abouseif | 22 October 2025 | AIA"
+title: "Fajr Khatira [Your Ally Is Only Allah, His Messenger and Those Who Believe] | Dr. Ahmed Mohamed Abouseif | 22 October 2025 | AIA"
 subtitle: "The map of allegiance in the Muslim community, and how fear drives some of us into the arms of the enemy"
 date: "2025-10-22"
 locale: "en"
@@ -7,7 +7,7 @@ slug: "innama-waliyyukum-allah-wa-rasuluh"
 readingMinutes: 4
 ---
 > Occasion: A Fajr khatira delivered on 22 October 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Y0Flqd9ev2g)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Y0Flqd9ev2g)
 
 The Doctor opened his khatira with a comprehensive supplication: that Allah make life an increase for us in every good, and death a relief for us from every evil, that He turn to us in mercy, answer our supplication, guide us in our paths and prepare for us right guidance in our affair. And he asked Allah, by His mercy and pardon, to bring the affair of the oppressed among the Muslims everywhere to a good end, to ward off calamities from them, keep their steps safe, bless what they have, preserve their covering, their security, their blood and their honor, protect them from the evil of the punishment of this world, take them into His care among those of His righteous servants whom He has taken into His care, and forgive us our shortcomings.
 

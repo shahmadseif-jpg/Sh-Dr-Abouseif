@@ -7,7 +7,7 @@ slug: "fajr-day-of-prize-ramadan-training"
 readingMinutes: 4
 ---
 > Occasion: Transcript of a Fajr khatira delivered on March 20, 2026   
-> Source: Transcript of a video khatira by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=CrCGIdghSX0)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=CrCGIdghSX0)
 
 Congratulations to you all. Alhamdulillah, Allah has helped us reach this position. This day is called the day of the prize.[^1]
 

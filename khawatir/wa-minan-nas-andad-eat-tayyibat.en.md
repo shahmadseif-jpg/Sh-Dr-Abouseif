@@ -7,7 +7,7 @@ slug: "wa-minan-nas-andad-eat-tayyibat"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered on October 4, 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=aQutI9YU8m4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=aQutI9YU8m4)
 
 We ask Allah, Blessed and Exalted, to record the Fajr prayer for us in the scales of our good deeds. To proceed: in the saying of Allah, Blessed and Exalted, which we have just heard: ﴿وَمِنَ النَّاسِ مَن يَتَّخِذُ مِن دُونِ اللَّهِ أَندَادًا يُحِبُّونَهُمْ كَحُبِّ اللَّهِ وَالَّذِينَ آمَنُوا أَشَدُّ حُبًّا لِّلَّهِ﴾ (And among the people are those who take rivals besides Allah, loving them as they should love Allah; but those who believe are stronger in love for Allah)[^1].
 

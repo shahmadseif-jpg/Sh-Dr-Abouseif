@@ -7,7 +7,7 @@ slug: "jami-ulum-19-ihfaz-allah-yahfazk"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 27 September 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pA6b73YGBU0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pA6b73YGBU0)
 
 عن عبد الله بن عباس رضي الله عنهما قال: كنتُ خلف النبي ﷺ يومًا فقال: «يا غلام، إني أعلّمك كلمات: احفظِ الله يحفظك، احفظِ الله تجده تجاهك، إذا سألتَ فاسأل الله، وإذا استعنتَ فاستعن بالله، واعلم أن الأمة لو اجتمعت على أن ينفعوك بشيء لم ينفعوك إلا بشيء قد كتبه الله لك، وإن اجتمعوا على أن يضروك بشيء لم يضروك إلا بشيء قد كتبه الله عليك، رُفعت الأقلام وجفّت الصحف». وفي رواية أخرى: «احفظ الله تجده أمامك، تعرّف إلى الله في الرخاء يعرفك في الشدة، واعلم أن ما أخطأك لم يكن ليصيبك، وما أصابك لم يكن ليخطئك، واعلم أن النصر مع الصبر، وأن الفرج مع الكرب، وأن مع العسر يسرًا»[^1].
 

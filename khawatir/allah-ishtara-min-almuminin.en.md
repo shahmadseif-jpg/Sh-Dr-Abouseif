@@ -7,7 +7,7 @@ slug: "allah-ishtara-min-almuminin"
 readingMinutes: 7
 ---
 > Occasion: Transcription of an Isha khatira delivered on 9 November 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3iWjTEGhtFs)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3iWjTEGhtFs)
 
 Points at which I paused during the recitation, the first of which is His saying, Exalted is He: ﴿إِنَّ اللَّهَ اشْتَرَىٰ مِنَ الْمُؤْمِنِينَ أَنفُسَهُمْ وَأَمْوَالَهُم بِأَنَّ لَهُمُ الْجَنَّةَ﴾ (Indeed, Allah has purchased from the believers their lives and their wealth in exchange for Paradise).[^1]
 

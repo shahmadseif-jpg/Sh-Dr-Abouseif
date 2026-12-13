@@ -7,7 +7,7 @@ slug: "hawameem-5-ghafir-musa-and-the-book"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a khatira delivered on 26 February 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Unp2LWXusTY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Unp2LWXusTY)
 
 ### Ghāfir and the Believer from the House of Pharaoh
 

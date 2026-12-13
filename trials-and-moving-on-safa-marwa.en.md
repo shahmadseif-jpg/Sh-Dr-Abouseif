@@ -7,7 +7,7 @@ slug: "trials-and-moving-on-safa-marwa"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a khatira delivered on 2018-08-14   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UNz1SeSiDio)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UNz1SeSiDio)
 
 ### We Have No Time to Waste
 

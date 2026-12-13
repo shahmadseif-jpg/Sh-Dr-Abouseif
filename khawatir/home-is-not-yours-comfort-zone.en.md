@@ -7,7 +7,7 @@ slug: "home-is-not-yours-comfort-zone"
 readingMinutes: 5
 ---
 > Occasion: transcript of an Isha reflection delivered on August 5, 2026.
-> Source: transcript of a recorded reflection by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=8ER0ufcj2MU)
+> Source: transcript of a recorded reflection by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=8ER0ufcj2MU)
 
 Last time we began talking about the comfort zone. Do you remember? Today we move to the place that is supposed to be the greatest comfort zone of all: home. It is a big subject, and we will come back to it more than once. Earlier we spoke about the family, and we have all met young people who describe home as the worst place there is.
 

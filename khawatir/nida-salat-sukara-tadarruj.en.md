@@ -7,7 +7,7 @@ slug: "nida-salat-sukara-tadarruj"
 readingMinutes: 9
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on July 26, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=cBzDtUz06f4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=cBzDtUz06f4)
 
 Dr. Ahmed began his khatira by praising Allah and sending blessings and peace upon His Prophet ﷺ, then with a supplication in which he asked Allah for the good of this night, the good of what is in it and what comes after it, and that He protect us from its evil and the evil of what is in it and what comes after it, and that He set right for us our religion, our worldly life, and our Hereafter, and turn away from us the causes of punishment in this world and the Hereafter by His mercy, gentleness, and generosity.
 

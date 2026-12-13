@@ -7,7 +7,7 @@ slug: "our-purpose-in-the-west"
 readingMinutes: 6
 ---
 > Occasion: A summary of a Friday sermon delivered on July 31, 2026.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=HqtlD0mCExo).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=HqtlD0mCExo).
 
 Imagine the Prophet ﷺ sitting near the Kaaba in the early days of his mission, thinking about the future of this faith. Nothing in his life concerned him more. Then imagine him entering your mosque today and seeing the different colors, languages, and backgrounds of its people: the countries they came from and the many accents gathered in one place. Would he not be happy to see you, and take comfort in knowing that Allah had prepared people on earth to serve His faith? How blessed is someone who gives the Prophet ﷺ a reason for joy before his Lord. From this scene, the preacher asks his question: What is our purpose in these lands?
 

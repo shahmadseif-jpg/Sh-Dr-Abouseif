@@ -1,5 +1,5 @@
 ---
-title: "Isha Khatira | Dr. Ahmed Abouseif | 22 October 2025 | AIA"
+title: "Isha Khatira | Dr. Ahmed Mohamed Abouseif | 22 October 2025 | AIA"
 subtitle: "Qārūn and his transgression: brainwashing, the economy when it toys with people, and why the earth swallowed him"
 date: "2025-10-22"
 locale: "en"
@@ -7,7 +7,7 @@ slug: "qarun-bagha-alayhim-al-qasas"
 readingMinutes: 5
 ---
 > Occasion: An ʿIshāʾ khatira delivered on 22 October 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XHq6PTKRLEc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XHq6PTKRLEc)
 
 The Doctor opened his khatira with praise of Allah and blessings upon the Prophet ﷺ, then with a supplication asking Allah for the good of this night, the good of what is in it and the good of what comes after it, and seeking refuge in Him from its evil, the evil of what is in it and the evil of what comes after it. Then he turned to Sūrat al-Qaṣaṣ and the story of Qārūn in it.
 

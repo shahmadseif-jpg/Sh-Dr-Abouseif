@@ -4,7 +4,7 @@ locale: "es"
 slug: "maturidi-tawilat-al-araf"
 ---
 
-*Tesis académica con la que el investigador obtuvo el grado de máster (al-Takhaṣṣuṣ) en Uṣūl al-Dīn, especialidad de Tafsir y Ciencias del Corán — Facultad de Uṣūl al-Dīn y Daʿwah Islámica de Tanta, Universidad de al-Azhar. Bajo la dirección del Prof. Shukrī Shafīq al-Akhḍar y del Prof. Ṣalāḥ al-Dīn Yūsuf Shalabī. 1424 H — 2003 d. C. Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
+*Tesis académica con la que el investigador obtuvo el grado de máster (al-Takhaṣṣuṣ) en Uṣūl al-Dīn, especialidad de Tafsir y Ciencias del Corán — Facultad de Uṣūl al-Dīn y Daʿwah Islámica de Tanta, Universidad de al-Azhar. Bajo la dirección del Prof. Shukrī Shafīq al-Akhḍar y del Prof. Ṣalāḥ al-Dīn Yūsuf Shalabī. 1424 H — 2003 d. C. Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
 > Esta es una página de presentación de la tesis; su texto completo y editado críticamente está disponible para su descarga en formato PDF al pie de la página.
 

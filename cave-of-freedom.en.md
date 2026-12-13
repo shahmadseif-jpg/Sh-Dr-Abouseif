@@ -7,7 +7,7 @@ slug: "cave-of-freedom"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday khutbah delivered at the AIA Masjid on August 21, 2026, amid talk of the birth of the Prophet ﷺ
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=TEXp4rCfvdE)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=TEXp4rCfvdE)
 > Editor's note: This text summarizes what could be established from the lecture and is not a verbatim transcript; no explanation that was not in the lecture has been added.
 
 Young men whom life had not yet tested and who had not yet tested it, with no wealth, no rank and no weapons in their hands; they had nothing they owned except that they knew they had a God, and that what was around them was not right. So they took refuge in the cave. These are the free ones on whom the khaṭīb chose to build a khutbah he named “The Cave of Freedom.”

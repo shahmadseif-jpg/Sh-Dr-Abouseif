@@ -7,7 +7,7 @@ slug: "hawameem-4-mumin-al-firawn"
 readingMinutes: 14
 ---
 > Occasion: Transcription of a khatira delivered on 24 February 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=P1HPkhmrvMA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=P1HPkhmrvMA)
 
 Praise be to Allah, and blessings and peace upon the servant of Allah, His Prophet and Messenger, our master Muhammad ﷺ, and upon his family and companions, with abundant peace. We had stopped at the story of the believer from the House of Pharaoh, and I made only a brief reference to him, and I do not know whether I will be successful in this ijtihād or not.
 

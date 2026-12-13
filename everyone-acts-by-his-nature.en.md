@@ -4,7 +4,7 @@ locale: "en"
 slug: "everyone-acts-by-his-nature"
 ---
 
-*A faith-rooted, educational meditation on bearing the harm of one's peers with patience, and on how the talk of peers is folded away and not retold once the marks of caprice appear in it — together with a balance that preserves the door of sincere counsel. By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*A faith-rooted, educational meditation on bearing the harm of one's peers with patience, and on how the talk of peers is folded away and not retold once the marks of caprice appear in it — together with a balance that preserves the door of sincere counsel. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 No wound is like the wound of a word that issues from the mouth of someone close. The arrow of a distant enemy misses its mark or is parried; but the blade forged by your equal in the craft, your rival in the field — that one pierces through, for its bearer knows your vital spots and knows how to place the accusation just where it hurts. The bitterest part of it is that you stand caught between two helplessnesses: you can neither refute the slander, for that would exhaust you, nor refute those who speak it, for that would corrupt your heart; so you hold the pen bewildered, and bow your head with the bowing of one weighed down. In this very moment — when the earth, for all its breadth, grows narrow about you — the light of a verse descends upon the heart, restoring it to its right mind and releasing it from captivity to preoccupation with adversaries.
 

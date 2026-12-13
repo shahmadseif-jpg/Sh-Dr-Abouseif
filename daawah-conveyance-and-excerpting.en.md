@@ -4,7 +4,7 @@ locale: "en"
 slug: "daawah-conveyance-and-excerpting"
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## Introduction
 

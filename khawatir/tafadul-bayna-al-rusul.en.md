@@ -7,7 +7,7 @@ slug: "tafadul-bayna-al-rusul"
 readingMinutes: 9
 ---
 > Occasion: Transcription of a khatira delivered on 4 November 2019   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I3nRADkF8UY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I3nRADkF8UY)
 
 In our last meeting we paused at the story of Ṭālūt and Jālūt and took a number of lessons from it, and today we want to turn to the saying of Allah, blessed and exalted be He: ﴿تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَىٰ بَعْضٍ﴾ (Those messengers, We have favored some of them over others).[^1] The word «those» points to the group of messengers whose mention has gone before, so this group as a whole, Allah favored some of them over others. So is there, then, ranking among the messengers?
 

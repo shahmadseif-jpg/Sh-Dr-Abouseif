@@ -9,7 +9,7 @@ episode: 2
 readingMinutes: 13
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ## Apertura: la visión antes del pozo
 

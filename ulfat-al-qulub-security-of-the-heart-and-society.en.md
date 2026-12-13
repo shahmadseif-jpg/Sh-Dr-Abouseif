@@ -7,7 +7,7 @@ slug: "ulfat-al-qulub-security-of-the-heart-and-society"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture delivered on August 8, 2017
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mb5ptf7yvF8)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mb5ptf7yvF8)
 
 Our Lord says in the ḥadīth qudsī: «الْمُتَحَابُّونَ فِي جَلَالِي لَهُمْ مَنَابِرُ مِنْ نُورٍ يَوْمَ الْقِيَامَةِ» ("Those who love one another for My majesty will have pulpits of light on the Day of Resurrection"). Where, my brothers? In Paradise: «يَغْبِطُهُمُ النَّبِيُّونَ وَالشُّهَدَاءُ» ("the prophets and the martyrs will envy them").[^1]
 

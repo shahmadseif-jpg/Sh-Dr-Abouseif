@@ -4,7 +4,7 @@ locale: "es"
 slug: "reformers-never-cease"
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 Las grandes llamadas nacen del vientre de la fatiga, y los mensajes reformadores se alzan sobre los hombros de hombres que no conocen camino alguno hacia la desesperación. La reforma, en su verdad, no es un grito pasajero, ni un sermón conmovedor, ni una postura entusiasta que arde por una hora y luego se apaga; es más bien una siembra prolongada, un esfuerzo continuo, un intento al que sigue otro intento, hasta que Dios permita que brote lo que Él quiera, que dé fruto cuando Él quiera, y que alcance su plenitud como Él quiera.
 

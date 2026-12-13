@@ -7,7 +7,7 @@ slug: "fajr-la-takhfa-minkum-khafiya"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on June 30, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ekOJZjaJG0k)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ekOJZjaJG0k)
 
 And bless for us, O Allah, what You have provided us, and protect us, O Allah, from the punishment of the Fire. Then we pause with the words of Allah the Exalted: ﴿يَوْمَئِذٍ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌ﴾ (“On that Day you will be presented; not a secret of yours will remain hidden”)[^1]
 

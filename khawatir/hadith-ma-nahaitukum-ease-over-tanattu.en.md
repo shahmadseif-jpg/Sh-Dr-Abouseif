@@ -7,7 +7,7 @@ slug: "hadith-ma-nahaitukum-ease-over-tanattu"
 readingMinutes: 9
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 14 June 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Cnaj3-pT-m8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Cnaj3-pT-m8)
 
 O Allah, set right for us our religion, our worldly life, and our Hereafter; grant us right guidance in our affairs; bless us in what You have provided us; and protect us from the punishment of the Fire.
 

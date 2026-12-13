@@ -7,7 +7,7 @@ slug: "jami-ulum-16-la-taghdab"
 readingMinutes: 13
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 23 August 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=vUD8yLvwk-8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=vUD8yLvwk-8)
 
 We open with a supplication, asking Allah to grant us right guidance in our affairs, to bless us in what He has provided us, to protect us from the punishment of the Fire and turn away from us the causes of punishment through mercy, bounty and pleasure from Him, and to write for us of the good what He knows better than we do to set right our condition and our wealth. Then Dr. Ahmed said that he would begin with a brief word in English, then speak in Arabic as much as was made easy.
 

@@ -7,7 +7,7 @@ slug: "akhlaqna-maa-al-quran"
 readingMinutes: 12
 ---
 > Occasion: Transcription of a khatira delivered on 26 June 2019   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=qNyI9BfRiBc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=qNyI9BfRiBc)
 
 On Wednesday of every week we have the honor of sitting around the table of character. And in today's gathering I wanted us to ask about the character that is a right of the Noble Qur'an over us.
 

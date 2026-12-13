@@ -7,7 +7,7 @@ slug: "dealing-with-people"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a khatira delivered on 3 October 2019   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=YGCYR307FvY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=YGCYR307FvY)
 
 Do not find people burdensome in your life or in your day; do not find anyone burdensome. For people do not stand over your head; they stand on the earth, and the earth belongs to Allah. If the Lord of Might, glorified and exalted is He, has qualified them to stand upon His earth, then how can you not grant them the respite to stand with you on their earth, and not on yours? And if one of mankind were sitting over your head, you could set him aside, but do not find people burdensome.
 

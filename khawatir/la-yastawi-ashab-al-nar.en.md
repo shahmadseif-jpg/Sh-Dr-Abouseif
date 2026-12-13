@@ -1,13 +1,13 @@
 ---
 title: "Khatira [ Not Equal Are the Companions of the Fire and the Companions of Paradise ]"
-subtitle: "Khatira | Dr. Ahmed Abouseif | 12 August 2024"
+subtitle: "Khatira | Dr. Ahmed Mohamed Abouseif | 12 August 2024"
 date: "2024-08-12"
 locale: "en"
 slug: "la-yastawi-ashab-al-nar"
 readingMinutes: 9
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on 12 August 2024  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mg7T6WEgtL4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mg7T6WEgtL4)
 
 Praise be to Allah, and prayers and peace be upon His servant, His Prophet and His Messenger. O Allah, we ask You for the good of this night, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this night, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, which is the safeguard of our affairs; set right for us our worldly life, in which is our livelihood; set right for us our Hereafter, to which is our return; and make life an increase for us in every good, and make death a relief for us from every evil, O Lord of the worlds.
 

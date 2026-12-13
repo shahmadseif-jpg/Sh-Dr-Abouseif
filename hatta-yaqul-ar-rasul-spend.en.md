@@ -7,7 +7,7 @@ slug: "hatta-yaqul-ar-rasul-spend"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 6 October 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=0k6po4sA78M)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=0k6po4sA78M)
 
 In the saying of Allah, blessed and exalted: ﴿أَمْ حَسِبْتُمْ أَن تَدْخُلُوا الْجَنَّةَ وَلَمَّا يَأْتِكُم مَّثَلُ الَّذِينَ خَلَوْا مِن قَبْلِكُم مَّسَّتْهُمُ الْبَأْسَاءُ وَالضَّرَّاءُ وَزُلْزِلُوا حَتَّىٰ يَقُولَ الرَّسُولُ وَالَّذِينَ آمَنُوا مَعَهُ مَتَىٰ نَصْرُ اللَّهِ﴾ ("Or do you think that you will enter Paradise while there has not yet come to you the like of those who passed on before you? Poverty and hardship touched them and they were shaken until the Messenger and those who believed with him said, 'When is the help of Allah?'")[^1]. This verse is a reality that defines for us a set of feelings; if we take them in, we realize the dimensions of the divine laws of Allah, the Mighty and Majestic, in His creation and His universe.
 

@@ -9,7 +9,7 @@ episode: 4
 readingMinutes: 12
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Entrada: ¿una conciencia que despierta o un alma que duerme?
 

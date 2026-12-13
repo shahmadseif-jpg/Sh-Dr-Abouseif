@@ -7,7 +7,7 @@ slug: "hold-fast-to-what-was-revealed"
 readingMinutes: 5
 ---
 > Occasion: A summary of a Friday khutbah delivered at the AIA Masjid on September 11, 2026
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WeeR0YVp68k)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WeeR0YVp68k)
 > Editor's note: This text summarizes what could be established from the lecture and is not a verbatim transcript; no explanation that was not in the lecture has been added.
 
 ﴿فَاسْتَمْسِكْ بِالَّذِي أُوحِيَ إِلَيْكَ ۖ إِنَّكَ عَلَىٰ صِرَاطٍ مُّسْتَقِيمٍ ۝ وَإِنَّهُ لَذِكْرٌ لَّكَ وَلِقَوْمِكَ ۖ وَسَوْفَ تُسْأَلُونَ﴾ (“So hold fast to that which has been revealed to you; indeed, you are on a straight path. And indeed, it is a remembrance for you and your people, and you are going to be questioned”) [al-Zukhruf: 43-44]. On this verse the khaṭīb built his khutbah: a command to hold fast, a promise of being upright, and a reminder that behind all of this a question is coming. So about what will the Muslim be asked on the day he stands before his Lord?

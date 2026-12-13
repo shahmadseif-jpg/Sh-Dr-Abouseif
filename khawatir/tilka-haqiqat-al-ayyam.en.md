@@ -7,7 +7,7 @@ slug: "tilka-haqiqat-al-ayyam"
 readingMinutes: 3
 ---
 > Occasion: Transcription of an evening khatira delivered on 13 June 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=LoXf2gfnc2I)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=LoXf2gfnc2I)
 
 When we read the saying of Allah, Blessed and Exalted is He: ﴿كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوا إِلَّا عَشِيَّةً أَوْ ضُحَاهَا﴾ (As if, on the day they see it, they had not remained except for an evening or its morning)[^1] you take stock of yourself: what did you wish for ten years ago? Where was your aspiration, where did you long to fly, to what level did you hope to rise, and what was your first aim in life at that time, and what were your priorities? Then you see that these ten years passed in the blink of an eye, and that you reached your aim through them. There were pains and challenges and trials and hardships, there were difficulties and rocks on the road. Think of how many nights you spent not knowing whether tomorrow would dawn upon you, or what you would face in the morning, and you slept terrified with fear! Then the night passed and the morning came, the crisis passed and the cloud cleared, and time went by.
 

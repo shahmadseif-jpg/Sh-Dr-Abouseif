@@ -7,7 +7,7 @@ slug: "heya-bina-nahfaz"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a khatira delivered on May 15, 2021  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6rnWrir3Vn0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6rnWrir3Vn0)
 
 Yesterday, one of the brothers and I were doing a little calculation, working out how much time we would need if we tried to memorize the Noble Qur'an. We found that each page of the Qur'an has about fifteen lines, and we have about six hundred and four pages, which we round to six hundred. So we divide the number of lines by the number of days in the year, and a daily amount comes out that is somewhat difficult. And in the end we found that an average of memorizing five lines a day lets a person memorize the whole Noble Qur'an.[^1] And the time will most likely be less than that, because the skill of memorization, which is hard at the beginning, becomes easy after a little, and because the repetition of meanings brings the verses closer to the mind, so one's eagerness for them grows.
 

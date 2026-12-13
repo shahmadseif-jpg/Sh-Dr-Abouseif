@@ -6,7 +6,7 @@ slug: "dhikr-that-makes-hearts-prostrate"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 11 September 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=iCcupiMshKI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=iCcupiMshKI)
 
 Allah, Blessed and Exalted, described the people of faith as those who, when they are reminded of the verses of their Lord, fall down in prostration.[^1] So what kind of dhikr is this that makes a person fall down in prostration to Allah, Blessed and Exalted? It is nothing other than a dhikr that sets out from within the heart, not a dhikr that strives toward the heart and never reaches it.
 

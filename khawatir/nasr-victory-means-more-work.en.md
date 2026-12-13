@@ -7,7 +7,7 @@ slug: "nasr-victory-means-more-work"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 18 June 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8GLNAxJYYBo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8GLNAxJYYBo)
 
 O Allah, set right for us our religion, our worldly life, and our Hereafter; grant us right guidance in our affairs; bless us in what You have provided us; protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the next, through a mercy from You, Your good pleasure, and Your generosity. And I ask Allah to accept from us and from you these steps, to bless our striving as long as we live, to make us among those who race ahead to what pleases Him, and to let us meet Him in Islam, with sound souls, tranquil hearts, and intelligent minds.
 

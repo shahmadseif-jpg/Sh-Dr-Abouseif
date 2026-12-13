@@ -7,7 +7,7 @@ slug: "calls-to-faith-justice-qist"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture (the Isha lesson) delivered at AIA on August 11, 2026   
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Osjcl0eUvqw)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Osjcl0eUvqw)
 
 The Doctor opened his lesson from Sūrat al-Nisā', in which Allah, glorified and exalted, set down the call around which the talk would revolve: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ﴾ (O you who believe, be steadfast in justice, witnesses for Allah). He then went on to review the calls to the believers that preceded it in the same sūrah, so that its place among them might be seen.
 

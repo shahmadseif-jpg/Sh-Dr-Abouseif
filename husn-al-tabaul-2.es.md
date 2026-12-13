@@ -7,7 +7,7 @@ slug: "husn-al-tabaul-2"
 readingMinutes: 11
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en la mezquita de la American Imams Academy el 3 de mayo de 2024.
-> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=rKq1djEU7MY)
+> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Mohamed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=rKq1djEU7MY)
 
 Alabado sea Allah; Lo alabamos, buscamos Su ayuda, Su guía y Su perdón, y nos refugiamos en Allah de los males de nuestras almas y de nuestras malas obras. A quien Allah guía, nadie puede extraviarlo, y a quien Él deja extraviarse, nadie puede guiarlo. Atestiguamos que no hay más dios que Allah, Único, sin asociado, y que Muhammad es Su siervo, Su Profeta y Su Mensajero ﷺ. Y después:
 

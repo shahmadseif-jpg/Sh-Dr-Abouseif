@@ -7,7 +7,7 @@ slug: "do-not-hasten-gods-punishment"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 12 October 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=y301j5LJL8Q)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=y301j5LJL8Q)
 
 And prayers and peace be upon the servant of Allah and His Messenger, our master and our Prophet Muḥammad ﷺ, and upon his family and companions, with abundant peace, O Lord of the worlds. Our Lord, glory be to Him, the Exalted, says: ﴿أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ﴾ ("Is it for Our punishment that they are impatient?").[^1]
 

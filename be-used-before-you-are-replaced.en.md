@@ -7,7 +7,7 @@ slug: "be-used-before-you-are-replaced"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday khutbah delivered at the AIA Masjid on September 18, 2026
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=2MHsVa9tkuI)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=2MHsVa9tkuI)
 
 Praise be to Allah, and blessings and peace be upon the Messenger of Allah ﷺ, who conveyed the message, fulfilled the trust and gave sincere counsel to the Ummah. To proceed:
 

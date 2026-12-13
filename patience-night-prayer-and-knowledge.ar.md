@@ -7,7 +7,7 @@ slug: "patience-night-prayer-and-knowledge"
 readingMinutes: 4
 ---
 > المناسبة: تفريغ خاطرة فجر أُلقيت بتاريخ ٢٠ يوليو ٢٠٢٥م   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=mbNCAgX3rt8)
+> المصدر: تفريغ خاطرة مرئية لـ د. أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=mbNCAgX3rt8)
 
 ### السياق الذي وردت فيه الآية
 

@@ -7,7 +7,7 @@ slug: "fajr-az-zumar-paradise"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 17 October 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=sSiqy7hx04E)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=sSiqy7hx04E)
 
 We open with a comprehensive supplication: that Allah set right for us our religion, our worldly life and our Hereafter; that He preserve for us what He has placed of faith in hearts and of wisdom in minds; and that He keep our bodies standing upright until we meet Him as worshippers, not neglectful.
 

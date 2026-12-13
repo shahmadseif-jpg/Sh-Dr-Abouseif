@@ -7,7 +7,7 @@ slug: "fajr-gift-of-faith-sad"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on August 19, 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=atqSitbZV7w)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=atqSitbZV7w)
 
 He began by asking Allah, the Most High, the All-Powerful, to record our traces in our first and our last, to make us among those who hasten to His good pleasure, and to write us among the people of sincerity for whom He appointed righteous work in this world and granted acceptance before Him on the day of meeting Him.
 

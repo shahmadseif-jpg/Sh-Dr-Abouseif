@@ -7,7 +7,7 @@ slug: "fajr-wa-ma-kana-allah-liyazlimahum"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 16 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tcuEHyJZVh4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tcuEHyJZVh4)
 
 At the start of the khatira, Dr. Ahmed asked his Lord to set right for us our religion, our worldly life, and our Hereafter, to prepare for us right guidance in our affair, to bless us in what He has provided us, to protect us from the punishment of the Fire and to turn away from us the causes of punishment in this world and the Hereafter. Then he said:
 

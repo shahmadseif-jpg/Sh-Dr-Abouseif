@@ -1,5 +1,5 @@
 ---
-title: "Fajr Khatira | Dr. Ahmed Abouseif | 10 September 2025"
+title: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | 10 September 2025"
 subtitle: "Where is the limit of sufficiency? Richness of the soul and a life of bare sufficiency"
 date: "2025-09-10"
 locale: "en"
@@ -7,7 +7,7 @@ slug: "fajr-hadd-al-kifaya-ghina-al-nafs"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 September 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nrPZykcM1eQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nrPZykcM1eQ)
 
 ### A question about the limit of sufficiency
 

@@ -7,7 +7,7 @@ slug: "prophetic-supplication-not-every-caller-answered"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 9 June 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=g-hNmkAqz_w)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=g-hNmkAqz_w)
 
 We open with a supplication in which we ask Allah for His good pleasure and Paradise, for steadfastness through the firm word in this worldly life and in the Hereafter, for pardon and well-being in religion, in this world and in the Hereafter, and that He turn away from us the causes of punishment through His mercy and good pleasure. Then we continue what we began yesterday.
 

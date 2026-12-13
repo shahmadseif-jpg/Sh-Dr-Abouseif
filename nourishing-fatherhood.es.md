@@ -7,12 +7,12 @@ slug: "nourishing-fatherhood"
 series: "Familia y Educación"
 episode: 1
 readingMinutes: 14
-author: "Dr. Ahmed Abouseif"
+author: "Dr. Ahmed Mohamed Abouseif"
 coverImage: "/lib/cover.jpg"
 description: "La hija del musulmán en el tiempo de los acechadores: ¿cómo la protege su padre con la palabra cariñosa antes de que se le adelante quien maquina contra su tierno corazón? Un enraizamiento de la guía profética con Fátima (Dios esté complacido con ella), el testimonio de la psicología contemporánea, y siete normas que preservan esta ternura permitida en el círculo de la paternidad recta."
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Una palabra al lector
 

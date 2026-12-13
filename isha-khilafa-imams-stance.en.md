@@ -7,7 +7,7 @@ slug: "isha-khilafa-imams-stance"
 readingMinutes: 2
 ---
 > Occasion: Transcription of an Isha khatira delivered on 12 June 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=srtsUqCyjIU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=srtsUqCyjIU)
 
 O Allah, we ask You for the good of this night, the good of what is in it, and the good of what comes after it; and we seek refuge in You from the evil of this night, the evil of what is in it, and the evil of what comes after it. O Allah, set right for us our religion, which is the safeguard of our affair; set right for us our worldly life, in which is our livelihood; and set right for us our Hereafter, to which is our return. O Allah, make life an increase for us in every good, and make death a rest for us from every evil. O Allah, set right for us what our hands have corrupted, purify our hearts, cleanse our innermost selves, give weight to our minds, and preserve for us the well-being of our religion and our worldly life.
 

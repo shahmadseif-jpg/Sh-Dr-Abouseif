@@ -7,7 +7,7 @@ slug: "seeking-help-from-allah-alone"
 readingMinutes: 6
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en AlIman el 19 de diciembre de 2025
-> Fuente: Transcripción de una jutba en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=dMf_5LWRTPo)
+> Fuente: Transcripción de una jutba en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=dMf_5LWRTPo)
 
 > Nota del editor: Este texto resume lo que pudo establecerse de la conferencia y no es una transcripción literal; no se ha añadido ninguna explicación que no figure en ella.
 

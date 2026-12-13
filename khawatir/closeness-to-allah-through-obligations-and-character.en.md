@@ -7,7 +7,7 @@ slug: "closeness-to-allah-through-obligations-and-character"
 readingMinutes: 4
 ---
 > Occasion: Transcript of a khatira delivered on September 21, 2026   
-> Source: Transcript of a recorded khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=UFQrfdmzHyo)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=UFQrfdmzHyo)
 
 Last time we cut a piece of one of the ayat, and we can take another part of an ayah in the same way: the ayah in which Allah tells us to fear Him as He should be feared, and to look for the best way to draw closer to Him.[^1]
 

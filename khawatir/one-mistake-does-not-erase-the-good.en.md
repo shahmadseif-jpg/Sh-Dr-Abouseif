@@ -7,7 +7,7 @@ slug: "one-mistake-does-not-erase-the-good"
 readingMinutes: 5
 ---
 > Occasion: A khatira delivered after Isha prayer, on September 9, 2026.
-> Source: Transcript of a recorded khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=yukPoZq9FZo)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=yukPoZq9FZo)
 
 Tonight, God willing, we speak about one of the stars among the Companions of the Prophet ﷺ.[^1]
 

@@ -7,7 +7,7 @@ slug: "haya-faith-dignity"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered at the American Imams Academy (AIA) on 11 October 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=H6DKJzWIdiI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=H6DKJzWIdiI)
 
 O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, our worldly life and our Hereafter, and prepare for us right guidance in our affairs. And now, may Allah greet you, be pleased with you, and keep you in goodness, concealment, wellbeing, security, tranquillity and serenity.
 

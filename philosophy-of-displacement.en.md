@@ -8,7 +8,7 @@ series: "Qur'an and Civilization"
 episode: 6
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## Opening: Why Does the Qur'an Devote This Space to Displacement?
 
@@ -206,7 +206,7 @@ A final point: even expulsion — were it to occur — requires methodology, not
 
 ---
 
-*— Dr. Ahmed Abou Seif, President of the American Imams Academy*
+*— Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy*
 *May 2026*
 
 [^1]: Editor's note: U.S. citizenship is acquired by birth on U.S. soil or by naturalization, as in the Fourteenth Amendment to the U.S. Constitution. People born outside the United States are about 14% of the population according to Census Bureau estimates for 2022, and more than half of them are naturalized. Most Americans are therefore citizens by birth, even though many trace their origins to migration; what is said about the luminous names is the author's general estimate, not a documented statistic.

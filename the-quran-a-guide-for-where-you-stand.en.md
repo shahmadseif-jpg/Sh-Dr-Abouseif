@@ -7,7 +7,7 @@ slug: "the-quran-a-guide-for-where-you-stand"
 readingMinutes: 12
 ---
 > Occasion: transcript of an ʿIshāʾ lecture delivered at Bayt Al-Karim on March 23, 2026.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=P9DaVHTJ5yw)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=P9DaVHTJ5yw)
 
 Alhamdulillah. We have two sides. The first is the side of Allah, glory be to Him, giving guidance to people. The other is in our hands: whether we are able to receive what Allah gives or not. When we feel "alhamdulillah, we did something," it means we received it. What comes from Allah's side comes directly to two parts of our bodies: first the mind, and second the heart. When we say alhamdulillah, it means we have understood the blessing Allah gave us, and we feel the tranquility and the happiness that came to us because of what He gave. Can we say alhamdulillah with the two things together, mind and heart? Alhamdulillah. We have it. And the best achievement you can have in your life is to find yourself in the position of a servant of Allah. Nothing else, nothing beyond that.
 

@@ -7,7 +7,7 @@ slug: "be-used-before-you-are-replaced"
 readingMinutes: 7
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en la AIA Masjid el 18 de septiembre de 2026
-> Fuente: Transcripción de una jutba en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=2MHsVa9tkuI)
+> Fuente: Transcripción de una jutba en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=2MHsVa9tkuI)
 
 Alabado sea Allah, y la bendición y la paz sean sobre el Mensajero de Allah ﷺ, que transmitió el mensaje, cumplió con la encomienda y aconsejó con sinceridad a la Umma. Y después:
 

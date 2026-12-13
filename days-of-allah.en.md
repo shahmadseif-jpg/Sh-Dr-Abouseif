@@ -9,7 +9,7 @@ episode: 7
 readingMinutes: 15
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### An Opening: ﴿Remind Them of the Days of Allah﴾
 
@@ -135,6 +135,6 @@ Have public health advisories produced anything more than what Muḥammad ﷺ le
 
 O Allah, we ask You for well-being so long as You give us life, and we ask You for a beautiful ending, and we ask You for protection in this life and the next, and for forgiveness and well-being in our religion, our worldly affairs, and our hereafter. Direct us to what is upright in our affair, bless us in what You have provided us, and shield us from the punishment of the Fire.
 
-> This article is adapted from a Friday sermon delivered by Sheikh Dr. Ahmed Abouseif one year after the onset of the COVID-19 pandemic. It reminds us of "the Days of Allah" that pass over humanity, unveiling His great laws, and extracts from them six lessons for the reflective heart.
+> This article is adapted from a Friday sermon delivered by Sheikh Dr. Ahmed Mohamed Abouseif one year after the onset of the COVID-19 pandemic. It reminds us of "the Days of Allah" that pass over humanity, unveiling His great laws, and extracts from them six lessons for the reflective heart.
 
 [^1]: Editor's note: This describes the apparent calm of the streets during the lockdown, not a general statistical finding; crime did not cease in that period, and the FBI's crime statistics for 2020 reported that murders in the United States rose by about 29.4% over the previous year. This does not mean that the lockdown itself caused that rise.

@@ -6,7 +6,7 @@ slug: "fajr-halal-bayyin-wal-haram-bayyin"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 3 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zgor5yzMZqQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zgor5yzMZqQ)
 
 Today's ḥadīth is on the authority of al-Nuʿmān ibn Bashīr (may Allah be pleased with them both), who said: I heard the Messenger of Allah ﷺ say: «إنَّ الحلالَ بيِّنٌ، وإنَّ الحرامَ بيِّنٌ، وبينهما أمورٌ مشتبهاتٌ لا يعلمهنَّ كثيرٌ من الناس، فمن اتقى الشبهاتِ فقد استبرأ لدينه وعِرضه، ومن وقع في الشبهات وقع في الحرام، كالراعي يرعى حول الحِمى يوشكُ أن يرتعَ فيه. ألا وإنَّ لكلِّ مَلِكٍ حِمى، ألا وإنَّ حِمى اللهِ محارمُه. ألا وإنَّ في الجسد مُضغةً إذا صلحت صلح الجسدُ كلُّه، وإذا فسدت فسد الجسدُ كلُّه، ألا وهي القلب» ("The lawful is clear and the unlawful is clear, and between them are doubtful matters which many people do not know. Whoever guards against the doubtful matters has cleared himself for his religion and his honor, and whoever falls into the doubtful matters falls into the unlawful, like a shepherd who grazes around a protected pasture, about to graze in it. Truly, every king has a protected pasture, and truly, Allah's protected pasture is His prohibitions. Truly, in the body there is a morsel of flesh: if it is sound, the whole body is sound, and if it is corrupt, the whole body is corrupt. Truly, it is the heart.")[^1].
 

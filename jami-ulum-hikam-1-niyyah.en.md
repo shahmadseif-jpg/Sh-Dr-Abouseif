@@ -7,7 +7,7 @@ slug: "jami-ulum-hikam-1-niyyah"
 readingMinutes: 14
 ---
 > Occasion: Transcription of a Fajr khatira delivered at the American Imams Academy (AIA) on 22 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fgU_Tg5XOfw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fgU_Tg5XOfw)
 
 Praise be to Allah, and peace and blessings upon our master and Prophet Muhammad ﷺ, and upon his family and Companions. May Allah greet you, be pleased with you, and grant you lasting goodness, protection, wellbeing and security.
 

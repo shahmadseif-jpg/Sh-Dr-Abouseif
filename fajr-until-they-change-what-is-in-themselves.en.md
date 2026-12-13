@@ -1,13 +1,13 @@
 ---
 title: "Change Is a Desire That Springs from Within"
-subtitle: "Fajr Khatira — Dr. Ahmed Abouseif — American Imams Academy"
+subtitle: "Fajr Khatira — Dr. Ahmed Mohamed Abouseif — American Imams Academy"
 date: "2025-10-15"
 locale: "en"
 slug: "fajr-until-they-change-what-is-in-themselves"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 15 October 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ylW4tPkoO30)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ylW4tPkoO30)
 
 We begin with the imam's supplication for the people of Gaza: O Allah, we ask You by Your most beautiful names and Your loftiest attributes to bring the affair of the people of Gaza to completion, to take them by the forelocks toward right guidance, to preserve for them the blessing You have entrusted to them and the good You have left in their hands, to be gentle with them, and to keep from them the evils of Your enemies and their enemies, O Lord of the worlds.
 

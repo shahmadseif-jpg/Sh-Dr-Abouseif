@@ -7,7 +7,7 @@ slug: "thanksgiving-qa-how-to-judge-an-occasion"
 readingMinutes: 10
 ---
 > Occasion: A transcription of a lecture (questions and answers) delivered on November 23, 2017
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=s0rf-rBaPmk)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=s0rf-rBaPmk)
 
 O Allah, we ask You for the good of this night, the good of what is in it, and the good of what comes after it, and we seek refuge in You from the evil of this night, the evil of what is in it, and the evil of what comes after it. O Allah, set right for us our religion and our worldly life, prepare for us right guidance in our affairs, and preserve for us our well-being and our security, O Lord of the worlds.
 

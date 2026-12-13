@@ -7,7 +7,7 @@ slug: "from-trials-come-gifts"
 readingMinutes: 30
 ---
 > Occasion: A transcription of a lecture delivered over Zoom on April 16, 2020, shortly before Ramadan 1441 AH
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=SIb2c8BBPp8)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=SIb2c8BBPp8)
 
 In the name of Allah, the Most Gracious, the Most Merciful. Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad, and upon his family and Companions, with abundant peace. To proceed: May Allah welcome you and be pleased with us and with you, and may He continue upon us and upon you goodness and well-being in religion and faith, and we ask Him, glory be to Him, for well-being of hearts and bodies, and we ask Him for contentment.
 

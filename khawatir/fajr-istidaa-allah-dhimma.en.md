@@ -7,7 +7,7 @@ slug: "fajr-istidaa-allah-dhimma"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 27 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=P5VAHJFen4Q)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=P5VAHJFen4Q)
 
 The Doctor opened his khatira with a supplication that Allah spare us the evil of this day, the evil of what is in it and the evil of what comes after it; that He set right for us our religion and our worldly life, grant us right guidance in our affairs, preserve for us the wellbeing of our hearts, secure our souls, soothe our hearts, make us pleased and be pleased with us; and that He be gentle with the Ummah of Islam in every land and at every time.
 

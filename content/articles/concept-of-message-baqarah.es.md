@@ -1,4 +1,4 @@
-*Una lectura estructural en la sura al-Baqara que descubre el concepto del Mensaje a través de los modos de su recepción: la clasificación de las almas, los modelos de sus receptores (Adán, los hijos de Israel y Abraham) y el sistema de obligaciones sobre el que se construye la comunidad creyente. Por el Dr. Ahmed Abouseif, presidente de la Academia Estadounidense de Imanes.*
+*Una lectura estructural en la sura al-Baqara que descubre el concepto del Mensaje a través de los modos de su recepción: la clasificación de las almas, los modelos de sus receptores (Adán, los hijos de Israel y Abraham) y el sistema de obligaciones sobre el que se construye la comunidad creyente. Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Estadounidense de Imanes.*
 
 ## Preludio: El Corán como discurso extendido a los modos de sus receptores
 

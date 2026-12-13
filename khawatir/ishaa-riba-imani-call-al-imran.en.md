@@ -7,7 +7,7 @@ slug: "ishaa-riba-imani-call-al-imran"
 readingMinutes: 9
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on June 28, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=k-a02yBT0GY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=k-a02yBT0GY)
 
 O Allah, set right for us our worldly life, in which is our livelihood, set right for us our Hereafter, to which is our return, make life an increase for us in every good, and make death a rest for us from every evil. And cleanse us, O Lord of the worlds, of whatever has attached to hearts and bodies of filth or idle talk. O Allah, amen.
 

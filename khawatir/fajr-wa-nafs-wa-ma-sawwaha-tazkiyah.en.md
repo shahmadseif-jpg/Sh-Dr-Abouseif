@@ -7,7 +7,7 @@ slug: "fajr-wa-nafs-wa-ma-sawwaha-tazkiyah"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 21 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=lgHGhEqzZ_8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=lgHGhEqzZ_8)
 
 The Doctor opened his khatira with a supplication that Allah grant us the good of this day, the good of what is in it and the good of what comes after it, and protect us from the evil of this day, the evil of what is in it and the evil of what comes after it; that He set right for us our religion, our worldly life and our Hereafter, grant us right guidance in our affairs, bless us in what He has provided for us, protect us from the punishment of the Fire and turn away from us the causes of punishment in this world and the next; then: O Allah, we ask You for the things that necessitate Your mercy, the resolutions of Your forgiveness, a share of every righteous deed, safety from every sin, success in attaining Paradise, and deliverance from the Fire.
 

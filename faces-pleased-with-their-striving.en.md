@@ -1,13 +1,13 @@
 ---
 title: "'Pleased with Their Striving' in Surat al-Ghashiyah"
-subtitle: "Fajr Khatira | Dr. Ahmed Abouseif | July 24, 2026 — \"Well pleased with their striving\" in Sūrat al-Ghāshiyah"
+subtitle: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | July 24, 2026 — \"Well pleased with their striving\" in Sūrat al-Ghāshiyah"
 date: "2026-07-24"
 locale: "en"
 slug: "faces-pleased-with-their-striving"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on July 24, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FsXzvzKzJyw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FsXzvzKzJyw)
 
 The description that our Lord, glorified and exalted, gave to the people of Paradise in Sūrat al-Ghāshiyah is striking. It makes you reflect long on this divine offering: Allah, mighty and majestic, gives you what has never happened before. Merely repeating these words on your tongue is already a paradise, so what of living the scene itself on the Day of Resurrection, when the Lord of the worlds, glorified be He, grants you this?
 

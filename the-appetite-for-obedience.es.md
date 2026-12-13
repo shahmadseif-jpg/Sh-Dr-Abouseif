@@ -9,7 +9,7 @@ episode: 9
 readingMinutes: 13
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Entrada: y así como el pecado tiene un apetito... la obediencia tiene un apetito
 

@@ -7,7 +7,7 @@ slug: "surat-al-nasr-and-its-requirements"
 readingMinutes: 8
 ---
 > Occasion: Transcription of an Isha khatira delivered on 24 April 2018  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=rBKD5-1SABQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=rBKD5-1SABQ)
 
 In previous khatiras we spoke while trying to understand the surahs that people repeat on their tongues in their prayers. That was at the request of some of the brothers when we began to explain Juz' ʿAmma, since they saw that explaining the short surahs is easier and closer to people's understanding. So we spoke about al-Fātiḥah, and about al-Nās, al-Falaq, al-Ikhlāṣ and al-Masad, and today we speak about Sūrat al-Naṣr:
 

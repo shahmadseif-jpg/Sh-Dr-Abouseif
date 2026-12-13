@@ -7,7 +7,7 @@ slug: "maida-awfu-bil-uqud"
 readingMinutes: 6
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on 13 September 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7D9T9p6FoKM)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7D9T9p6FoKM)
 
 Tonight we pause at one of the calls of Allah to His believing servants in Sūrat al-Māʾida: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُحِلُّوا شَعَائِرَ اللَّهِ وَلَا الشَّهْرَ الْحَرَامَ وَلَا الْهَدْيَ وَلَا الْقَلَائِدَ﴾ ("O you who have believed, do not violate the rites of Allah or the sacred month or the sacrificial animals or the garlands").[^1] Our Lord, Glorified is He, calls His believing servants not to violate the rites of Allah.
 

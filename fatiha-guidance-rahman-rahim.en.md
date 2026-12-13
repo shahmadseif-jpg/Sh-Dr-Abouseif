@@ -7,7 +7,7 @@ slug: "fatiha-guidance-rahman-rahim"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a khatira delivered on September 25, 2021  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pmB1KOLskBk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pmB1KOLskBk)
 
 O Allah, we ask You for all good, its immediate and its delayed, and we seek refuge in You from all evil, its immediate and its delayed, and we ask You for the soundness of our hearts and minds and the well-being of our bodies. Then, welcome to you; from time to time we need to remind ourselves of the significances of Sūrat al-Fātiḥah.
 

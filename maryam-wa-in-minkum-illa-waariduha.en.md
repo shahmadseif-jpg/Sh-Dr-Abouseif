@@ -7,7 +7,7 @@ slug: "maryam-wa-in-minkum-illa-waariduha"
 readingMinutes: 4
 ---
 > Occasion: A Fajr khatira delivered on 10 July 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wXLXpHrgUlM)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wXLXpHrgUlM)
 
 How often Sūrat Maryam makes its reader pause in reflection to understand the meanings in it, and among that is the saying of the Lord of the Worlds, glory be to Him: ﴿وَإِن مِّنكُمْ إِلَّا وَارِدُهَا ۚ كَانَ عَلَىٰ رَبِّكَ حَتْمًا مَّقْضِيًّا﴾ ("There is not one of you but will come to it; this is, upon your Lord, a decree that must be fulfilled").[^1]
 

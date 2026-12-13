@@ -7,7 +7,7 @@ slug: "baqara-seventh-session-naskh-and-exclusivism"
 readingMinutes: 19
 ---
 > Occasion: Transcription of a khatira after Fajr delivered on 11 May 2022  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=1F8aZd0Rl4E)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=1F8aZd0Rl4E)
 
 O Allah, we ask You for pardon and well-being in our religion, our worldly life and our Hereafter. O Allah, prepare for us right guidance in our affair, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, O Lord of the worlds. Do not leave us to ourselves or to any one of Your creation; grant us sincerity, favor us with good work for Your religion, and make us among those You have chosen in their worldly life to be among the people of Your Hereafter.
 

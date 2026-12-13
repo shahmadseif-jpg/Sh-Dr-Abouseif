@@ -7,7 +7,7 @@ slug: "saba-turning-away"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 5 October 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CUXcuGShHxM)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CUXcuGShHxM)
 
 O Allah, set right for us our worldly life and our Hereafter, grant us right guidance in our affairs, bless us in what You have provided for us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by Your mercy and good pleasure, O Lord of the worlds.
 

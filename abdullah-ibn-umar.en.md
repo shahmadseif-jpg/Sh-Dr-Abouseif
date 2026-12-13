@@ -7,7 +7,7 @@ slug: "abdullah-ibn-umar"
 readingMinutes: 11
 ---
 > Occasion: A transcription of an evening lecture delivered before its recording was uploaded on November 22, 2018
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8WplzLdtX2w)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8WplzLdtX2w)
 
 Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and His Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, with abundant peace. O Allah, we ask You for the good of this night and the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this night and the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, which is the safeguard of our affairs, and set right for us our worldly life, in which is our livelihood, and set right for us our Hereafter, to which is our return, and make life an increase for us in every good, and make death a rest for us from every evil, and make us pleased and be pleased with us, and overlook our misdeeds and our errors, and have mercy on our weakness through Your mercy, O Lord of the worlds.
 

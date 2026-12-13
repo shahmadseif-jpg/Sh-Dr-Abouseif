@@ -7,7 +7,7 @@ slug: "ghashiyah-do-not-judge-people-fate"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 19 June 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FqxllObPaE4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FqxllObPaE4)
 
 O Allah, we ask You for the good of this day, the good of what is in it, and the good of what comes after it; and we seek refuge in You from the evil of this day, the evil of what is in it, and the evil of what comes after it. O Allah, set right for us our religion, our worldly life, and our Hereafter; grant us right guidance in our affairs; protect us from the punishment of the Fire; keep us far from the Fire and from the causes of the Fire, and from any company that is driven to the Fire; and we ask You for Paradise and its causes, and for company that leads to it.
 

@@ -7,7 +7,7 @@ slug: "blind-companion-no-excuse"
 readingMinutes: 6
 ---
 > Occasion: Transcript of an Isha khatira delivered at Bayt Al-Karim on September 30, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=a6XUW11vzDA)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=a6XUW11vzDA)
 
 I have found that people love the stories of the Companions, and we benefit greatly from them, alhamdulillah. Tonight we continue with another Companion. He accepted Islam from the very beginning of the call, and he is one of the people on whose account Allah, glory be to Him, sent down a few verses of the Qur'an; in fact, a whole surah was revealed because of him.[^1]
 

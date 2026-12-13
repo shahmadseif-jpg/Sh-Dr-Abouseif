@@ -7,7 +7,7 @@ slug: "security-health-daily-bread"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 30 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6g6OLaVTRmY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6g6OLaVTRmY)
 
 Glory be to Allah, how wondrous are the ḥadīths of Muhammad ﷺ! He, peace and blessings be upon him, said: «مَنْ أَصْبَحَ مِنْكُمْ آمِنًا فِي سِرْبِهِ، مُعَافًى فِي بَدَنِهِ، عِنْدَهُ قُوتُ يَوْمِهِ، فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا بِحَذَافِيرِهَا» (“Whoever among you wakes up secure in his dwelling, healthy in his body, with his food for the day, it is as though the world has been gathered for him in its entirety”).[^1]
 

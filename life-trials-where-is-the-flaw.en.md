@@ -7,7 +7,7 @@ slug: "life-trials-where-is-the-flaw"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a khatira delivered on 2018-11-29   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I_pmcT8LlZo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I_pmcT8LlZo)
 
 ### Where Is the Flaw?
 

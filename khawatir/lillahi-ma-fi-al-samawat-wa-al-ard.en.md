@@ -7,7 +7,7 @@ slug: "lillahi-ma-fi-al-samawat-wa-al-ard"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 3 April 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=N_acO7tyTpQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=N_acO7tyTpQ)
 
 O Allah, bless us in what You have provided us, and protect us, O Allah, from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by Your mercy, Your good pleasure and Your generosity, O Lord of the worlds.
 

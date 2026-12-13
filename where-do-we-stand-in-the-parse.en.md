@@ -7,7 +7,7 @@ slug: "where-do-we-stand-in-the-parse"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday khutbah delivered at AIA Masjid on April 3, 2026.
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=GBpfZrKnieU)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=GBpfZrKnieU)
 
 Praise be to Allah; we praise Him, seek His help, seek His guidance and ask His forgiveness, and we seek refuge in Allah from the evils of our souls and the misdeeds of our actions, and we bear witness that there is no god but Allah alone, without partner, and that Muhammad is His servant and Messenger ﷺ. To proceed:
 

@@ -7,7 +7,7 @@ slug: "prophetic-supplication-bread-battle"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 12 May 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=GUDpYfoUFfk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=GUDpYfoUFfk)
 
 All praise is due to Allah, and peace and blessings be upon the servant of Allah and His Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and companions, with abundant peace. O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, which is the safeguard of our affairs; set right for us our worldly life, in which is our livelihood; set right for us our Hereafter, to which is our return; make life an increase for us in every good, and make death a rest for us from every evil. O Allah, mend our hearts, ease our affairs, fulfill our needs, order our livelihoods, inspire us with our right guidance, and accept our striving. O Allah, make our hope only in what is in Your hands, our expectation only in what is with You, our reliance only upon You, and our fear only of You. Grant us mercy from Yourself; You are the Bestower.
 

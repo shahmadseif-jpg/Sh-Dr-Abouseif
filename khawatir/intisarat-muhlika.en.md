@@ -7,7 +7,7 @@ slug: "intisarat-muhlika"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 9 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OwDzqxQjvho)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OwDzqxQjvho)
 
 Whenever Sūrat al-Anfāl passes before you, a flood of questions is renewed within you about the difference between momentary victories and lasting victories.
 

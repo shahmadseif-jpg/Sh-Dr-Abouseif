@@ -7,12 +7,12 @@ slug: "nourishing-fatherhood"
 series: "Family & Parenting"
 episode: 1
 readingMinutes: 14
-author: "Dr. Ahmed Abouseif"
+author: "Dr. Ahmed Mohamed Abouseif"
 coverImage: "/lib/cover.jpg"
 description: "The Muslim daughter in an age of predators: how does her father shield her with tender words before someone with ill intent reaches her tender heart first? A rooting in Prophetic guidance with Fātimah (may Allah be pleased with her), the testimony of contemporary psychology, and seven boundaries that keep this permissible paternal affection within the dignity of mature fatherhood."
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### A Word to the Reader
 

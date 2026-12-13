@@ -7,7 +7,7 @@ slug: "surat-al-buruj-building-awareness"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6n_VHc7CYyU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6n_VHc7CYyU)
 
 We seek refuge in You, our Lord, from the evil of this day, the evil of what is in it, and the evil of what comes after it. O Allah, set us right and set our hearts and souls right, guide us to what You love and are pleased with, ease for us the means of salvation in this world and the next, and grant us the means of obedience for as long as we live. Do not disgrace us in our religion, and do not put us to trial in our worldly life; preserve for us the blessings You have entrusted to us, and extend to us the provision by which we may help ourselves toward obeying You. Do not make us among those who transgressed, altered and spread corruption, and make us among those who were saved in their religion and their worldly life. O Allah, make our families and our children a proof in our favor before You. O Allah, we brought them to this land, so do not try us through them or with them, mend our hearts concerning them on the day we meet You, and make them witnesses for us when we stand before You, O Most Merciful of those who show mercy. O Allah, we ask You to draw over us the covering of faith and the well-being of taqwā, and clothe us in the garment of the God-fearing.
 

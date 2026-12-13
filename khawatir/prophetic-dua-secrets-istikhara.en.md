@@ -7,7 +7,7 @@ slug: "prophetic-dua-secrets-istikhara"
 readingMinutes: 3
 ---
 > Occasion: A Fajr khatira delivered on 18 June 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3MuU1l5wY04)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3MuU1l5wY04)
 
 Yesterday we began with the adhkār connected with acts of worship, picking out the opening supplication of the prayer, and today we move on to istikhāra. Here the question arises: is istikhāra consultation or seeking permission?
 

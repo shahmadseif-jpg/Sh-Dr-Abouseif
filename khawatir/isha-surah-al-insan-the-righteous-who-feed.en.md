@@ -7,7 +7,7 @@ slug: "isha-surah-al-insan-the-righteous-who-feed"
 readingMinutes: 3
 ---
 > Occasion: Transcription of an Isha khatira delivered on 21 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=qNVKAPOECEs)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=qNVKAPOECEs)
 
 He opened with a supplication for the good of this night, the good of what is in it and what comes after it, and refuge in God from the evil of this night, the evil of what is in it and what comes after it; that God set right our religion, our world and our hereafter, prepare for us right guidance in our affairs, bless us in what He has provided, and protect us from the punishment of the Fire and from its causes in this world and the next.
 

@@ -1,13 +1,13 @@
 ---
 title: "The Conditions of the Faith That Brings Supremacy"
-subtitle: "Fajr Khatira | Dr. Ahmed Abouseif | July 25, 2026 — The Conditions of the Faith That Brings Supremacy"
+subtitle: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | July 25, 2026 — The Conditions of the Faith That Brings Supremacy"
 date: "2026-07-25"
 locale: "en"
 slug: "conditions-of-supremacy"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on July 25, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I7Yn_IDhpoA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I7Yn_IDhpoA)
 
 In the verses in which our Lord, glory be to Him and exalted, says: ﴿وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِنْ كُنتُم مُّؤْمِنِينَ﴾ ("So do not weaken and do not grieve, for you will be superior if you are [true] believers")[^1] there is a divine promise for which Allah made a principal condition, which is faith: ﴿إِنْ كُنتُم مُّؤْمِنِينَ﴾ ("if you are [true] believers"). And the regulations of this faith fall within two contexts: a near context that revolves around this promise, and a longer context that surrounds it.
 

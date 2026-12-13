@@ -7,7 +7,7 @@ slug: "causes-of-empowerment-surah-al-anfal"
 readingMinutes: 34
 ---
 > Occasion: A transcription of a lecture delivered at Dar al-Hadith in America on August 11, 2024
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pHq32YfGD44)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pHq32YfGD44)
 
 The host of the gathering introduced it by saying how much the Ummah needs empowerment today, and that empowerment is the promise of Allah, blessed and exalted, to Islam and the Muslims in His Book: ﴿وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُمْ فِي الْأَرْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِن قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَىٰ لَهُمْ وَلَيُبَدِّلَنَّهُم مِّن بَعْدِ خَوْفِهِمْ أَمْنًا ۚ يَعْبُدُونَنِي لَا يُشْرِكُونَ بِي شَيْئًا﴾ (Allah has promised those among you who believe and do righteous deeds that He will surely grant them succession in the land, as He granted it to those before them, and that He will surely establish for them their religion which He has approved for them, and that He will surely replace their fear with security; they worship Me, associating nothing with Me)[^11]. So empowerment is a standing promise to this Ummah, and all we need is to realize its causes and take hold of them, so that Allah may bring this empowerment to us. Then Dr. Ahmed graciously took the floor and began his talk.
 

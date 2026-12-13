@@ -9,7 +9,7 @@ episode: 1
 readingMinutes: 7
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Entrada: cuando el orden mismo es un mensaje
 

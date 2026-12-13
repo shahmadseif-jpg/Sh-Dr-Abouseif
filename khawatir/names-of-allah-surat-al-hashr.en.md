@@ -7,7 +7,7 @@ slug: "names-of-allah-surat-al-hashr"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on August 4, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ggjWHxG49ho)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ggjWHxG49ho)
 
 What draws attention is the complementarity of the sacred names of the Lord of Might, glory be to Him and exalted, in the Noble Qur'an, when Allah speaks of Himself. In the verses at the end of Sūrat al-Ḥashr you hear the saying of Him, blessed and exalted: ﴿هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيزُ الْجَبَّارُ الْمُتَكَبِّرُ سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ﴾ ("He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Source of Peace, the Granter of Security, the Overseer, the Almighty, the Compeller, the Supreme. Exalted is Allah above whatever they associate with Him.").
 

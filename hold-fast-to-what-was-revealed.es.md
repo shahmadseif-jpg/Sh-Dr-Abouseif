@@ -7,7 +7,7 @@ slug: "hold-fast-to-what-was-revealed"
 readingMinutes: 5
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en la AIA Masjid el 11 de septiembre de 2026
-> Fuente: Transcripción de una jutba en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=WeeR0YVp68k)
+> Fuente: Transcripción de una jutba en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=WeeR0YVp68k)
 > Nota del editor: Este texto resume lo que pudo establecerse de la conferencia y no es una transcripción literal; no se ha añadido ninguna explicación que no estuviera en la conferencia.
 
 ﴿فَاسْتَمْسِكْ بِالَّذِي أُوحِيَ إِلَيْكَ ۖ إِنَّكَ عَلَىٰ صِرَاطٍ مُّسْتَقِيمٍ ۝ وَإِنَّهُ لَذِكْرٌ لَّكَ وَلِقَوْمِكَ ۖ وَسَوْفَ تُسْأَلُونَ﴾ («Aférrate, pues, a lo que se te ha revelado; ciertamente estás en un camino recto. Y ciertamente es un recuerdo para ti y para tu pueblo, y se os preguntará») [al-Zujruf: 43-44]. Sobre esta aleya construyó el jaṭīb su jutba: una orden de aferrarse, una promesa de rectitud y un recordatorio de que detrás de todo ello viene una pregunta. ¿Sobre qué se preguntará al musulmán el día en que comparezca ante su Señor?

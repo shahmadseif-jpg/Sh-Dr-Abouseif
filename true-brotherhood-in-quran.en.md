@@ -7,7 +7,7 @@ slug: "true-brotherhood-in-quran"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 4 January 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5t5rqKKYJEI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5t5rqKKYJEI)
 
 The question was about the verse at which Dr. Ahmed paused at the close of Sūrat al-Zukhruf: ﴿الْأَخِلَّاءُ يَوْمَئِذٍ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ إِلَّا الْمُتَّقِينَ﴾ ("Close friends, that Day, will be enemies to one another, except for the righteous")[^1]
 

@@ -7,7 +7,7 @@ slug: "the-bright-dawn-in-the-life-of-the-ummah"
 readingMinutes: 21
 ---
 > Occasion: A transcription of a lecture delivered on February 22, 2020
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Iq6-yETOUxY)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Iq6-yETOUxY)
 
 O Allah, we ask You for pardon and well-being in our religion, our worldly life and our Hereafter. We ask You, our Lord, to prepare for us right guidance in our affair, to preserve for us the blessings You have entrusted to us, and to spread out before us our provisions: the provisions of faith, the well-being of bodies, and the soundness and sound judgment of minds. O Allah, we ask You for covering in our homes, we ask You, our Lord, for covering in our provisions, we ask You, our Lord, for covering in our children, and we ask You not to strip from us the blessings You have entrusted to us, by Your mercy, O Lord of the worlds.
 

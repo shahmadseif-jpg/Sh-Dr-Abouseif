@@ -7,7 +7,7 @@ slug: "religion-is-sincere-advice-jami-ulum-7"
 readingMinutes: 18
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 May 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=chsBDsLY3Eg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=chsBDsLY3Eg)
 
 ### Opening
 

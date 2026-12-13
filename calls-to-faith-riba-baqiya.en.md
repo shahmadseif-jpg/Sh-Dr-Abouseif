@@ -7,7 +7,7 @@ slug: "calls-to-faith-riba-baqiya"
 readingMinutes: 6
 ---
 > Occasion: A transcription of a lecture after the ʿIshāʾ prayer delivered at AIA on April 28, 2026, as part of the series "Calls to Faith in the Qur'an" (Episode 10)   
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CSVEjqIqIIE)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CSVEjqIqIIE)
 
 Dr. Ahmed opened the lecture with a supplication: «اللهم بارك لنا فيما رزقتنا، وقنا عذاب النار، واصرف عنا أسباب العذاب في الدنيا والآخرة، برحمة منك ورضوان وكرم ولطف وبرّ يا أرحم الراحمين» ("O Allah, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the next, through Your mercy, pleasure, generosity, gentleness and kindness, O Most Merciful of the merciful"). Then he welcomed those present, asked Allah to bless them and to preserve for them the well-being of faith, to fix faith firmly in the roots of their hearts, and he sought refuge in Allah from deviation, misguidance, wickedness, disbelief and polytheism, and from our changing what He has entrusted to souls and hearts of taqwā.
 

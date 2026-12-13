@@ -7,7 +7,7 @@ slug: "qalam-garden-owners-owner-or-trustee"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on July 27, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XrkKhsdgMg8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XrkKhsdgMg8)
 
 O Allah, we seek refuge in You from the evil of this day, the evil of what is in it, and the evil of what comes after it. Our Lord, set right for us our religion, our worldly life, and our Hereafter, and prepare for us right guidance in our affair, and forgive us our sins and our excesses in our affairs, and make our feet firm, and open for us on this noble day, by Your mercy, Your pardon, and Your gentleness, doors of provision, bounty, and generosity from You, O Most Merciful of the merciful.
 

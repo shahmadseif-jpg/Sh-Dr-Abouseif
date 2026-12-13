@@ -7,7 +7,7 @@ slug: "hawameem-6-ghafir-fussilat"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a khatira delivered on 28 February 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Hib6a2dqRLQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Hib6a2dqRLQ)
 
 ### The Ḥawāmīm and creed
 

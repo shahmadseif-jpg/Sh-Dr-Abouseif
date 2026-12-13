@@ -7,7 +7,7 @@ slug: "ihsan-ala-kulli-shay"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 13 September 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=kKzELxULPnY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=kKzELxULPnY)
 
 With the seventeenth hadith of the book «Jāmiʿ al-ʿUlūm wa'l-Ḥikam»,[^1] which is the hadith of Abū Yaʿlā Shaddād ibn Aws (may Allah be pleased with him) from the Prophet ﷺ, who said: «إنّ اللهَ كتبَ الإحسانَ على كلِّ شيءٍ، فإذا قتلتم فأحسنوا القِتلة، وإذا ذبحتم فأحسنوا الذِّبحة، وليُحِدَّ أحدُكم شفرتَه، وليُرِحْ ذبيحته» ("Indeed, Allah has prescribed excellence in everything. So when you kill, kill well; and when you slaughter, slaughter well; let each of you sharpen his blade and let him spare suffering to his animal"). Narrated by Muslim.[^2]
 

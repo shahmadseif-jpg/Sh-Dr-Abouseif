@@ -7,7 +7,7 @@ slug: "masad-educational-concepts"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a khatira delivered on 16 April 2018  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CVR9xx-AB80)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CVR9xx-AB80)
 
 In the name of Allah, the Most Gracious, the Most Merciful. Last week we spoke about the last three sūrahs of the Noble Qur'an, and we mentioned that Allah, blessed and exalted, established in the heart of His Prophet ﷺ the method of pure tawḥīd by His words to him, the Most High: ﴿قُلْ هُوَ اللَّهُ أَحَدٌ * اللَّهُ الصَّمَدُ * لَمْ يَلِدْ وَلَمْ يُولَدْ * وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ﴾ (Say: He is Allah, One. Allah, the Eternal Refuge. He neither begets nor is born, and there is none comparable to Him)[^1].
 

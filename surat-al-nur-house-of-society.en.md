@@ -7,7 +7,7 @@ slug: "surat-al-nur-house-of-society"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a khatira delivered after Fajr at the American Imams Academy on 4 December 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zopgzwlnxsg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zopgzwlnxsg)
 
 The beginning of the khatira included a supplication that Allah set right for us our religion, our worldly life and our Hereafter, and turn away from us the causes of punishment; that He prepare right guidance for our people in Palestine, protect them, guard their honor and save them from every deceiver, wrongdoer and aggressor, and likewise for the oppressed of the whole earth; that He mend our hearts, accept our deeds, and make us among those who strive for His good pleasure, at His command, refraining from what He forbids, following His Messenger ﷺ.
 

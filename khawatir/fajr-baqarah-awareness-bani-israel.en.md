@@ -7,7 +7,7 @@ slug: "fajr-baqarah-awareness-bani-israel"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 25 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7SRvy3bIGgg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7SRvy3bIGgg)
 
 The Doctor opened his khatira with a supplication that Allah set right for us our religion, our worldly life and our Hereafter, prepare for us right guidance in our affair, bless us in what He has provided us, protect us from the punishment of the Fire and turn away from us the causes of punishment in this world and the Hereafter; that He make our souls and hearts yield to obedience to Him and our bodies to what pleases Him, so that He gives us no concern in this life but His pleasure and no aim but attaining salvation before Him; that He keep our hearts and minds sound and preserve for us our religion and our worldly life, show us our faults, guide us to the best of speech and the soundest of reasoning, and grant us rightness in every matter.
 

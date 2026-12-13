@@ -7,7 +7,7 @@ slug: "fajr-unity-of-hearts-and-forms"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 15 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=iflXZD89uto)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=iflXZD89uto)
 
 ### Holding Fast to the Rope of Allah
 

@@ -7,7 +7,7 @@ slug: "fajr-fahm-al-quran-baqarah"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 8 July 2024   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gPUlFzcrtF0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gPUlFzcrtF0)
 
 O Allah, we ask You for lasting well-being and for steadfastness upon obedience, and we ask You for more guidance and mercy, by Your mercy, O Lord of the worlds. And now, may Allah, exalted be He, greet you and be pleased with you. Continuing the talk we had begun, in an attempt to summarize the understanding of the verses we recite on the morning of every day, we ask Allah to keep this blessing upon us and not to deprive us of good.
 

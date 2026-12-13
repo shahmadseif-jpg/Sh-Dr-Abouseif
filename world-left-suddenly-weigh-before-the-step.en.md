@@ -1,13 +1,13 @@
 ---
 title: "The World Is Left Suddenly: What We Send Ahead Before the Step"
-subtitle: "Khatira | Dr. Ahmed Abouseif | 6 December 2016 | Orleans Masjid, Louisiana"
+subtitle: "Khatira | Dr. Ahmed Mohamed Abouseif | 6 December 2016 | Orleans Masjid, Louisiana"
 date: "2016-12-06"
 locale: "en"
 slug: "world-left-suddenly-weigh-before-the-step"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a khatira delivered at Orleans Masjid in Louisiana on 6 December 2016   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=JF_Dbgb8uRI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=JF_Dbgb8uRI)
 
 Praise be to Allah, and blessings and peace upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, and abundant peace. To proceed. May Allah greet you, bless you and bless through you, and I ask Allah to keep your gathering constant for you. It is an honor for us to stand before our brothers.
 

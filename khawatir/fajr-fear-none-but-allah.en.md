@@ -1,13 +1,13 @@
 ---
 title: "Fajr Khatira"
-subtitle: "Fajr khatira — Dr. Ahmed Abouseif (﴿فَلَا تَخَافُوهُمْ وَخَافُونِ﴾: So fear them not, but fear Me)"
+subtitle: "Fajr khatira — Dr. Ahmed Mohamed Abouseif (﴿فَلَا تَخَافُوهُمْ وَخَافُونِ﴾: So fear them not, but fear Me)"
 date: "2025-10-13"
 locale: "en"
 slug: "fajr-fear-none-but-allah"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 13 October 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=YwR-N7KjsZw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=YwR-N7KjsZw)
 
 O Allah, set right for us our worldly life in which is our livelihood, and set right for us our Hereafter to which is our return; make life an increase for us in every good, and make death a rest for us from every evil, by mercy and good pleasure from You, O Lord of the worlds.
 

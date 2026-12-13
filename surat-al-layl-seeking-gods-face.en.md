@@ -7,7 +7,7 @@ slug: "surat-al-layl-seeking-gods-face"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 17 July 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=bzgQTK7bj1Y)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=bzgQTK7bj1Y)
 
 ### The Poignancy of Sūrat al-Layl
 

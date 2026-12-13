@@ -7,7 +7,7 @@ slug: "fajr-fujur-tajawuz-al-hudud"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 2025-09-21   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=PaO4M_Vhl7Q)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=PaO4M_Vhl7Q)
 
 O Allah, we ask You for the oppressed among the Muslims everywhere: victory, honor, support and steadfastness. O Allah, do not deprive them of their land, O Lord of the worlds, and make their feet firm. O Allah, defend them by Your means and Your soldiers on earth and in heaven, strengthen their hearts and guide them to right guidance and the straight path. O Allah, have mercy on our weakness, mend our brokenness and our shortcomings, inspire us with our right guidance and make us among the guided.
 

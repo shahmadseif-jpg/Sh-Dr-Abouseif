@@ -1,13 +1,13 @@
 ---
 title: "Guideposts of Guidance in Sūrat al-Ḥujurāt"
-subtitle: "A khatira on the guideposts of guidance in Sūrat al-Ḥujurāt, by Dr. Ahmed Abouseif"
+subtitle: "A khatira on the guideposts of guidance in Sūrat al-Ḥujurāt, by Dr. Ahmed Mohamed Abouseif"
 date: "2019-06-21"
 locale: "en"
 slug: "hujurat-guideposts"
 readingMinutes: 13
 ---
 > Occasion: Transcription of a khatira delivered on 21 June 2019   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=EfcPnLXDYWg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=EfcPnLXDYWg)
 
 We promised to speak about Sūrat al-Ḥujurāt and to look at the guideposts of guidance in it. Guideposts are beacons along the road; you are travelling along the road and you meet a sign that tells you: turn right, and another that says: head left, and a third that says: this street is closed, and a fourth: one way. These indications help one arrive safely; adhering to them leads to a safe arrival, and violating them may lead to destruction. This is in travel and movement, and when we move on to the movement of societies we find the Lord of Might, glorified is He, setting for us guideposts of guidance; whoever follows them is saved.
 

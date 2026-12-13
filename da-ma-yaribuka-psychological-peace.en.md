@@ -7,7 +7,7 @@ slug: "da-ma-yaribuka-psychological-peace"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on July 13, 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=eNdbfoRQlDg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=eNdbfoRQlDg)
 
 Our Lord, set right for us our religion, our world and our Hereafter, prepare for us right guidance in our affair, and bless us, O Allah, in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, through mercy, pleasure and generosity from You, O Lord of the worlds.
 

@@ -7,7 +7,7 @@ slug: "hijra-blessed-shadows"
 readingMinutes: 6
 ---
 > Occasion: A Fajr khatira delivered on 30 June 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OIEGO-8xGrg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OIEGO-8xGrg)
 
 People celebrate the Hijra of the Prophet ﷺ, and one wonders at such occasions: why do we do that? Why do we celebrate the Hijra of the Prophet ﷺ? And the answer is that the Prophet ﷺ emigrated from Makkah to Madīnah, so one is asked: what are you celebrating?
 

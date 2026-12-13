@@ -7,7 +7,7 @@ slug: "sami-na-wa-ata-na"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on June 26, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WFIseLahuY8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WFIseLahuY8)
 
 O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You, our Lord, from the evil of this day, the evil of what is in it and the evil of what comes after it. Keep our hearts sound for us, and preserve for us our well-being and our security, in ourselves and our families. O Allah, we ask You to settle faith in the very root of our hearts, O Lord of the worlds.
 

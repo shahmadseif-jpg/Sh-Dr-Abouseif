@@ -7,7 +7,7 @@ slug: "why-the-quran-tells-stories"
 readingMinutes: 13
 ---
 > Occasion: transcript of a lecture delivered in Woodbridge on April 30, 2026, the opening session of a new weekly series   
-> Source: transcript of a recorded lecture by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=QA47E13HItw)
+> Source: transcript of a recorded lecture by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=QA47E13HItw)
 
 My dear brothers and sisters, it is my pleasure to be with you every week, God willing, at the same time, unless I am traveling or sick. Tonight we are supposed to start a new journey with the Qur’an. You have heard the topic: the educational principles we can draw from the stories of the Qur’an.
 

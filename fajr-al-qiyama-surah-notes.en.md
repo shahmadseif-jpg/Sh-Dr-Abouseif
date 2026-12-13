@@ -7,7 +7,7 @@ slug: "fajr-al-qiyama-surah-notes"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 14 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FNhRi60sHNk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FNhRi60sHNk)
 
 Dr. Ahmed paused at several important points in Sūrat al-Qiyāma, and mentioned that among the surahs that revolve around that Day are: al-Qiyāma, al-Ḥashr, al-Ḥāqqa, al-Qāri'a, and al-Wāqi'a. He explained that it is the Day of Resurrection, the Day of Truth, the Day of Justice, and the Day of Decision between people.
 

@@ -7,7 +7,7 @@ slug: "ayat-al-kursi-hayy-qayyum"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 29 September 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Y0OzBJVZzPU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Y0OzBJVZzPU)
 
 O Allah, by Your knowledge of the unseen and Your power over creation, keep us alive so long as You know life to be better for us, and take us in death when You know death to be better for us. Grant us the good of this world and the Hereafter, do not hold us to account for our sins, and leave no way for Satan into our hearts. Preserve for us the soundness of our eyesight and our inner insight. O Allah, we seek refuge in You from trials, those of them that are apparent and those that are hidden. O Allah, You are Allah, there is no god but You alone, with no partner; preserve for us the faith You have placed in our hearts, keep us firm upon the truth until we meet You, guide us, make us content, and grant us all good, in this world and the next. O Allah, we ask You by Your most beautiful names and Your most exalted attributes, and by what You have described Your Self with, and what You know better than anyone of Yourself, glory be to You, that You bestow upon us certainty in You and in what You have promised, and that You make us among the people of Paradise, those who work in this world, who are honored in this world and the Hereafter. O Allah, amen, O Lord of the worlds.
 

@@ -7,7 +7,7 @@ slug: "ikhtiyar-al-imam-limawdu-khutbat-al-jumua-2"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a khatira delivered on 11 September 2020   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=F6iDSqwYlyc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=F6iDSqwYlyc)
 
 Peace be upon you, and the mercy of Allah and His blessings. First, many thanks to everyone who commented on the video we made last week, at this very same time, about the imam's choice of a topic for the Friday khutbah. Last time we spoke about the kinds of audience: the sleeper, the one who is awake, the one who is awake and has come to listen, and the one who is awake and has come to pass the time or to lift the obligation off his shoulders. Today we want to ask: what do we say to people, in terms of what suits their actual needs?
 

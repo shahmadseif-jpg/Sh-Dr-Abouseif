@@ -7,7 +7,7 @@ slug: "fajr-sabil-wa-tariq"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 5 December 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ltjTjKcNgMs)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ltjTjKcNgMs)
 
 The Doctor opened his khatira with a supplication that Allah set right for us our religion, our worldly life and our Hereafter, that He prepare for us right guidance in our affairs, bless us in what He has provided us, protect us from the punishment of the Fire and turn away from us the causes of punishment in this world and the Hereafter, by His mercy, kindness and generosity.
 

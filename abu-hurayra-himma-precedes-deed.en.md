@@ -7,7 +7,7 @@ slug: "abu-hurayra-himma-precedes-deed"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 22 September 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=veFEoXP3A2k)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=veFEoXP3A2k)
 
 O Allah, set right for us our religion, our worldly life and our Hereafter, grant us right guidance in our affairs, bless us in what You have provided for us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by Your mercy and good pleasure, Your kindness and generosity, O Lord of the worlds.
 

@@ -7,7 +7,7 @@ slug: "nidaat-imaniyya-4-qisas-amn"
 readingMinutes: 7
 ---
 > Occasion: Transcription of an Isha khatira delivered on 5 April 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wtZ0bC85e_8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wtZ0bC85e_8)
 
 Tonight we take up the fourth of the calls of faith in Sūrat al-Baqarah, in which our Lord, glory be to Him, says: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الْقِصَاصُ فِي الْقَتْلَى الْحُرُّ بِالْحُرِّ وَالْعَبْدُ بِالْعَبْدِ وَالْأُنْثَىٰ بِالْأُنْثَىٰ﴾ (O you who believe, retaliation is prescribed for you in cases of the slain: the free for the free, the slave for the slave, and the female for the female).[^1] We ask Allah to guide us to the best of speech and the best of deeds.
 

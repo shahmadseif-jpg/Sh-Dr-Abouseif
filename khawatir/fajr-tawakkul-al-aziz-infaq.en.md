@@ -7,7 +7,7 @@ slug: "fajr-tawakkul-al-aziz-infaq"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 16 September 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fy59Sw4lrVY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fy59Sw4lrVY)
 
 When you hear the words of Allah, Blessed and Exalted: ﴿وَتَوَكَّلْ عَلَى الْعَزِيزِ الرَّحِيمِ﴾ ("And rely upon the Almighty, the Merciful"), you find that Allah's might rules out any wickedness in our lives, out of fear of Him, Glorified is He, and of His might, and that His mercy moves us to do every good thing in life, in hope of His mercy.[^1]
 

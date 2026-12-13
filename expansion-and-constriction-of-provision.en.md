@@ -7,7 +7,7 @@ slug: "expansion-and-constriction-of-provision"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 2 January 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=th-_PZcPTaI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=th-_PZcPTaI)
 
 Our shaykh made us see Sūrat al-Shūrā in a different way today, but I paused at the words of Allah, blessed and exalted: ﴿وَلَوْ بَسَطَ اللَّهُ الرِّزْقَ لِعِبَادِهِ لَبَغَوْا فِي الْأَرْضِ وَلَٰكِن يُنَزِّلُ بِقَدَرٍ مَّا يَشَاءُ ۚ إِنَّهُ بِعِبَادِهِ خَبِيرٌ بَصِيرٌ﴾ ("And if Allah had extended provision for His servants, they would have committed tyranny throughout the earth. But He sends down in measure whatever He wills. Indeed He is, of His servants, Aware and Seeing")[^1]
 

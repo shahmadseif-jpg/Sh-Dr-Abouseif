@@ -7,7 +7,7 @@ slug: "ishaa-last-baqara-call-debt-writing"
 readingMinutes: 10
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on 3 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wlQTA-POryw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wlQTA-POryw)
 
 We open with a supplication: O Allah, we ask You to grant us the faith with which we may meet You pure and unblemished; keep us firm on Your straight path as long as we live; do not let our hearts deviate after You have guided us; and grant us mercy from Yourself, for You are the Bestower. Then Dr. Ahmed said:
 

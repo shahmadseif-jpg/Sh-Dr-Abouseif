@@ -57,7 +57,7 @@ const TXT: Record<Locale, Txt> = {
     ],
     seriesTitle: 'السلاسل الكبرى',
     articles: (n) => `${n} مقالًا`,
-    siteName: 'د. أحمد أبوسيف',
+    siteName: 'د. أحمد محمد أبوسيف',
   },
   en: {
     startTitle: 'Where it starts',
@@ -76,7 +76,7 @@ const TXT: Record<Locale, Txt> = {
     ],
     seriesTitle: 'Major series',
     articles: (n) => `${n} articles`,
-    siteName: 'Dr. Ahmed Abouseif',
+    siteName: 'Dr. Ahmed Mohamed Abouseif',
   },
   es: {
     startTitle: 'El punto de partida',
@@ -95,7 +95,7 @@ const TXT: Record<Locale, Txt> = {
     ],
     seriesTitle: 'Grandes series',
     articles: (n) => `${n} artículos`,
-    siteName: 'Dr. Ahmed Abouseif',
+    siteName: 'Dr. Ahmed Mohamed Abouseif',
   },
   ur: {
     startTitle: 'نقطۂ آغاز',

@@ -7,7 +7,7 @@ slug: "go-forth-light-or-heavy"
 prayer: "fajr"
 videoUrl: "https://www.youtube.com/watch?v=IcmdcI2SQFk"
 readingMinutes: 4
-author: "Dr. Ahmed Abouseif"
+author: "Dr. Ahmed Mohamed Abouseif"
 ---
 
 Las aleyas se abrieron hoy con nosotros con el dicho del Señor de los mundos, glorificado y exaltado sea:

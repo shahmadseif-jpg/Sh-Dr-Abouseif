@@ -7,7 +7,7 @@ slug: "isha-khatira-witnesses-place-and-spouse"
 readingMinutes: 2
 ---
 > Occasion: Transcript of an Isha khatira delivered on October 2, 2024.
-> Source: Transcript of a recorded khatira by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=ZvBUwy-bzzk)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=ZvBUwy-bzzk)
 
 I wanted to speak about the places where the Companions of the Prophet Muhammad ﷺ passed away: how many of them died in Egypt, how many in Baghdad, and so on, everywhere. SubhanAllah, we do not know where we are going to die.
 

@@ -7,7 +7,7 @@ slug: "gratitude-as-a-way-of-life"
 readingMinutes: 10
 ---
 > Ocasión: Resumen de un sermón del viernes pronunciado el 25 de noviembre de 2016
-> Fuente: Transcripción de un sermón en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=Eys2shkZYEg)
+> Fuente: Transcripción de un sermón en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=Eys2shkZYEg)
 
 Alabado sea Allah; Lo alabamos, buscamos Su ayuda, Su guía y Su perdón, y nos refugiamos en Allah de los males de nuestras almas y de nuestras malas obras. A quien Allah guía, nadie puede extraviarlo, y a quien Él extravía, nadie puede guiarlo. Atestiguamos que no hay más dios que Allah, Único, sin asociado, y que nuestro señor y Profeta Muhammad es Su siervo y Mensajero ﷺ; transmitió el mensaje, cumplió con lo encomendado, aconsejó sinceramente a la comunidad, y por medio de él disipó Allah la aflicción; que Allah lo recompense de nuestra parte y de parte de la comunidad del islam con la mejor recompensa. Y después:
 

@@ -7,7 +7,7 @@ slug: "trials-are-doors-to-gifts"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday sermon delivered at Astoria Islamic Center on May 17, 2024.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=SXdddMWz7G0).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=SXdddMWz7G0).
 
 Is hardship something that interrupts life, or is it part of what life is made of? Let us first look at ourselves. None of us entered the wide world without first passing through the narrow space of the womb. None of us could eat without effort, or move forward in life without learning a great deal. Only someone who has fallen many times learns to walk with strength.
 

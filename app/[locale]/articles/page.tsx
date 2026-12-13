@@ -10,7 +10,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'articles' });
   const site = await getTranslations({ locale, namespace: 'site' });
-  return pageMetadata({ locale, path: '/articles', title: `${t('title')} — ${locale === 'ar' ? 'د. أحمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Abouseif'}`, description: site('description') });
+  return pageMetadata({ locale, path: '/articles', title: `${t('title')} — ${locale === 'ar' ? 'د. أحمد محمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Mohamed Abouseif'}`, description: site('description') });
 }
 
 export default async function ArticlesPage({

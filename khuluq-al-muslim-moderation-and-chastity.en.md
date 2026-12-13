@@ -7,7 +7,7 @@ slug: "khuluq-al-muslim-moderation-and-chastity"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a khatira delivered on 1 May 2018 ahead of Ramadan   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OB2DXEuJZDA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OB2DXEuJZDA)
 
 Peace be upon you, and the mercy of Allah and His blessings. Praise be to Allah, Lord of the worlds, and blessings and peace upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and all his Companions. To proceed:
 

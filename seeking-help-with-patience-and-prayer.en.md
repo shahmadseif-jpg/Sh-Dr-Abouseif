@@ -6,7 +6,7 @@ slug: "seeking-help-with-patience-and-prayer"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 28 March 2026
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OBNVUI7C5rE)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OBNVUI7C5rE)
 
 Allah, glory be to Him, the Most High, says: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ﴾ (“O you who believe, seek help through patience and prayer. Indeed, Allah is with the patient”).[^1] The concept of patience in itself needs to be grasped at its highest levels.
 

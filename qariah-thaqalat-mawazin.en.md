@@ -7,7 +7,7 @@ slug: "qariah-thaqalat-mawazin"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 17 June 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=19RbAophwnc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=19RbAophwnc)
 
 Sūrat al-Qāriʿah has a particular impact on the ear of whoever hears it, felt before its dimensions are grasped. And what most draws the attention in it is its place among the sūrahs. When you read the Noble Qur'an, especially the short sūrahs, you sense a special bond among these blessed neighboring sūrahs. So consider how what precedes it ends: ﴿إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ * وَإِنَّهُ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ * وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ * أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ * وَحُصِّلَ مَا فِي الصُّدُورِ * إِنَّ رَبَّهُم بِهِم يَوْمَئِذٍ لَّخَبِيرٌ﴾ (“Indeed, the human being is ungrateful to his Lord; and indeed, he is a witness to that; and indeed, he is intense in love of wealth. But does he not know, when what is in the graves is scattered, and what is in the breasts is brought out, that their Lord, on that Day, is surely Aware of them?”), and then comes ﴿الْقَارِعَةُ * مَا الْقَارِعَةُ﴾ (“The Striking Calamity. What is the Striking Calamity?”)[^3].
 

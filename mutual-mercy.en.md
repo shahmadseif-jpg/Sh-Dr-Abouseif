@@ -7,7 +7,7 @@ slug: "mutual-mercy"
 readingMinutes: 7
 ---
 > Occasion: Transcript of an Isha lecture delivered at Bayt Al-Karim Islamic Center on April 20, 2026.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=ZcNSxvn1VCU)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=ZcNSxvn1VCU)
 
 This topic comes to us from the words of the Prophet Muhammad ﷺ, and from his actions as well. But the main question is this: why do we need to talk about it at all? Why do we need to talk about mutual mercy between people?
 

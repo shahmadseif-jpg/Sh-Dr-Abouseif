@@ -7,7 +7,7 @@ slug: "fajr-bani-israil-qulub-taqallub"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 June 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6Jj63nwU_-s)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6Jj63nwU_-s)
 
 The verses recited to us in the Fajr prayer are opened by our Lord, Glory be to Him, with His saying: ﴿وَجَاوَزْنَا بِبَنِي إِسْرَائِيلَ الْبَحْرَ﴾ (And We took the Children of Israel across the sea)[^1], which is a very great blessing; for the dangers of the sea are well known, and their crossing it was not an ordinary crossing like that of other people, but a miracle in every sense and implication of the word, since Allah saved them and drowned others by the very same means and the very same cosmic elements; He took these across the sea and drowned Pharaoh at the same time.
 

@@ -7,7 +7,7 @@ slug: "before-surat-al-furqan"
 readingMinutes: 24
 ---
 > Occasion: A transcription of a lecture delivered as part of the reflections on Sūrat al-Furqān, on December 5, 2019
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=b8EL06g9Ceo)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=b8EL06g9Ceo)
 
 Praise be to Allah, and peace and blessings be upon the servant of Allah, His Prophet and His Messenger, our master Muhammad, and upon his family and Companions, with abundant peace. O Allah, we ask You for the good of this gathering, its blessing and its virtue. O Allah, make us among those whom Your angels surround, upon whom Your tranquility descends, whom Your mercy covers, and whom You mention among those who are with You. Amen, O Lord of the worlds.
 

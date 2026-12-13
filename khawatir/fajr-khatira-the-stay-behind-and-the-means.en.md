@@ -7,7 +7,7 @@ slug: "fajr-khatira-the-stay-behind-and-the-means"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 26 February 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=EiqJqoR13M8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=EiqJqoR13M8)
 
 O Allah, set right for us our religion, our worldly life and our Hereafter, and prepare for us right guidance in our affair; bless us, O Allah, in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, through a mercy, good pleasure and generosity from You, O Lord of the worlds.
 

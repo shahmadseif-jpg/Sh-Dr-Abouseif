@@ -7,7 +7,7 @@ slug: "yusuf-trials-prophets"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 16 November 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=vwhCyE8IjFU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=vwhCyE8IjFU)
 
 The story of Yūsuf (peace be upon him), when it is recited to us in the prayer, is truly the longing of hearts, and it has an effect that cannot be compared to the effect of many passages of the Qur'an. And in the story are hundreds of dimensions through which we could approach it, but let me ask: why does Allah recount to us a story this sorrowful?
 

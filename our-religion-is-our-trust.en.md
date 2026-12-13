@@ -7,7 +7,7 @@ slug: "our-religion-is-our-trust"
 readingMinutes: 8
 ---
 > Occasion: A summary of a Friday sermon delivered at Bayt Al-Karim on July 24, 2026
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=3RdHW-VPlxg)
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=3RdHW-VPlxg)
 
 Hand something precious to a person and ask him to keep it, and you have already said something about him. You trust him. He may even add to what you gave him; at the very least he will return it as it was. To be asked is an honor, because it means someone found you reliable.
 

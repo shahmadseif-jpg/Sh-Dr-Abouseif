@@ -7,7 +7,7 @@ slug: "fajr-man-ahdatha-fi-amrina"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 27 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=l5Zoqkamc_M)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=l5Zoqkamc_M)
 
 O Allah, keep us firm with the firm word in this worldly life and in the Hereafter and on the day the witnesses arise. O Allah, we ask You on this noble day for lawful, good provision in which there is blessing, by Your mercy, good pleasure and generosity, O Lord of the worlds.
 

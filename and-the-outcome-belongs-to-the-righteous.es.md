@@ -7,7 +7,7 @@ slug: "and-the-outcome-belongs-to-the-righteous"
 readingMinutes: 10
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada el 22 de marzo de 2019, tras el ataque contra fieles en Nueva Zelanda
-> Fuente: Transcripción de una jutba en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=tnAx3tsC7yE)
+> Fuente: Transcripción de una jutba en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=tnAx3tsC7yE)
 
 Alabado sea Allah; Lo alabamos, buscamos Su ayuda, Le pedimos guía y Le pedimos perdón, y nos refugiamos en Allah del mal de nuestras almas y de nuestras malas obras. Atestiguo que no hay dios sino Allah, Único, sin asociado, y atestiguo que nuestro señor y Profeta Muḥammad es Su siervo y Mensajero ﷺ. Y después:
 

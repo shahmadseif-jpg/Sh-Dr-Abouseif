@@ -7,7 +7,7 @@ slug: "tahajjud-yusuf-family-patience"
 readingMinutes: 5
 ---
 > Occasion: Transcript of a Tahajjud khatira delivered on March 11, 2026  
-> Source: Transcript of a recorded khatira by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=nXeWAWo4KNo)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=nXeWAWo4KNo)
 
 We ask ourselves when Surah Yusuf came to the Prophet Muhammad ﷺ. Some of the scholars said it came after a long struggle, in a time of really tough pressure: everybody had come against Islam and the Muslims, and the Prophet ﷺ in particular. Allah sent him this surah to show him a few things.[^1]
 

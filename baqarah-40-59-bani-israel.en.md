@@ -7,7 +7,7 @@ slug: "baqarah-40-59-bani-israel"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Qur'anic khatira after Fajr delivered on 7 May 2022  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nJQGGWGe5s8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nJQGGWGe5s8)
 
 We continue our discussion of the verses of Sūrat al-Baqarah. We had stopped yesterday at the preceding verses, and in the next verse specifically Allah, blessed and exalted, begins His address to the Children of Israel.
 

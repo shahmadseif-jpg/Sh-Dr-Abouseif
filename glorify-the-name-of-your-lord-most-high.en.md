@@ -7,7 +7,7 @@ slug: "glorify-the-name-of-your-lord-most-high"
 readingMinutes: 4
 ---
 > Occasion: A khatira delivered on September 9, 2026.
-> Source: Transcript of a recorded khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=8DGeECAyDNY)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=8DGeECAyDNY)
 
 Last time we began speaking about glorifying God, and we paused at the word describing His position: the Most High.[^1] Even this word gives us the feeling that we are addressing the One who is beyond all our expectations. Whatever you add to "most," the word already carries perfection in itself, one hundred percent, something you can never reach.
 

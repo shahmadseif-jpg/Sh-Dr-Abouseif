@@ -7,7 +7,7 @@ slug: "hadith-14-blood-of-a-muslim"
 readingMinutes: 25
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 26 July 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3pHIk0Re_ME)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3pHIk0Re_ME)
 
 Dr. Ahmed opened his talk by praising Allah and sending blessings and peace upon His Messenger, and with a comprehensive supplication that Allah set right for us our religion, which is the safeguard of our affairs, our worldly life, in which is our livelihood, and our Hereafter, to which is our return; that He make life an increase for us in every good and death a rest for us from every evil; and that He bring us to what we seek in obeying Him and stand between us and disobeying Him. Then he said that today's ḥadīth is the fourteenth ḥadīth of the book «Jāmiʿ al-ʿUlūm wa al-Ḥikam» by Imam Ibn Rajab, may Allah have mercy on him.
 

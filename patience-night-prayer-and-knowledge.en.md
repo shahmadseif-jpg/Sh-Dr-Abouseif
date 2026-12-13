@@ -7,7 +7,7 @@ slug: "patience-night-prayer-and-knowledge"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 20 July 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mbNCAgX3rt8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mbNCAgX3rt8)
 
 ### The Context in Which the Verse Appears
 

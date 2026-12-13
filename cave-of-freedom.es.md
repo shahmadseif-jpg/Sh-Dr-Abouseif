@@ -7,7 +7,7 @@ slug: "cave-of-freedom"
 readingMinutes: 7
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en la AIA Masjid el 21 de agosto de 2026, en el ambiente de las conversaciones sobre el nacimiento del Profeta ﷺ
-> Fuente: Transcripción de una jutba en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=TEXp4rCfvdE)
+> Fuente: Transcripción de una jutba en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=TEXp4rCfvdE)
 > Nota del editor: Este texto resume lo que pudo establecerse de la conferencia y no es una transcripción literal; no se ha añadido ninguna explicación que no estuviera en la conferencia.
 
 Unos jóvenes a quienes la vida aún no había puesto a prueba ni ellos a ella; no tenían en sus manos riqueza, ni prestigio, ni armas, y no poseían nada salvo que sabían que tenían un Dios, y que lo que había a su alrededor no era correcto. Y se refugiaron en la cueva. Estos son los libres sobre los que el jaṭīb eligió construir una jutba a la que llamó «La cueva de la libertad».

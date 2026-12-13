@@ -7,7 +7,7 @@ slug: "fifth-call-fasting-voluntary-abstention"
 readingMinutes: 8
 ---
 > Occasion: Transcription of an Isha khatira delivered on 12 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FlDLETBmZ10)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FlDLETBmZ10)
 
 Dr. Ahmed began his talk with a supplication: «O Allah, set right for us our religion, our worldly life and our Hereafter, prepare for us right guidance in our affair, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, through a mercy from You, Your pleasure and Your generosity, O Lord of the worlds.» Then he said that tonight's talk is about the fifth call in the Noble Qur'an to the people of faith.
 

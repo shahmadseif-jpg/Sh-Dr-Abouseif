@@ -7,7 +7,7 @@ slug: "fudayl-ibn-iyad-rida-and-love-of-god"
 readingMinutes: 12
 ---
 > Occasion: Transcription of an evening khatira delivered on 22 March 2019   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=eNrDOBC-syA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=eNrDOBC-syA)
 
 O Allah, we ask You for pardon and well-being in our religion, our worldly life, and our Hereafter. O Allah, prepare for us right guidance in our affair, bless us in what You have provided us, and protect us from the punishment of the Fire, O Lord of the worlds.
 

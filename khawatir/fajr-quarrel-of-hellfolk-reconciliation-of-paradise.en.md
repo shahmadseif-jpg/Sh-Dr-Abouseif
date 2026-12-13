@@ -7,7 +7,7 @@ slug: "fajr-quarrel-of-hellfolk-reconciliation-of-paradise"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on August 20, 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=COltsf52Xvg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=COltsf52Xvg)
 
 Glory be to Allah! The Fajr recitation has a special effect, as if it stirs new hope in the soul. And reflection on the recitation during the prayer should be a basic foundation for each one of us in his day. We have mentioned before that we come to the mosque to learn from the imam of the prayer before the speakers; the imam chooses for us a group of verses and recites them to us as a behavioral and intellectual guidance for each of us, so we come to be supplied, then to be filled, then to set out to pour out this energy and this charge into the horizons of society, as if we were a spark of light going out from the houses of Allah to overflow with its good upon people.
 

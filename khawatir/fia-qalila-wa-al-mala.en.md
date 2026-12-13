@@ -7,7 +7,7 @@ slug: "fia-qalila-wa-al-mala"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 1 April 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=16SDArxXCjo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=16SDArxXCjo)
 
 O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You, our Lord, from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, our worldly life and our Hereafter, and prepare for us right guidance in our affair; bless us, O Allah, in what You have provided us, protect us, O Allah, from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by mercy from You, and good pleasure, and gentleness, and generosity, O Most Merciful of the merciful.
 

@@ -7,7 +7,7 @@ slug: "nawafil-provision-of-believer"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a khatira delivered on 19 October 2021   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8guSSceV83g)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8guSSceV83g)
 
 Our talk remains connected to voluntary worship, which is the topic of this week's lesson. We mentioned last week that Allah, blessed and exalted, commanded us, on the tongue of His Prophet ﷺ, with worship additional to the obligatory. The five prayers, for example, have voluntary prayers: two rakʿas before Fajr, a number of rakʿas before and after Ẓuhr, two rakʿas after Maghrib, two rakʿas after ʿIshāʾ, and the Witr prayer. Then we have what is additional to that of unrestricted voluntary prayer, such as praying as much as Allah lets you pray, outside the times in which prayer is forbidden.
 

@@ -1,5 +1,5 @@
 ---
-title: "Fajr Khatira [The Feeling of Arrogance] | Dr. Ahmed Abouseif | 20 October 2025 | American Imams Academy"
+title: "Fajr Khatira [The Feeling of Arrogance] | Dr. Ahmed Mohamed Abouseif | 20 October 2025 | American Imams Academy"
 subtitle: "From “We are the children of Allah and His beloved” to every soul that sees itself as better than others"
 date: "2025-10-20"
 locale: "en"
@@ -7,7 +7,7 @@ slug: "shuur-al-ghatrasa"
 readingMinutes: 4
 ---
 > Occasion: A Fajr khatira delivered on 20 October 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WDrHXPAsEUU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WDrHXPAsEUU)
 
 The doctor opened his khatira by asking Allah to turn away from us the punishment of the Fire and the causes of punishment in this world and the next, by His mercy and His good pleasure, and he welcomed those present, praying that Allah accept from them and guide them to Paradise.
 

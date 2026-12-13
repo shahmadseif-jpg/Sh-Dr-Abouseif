@@ -7,7 +7,7 @@ slug: "hijra-meaning-and-structure"
 readingMinutes: 6
 ---
 > Occasion: A summary of a Friday sermon delivered at Coldwater Mosque, Michigan, on July 12, 2024.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=W7XFzQNf0D8).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=W7XFzQNf0D8).
 
 All praise belongs to Allah. We praise Him and seek His help, guidance, and forgiveness. We seek refuge in Allah from the evil within ourselves and from our wrongful deeds. I bear witness that there is no god but Allah alone, with no partner. I bear witness that our master and Prophet Muhammad is His servant and Messenger ﷺ. To continue:
 

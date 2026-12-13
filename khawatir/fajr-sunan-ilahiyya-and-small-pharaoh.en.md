@@ -7,7 +7,7 @@ slug: "fajr-sunan-ilahiyya-and-small-pharaoh"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 4 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=QrCC61-L4XU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=QrCC61-L4XU)
 
 Praise be to Allah, and blessings and peace upon the servant of Allah and His Messenger, our master and our Prophet Muḥammad ﷺ, and upon his family and Companions, with abundant peace. O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, our worldly life and our Hereafter, prepare for us right guidance in our affair, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the next.
 

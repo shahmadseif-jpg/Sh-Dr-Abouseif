@@ -7,7 +7,7 @@ slug: "at-tur-ishfaq-family"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 13 January 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=IP9B-4zj7vc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=IP9B-4zj7vc)
 
 ### Al-Ṭūr: The Mountain That Protects Life
 

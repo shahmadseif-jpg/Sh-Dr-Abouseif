@@ -1,13 +1,13 @@
 ---
 title: "That They May Gain Understanding in the Religion"
-subtitle: "Fajr khatira – Dr. Ahmed Abouseif – 10 November 2025 – American Imams Academy"
+subtitle: "Fajr khatira – Dr. Ahmed Mohamed Abouseif – 10 November 2025 – American Imams Academy"
 date: "2025-11-10"
 locale: "en"
 slug: "liyatafaqqahu-fid-din"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 November 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gvHj9v4xa2g)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gvHj9v4xa2g)
 
 *And we seek refuge in You, our Lord, from the evil of this day and the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, our worldly life and our Hereafter, and bless us, O Allah, in what You have provided us, and protect us, O Allah, from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter by a mercy from You, and good pleasure, and generosity and gentleness, O Lord of the Worlds. Make us firm with the firm word. O Allah, make us content, guide us, mend our brokenness and ease our affairs, O Most Merciful of the merciful. Make this day a generous day, a day of opening, victory, blessing and bounty upon us, upon the community of Muslims and upon all Your creation, O Lord. O Allah, pour out guidance upon the people, O Allah, widen the provisions of Your creation, O Allah, open and expand the hearts of people to obey You and make them content with Your good pleasure, and keep us firm, O Lord, in more good and guidance. O Allah, do not turn our hearts away from obeying You, nor turn our minds and our tongues away from remembering You, nor turn our bodies away from worshipping You as long as we live until we meet You, O Lord of the Worlds.*
 

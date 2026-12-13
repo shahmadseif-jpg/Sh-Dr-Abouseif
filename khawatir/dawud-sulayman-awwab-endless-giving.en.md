@@ -7,7 +7,7 @@ slug: "dawud-sulayman-awwab-endless-giving"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on July 21, 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=B3Ste0Nav3c)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=B3Ste0Nav3c)
 
 After a supplication in which he asked Allah for the best of this day and the best of what follows it, and that He set right for us our religion, our world and our Hereafter, and extend to us the provision that holds our well-being and the faith with which our certainty is fulfilled, the Doctor moved on to the verses that were recited in the Fajr prayer.
 

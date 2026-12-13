@@ -4,7 +4,7 @@ locale: "es"
 slug: "overlooking-slips-of-the-virtuous"
 ---
 
-*Ensayo literario, espiritual y formativo sobre la conducta que debe guardar la Umma ante los tropiezos de sus hombres de mérito: desde la escena de Ḥāṭib ibn Abī Baltaʿa hasta la regla de los maestros de la verificación, y las balanzas del perdón y sus límites. By Dr. Ahmed Abouseif, President of the American Imams Academy.*
+*Ensayo literario, espiritual y formativo sobre la conducta que debe guardar la Umma ante los tropiezos de sus hombres de mérito: desde la escena de Ḥāṭib ibn Abī Baltaʿa hasta la regla de los maestros de la verificación, y las balanzas del perdón y sus límites. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 Hay en el alma un rasgo asombroso: ve la mancha negra sobre el manto blanco, y apenas alcanza a ver el manto. Si al hombre de mérito le resbala el pie una sola vez, las gentes olvidan su océano y se pasan de boca en boca su única gota turbia; pliegan las páginas de toda una vida de bien ante una sola línea que salió torcida.
 

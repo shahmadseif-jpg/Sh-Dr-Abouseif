@@ -131,7 +131,7 @@ export default async function QADetailPage({
         </h1>
 
         <div className="flex flex-wrap items-center gap-3 text-xs text-navy-500 pb-6 mb-10 border-b border-navy-100">
-          <span>{locale === 'ar' ? 'د. أحمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Abouseif'}</span>
+          <span>{locale === 'ar' ? 'د. أحمد محمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Mohamed Abouseif'}</span>
           <span className="text-gold-300">•</span>
           <span>{localize(meta.date, lang)}</span>
           {meta.origin && (

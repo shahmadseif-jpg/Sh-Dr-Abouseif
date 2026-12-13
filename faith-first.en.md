@@ -7,7 +7,7 @@ slug: "faith-first"
 readingMinutes: 9
 ---
 > Occasion: a transcript of a lecture delivered at Masjid Salahadeen on May 3, 2025.
-> Source: transcript of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=Uc-TakhAIRI)
+> Source: transcript of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=Uc-TakhAIRI)
 
 The passage we recited tonight, said the lecturer, is about organizing the community: how we deal with the people around us and with the troubles we will face in our lives. Then he asked the room a question about its opening. If we had to file this passage under a heading (conduct, say, or treatment of others), what is it that Allah put at the very beginning? His answer: īmān. Allah began with īmān before anything else was said.
 

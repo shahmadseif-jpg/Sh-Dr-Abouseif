@@ -7,7 +7,7 @@ slug: "opening-verses-of-surah-al-tawbah"
 readingMinutes: 9
 ---
 > Occasion: A transcription of a lecture delivered on December 10, 2022
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=a97FVOmgGx0)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=a97FVOmgGx0)
 
 In the name of Allah, the Most Gracious, the Most Merciful. Praise be to Allah, and peace and blessings upon the servant of Allah and His Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, with abundant peace.
 

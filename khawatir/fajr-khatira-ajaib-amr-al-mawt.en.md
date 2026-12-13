@@ -7,7 +7,7 @@ slug: "fajr-khatira-ajaib-amr-al-mawt"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 27 September 2024   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=1jFDjnlJKY8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=1jFDjnlJKY8)
 
 O Allah, have mercy on Your oppressed servants across the whole earth. O Allah, amen, Lord of the worlds. And now: may Allah, blessed and exalted, welcome you and be pleased with you.
 

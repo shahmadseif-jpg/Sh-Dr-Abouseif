@@ -7,7 +7,7 @@ slug: "quranic-method-in-building-the-muslim-personality"
 readingMinutes: 38
 ---
 > Occasion: A transcription of a lecture delivered at the "Islamic Book Club" gathering on October 8, 2017
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=KxGV4peqNxk)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=KxGV4peqNxk)
 
 O Allah, make this gathering of ours a gathering that is shown mercy, and our parting after it a parting that is protected, and do not place among us or with us anyone wretched or deprived. O Allah, teach us what benefits us, benefit us by what You have taught us, increase us in knowledge, and make us among those who listen to the word and follow the best of it.
 

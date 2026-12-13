@@ -7,7 +7,7 @@ slug: "farewell-to-ramadan"
 readingMinutes: 11
 ---
 > Occasion: A summary of a Friday khutbah delivered on 23 June 2017, at the close of the month of Ramadan
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=NM-1Juw-iek)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=NM-1Juw-iek)
 
 All praise is due to Allah, to whom belongs the dominion and to whom belongs all praise, in whose hand are the keys of the heavens and the earth, and He has power over all things. And we bear witness that our master Muhammad is His servant and His Messenger, His chosen one among His creation and His beloved, who conveyed the message, fulfilled the trust, and gave sincere counsel to the Ummah, so may Allah reward him on our behalf and on behalf of the Ummah of Islam with the best of rewards. To proceed:
 

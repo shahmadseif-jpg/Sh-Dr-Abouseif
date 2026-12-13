@@ -1691,7 +1691,7 @@ export const articlesMeta: ArticleMeta[] = [
     excerpt: {
       ar: "ما من كلمةٍ أكثرُ دورانًا على الألسنة من «التقوى»، ولا أقلُّ منها تحديدًا في الأذهان. دراسةٌ قرآنيّةٌ تُحرّرها من الضبابيّة، فتقرّر أنّ لها ماهيّةً مضبوطة (طاعةٌ وذِكرٌ وشكر)، ومواطنَ تخصُّصٍ تنطق عندها — كلُّ نقطة انفلاتٍ يغيب فيها الرقيب: المال، والطلاق، والشهادة، والقوّة — ووظائفَ في نظم الآي، ومعيارًا تُوزَن به الكرامة. فالتقوى أخلاقُ القادر وطاقةُ البناء، لا خشوعَ العاجز ولا رعبًا يُقعِد الهِمم.",
       en: "\"Taqwā\" is the most repeated word on the Muslim tongue and the least defined in the mind. This study argues that the Qurʾan never left it hazy: it gave taqwā a precise nature (obedience, remembrance, gratitude), summoned it precisely at life's \"points of unrestraint\" where no outer overseer remains — wealth, divorce, testimony, power — and made it the sole measure of human dignity: the ethic of the powerful and an energy of building, not the meekness of the helpless nor a dread that paralyzes resolve.",
-      es: "Un recorrido coránico que rescata la taqwā de la nebulosidad en que ha caído y la restituye como concepto preciso y dinámico: no una huida del mundo ni un mero temor que paraliza, sino la vigilancia interior que se activa en cada «punto de desborde» —el dinero, el divorcio, la lengua, el testimonio, el poder— donde calla todo vigilante externo. A través de cuatro estaciones (esencia, especialización, trama y balanza), el Dr. Ahmed Abouseif muestra que la taqwā es la ética del poderoso y el criterio único de la dignidad humana ante Dios.",
+      es: "Un recorrido coránico que rescata la taqwā de la nebulosidad en que ha caído y la restituye como concepto preciso y dinámico: no una huida del mundo ni un mero temor que paraliza, sino la vigilancia interior que se activa en cada «punto de desborde» —el dinero, el divorcio, la lengua, el testimonio, el poder— donde calla todo vigilante externo. A través de cuatro estaciones (esencia, especialización, trama y balanza), el Dr. Ahmed Mohamed Abouseif muestra que la taqwā es la ética del poderoso y el criterio único de la dignidad humana ante Dios.",
       ur: 'تقویٰ کی ماہیت، اس کی خاص جگہوں، اس کے وظائف اور اس کے میزان کا ایک قرآنی مطالعہ۔',
     },
     coverImage: '/articles/taqwa-in-the-quran/cover.jpg',
@@ -2119,8 +2119,8 @@ export const articlesMeta: ArticleMeta[] = [
     },
     coverImage: '/articles/where-we-stand/aia-flyer.jpg',
     coverCaption: {
-      ar: 'هذا المَقال خُلاصَةُ خُطبَة الجُمعَة بِعُنوان «موقعنا من الإعراب» (Where Do We Stand?) الَّتي أَلقاها د. أحمد أبوسيف في «مَسجد أكاديميَّة الأَئمَّة بأمريكا» (AIA Masjid) بِمَدينَة Sachse، ولاية تكساس (الولايات المتَّحدة الأَمريكيَّة)، يوم الجُمعَة 3 أبريل 2026م المُوافِق 15 شَوّال 1447هـ، ضِمن مَهامِّه في رِعايَة أَبناء الجاليَة المُسلِمَة.',
-      en: "This article is a written distillation of the Friday sermon 'Where Do We Stand?' (موقعنا من الإعراب) delivered by Dr. Ahmed Abouseif at the American Imams Academy (AIA) Masjid in Sachse, Texas (USA) on Friday, April 3, 2026 (15 Shawwāl 1447 AH), as part of his pastoral service to the Muslim community.",
+      ar: 'هذا المَقال خُلاصَةُ خُطبَة الجُمعَة بِعُنوان «موقعنا من الإعراب» (Where Do We Stand?) الَّتي أَلقاها د. أحمد محمد أبوسيف في «مَسجد أكاديميَّة الأَئمَّة بأمريكا» (AIA Masjid) بِمَدينَة Sachse، ولاية تكساس (الولايات المتَّحدة الأَمريكيَّة)، يوم الجُمعَة 3 أبريل 2026م المُوافِق 15 شَوّال 1447هـ، ضِمن مَهامِّه في رِعايَة أَبناء الجاليَة المُسلِمَة.',
+      en: "This article is a written distillation of the Friday sermon 'Where Do We Stand?' (موقعنا من الإعراب) delivered by Dr. Ahmed Mohamed Abouseif at the American Imams Academy (AIA) Masjid in Sachse, Texas (USA) on Friday, April 3, 2026 (15 Shawwāl 1447 AH), as part of his pastoral service to the Muslim community.",
     },
     shareImage: '/articles/where-we-stand/share-cover.jpg',
   },
@@ -2354,8 +2354,8 @@ export const articlesMeta: ArticleMeta[] = [
     },
     coverImage: '/articles/best-nation-best-religion/charlotte-flyer.jpg',
     coverCaption: {
-      ar: 'هذا المقال خُلاصةُ خُطبة الجمعة التي أُلقيتْ في «مسجد التَّوبة» — مَركز شارلوت الإسلاميِّ (ICC) بولاية كارولينا الشَّماليَّة (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 16 أغسطس 2024م، ضِمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
-      en: 'This article is a written distillation of the Friday sermon delivered at Masjid al-Tawbah — the Islamic Center of Charlotte (ICC) in North Carolina (USA) on Friday, August 16, 2024, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
+      ar: 'هذا المقال خُلاصةُ خُطبة الجمعة التي أُلقيتْ في «مسجد التَّوبة» — مَركز شارلوت الإسلاميِّ (ICC) بولاية كارولينا الشَّماليَّة (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 16 أغسطس 2024م، ضِمن زيارة د. أحمد محمد أبوسيف لرعاية أبناء الجالية المسلمة.',
+      en: 'This article is a written distillation of the Friday sermon delivered at Masjid al-Tawbah — the Islamic Center of Charlotte (ICC) in North Carolina (USA) on Friday, August 16, 2024, during Dr. Ahmed Mohamed Abouseif\'s visit to support the Muslim community.',
     },
     shareImage: '/articles/best-nation-best-religion/share-cover.jpg',
   },
@@ -2391,8 +2391,8 @@ export const articlesMeta: ArticleMeta[] = [
     },
     coverImage: '/articles/servitude-deed-and-word/qassam-flyer.jpg',
     coverCaption: {
-      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في «مسجد القَسَّام» — مَركز الجالية الإسلاميَّة في تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم السبت 11 أكتوبر 2025م، ضِمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
-      en: 'This article is a written distillation of the evening lecture delivered at Masjid al-Qassam — the Islamic Community of Tampa, Florida (USA) on Saturday, October 11, 2025, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
+      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في «مسجد القَسَّام» — مَركز الجالية الإسلاميَّة في تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم السبت 11 أكتوبر 2025م، ضِمن زيارة د. أحمد محمد أبوسيف لرعاية أبناء الجالية المسلمة.',
+      en: 'This article is a written distillation of the evening lecture delivered at Masjid al-Qassam — the Islamic Community of Tampa, Florida (USA) on Saturday, October 11, 2025, during Dr. Ahmed Mohamed Abouseif\'s visit to support the Muslim community.',
     },
     shareImage: '/articles/servitude-deed-and-word/share-cover.jpg',
   },
@@ -2429,8 +2429,8 @@ export const articlesMeta: ArticleMeta[] = [
     coverImage: '/articles/wisdom-lost-property/tmc-flyer.png',
     shareImage: '/articles/wisdom-lost-property/share-cover.jpg',
     coverCaption: {
-      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في مسجد TMC بمدينة تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 10 أكتوبر 2025م، ضمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
-      en: 'This article is a written distillation of the evening lecture delivered at TMC Masjid in Tampa, Florida (USA) on Friday, October 10, 2025, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
+      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في مسجد TMC بمدينة تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 10 أكتوبر 2025م، ضمن زيارة د. أحمد محمد أبوسيف لرعاية أبناء الجالية المسلمة.',
+      en: 'This article is a written distillation of the evening lecture delivered at TMC Masjid in Tampa, Florida (USA) on Friday, October 10, 2025, during Dr. Ahmed Mohamed Abouseif\'s visit to support the Muslim community.',
     },
   },
   {

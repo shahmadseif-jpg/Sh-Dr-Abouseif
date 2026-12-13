@@ -7,7 +7,7 @@ slug: "quran-reflection-surah-duha"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture delivered after the Isha prayer on May 13, 2026
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=NAqFtHvV8zg)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=NAqFtHvV8zg)
 
 > Editor's note: This text summarizes what could be established from the lecture; some English passages in it are fragmentary and their speaker is unclear. No explanation that was not in the lecture has been added.
 

@@ -4,7 +4,7 @@ locale: "en"
 slug: "surah-al-fatiha"
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 Every day the Muslim stands before his Lord at least seventeen times — the units of the five obligatory prayers — and no unit is valid for him except with a Fātiḥah he recites with his tongue, or listens to from his imam and then says "Āmīn." So what is the wisdom in this particular sūrah being the indispensable one that never falls away? And why did the Lawgiver choose to plant it in the Muslim's heart, mind, and consciousness with this repeated daily planting? The question is objective-based at its core; it does not stop at "What does the Fātiḥah say?" but penetrates to "What does the Fātiḥah want to make of the human being each day?"
 

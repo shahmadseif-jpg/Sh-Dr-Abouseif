@@ -7,7 +7,7 @@ slug: "hijrah-niyyah-wa-awlad"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 16 June 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CI9hVAJMqZU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CI9hVAJMqZU)
 
 At the beginning of the new Hijri year we ask Allah, glorified and exalted, to make it a year of right guidance and direction for the Ummah. O Allah, Āmīn.
 

@@ -7,7 +7,7 @@ slug: "the-philosophy-of-reform-in-the-quran"
 readingMinutes: 6
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en AIA Masjid el 7 de noviembre de 2025.
-> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=b3yYr-TNVQ8)
+> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Mohamed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=b3yYr-TNVQ8)
 
 Alabado sea Allah, en cuya mano están las llaves de los cielos y de la tierra, y Él tiene poder sobre todas las cosas. Atestiguo que no hay más dios que Allah, Único, sin asociado, y atestiguo que nuestro señor y Profeta Muhammad es Su siervo, Su Profeta y Su Mensajero; que Allah lo bendiga a él, a su familia, a sus Compañeros y a quienes sigan su camino hasta el Día del Juicio. Y después:
 

@@ -7,7 +7,7 @@ slug: "abu-dharr-ghifari-lessons"
 readingMinutes: 7
 ---
 > Occasion: Transcript of a khatira delivered on September 16, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=HT0PCGWA-ps)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=HT0PCGWA-ps)
 
 Last time we spoke about one of the Companions, and today, God willing, we turn to another. When we look at such a person, we should look at him as a star in this life. This is not my description. It is a saying attributed to the Prophet Muhammad ﷺ that his Companions are like stars: whichever of them you take as a guide, you will be guided by him.[^1] Today's Companion is Abu Dharr al-Ghifari, may God be pleased with him.
 

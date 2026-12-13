@@ -7,7 +7,7 @@ slug: "the-quran-and-the-pillars-of-the-masjid"
 readingMinutes: 14
 ---
 > Occasion: transcript of an ʿIshāʾ lecture delivered at Bayt Al-Karim on March 25, 2026.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=u6UWr_46rRk)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=u6UWr_46rRk)
 
 Let me begin by reviewing with you our position with the youth. Especially the youth, the youth, the youth: they are the most important people we can give our attention to. Today I tried something different. Did you see the messages in the WhatsApp group? I sent the message in English, in Arabic, in Bosnian and in Urdu, so that nobody has an excuse. Is there another language we need? If there is, we will use it. The youth time falls between Monday and Wednesday. During Ramadan we used to have fifteen or more. After Ramadan, alhamdulillah, we have one, or maybe two.
 

@@ -7,7 +7,7 @@ slug: "ulu-al-albab-prayer-and-leadership"
 readingMinutes: 19
 ---
 > Occasion: a transcript of a lecture delivered at Woodbridge on September 10, 2026
-> Source: transcript of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=rR4e5F4S3kY)
+> Source: transcript of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=rR4e5F4S3kY)
 
 If we went through the details of each surah, we would end up with thousands of pictures; there would be no end to speaking about every single word. So in this series we are only trying to look at the main topics of each surah and to take a brief view of them. Tonight we finish our talk about Sūrat Āl ʿImrān. As we said, Allah singled out these themes in it in order to give us the full story of Christianity from its early beginning: what is real, and what is the false information people try to give. He showed us how He created a man through a miracle that has happened only once in the whole of the dunya, from its beginning until now. And what is the purpose behind all of that?
 

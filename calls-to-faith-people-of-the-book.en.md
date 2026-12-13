@@ -7,7 +7,7 @@ slug: "calls-to-faith-people-of-the-book"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture delivered after the Isha prayer at AIA on June 9, 2026, as part of the series "Calls to Faith in the Qur’an" (15)
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7WMjxucD03A)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7WMjxucD03A)
 
 > Editor's note: This text summarizes what could be established from the lecture, which consists mostly of recited verses; no explanation that was not in the lecture has been added.
 

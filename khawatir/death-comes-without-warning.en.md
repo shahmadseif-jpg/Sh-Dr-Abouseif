@@ -7,7 +7,7 @@ slug: "death-comes-without-warning"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a khatira delivered on 19 September 2024  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=aeKJu3dDpCA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=aeKJu3dDpCA)
 
 A friend of mine received news from the doctor that he has cancer. All the family members were worried about him, especially his wife. From the moment she heard the news she was devoted to him, supporting him and serving him.
 

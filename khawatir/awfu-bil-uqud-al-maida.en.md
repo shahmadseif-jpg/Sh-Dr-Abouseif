@@ -7,7 +7,7 @@ slug: "awfu-bil-uqud-al-maida"
 readingMinutes: 5
 ---
 > Occasion: Fajr khatira delivered on 19 October 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mDzAIMQgmjU)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mDzAIMQgmjU)
 
 The Doctor opened his khatira with a supplication that Allah ease our affairs, guide us to our paths and make us firm with the firm word in the life of this world and in the Hereafter. Then he said:
 

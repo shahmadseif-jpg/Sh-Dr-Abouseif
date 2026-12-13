@@ -7,7 +7,7 @@ slug: "ulaiq-alkhalq-iman-nifaq"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 8 November 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=bas_mmo37Oc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=bas_mmo37Oc)
 
 In the verses recited in the Fajr prayer there are very many points to pause at, the first of which is His saying, Exalted is He: ﴿الْمُنَافِقُونَ وَالْمُنَافِقَاتُ بَعْضُهُم مِّن بَعْضٍ﴾ (The hypocrite men and hypocrite women are of one another), and His saying: ﴿وَالْمُؤْمِنُونَ وَالْمُؤْمِنَاتُ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ﴾ (The believing men and believing women are allies of one another)[^1]. So what is the difference between the two groups?
 

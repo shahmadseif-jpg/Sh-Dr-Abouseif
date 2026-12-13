@@ -7,7 +7,7 @@ slug: "fiqh-of-consequences"
 readingMinutes: 42
 ---
 > Occasion: A transcription of a lecture delivered at one of the sessions of an Islamic book club, followed by a dialogue with the audience, on April 14, 2019   
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pSFIUUZRb3Q)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pSFIUUZRb3Q)
 
 Praise be to Allah, and blessings and peace upon our noble Messenger. O Allah, we ask You for the good of this night, the good of what it holds and the good of what follows it, and we seek refuge in You from its evil, the evil of what it holds and the evil of what follows it. O Allah, set right our hearts and our minds, make our tongues speak what pleases You, and do not disgrace us in our worldly life or in our hereafter. May Allah bless your gathering and reward your effort in coming to these blessed places, and we ask Him, blessed and exalted, that we be among those whom mercy envelops, upon whom tranquility descends, and whom Allah mentions among those who are with Him.
 

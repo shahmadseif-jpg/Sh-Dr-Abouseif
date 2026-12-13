@@ -7,7 +7,7 @@ slug: "last-ten-nights-deal-of-a-lifetime"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday sermon delivered on June 1, 2018, as the last ten days of Ramadan approached.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=ylYMtnFLE-I).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=ylYMtnFLE-I).
 
 All praise belongs to Allah. We praise Him and seek His help, guidance and forgiveness. We seek refuge in Allah from the evil within ourselves and from our wrongful deeds. Whoever Allah guides, no one can lead astray; whoever He leads astray, no one can guide. We bear witness that there is no god but Allah alone, with no partner, and that Muhammad is His servant and Messenger ﷺ. To continue:
 

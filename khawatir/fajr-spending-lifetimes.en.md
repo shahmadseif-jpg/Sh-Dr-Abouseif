@@ -7,7 +7,7 @@ slug: "fajr-spending-lifetimes"
 readingMinutes: 3
 ---
 > Occasion: Fajr khatira delivered on 11 February 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=2DsKJ4XXKGQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=2DsKJ4XXKGQ)
 
 When we read the story of the Children of Israel at the opening of Sūrat al-Baqara, I ask a simple question: on what did these people spend their lives and their years? On what did they spend their lifetimes? What did they accomplish? What was achieved at their hands?
 

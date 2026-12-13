@@ -7,7 +7,7 @@ slug: "sirr-iftitahiyya-mulk-furqan"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Tahajjud khatira delivered on 14 March 2026
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=zxu45WJCbu0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=zxu45WJCbu0)
 
 ### The Striking Opening
 
