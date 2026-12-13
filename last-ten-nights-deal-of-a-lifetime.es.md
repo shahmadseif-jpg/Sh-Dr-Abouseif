@@ -1,0 +1,71 @@
+---
+title: "Las diez últimas noches: el negocio de tu vida"
+subtitle: "¿Qué pierdes si te apartas del mundo unos días, y qué ganas?"
+date: "2018-06-01"
+locale: "es"
+slug: "last-ten-nights-deal-of-a-lifetime"
+readingMinutes: 7
+---
+> Ocasión: resumen de una jutba (sermón del viernes) pronunciada el 1 de junio de 2018, a las puertas de las diez últimas noches de Ramadán.
+> Fuente: transcripción de una jutba en vídeo del Dr. Ahmed Mohamed Abouseif, [ver el vídeo original en YouTube](https://www.youtube.com/watch?v=ylYMtnFLE-I)
+
+Alabado sea Dios. Lo alabamos, buscamos Su ayuda, Su guía y Su perdón, y nos refugiamos en Dios del mal de nuestras almas y de nuestras malas acciones. A quien Dios guía, nadie puede extraviarlo, y a quien Él deja extraviarse, nadie puede guiarlo. Atestiguamos que no hay más dios que Dios, Único, sin asociado, y que Muhammad es Su siervo y Su Mensajero ﷺ. Y después:
+
+Estamos a las puertas de las diez últimas noches de Ramadán, y los predicadores ven esta jutba como una especie de «cóctel» que cada año tiene que incluir unos temas conocidos: la práctica del retiro en la mezquita (*iʿtikāf*), la limosna del fin del ayuno (*zakat al-fiṭr*), la búsqueda de la Noche del Decreto (*Laylat al-Qadr*) y el esfuerzo en la adoración según la capacidad de cada uno, siguiendo el ejemplo del Profeta ﷺ. Sin embargo, los invito a mirar la cuestión desde otro ángulo: el de las ganancias y las pérdidas.
+
+### Una oportunidad en la que solo pierde el descuidado
+
+Estamos ante una gran oportunidad que aprovechan los que triunfan. ¿Qué lógica tiene que un musulmán que cree en Dios y en Su Mensajero, en el Libro, en el Paraíso y en el Infierno, deje escapar el botín que Dios ha depositado en estos días? Vengan, hagamos la cuenta de lo que se gana y lo que se pierde. Piensa en tu día de Ramadán tal como lo vives: rompes el ayuno con tu familia o en casa de tus amigos, luego rezas las oraciones nocturnas de Ramadán (*tarāwīḥ*), después vuelves a casa y duermes un poco o te quedas despierto, llega el alba y rezas su oración, y luego te vas al trabajo. Hablo aquí de la rutina de la gente buena, no de quien lo ha dejado todo y solo viene a la oración del viernes. Veinticuatro horas que giran a la velocidad del viento, y así se va también la vida misma. ¿Eso es todo?
+
+¿Qué pierdo si me aparto del mundo unos días? Pierdo unos días en los que me alejo de distintos placeres; y eso que, en mi vida, ya soy de los «pobres desgraciados» que luchan, que reciben golpes y los dan. Si me aparto de esta gran preocupación, aunque sea poco tiempo o en parte, eso es un bien.
+
+¿Y qué gano? Me gano a mí mismo. Y lo mínimo que gano es que se levante de mi corazón esa costra, la capa turbia que se le ha ido acumulando año tras año. Si el año pasado no hicimos una limpieza, imagina lo que se ha acumulado a lo largo de los años. Nuestro Señor ha dicho: ﴿كَلَّا بَلْ رَانَ عَلَىٰ قُلُوبِهِم﴾ («¡Pero no! Lo que hacían ha cubierto sus corazones como una costra») [al-Muṭaffifīn 83:14]; es decir, los pecados los han cubierto, e incluso los pequeños se acumulan hasta formar un depósito sobre el corazón. Así que lo primero que debemos ganar en estas noches es ganarnos a nosotros mismos.
+
+En los últimos días ha circulado por las redes sociales la historia de un joven multimillonario australiano a quien los médicos dijeron en 2015 que tenía cáncer y que le quedaban siete meses como mucho. Grabó vídeos en los que decía que lo mejor que le había pasado era haber sido probado con esta enfermedad, porque entonces descubrió que las metas no eran lo que perseguía: coches deportivos y cifras enormes. Abandonó por completo aquel estilo de vida y se fue a vivir entre los pobres de África, esforzándose por hacerlos felices. Dios le alargó la vida casi tres años, que pasó dedicando su vida y su dinero a hacer felices a aquellas personas. Es una experiencia práctica que menciono para los jóvenes que sé que tienen dinero, ambiciones y esperanza en la vida; pido a Dios que se las bendiga. Pero ¿es la vida misma la meta de nuestras obras?
+
+### Cómo nos enseña el Profeta ﷺ con su ejemplo silencioso
+
+Miren cómo nos han transmitido los libros de la Sunna su estado en las diez últimas noches. Él ﷺ no habla de sí mismo ni de su adoración; son quienes lo rodean los que lo describen: se esforzaba en las diez últimas noches.[^1] Es como si ofreciera un modelo práctico y silencioso que enseña con el ejemplo.
+
+Y podemos preguntarnos: ¿qué esfuerzo era ese? Él ﷺ ayunaba de día y rezaba de noche, hasta el punto de que quienes lo rodeaban se compadecían de él y le decían: «Mensajero de Dios, Dios ya te ha perdonado tus pecados pasados y futuros; ten consideración contigo mismo». Y él les respondía: «أَفَلَا أَكُونُ عَبْدًا شَكُورًا؟» («¿Acaso no debo ser un siervo agradecido?»)[^2]. Y en las narraciones leemos que pedía perdón a Dios más de setenta veces en un solo día.[^3] ¿Te imaginas que pasara un segundo sin recuerdo de Dios y sin adoración? Y aun así se esforzaba en las diez últimas noches. Y me parece —y Dios sabe más— que este esfuerzo consistía en dos cosas principales.
+
+### Lo primero: el retiro en la mezquita, entregarte a Dios
+
+Cuando empiezas la oración y dices «Dios es el más grande» (*Allāhu akbar*), te entregas ante Dios; pero es una entrega pasajera que termina con «La paz y la misericordia de Dios sean con vosotros». Y cuando ayunas, te apartas de la comida, la bebida y el deseo, pero también es un apartamiento pasajero, y el alma sigue teniendo su parte de deseo. ¿Cuándo se rompe esa parte del alma? Cuando el siervo lo deja todo y se entrega por completo a Dios: no unos minutos en la oración del ocaso o de la noche, ni una o dos horas en las *tarāwīḥ*, sino diez días en los que une la noche con el día estando con su Señor, sin que nada lo distraiga. Y el año en que murió, él ﷺ hizo el retiro durante veinte días.
+
+La palabra «el que hace el retiro» (*al-muʿtakif*) sugiere que quiere estar a solas consigo mismo y con su Señor, sin nada que le ocupe la mente. Así que en estos días no hay sitio para Facebook, ni Instagram, ni WhatsApp: enturbian la visión. Y pregúntate: ¿qué es lo que buscas? Si de verdad dices que buscas el Paraíso, no dejes que estas distracciones te aparten de tu meta. Eso es lo primero: purificar el alma.
+
+### Lo segundo: la generosidad, dar cuando tú mismo lo necesitas
+
+Él ﷺ era en Ramadán más generoso que el viento que se envía,[^4] y daba como quien no teme la pobreza. Y cuando llegaban las diez últimas noches, aumentaba sus donativos. Y vuelve la pregunta: ¿qué tenía en la mano para dar aún más? ¿Tenía una cuenta en el banco? ¿Venía la gente cada noche, uno a donar para Yemen y otro para Palestina, y luego decimos: «Ya hemos dado mucho», y guardamos un poco para la fiesta del fin del ayuno? Dar de verdad es dar cuando se tiene poco.
+
+Pregunta a una persona adinerada: ¿cuál es tu presupuesto de donativos en Ramadán? Si tiene mucho dinero, da una pequeña parte, entrega pequeñas cantidades aquí y allá a quienes acuden a él, y la vida sigue hasta el final del mes. ¿Qué proporción hay entre lo que dio y lo que tiene? Pero la imagen cambia cuando en el bolsillo solo queda poco y su dueño lo da todo. En el hadiz se dice: «اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ» («Protegeos del Fuego aunque sea con medio dátil»).[^5] ¿Nos hemos preguntado dónde está la otra mitad? Está en la boca del que come: mordió la mitad del dátil y le queda la otra mitad en la mano. Y el Profeta ﷺ le dice: protégete del Fuego con lo que te queda en la mano, cuando más lo necesitas. Es decir, dar va por delante incluso de terminar tu comida, porque con ello el alma se purifica y se limpia: ﴿خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَاتَكَ سَكَنٌ لَّهُمْ﴾ («Toma de sus bienes una limosna con la que los purifiques y los hagas crecer en bien, y ruega por ellos: tu súplica es para ellos un sosiego») [al-Tawba 9:103].
+
+### No te niegues a ti mismo unas pocas horas
+
+No se nieguen a sí mismos, aunque sean unas horas del día. Ven a la mezquita con el bocado que puedas traer en la mano: recemos juntos la oración del ocaso, rompamos el ayuno juntos y luego pasemos la noche en oración, postrándonos ante Dios con sinceridad. Y me asombra que haya personas a las que Dios elige para estar entre los que rezan las *tarāwīḥ*, y que luego uno de ellos se marche después de cuatro ciclos de oración (*rakʿas*). ¿Qué te hace marcharte? Quizá digas: «Tengo trabajo». Lo respeto, y por eso procuramos que nuestra oración no se alargue, por respeto al trabajo de la gente al día siguiente. Pero ¿qué cambian unos pocos minutos? ¿Y qué te espera fuera? Quien se queda con su imam hasta que este termina obtiene la recompensa de haber pasado una noche entera en oración;[^6] y si después vuelves a casa, dormirás tranquilo sabiendo que has cumplido e incluso has dado más.
+
+### La idea del seguro: lo que adelantas para ti ante Dios
+
+Siervos de Dios: Dios no necesita tu adoración ni tu dinero; es más, no nos necesita a ninguno de nosotros. Pero Él es el Rico, el Dueño de la misericordia. Por Su misericordia nos abrió las puertas de la adoración, hizo de la limosna un camino hacia Su complacencia, y el Profeta ﷺ estableció para nosotros la oración de la noche como algo añadido a lo obligatorio. Así que no seas tacaño contigo mismo: los días se aceleran, los acontecimientos se suceden, y el alma es débil, y en el ajetreo de la vida solo la fortalece su unión con Dios. El siervo no sabe qué enfermedad se esconde en su cuerpo esperando el momento de aparecer, ni de qué se quejará dentro de unos días, meses o años.
+
+Pongamos, pues, por delante la idea del «seguro». Todas las compañías de seguros se basan en convencer a la gente de que estarán con ellos cuando lo necesiten, y presumen de ser las que más rápido atienden y las primeras en acudir a socorrerte. Y solo te dan en el momento de la necesidad, por mucho que tengan ahorrado. ¿Por qué no conseguimos lo mismo junto a Dios? ﴿أَلَيْسَ اللَّهُ بِكَافٍ عَبْدَهُ﴾ («¿Acaso no le basta Dios a Su siervo?») [al-Zumar 39:36]. Dios ha garantizado el sustento de las criaturas; ¿qué idea es esa de que te vaya a dejar en la necesidad? ¡Lejos está Él, glorificado sea, de eso! Que lo que tienes en la mano quede asegurado junto a Dios. Él es quien dice: ﴿وَلْيَخْشَ الَّذِينَ لَوْ تَرَكُوا مِنْ خَلْفِهِمْ ذُرِّيَّةً ضِعَافًا خَافُوا عَلَيْهِمْ فَلْيَتَّقُوا اللَّهَ وَلْيَقُولُوا قَوْلًا سَدِيدًا﴾ («Y que tengan temor quienes, si dejaran tras de sí una descendencia débil, temerían por ella: que teman a Dios y digan palabras rectas») [al-Nisāʾ 4:9]. Así que quien da limosna asegura la vida de sus hijos con lo que da.
+
+### La limosna del fin del ayuno: lo que sacia y lo que purifica
+
+Y no dejo esta jutba sin una palabra sobre la limosna del fin del ayuno (*zakat al-fiṭr*), porque es un asunto de gran importancia. Que nadie diga: «He pagado algo pequeño y ya estoy tranquilo». Es algo relativo, entre tu situación y la de los pobres. El Profeta ﷺ fijó dos objetivos: «طُهْرَةً لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ، وَطُعْمَةً لِلْمَسَاكِينِ» («una purificación para el que ayuna de las palabras vanas y obscenas, y un alimento para los necesitados»).[^7] Y lo normal es que el alimento sacie; así que lo que se da debe estar en proporción a lo que sacia al pobre. Algunos shaykhs decían: ya que el hadiz dice «una purificación para el que ayuna», mira lo que has cometido durante todo el mes y purifícate en la medida que corresponda a las faltas que hayas tenido.
+
+Dios no ha puesto al pobre en la vida sino como prueba para el rico; si hubiera querido, habría enriquecido a toda la gente. Quien te dio a ti puede dar a otros; y si te ha elegido a ti para darte, te está probando. Así que no seas tacaño contigo mismo, porque lo que das se lo das a tu propio futuro, y con ello aseguras tu vida y la de tus hijos.
+
+### Conclusión: súplica
+
+Pedimos a Dios que nos guíe hacia las obras que Él más ama, que nos lleve hacia Él, que nos conserve a salvo nuestra religión y nuestra vida en este mundo, que acepte de nosotros y de ustedes las buenas obras en estos días bendecidos, y que no nos haga salir de Ramadán sin habernos perdonado los pecados y habernos inscrito junto a Él entre los justos. Dios mío, prepara para la comunidad de Tu Profeta un camino recto en el que se honre a quienes Te obedecen y se guíe a quienes Te desobedecen. Y alabado sea Dios, Señor de los mundos.
+
+---
+[^1]: Documentación del editor: en el *Ṣaḥīḥ* de Muslim, de ʿĀʾisha (Dios esté complacida con ella): «El Mensajero de Dios ﷺ se esforzaba en las diez últimas noches como no se esforzaba en otras». La redacción del orador es abreviada.
+[^2]: Lo recogen al-Bujārī y Muslim a partir del hadiz de al-Mughīra ibn Shuʿba y de ʿĀʾisha (Dios esté complacido con ambos), sobre su oración nocturna ﷺ hasta que se le agrietaban los pies.
+[^3]: Documentación del editor: lo que está probado en el *Ṣaḥīḥ* de al-Bujārī, de Abū Hurayra (Dios esté complacido con él), es: «Por Dios, pido perdón a Dios y me arrepiento ante Él más de setenta veces al día». El orador dijo «en una sola sesión», y lo probado es «al día». Abū Dāwūd y al-Tirmidhī narraron de Ibn ʿUmar (Dios esté complacido con él y con su padre) que contaban que el Profeta ﷺ decía en una sola sesión cien veces: «رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ» («Señor, perdóname y acepta mi arrepentimiento: Tú eres el que acepta el arrepentimiento, el Misericordioso»).
+[^4]: Lo narran al-Bujārī y Muslim de Ibn ʿAbbās (Dios esté complacido con él y con su padre), y en él se dice: «El Mensajero de Dios ﷺ era el más generoso de la gente, y era más generoso que nunca en Ramadán».
+[^5]: Lo recogen al-Bujārī y Muslim a partir del hadiz de ʿAdī ibn Ḥātim (Dios esté complacido con él).
+[^6]: Documentación del editor: su texto es «مَنْ قَامَ مَعَ الْإِمَامِ حَتَّى يَنْصَرِفَ كُتِبَ لَهُ قِيَامُ لَيْلَةٍ» («A quien reza con el imam hasta que este termina se le inscribe la oración de una noche entera»); lo narran Abū Dāwūd, al-Tirmidhī y otros a partir del hadiz de Abū Dharr (Dios esté complacido con él). El orador no citó su texto de forma explícita.
+[^7]: Lo narran Abū Dāwūd e Ibn Māŷah de Ibn ʿAbbās (Dios esté complacido con él y con su padre).

@@ -71,11 +71,13 @@ export const articlesMeta: ArticleMeta[] = [
     isoDate: '2026-10-31',
     date: { ar: '٣١ أكتوبر ٢٠٢٦', en: 'October 31, 2026', es: '31 de octubre de 2026', ur: '31 اکتوبر 2026' },
     readingMinutes: 16,
-    title: { ar: 'يَا بُنَيَّ: الأبوة في القرآن', en: '“Dear Son”: Fatherhood in the Qurʾan' },
-    subtitle: { ar: 'من رعاية الأجساد إلى صناعة النفوس', en: 'From caring for bodies to shaping souls' },
+    title: { ar: 'يَا بُنَيَّ: الأبوة في القرآن', en: '“Dear Son”: Fatherhood in the Qurʾan', es: '«Hijo mío»: la paternidad en el Corán', ur: 'یا بُنَیَّ (اے میرے پیارے بیٹے): قرآن میں باپ کا کردار' },
+    subtitle: { ar: 'من رعاية الأجساد إلى صناعة النفوس', en: 'From caring for bodies to shaping souls', es: 'Del cuidado de los cuerpos a la formación de las almas', ur: 'جسموں کی دیکھ بھال سے شخصیتوں کی تعمیر تک' },
     excerpt: {
       ar: 'من السهل أن يكون الإنسان أبًا بالميلاد، ولكن أن يكون أبًا بالرسالة والتربية والبناء، فذلك شأن آخر، ومسؤولية تتجاوز حدود الإنفاق والرعاية، وتمتد إلى عالم القلوب والعقول والمشاعر والضمائر.',
       en: 'It is easy to be a father by birth; to be a father by mission, upbringing and formation is another matter: a responsibility that reaches beyond providing and caring into the world of hearts, minds, feelings and consciences.',
+      es: 'Es fácil ser padre por el nacimiento; serlo por la misión, la educación y la formación es otra cosa: una responsabilidad que va más allá del sustento y el cuidado, y llega a los corazones, las mentes, los sentimientos y las conciencias.',
+      ur: 'پیدائش کے لحاظ سے باپ بن جانا آسان ہے، لیکن مقصد، تربیت اور شخصیت سازی کے لحاظ سے باپ بننا ایک الگ بات ہے۔ یہ ایسی ذمہ داری ہے جو خرچ اٹھانے اور دیکھ بھال سے آگے بڑھ کر دلوں، ذہنوں، جذبات اور ضمیروں تک پھیلی ہوئی ہے۔',
     },
   },
   {
@@ -84,11 +86,13 @@ export const articlesMeta: ArticleMeta[] = [
     isoDate: '2026-10-31',
     date: { ar: '٣١ أكتوبر ٢٠٢٦', en: 'October 31, 2026', es: '31 de octubre de 2026', ur: '31 اکتوبر 2026' },
     readingMinutes: 16,
-    title: { ar: 'وَأَنبَتَهَا نَبَاتًا حَسَنًا: الأمومة في القرآن', en: '“And Made Her Grow in a Good Way”: Motherhood in the Qurʾan' },
-    subtitle: { ar: 'من آلام الحمل والوضع إلى بناء النفوس وصناعة الأجيال', en: 'From the pains of pregnancy and childbirth to building souls and shaping generations' },
+    title: { ar: 'وَأَنبَتَهَا نَبَاتًا حَسَنًا: الأمومة في القرآن', en: '“And Made Her Grow in a Good Way”: Motherhood in the Qurʾan', es: '«Y la hizo crecer de la mejor manera»: la maternidad en el Corán', ur: 'وَأَنبَتَهَا نَبَاتًا حَسَنًا (اور اسے اچھی طرح پروان چڑھایا): قرآن میں ماں کا کردار' },
+    subtitle: { ar: 'من آلام الحمل والوضع إلى بناء النفوس وصناعة الأجيال', en: 'From the pains of pregnancy and childbirth to building souls and shaping generations', es: 'De los dolores del embarazo y el parto a la formación de las almas y de las generaciones', ur: 'حمل اور ولادت کی تکلیفوں سے شخصیتوں کی تعمیر اور نسلوں کی تیاری تک' },
     excerpt: {
       ar: 'ليست الأمومة مجرد رحلة تبدأ بالحمل وتنتهي بالولادة، ولا هي مسؤولية جسدية تنحصر في الإرضاع والإطعام والرعاية، وإنما هي علاقة إنسانية فريدة، تتداخل فيها الفطرة بالرحمة، والتضحية بالمحبة، والخوف بالرجاء، وتمتد آثارها من الجسد إلى النفس، ومن الطفولة إلى الكهولة، ومن حياة الأم إلى ما بعد رحيلها.',
       en: 'Motherhood is not merely a journey that begins with pregnancy and ends with birth, nor a bodily duty confined to nursing and feeding; it is a unique human bond in which instinct meets mercy, sacrifice meets love, and fear meets hope.',
+      es: 'La maternidad no es solo un viaje que empieza con el embarazo y termina con el parto, ni una tarea física que se reduce a amamantar, alimentar y cuidar. Es una relación humana única, en la que se unen el instinto y la misericordia, el sacrificio y el amor, el miedo y la esperanza, y cuyos efectos van del cuerpo al alma, de la infancia a la madurez, y de la vida de la madre a lo que queda después de su partida.',
+      ur: 'ماں ہونا صرف حمل سے ولادت تک کا سفر نہیں، اور نہ دودھ پلانے، کھلانے اور دیکھ بھال تک محدود کوئی جسمانی ذمہ داری ہے، بلکہ ایک انوکھا انسانی رشتہ ہے جس میں فطرت رحمت سے، قربانی محبت سے اور خوف امید سے مل جاتا ہے، اور جس کا اثر جسم سے روح تک، بچپن سے ادھیڑ عمر تک، اور ماں کی زندگی سے اس کے جانے کے بعد تک پھیلا رہتا ہے۔',
     },
   },
   // ===== بنك ٤: مفاهيم من سورة يوسف (سُجِّل 2026-10-07) =====
@@ -3220,19 +3224,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٦ أكتوبر ٢٠٢٦',
       en: 'October 16, 2026',
+      es: '16 de octubre de 2026',
+      ur: '16 اکتوبر 2026',
     },
     readingMinutes: 8,
     title: {
       ar: 'ومن يتوكل على اللَّه فهو حسبه',
       en: 'Whoever Relies on God, He Is Sufficient for Him',
+      es: 'A quien confía en Dios, Él le basta',
+      ur: 'جو اللہ پر بھروسہ کرے، اللہ اس کے لیے کافی ہے',
     },
     subtitle: {
       ar: 'التوكل في سير الأنبياء: قلبٌ في يد الله، وبدنٌ وعقلٌ في الميدان',
       en: 'Reliance in the lives of the prophets: a heart in God’s hand, a body and mind in the field',
+      es: 'La confianza en Dios en la vida de los profetas: un corazón en la mano de Dios, y un cuerpo y una mente en el terreno',
+      ur: 'انبیاء کی سیرت میں توکل: دل اللہ کے ہاتھ میں، اور جسم اور عقل میدان میں',
     },
     excerpt: {
       ar: 'في زمن القلق من أحوال العالم وهموم الأبناء، يمرّ الخطيب على سياقات التوكل في سير الأنبياء من نوح إلى يعقوب، ليبيّن أن التوكل قلبٌ في يد الله وبدنٌ وعقلٌ في الميدان.',
       en: 'In an age of anxiety over the world and over our children, the khatib walks through the contexts of reliance on God in the lives of the prophets, from Nūḥ to Yaʿqūb, showing that tawakkul is a heart in God’s hand and a body and mind in the field.',
+      es: 'En tiempos de inquietud por el mundo y por los hijos, el predicador recorre la confianza en Dios en la vida de los profetas, de Noé a Jacob, para mostrar que es un corazón en la mano de Dios y un cuerpo y una mente en el terreno.',
+      ur: 'دنیا کے حالات اور بچوں کی فکر سے بھرے اس دور میں خطیب نوح سے یعقوب تک انبیاء کی سیرت میں توکل کے مقامات سے گزرتے ہیں، اور بتاتے ہیں کہ توکل یہ ہے: دل اللہ کے ہاتھ میں، اور جسم اور عقل میدان میں۔',
     },
   },
   {
@@ -3242,19 +3254,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٧ أكتوبر ٢٠٢٥',
       en: 'October 17, 2025',
+      es: '17 de octubre de 2025',
+      ur: '17 اکتوبر 2025',
     },
     readingMinutes: 8,
     title: {
       ar: 'وَالْعَاقِبَةُ لِلتَّقْوَىٰ',
       en: 'And the Outcome Belongs to Taqwa',
+      es: 'Y el buen final es para el temor de Dios',
+      ur: 'وَالْعَاقِبَةُ لِلتَّقْوَىٰ (اور انجام تقویٰ ہی کا ہے)',
     },
     subtitle: {
       ar: 'من ابنَي آدم إلى يوسف إلى أبي بكر: كيف نخرج من دائرة الدنيا الضيقة إلى الغاية التي خُلقنا لها',
       en: 'From the two sons of Ādam to Yūsuf to Abū Bakr: how we step out of the narrow circle of this world toward the purpose we were created for',
+      es: 'De los dos hijos de Adán a Yūsuf y a Abū Bakr: cómo salir del círculo estrecho de este mundo hacia la meta para la que fuimos creados',
+      ur: 'آدم کے دو بیٹوں سے یوسف تک اور ابو بکر تک: ہم دنیا کے تنگ دائرے سے نکل کر اس مقصد کی طرف کیسے جائیں جس کے لیے ہمیں پیدا کیا گیا',
     },
     excerpt: {
       ar: 'خطبة عن صلة الرحم والحسد بين الأقارب انطلاقًا من قصة ابني آدم، ثم عن الغاية التي خُلق الإنسان لها من خلال يوسف وأبي بكر وعمر رضي الله عنهم.',
       en: 'A khutbah on kinship ties and envy between relatives, beginning with the story of Ādam\'s two sons, then on the purpose for which humans were created, through Yūsuf, Abū Bakr and ʿUmar, may God be pleased with them.',
+      es: 'Una jutba sobre los lazos familiares y la envidia entre parientes a partir de los dos hijos de Adán, y sobre la meta de la vida con Yūsuf, Abū Bakr y ʿUmar.',
+      ur: 'صلہ رحمی اور رشتہ داروں کے آپس کے حسد پر ایک خطبہ، جو آدم کے دو بیٹوں کے قصے سے شروع ہوتا ہے، پھر یوسف، ابو بکر اور عمر رضی اللہ عنہم کی مثالوں سے اس مقصد کی بات کرتا ہے جس کے لیے انسان پیدا کیا گیا۔',
     },
   },
   {
@@ -3264,19 +3284,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٢ سبتمبر ٢٠٢٥',
       en: 'September 12, 2025',
+      es: '12 de septiembre de 2025',
+      ur: '12 ستمبر 2025',
     },
     readingMinutes: 7,
     title: {
       ar: 'الإيمان بين الادعاء والالتزام',
       en: 'Faith Between Claim and Commitment',
+      es: 'La fe, entre la pretensión y el compromiso',
+      ur: 'ایمان: دعوے اور پابندی کے درمیان',
     },
     subtitle: {
       ar: 'ليس الإيمان دعوى تُقال ولا مسكّنًا للضمير، بل قوة تحرّك القلب والبدن والتجارة والبيت',
       en: 'Faith is neither a claim spoken nor a sedative for the conscience, but a force that moves the heart, the body, trade and the home',
+      es: 'La fe no es una afirmación que se dice ni un calmante para la conciencia, sino una fuerza que mueve el corazón, el cuerpo, el comercio y el hogar',
+      ur: 'ایمان نہ زبانی دعویٰ ہے اور نہ ضمیر کو سلانے والی گولی، بلکہ ایک قوت ہے جو دل، بدن، کاروبار اور گھر کو حرکت دیتی ہے',
     },
     excerpt: {
       ar: 'خطبة تفرّق بين دعوى الإيمان والتزامه، وتعرض مرحلة مكة بوصفها تأهيلًا إيمانيًّا، وتدعو إلى أن يسري الإيمان في المعاملات والبيت والعمل، وتربط العبادات بالتدريب على الالتزام.',
       en: 'A khutbah distinguishing the claim of faith from its commitment, presenting the Meccan stage as a formation in faith, and calling for faith to run through dealings, home and work, linking acts of worship to training in commitment.',
+      es: 'Decir que se tiene fe o vivirla: La Meca como formación en la fe, la fe en el trato, el hogar y el trabajo, y la adoración como entrenamiento para el compromiso.',
+      ur: 'ایمان کے دعوے اور پابندی میں فرق پر خطبہ: مکی دور بطور ایمانی تیاری، معاملات، گھر اور کام میں ایمان، اور عبادات بطور پابندی کی تربیت۔',
     },
   },
   {
@@ -3286,19 +3314,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٣ مايو ٢٠٢٢',
       en: 'May 13, 2022',
+      es: '13 de mayo de 2022',
+      ur: '13 مئی 2022',
     },
     readingMinutes: 9,
     title: {
       ar: 'الباقيات الصالحات خير',
       en: 'The Lasting Good Deeds Are Better',
+      es: 'Las buenas obras que perduran son mejores',
+      ur: 'باقی رہنے والی نیکیاں ہی بہتر ہیں',
     },
     subtitle: {
       ar: 'ماذا أكلتَ بالأمس وأين هو اليوم؟ وما الذي يبقى من العمر حقًّا',
       en: 'What did you eat yesterday, and where is it today? And what truly remains of a lifetime',
+      es: '¿Qué comiste ayer y dónde está hoy? ¿Y qué queda de verdad de una vida?',
+      ur: 'کل آپ نے کیا کھایا تھا، اور آج وہ کہاں ہے؟ اور عمر میں سے واقعی کیا باقی رہتا ہے',
     },
     excerpt: {
       ar: 'ما الذي يبقى مما أكلناه وأنفقناه وجمعناه؟ تأمل في «الباقيات الصالحات» بين الذكر والأثر، وفي «المال والبنون زينة»، وحديث «أحب الناس إلى الله أنفعهم للناس».',
       en: 'What remains of what we ate, spent and gathered? A reflection on al-bāqiyāt al-ṣāliḥāt between remembrance and legacy, on “wealth and children are the adornment,” and on the hadith “The most beloved of people to God are the most beneficial to people.”',
+      es: '¿Qué queda de lo que comimos, gastamos y reunimos? Las buenas obras que perduran, entre el recuerdo y la huella, y «los más amados por Dios son los más útiles».',
+      ur: 'جو ہم نے کھایا، خرچ کیا اور جمع کیا، اس میں سے کیا بچتا ہے؟ ذکر اور اس کے اثر کے درمیان «باقی رہنے والی نیکیوں» پر، «مال اور بیٹے زینت ہیں» پر، اور حدیث «اللہ کو سب سے محبوب وہ ہے جو لوگوں کو سب سے زیادہ فائدہ دے» پر غور۔',
     },
   },
   {
@@ -3308,19 +3344,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٢ يوليو ٢٠٢٤',
       en: 'July 12, 2024',
+      es: '12 de julio de 2024',
+      ur: '12 جولائی 2024',
     },
     readingMinutes: 6,
     title: {
       ar: 'الهجرة معنى ومبنى',
       en: 'Hijra: Meaning and Structure',
+      es: 'La Hégira: sentido y estructura',
+      ur: 'ہجرت: معنی اور ڈھانچہ',
     },
     subtitle: {
       ar: 'الهجرة مرحلة من مراحل العمل لهذا الدين، لا استراحةً منه',
       en: 'Hijra is a stage of working for this religion, not a rest from it',
+      es: 'La Hégira fue una etapa del trabajo por esta religión, no un descanso de él',
+      ur: 'ہجرت اس دین کے لیے کام کے مرحلوں میں سے ایک مرحلہ ہے، اس سے آرام نہیں',
     },
     excerpt: {
       ar: 'الهجرة لم تكن هروبًا ولا راحة بل مرحلة من مراحل العمل لهذا الدين. خطبة في استشعار المسؤولية عن الإسلام، من دار الأرقم إلى جواب النبي ﷺ لخبّاب.',
       en: 'Hijra was neither flight nor rest, but a stage in the work for this religion. A khutbah on feeling responsibility for Islam, from Dār al-Arqam to the Prophet\'s ﷺ reply to Khabbāb.',
+      es: 'La Hégira no fue huida ni descanso, sino una etapa del trabajo por esta religión: sentirse responsable del islam, de la casa de al-Arqam a la respuesta a Jabbab.',
+      ur: 'ہجرت نہ فرار تھی نہ آرام، بلکہ اس دین کے لیے کام کا ایک مرحلہ تھی۔ اسلام کی ذمہ داری کے احساس پر خطبہ، دارِ ارقم سے لے کر خباب کو نبی ﷺ کے جواب تک۔',
     },
   },
   {
@@ -3330,19 +3374,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '٢٨ سبتمبر ٢٠١٨',
       en: 'September 28, 2018',
+      es: '28 de septiembre de 2018',
+      ur: '28 ستمبر 2018',
     },
     readingMinutes: 9,
     title: {
       ar: 'صناعة المستقبل',
       en: 'Shaping the Future',
+      es: 'Construir el futuro',
+      ur: 'مستقبل کی تعمیر',
     },
     subtitle: {
       ar: 'كيف صنع أصحاب النبي ﷺ مستقبلهم، وما الذي يفصل الصانعين عن القاعدين',
       en: 'How the Companions of the Prophet ﷺ shaped their future, and what separates the makers from those who sit back',
+      es: 'Cómo construyeron su futuro los Compañeros del Profeta ﷺ, y qué separa a los que construyen de los que se quedan sentados',
+      ur: 'نبی ﷺ کے صحابہ نے اپنا مستقبل کیسے بنایا، اور بنانے والوں اور بیٹھ رہنے والوں میں کیا فرق ہے',
     },
     excerpt: {
       ar: 'كيف صنع أصحاب النبي ﷺ مستقبلهم؟ من مصعب بن عمير وأبي أيوب وعتبة بن غزوان وسعيد بن عامر، سؤالان على كل واحد منا: هل نريد صناعة المستقبل؟ وهل نحن جاهزون للبذل؟',
       en: 'How did the Companions shape their future? Through Muṣʿab ibn ʿUmayr, Abū Ayyūb, ʿUtba ibn Ghazwān and Saʿīd ibn ʿĀmir, two questions for each of us: do we want to shape the future, and are we ready to give?',
+      es: '¿Cómo construyeron su futuro los Compañeros? Con Muṣʿab, Abū Ayyūb, ʿUtba y Saʿīd ibn ʿĀmir, dos preguntas: ¿queremos construirlo? ¿Estamos listos para dar?',
+      ur: 'صحابہ نے اپنا مستقبل کیسے بنایا؟ مصعب بن عمیر، ابو ایوب، عتبہ بن غزوان اور سعید بن عامر کے ذریعے ہم میں سے ہر ایک سے دو سوال: کیا ہم مستقبل بنانا چاہتے ہیں؟ اور کیا ہم خرچ کرنے کو تیار ہیں؟',
     },
   },
   {
@@ -3352,19 +3404,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١ يونيو ٢٠١٨',
       en: 'June 1, 2018',
+      es: '1 de junio de 2018',
+      ur: '1 جون 2018',
     },
     readingMinutes: 7,
     title: {
       ar: 'العشر الأواخر صفقة العمر',
       en: 'The Last Ten Nights: The Deal of a Lifetime',
+      es: 'Las diez últimas noches: el negocio de tu vida',
+      ur: 'آخری عشرہ: زندگی کا سب سے بڑا سودا',
     },
     subtitle: {
       ar: 'ما الذي تخسره إن اعتزلتَ الدنيا أيامًا، وما الذي تربحه؟',
       en: 'What do you lose by withdrawing from the world for some days, and what do you gain?',
+      es: '¿Qué pierdes si te apartas del mundo unos días, y qué ganas?',
+      ur: 'اگر آپ چند دن کے لیے دنیا سے الگ ہو جائیں تو کیا کھوئیں گے، اور کیا پائیں گے؟',
     },
     excerpt: {
       ar: 'على أعتاب العشر الأواخر من رمضان، تزن الخطبة ما نخسره وما نربحه إن اعتزلنا الدنيا أيامًا، وتجد في هذه الليالي جهدين للنبي ﷺ: الاعتكاف والجود، وتختم بزكاة الفطر.',
       en: 'On the threshold of the last ten nights of Ramadan, the khutbah weighs what we lose and gain by withdrawing from the world, and finds the Prophet\'s two efforts in these nights: iʿtikāf and generosity. It ends with zakāt al-fiṭr.',
+      es: 'A las puertas de las diez últimas noches: qué perdemos y ganamos al apartarnos del mundo, el retiro y la generosidad del Profeta ﷺ, y la zakat al-fiṭr.',
+      ur: 'رمضان کے آخری عشرے کی دہلیز پر یہ خطبہ حساب لگاتا ہے کہ چند دن دنیا سے الگ ہو کر ہم کیا کھوتے اور کیا پاتے ہیں؛ ان راتوں میں نبی ﷺ کی دو محنتیں: اعتکاف اور سخاوت؛ اور آخر میں صدقۂ فطر۔',
     },
   },
   {
@@ -3374,19 +3434,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٧ مايو ٢٠٢٤',
       en: 'May 17, 2024',
+      es: '17 de mayo de 2024',
+      ur: '17 مئی 2024',
     },
     readingMinutes: 7,
     title: {
       ar: 'المِحَن أبواب المِنَح',
       en: 'Trials Are the Doors of Gifts',
+      es: 'Las pruebas son puertas hacia los dones',
+      ur: 'آزمائشیں عطاؤں کے دروازے ہیں',
     },
     subtitle: {
       ar: 'الحياة كَبَدٌ وكَدْح، وما بعد الشدة إلا عطاء لمن صبر وعمل',
       en: 'Life is toil and struggle, and after hardship comes giving for whoever endures and works',
+      es: 'La vida es fatiga y esfuerzo, y después de la dificultad solo hay dones para quien tiene paciencia y trabaja',
+      ur: 'زندگی مشقت اور محنت ہے، اور سختی کے بعد صبر اور عمل کرنے والے کے لیے عطا ہی عطا ہے',
     },
     excerpt: {
       ar: 'المحن جزء من بنية الحياة لا طارئ عليها: من آدم إلى النبي ﷺ ومن آيات الكبد والكدح. وتنتهي الخطبة بسؤال: ماذا نصنع بوقتنا في هذا البلد؟',
       en: 'Trials are part of the structure of life, not an interruption of it: from Ādam to the Prophet ﷺ, and from the verses on kabad and kadḥ. The khutbah ends by asking what we are doing with our time in this country.',
+      es: 'Las pruebas son parte de la vida, no un accidente: de Adán al Profeta ﷺ y los versículos de la fatiga. Y una pregunta: ¿qué hacemos con nuestro tiempo aquí?',
+      ur: 'آزمائشیں زندگی کی بناوٹ کا حصہ ہیں، کوئی اچانک آفت نہیں: آدم سے نبی ﷺ تک، اور مشقت و محنت کی آیات سے۔ آخر میں سوال: ہم اس ملک میں اپنے وقت کا کیا کر رہے ہیں؟',
     },
   },
   {
@@ -3396,19 +3464,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٠ مايو ٢٠٢٤',
       en: 'May 10, 2024',
+      es: '10 de mayo de 2024',
+      ur: '10 مئی 2024',
     },
     readingMinutes: 9,
     title: {
       ar: 'معالم الأخوة في المجتمع',
       en: 'Milestones of Brotherhood in Society',
+      es: 'Los rasgos de la fraternidad en la sociedad',
+      ur: 'معاشرے میں بھائی چارے کے نشانات',
     },
     subtitle: {
       ar: 'العفو صمّام الأمان حين تتراكم الضغائن تحت سقف واحد',
       en: 'Forgiveness is the safety valve when grudges pile up under one roof',
+      es: 'El perdón es la válvula de seguridad cuando los rencores se acumulan bajo un mismo techo',
+      ur: 'جب ایک ہی چھت کے نیچے کینے جمع ہونے لگیں تو معافی حفاظتی والو ہے',
     },
     excerpt: {
       ar: 'العفو صمّام أمان البيت والمجتمع: من مؤاخاة المدينة إلى آيات العفو والصفح في البقرة وآل عمران والمائدة والتغابن، ثم يوسف وإخوته والنبي ﷺ يوم الفتح.',
       en: 'Forgiveness is the safety valve of home and society: from the brotherhood of Medina to the verses of pardon and forbearance in al-Baqara, Āl ʿImrān, al-Māʾida and al-Taghābun, then Yūsuf and his brothers and the Prophet ﷺ on the day of the Conquest.',
+      es: 'El perdón, válvula de seguridad de la casa y la sociedad: del hermanamiento de Medina a los versículos del perdón, Yūsuf y sus hermanos y el Profeta ﷺ en la Conquista.',
+      ur: 'معافی گھر اور معاشرے کا حفاظتی والو ہے: مدینہ کے بھائی چارے سے بقرہ، آلِ عمران، مائدہ اور تغابن کی آیاتِ عفو تک، پھر یوسف اور ان کے بھائیوں کا قصہ، اور فتحِ مکہ کے دن نبی ﷺ کا طرزِ عمل۔',
     },
   },
   {
@@ -3418,19 +3494,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '٣١ يوليو ٢٠٢٦',
       en: 'July 31, 2026',
+      es: '31 de julio de 2026',
+      ur: '31 جولائی 2026',
     },
     readingMinutes: 6,
     title: {
       ar: 'غايتنا في الغرب',
       en: 'Our Purpose in the West',
+      es: 'Nuestro propósito en Occidente',
+      ur: 'مغرب میں ہمارا مقصد',
     },
     subtitle: {
       ar: 'لماذا جاء الله بنا إلى هذه البلاد، وهل نحن حَمَلةُ هذا الدين أم معتنقوه؟',
       en: 'Why God brought us to this land, and whether we are the bearers of this religion or merely its adherents',
+      es: '¿Por qué nos trajo Dios a este país? ¿Somos portadores de esta religión o solo sus seguidores?',
+      ur: 'اللہ ہمیں اس ملک میں کیوں لایا، اور کیا ہم اس دین کے اٹھانے والے ہیں یا صرف اس کے ماننے والے؟',
     },
     excerpt: {
       ar: 'خطبة عن الغاية من وجودنا في الغرب: هل نحن حَمَلةُ هذا الدين أم معتنقوه؟ مع نموذج أبي بكر الصديق رضي الله عنه في حمل الدين.',
       en: 'A khutbah on our purpose in the West: are we the bearers of this religion or merely its adherents? With the example of Abū Bakr al-Ṣiddīq, may God be pleased with him, in carrying the faith.',
+      es: 'Una jutba sobre el propósito de nuestra presencia en Occidente: ¿somos portadores de esta religión o solo sus seguidores? Con el ejemplo de Abu Bakr as-Siddiq.',
+      ur: 'مغرب میں ہماری موجودگی کے مقصد پر خطبہ: کیا ہم اس دین کے اٹھانے والے ہیں یا صرف اس کے ماننے والے؟ دین اٹھانے میں ابو بکر صدیق رضی اللہ عنہ کی مثال کے ساتھ۔',
     },
   },
   {
@@ -3440,19 +3524,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٥ مايو ٢٠٢٦',
       en: 'May 15, 2026',
+      es: '15 de mayo de 2026',
+      ur: '15 مئی 2026',
     },
     readingMinutes: 9,
     title: {
       ar: 'الضمائر اليقظة',
       en: 'Wakeful Consciences',
+      es: 'Conciencias despiertas',
+      ur: 'بیدار ضمیر',
     },
     subtitle: {
       ar: 'ما الذي حرّك إبراهيم وهاجر وإسماعيل؟ ضميرٌ لم ينم',
       en: 'What moved Ibrāhīm, Hājar and Ismāʿīl? A conscience that never slept',
+      es: '¿Qué movió a Abraham, a Agar y a Ismael? Una conciencia que nunca se durmió',
+      ur: 'ابراہیم، ہاجر اور اسماعیل کو کس چیز نے متحرک کیا؟ ایک ایسا ضمیر جو کبھی نہیں سویا',
     },
     excerpt: {
       ar: 'الضمير اليقظ عند إبراهيم وهاجر وإسماعيل: تسليم لا يسأل لماذا، وبصيرة تحاسب صاحبها في سورة القيامة، وعبادات توقظ الضمير كل يوم وكل عام.',
       en: 'The wakeful conscience of Ibrāhīm, Hājar and Ismāʿīl: surrender that does not ask why, an insight that holds its owner to account in Sūrat al-Qiyāma, and acts of worship that wake the conscience every day and every year.',
+      es: 'La conciencia despierta de Abraham, Agar e Ismael: una entrega que no pregunta por qué, una visión interior que pide cuentas a la propia persona en la sura al-Qiyama, y actos de adoración que la despiertan cada día y cada año.',
+      ur: 'ابراہیم، ہاجر اور اسماعیل کا بیدار ضمیر: ایسا سر جھکانا جو «کیوں» نہیں پوچھتا، سورۂ قیامہ میں وہ بصیرت جس سے انسان خود اپنا حساب لیتا ہے، اور وہ عبادتیں جو ہر دن اور ہر سال ضمیر کو جگاتی ہیں۔',
     },
   },
   {
@@ -3462,19 +3554,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '٦ مارس ٢٠٢٦',
       en: 'March 6, 2026',
+      es: '6 de marzo de 2026',
+      ur: '6 مارچ 2026',
     },
     readingMinutes: 11,
     title: {
       ar: 'رمضان والمعارك الأزلية',
       en: 'Ramadan and the Eternal Battles',
+      es: 'Ramadán y las batallas eternas',
+      ur: 'رمضان اور ازلی معرکے',
     },
     subtitle: {
       ar: 'نصف الشهر مضى: ماذا تغيّر فينا، وأين نحن من الغاية؟',
       en: 'Half the month has passed: what has changed in us, and where do we stand in relation to the purpose?',
+      es: 'Ya ha pasado la mitad del mes: ¿qué ha cambiado en nosotros y dónde estamos respecto a la meta?',
+      ur: 'آدھا مہینہ گزر گیا: ہمارے اندر کیا بدلا، اور ہم مقصد سے کتنے قریب ہیں؟',
     },
     excerpt: {
       ar: 'في منتصف رمضان تسأل الخطبة: ماذا تغيّر فينا؟ وتروي قصة الطفيل بن عمرو الدوسي، وتصف المعارك الباقية ضد الشهوة والنفس والبيئة.',
       en: 'At the midpoint of Ramadan the khutbah asks what has changed in us, retells the story of Ṭufayl al-Dawsī, and describes the lasting battles against desire, the self and the surroundings.',
+      es: 'A mitad de Ramadán, la jutba pregunta qué ha cambiado en nosotros, cuenta la historia de Ṭufayl al-Dawsī y describe las batallas contra el deseo, el alma y el entorno.',
+      ur: 'رمضان کے بیچ میں یہ خطبہ پوچھتا ہے: ہمارے اندر کیا بدلا؟ طفیل بن عمرو الدوسی کا قصہ سناتا ہے، اور خواہش، نفس اور ماحول کے خلاف باقی رہنے والے معرکوں کا ذکر کرتا ہے۔',
     },
   },
   {
@@ -3484,19 +3584,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '٧ مارس ٢٠٢٥',
       en: 'March 7, 2025',
+      es: '7 de marzo de 2025',
+      ur: '7 مارچ 2025',
     },
     readingMinutes: 7,
     title: {
       ar: 'فَلَا اقْتَحَمَ الْعَقَبَةَ',
       en: 'And He Has Not Attempted the Steep Path',
+      es: 'Y no se lanzó a la cuesta empinada',
+      ur: 'فَلَا اقْتَحَمَ الْعَقَبَةَ (تو وہ گھاٹی پر نہ چڑھا)',
     },
     subtitle: {
       ar: 'عقبةُ الآخرة لا تُعبَر إلا بيدٍ امتدّت إلى جائع',
       en: 'The steep path of the Hereafter is crossed only by a hand stretched out to the hungry',
+      es: 'La cuesta del Más Allá solo se cruza con una mano tendida hacia el hambriento',
+      ur: 'آخرت کی گھاٹی صرف اسی ہاتھ سے پار ہوتی ہے جو کسی بھوکے کی طرف بڑھا ہو',
     },
     excerpt: {
       ar: 'من سورة البلد: عقبة الآخرة لا تُعبر بغير فكّ رقبة وإطعام مسكين، وكيف يصير ترك الإنفاق على المحتاجين شعارًا للكافرين وخللًا في وحدة الأمة.',
       en: 'From Sūrat al-Balad: the steep path of the Hereafter is crossed only by freeing a neck and feeding the needy, and how neglecting spending on those in need becomes a mark of the disbelievers and a flaw in the unity of the community.',
+      es: 'De la sura al-Balad: la cuesta del Más Allá se cruza liberando a un esclavo y alimentando al pobre; no dar al necesitado es lema de incrédulos y rompe la unidad.',
+      ur: 'سورۂ بلد سے: آخرت کی گھاٹی گردن چھڑانے اور مسکین کو کھلانے سے پار ہوتی ہے، اور ضرورت مندوں پر خرچ چھوڑنا کیسے کافروں کا نعرہ اور امت کی وحدت میں خلل بنتا ہے۔',
     },
   },
   {
@@ -3506,19 +3614,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '٣٠ مارس ٢٠١٨',
       en: 'March 30, 2018',
+      es: '30 de marzo de 2018',
+      ur: '30 مارچ 2018',
     },
     readingMinutes: 7,
     title: {
       ar: 'منهجيات حركة المجتمع بالقرآن',
       en: 'How the Qur\'an Moves a Community',
+      es: 'Cómo el Corán pone en marcha a una comunidad',
+      ur: 'قرآن کی روشنی میں معاشرے کو آگے بڑھانے کے طریقے',
     },
     subtitle: {
       ar: 'خمس تنزّلات أولى ترسم طريق الفرد والأمة: علمٌ، فخُلُق، فسكينة، فبلاغ، فحمد',
       en: 'Five first revelations chart the road for the individual and the community: knowledge, then character, then steadiness, then communication, then gratitude',
+      es: 'Las cinco primeras revelaciones trazan el camino de la persona y de la comunidad: conocimiento, luego carácter, luego serenidad, luego transmisión del mensaje, luego alabanza',
+      ur: 'ابتدا میں نازل ہونے والی پانچ وحیاں فرد اور امت کا راستہ طے کرتی ہیں: علم، پھر اخلاق، پھر سکون، پھر پیغام پہنچانا، پھر حمد',
     },
     excerpt: {
       ar: 'من خلال التنزّلات الخمس الأولى (اقرأ، ن والقلم، المزمل، المدثر، الفاتحة) ترسم الخطبة منهجًا للمجتمع: علم، فخُلق، فسكينة، فبلاغ، فحمد. وتختم بالنبي ﷺ قرآنًا يمشي على الأرض.',
       en: 'Through the first five Qurʾanic descents (iqraʾ, al-Qalam, al-Muzzammil, al-Muddaththir, al-Fātiḥa) the khutbah sketches a method for a community: knowledge, character, inner steadiness, communication, and gratitude. It ends with the Prophet ﷺ as a walking Qurʾan.',
+      es: 'Las cinco primeras revelaciones (Lee, al-Qalam, al-Muzzammil, al-Muddazzir, al-Fatiha) trazan un método: conocimiento, carácter, serenidad, mensaje y alabanza.',
+      ur: 'پہلی پانچ وحیوں (اقرأ، ن والقلم، المزمل، المدثر، الفاتحہ) سے یہ خطبہ معاشرے کا راستہ بتاتا ہے: علم، اخلاق، سکون، پیغام، حمد۔ آخر میں: نبی ﷺ، زمین پر چلتا قرآن۔',
     },
   },
   {
@@ -3528,19 +3644,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١٢ أغسطس ٢٠١٦',
       en: 'August 12, 2016',
+      es: '12 de agosto de 2016',
+      ur: '12 اگست 2016',
     },
     readingMinutes: 5,
     title: {
       ar: 'فوائد الحج في الإسلام (١)',
       en: 'Benefits of Hajj in Islam (1)',
+      es: 'Los beneficios del Hajj en el islam (1)',
+      ur: 'اسلام میں حج کے فوائد (1)',
     },
     subtitle: {
       ar: 'حين تهوي الأفئدة إلى البيت، وكيف يُقدَّم مراد الله على مراد النفس',
       en: 'When hearts yearn for the House, and how God\'s will is placed before the self\'s',
+      es: 'Cuando los corazones anhelan la Casa, y cómo se antepone lo que Dios quiere a lo que quiere el alma',
+      ur: 'جب دل بیت اللہ کی طرف کھنچتے ہیں، اور اللہ کی مرضی کو اپنی مرضی پر کیسے مقدم رکھا جاتا ہے',
     },
     excerpt: {
       ar: 'شوق الأفئدة إلى البيت الحرام، وتنوع العبادات رحمة من الله، وتقديم مراد الله على مراد النفس، وشرط الاستطاعة، وأجر المعذور الذي حبسه العذر.',
       en: 'The yearning of hearts for the Sacred House, the variety of acts of worship as a mercy from God, placing God\'s will before the self\'s, the condition of ability, and the reward of the one held back by an excuse.',
+      es: 'El anhelo por la Casa Sagrada, la variedad de la adoración como misericordia, lo que Dios quiere ante todo, la capacidad y la recompensa de quien tiene excusa.',
+      ur: 'بیت اللہ کے لیے دلوں کا شوق، عبادات کا تنوع اللہ کی رحمت، اللہ کی مرضی کو اپنی مرضی پر مقدم رکھنا، استطاعت کی شرط، اور عذر سے رکے ہوئے شخص کا اجر۔',
     },
   },
   {
@@ -3550,19 +3674,27 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '٨ يوليو ٢٠١٦',
       en: 'July 8, 2016',
+      es: '8 de julio de 2016',
+      ur: '8 جولائی 2016',
     },
     readingMinutes: 4,
     title: {
       ar: 'ماذا بعد رمضان؟ (١)',
       en: 'What After Ramadan? (1)',
+      es: '¿Y después de Ramadán? (1)',
+      ur: 'رمضان کے بعد کیا؟ (1)',
     },
     subtitle: {
       ar: 'المسافر لا يحمل ما لا ينفعه، والدنيا ظلّ شجرة نمرّ به ونمضي',
       en: 'The traveler carries nothing that does not benefit him, and this world is the shade of a tree we pass and move on',
+      es: 'El viajero no carga con lo que no le sirve, y este mundo es la sombra de un árbol por la que pasamos y seguimos',
+      ur: 'مسافر وہ چیز نہیں اٹھاتا جو اس کے کام کی نہ ہو، اور دنیا ایک درخت کا سایہ ہے جس کے نیچے سے ہم گزر کر آگے چلے جاتے ہیں',
     },
     excerpt: {
       ar: 'الموت أقرب من شراك النعل، والدنيا ظلّ شجرة يستظل به راكب ثم يمضي؛ وما يبقى من رمضان عبودية لا استغناء عنها، وست من شوال، وميزان البدن والروح.',
       en: 'Death is nearer than a sandal strap, and this world is the shade of a tree under which a rider rests and moves on; what remains of Ramadan is a servitude we cannot do without, the six days of Shawwāl, and the balance of body and soul.',
+      es: 'La muerte, más cerca que la correa de la sandalia; el mundo, sombra de un árbol. De Ramadán queda servir a Dios, seis días de Shawwal y el equilibrio cuerpo-alma.',
+      ur: 'موت جوتے کے تسمے سے قریب ہے، دنیا ایک درخت کا سایہ ہے جہاں سوار رک کر چل دیتا ہے؛ رمضان سے باقی رہنے والی ضروری بندگی، شوال کے چھ روزے، اور بدن و روح کا توازن۔',
     },
   },
 ];
