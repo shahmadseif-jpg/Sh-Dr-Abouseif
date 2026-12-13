@@ -1,0 +1,64 @@
+---
+title: "Reflexión [ La educación moral a través de la biografía del Profeta: el primer sermón del Profeta ﷺ en Medina ] | Dr. Ahmed Mohamed Abouseif"
+subtitle: "De las lecciones semanales de la biografía del Profeta: tres pasos en el primer sermón en Medina"
+date: "2024-09-18"
+locale: "es"
+slug: "first-khutba-madinah-moral-education"
+readingMinutes: 6
+---
+> Ocasión: transcripción de una reflexión pronunciada en el encuentro semanal de lecciones de la biografía del Profeta (sira); la fuente no indica su fecha   
+> Fuente: transcripción de una reflexión en vídeo del Dr. Ahmed Mohamed Abouseif, [ver el vídeo original en YouTube](https://www.youtube.com/watch?v=c_PVRp84tVk)
+
+Este es nuestro encuentro semanal con las lecciones de la vida del Profeta ﷺ y con las enseñanzas morales que aprendemos de ella. Ya habíamos pasado por algunos acontecimientos de la Hégira (la emigración a Medina), y quiero resumir hasta la entrada del Profeta ﷺ en Medina. Después del viernes, el Profeta ﷺ entró en Medina, y desde aquel día la ciudad de Yathrib pasó a llamarse «la Ciudad del Mensajero ﷺ» (Madinat al-Rasul).
+
+### El primer sermón en Medina
+
+Pero antes del viernes, o durante él, se narra que el primer sermón que pronunció el Mensajero de Dios ﷺ en Medina fue así: se puso en pie, alabó a Dios —exaltado sea— y Lo ensalzó como Él merece, y luego dijo:
+
+> أَمَّا بَعْدُ، أَيُّهَا النَّاسُ، قَدِّمُوا لِأَنْفُسِكُمْ. تَعْلَمُنَّ وَاللَّهِ لَيُصْعَقَنَّ أَحَدُكُمْ ثُمَّ لَيَدَعَنَّ غَنَمَهُ لَيْسَ لَهَا رَاعٍ، ثُمَّ لَيَقُولَنَّ لَهُ رَبُّهُ، لَيْسَ لَهُ تَرْجُمَانٌ وَلَا حَاجِبٌ يَحْجُبُهُ دُونَهُ: أَلَمْ يَأْتِكَ رَسُولِي فَبَلَّغَكَ، وَآتَيْتُكَ مَالًا وَأَفْضَلْتُ عَلَيْكَ، فَمَا قَدَّمْتَ لِنَفْسِكَ؟ فَيَنْظُرُ الْعَبْدُ يَمِينًا وَشِمَالًا فَلَا يَرَى شَيْئًا، ثُمَّ يَنْظُرُ قُدَّامَهُ فَلَا يَرَى غَيْرَ جَهَنَّمَ. فَمَنِ اسْتَطَاعَ أَنْ يَقِيَ وَجْهَهُ مِنَ النَّارِ وَلَوْ بِشِقِّ تَمْرَةٍ فَلْيَفْعَلْ، وَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ، فَإِنَّ الْحَسَنَةَ تُجْزَى بِأَمْثَالِهَا إِلَى سَبْعِمِائَةِ ضِعْفٍ، وَالسَّلَامُ.[^1]
+>
+> («Y después de esto: ¡oh, gente!, enviad por delante [el bien] para vosotros mismos. Sabed, por Dios, que a cualquiera de vosotros le llegará el golpe fulminante [de la muerte], y dejará su rebaño sin pastor. Luego su Señor le dirá —sin que haya entre ellos intérprete ni portero que lo oculte de Él—: “¿No te llegó Mi Mensajero y te transmitió [el mensaje]? ¿No te di bienes y te favorecí? ¿Qué enviaste por delante para ti mismo?”. El siervo mirará a la derecha y a la izquierda y no verá nada; luego mirará delante de él y no verá más que el Infierno. Así pues, quien pueda proteger su rostro del Fuego, aunque sea con la mitad de un dátil, que lo haga; y quien no tenga, que lo haga con una buena palabra, pues la buena obra se recompensa con otras semejantes, hasta setecientas veces. Y la paz».)
+
+Es un sermón de viernes que, si lo leyéramos otra vez, nos llevaría tres o cuatro minutos como mucho. Sin embargo, contiene los medios de salvación ante Dios —exaltado sea— el Día de la Resurrección, y a través de él conocimos un plan de acción completo que el siervo puede seguir hasta el encuentro con el Señor de los mundos —glorificado sea—.
+
+### Primero: planificar el mañana
+
+Dice el Profeta ﷺ: «قَدِّمُوا لِأَنْفُسِكُمْ» («Enviad por delante [el bien] para vosotros mismos»). Esto habla de trabajar para el futuro: cómo prepararnos para el mañana y cómo tomar los medios de la mejor manera y en las mejores condiciones. Luego el Mensajero de Dios ﷺ nos lleva de un salto completo de este mundo a la otra vida, en el momento decisivo, cuando todo se deja atrás.
+
+### Segundo: la atención en cada momento
+
+Dice: «تَعْلَمُنَّ وَاللَّهِ لَيُصْعَقَنَّ أَحَدُكُمْ ثُمَّ لَيَدَعَنَّ غَنَمَهُ لَيْسَ لَهَا رَاعٍ» («Sabed, por Dios, que a cualquiera de vosotros le llegará el golpe fulminante, y dejará su rebaño sin pastor»). Imagina que a una persona se la llevan en un instante y deja todo atrás. Si en todo el mensaje de la predicación no tuviéramos más que esta imagen, me bastaría para temer a Dios en cada momento. Ninguno de nosotros sabe si volverá a su casa o no llegará a ella; no sabe si se levantará de la cama después de dormir o si dormirá un sueño largo; no sabe cuándo, ni cómo, ni dónde terminará su vida. Por eso el Profeta ﷺ hizo a la gente esta advertencia tan severa: «تَعْلَمُنَّ وَاللَّهِ» («Sabed, por Dios»). Él ﷺ jura para despertar la atención de quienes lo escuchan.
+
+El Profeta ﷺ nos enseña este concepto: el de la atención en cada momento. Une dos ideas: «قَدِّمُوا لِأَنْفُسِكُمْ», que significa planificar, y «تَعْلَمُنَّ وَاللَّهِ», que significa estar alerta en cada momento. Es decir, el hadiz une un sistema completo de planificación del futuro, que prepara planes y estrategias a lo largo del tiempo, con la precaución de no caer en el error de un momento a otro. Esto es el colmo de un diseño perfecto, y los ingenieros entienden de esto más que nosotros: construir una máquina que te acompañe durante un largo recorrido, mientras tú estás totalmente alerta para que no se produzca un error en ningún momento. Así unes las dos cosas.
+
+Así nos enseña el Profeta ﷺ lo poco que vale este mundo a los ojos del creyente: él lo deja en un instante, o el mundo lo deja a él en un instante, y el siervo no puede alargar ese instante hasta otro, porque el plazo ha llegado y la promesa del Señor de los mundos ha llegado.
+
+### Tercero: mirar las consecuencias de las obras
+
+Luego dice: «ثُمَّ لَيَقُولَنَّ لَهُ رَبُّهُ…» («Luego su Señor le dirá…»). Este es un tercer paso: mirar las consecuencias de las obras. Con este sermón del Profeta podríamos trabajar toda la planificación estratégica: hablamos de la etapa de planificar el futuro, luego de la etapa del seguimiento y la máxima precaución, y luego de seguir de cerca las consecuencias que pueden presentarse algún día. Dice ﷺ: «لَيْسَ بَيْنَهُ وَبَيْنَهُ تَرْجُمَانٌ: أَلَمْ يَأْتِكَ رَسُولِي فَبَلَّغَكَ، أَلَمْ أُؤْتِكَ مَالًا وَأَتَفَضَّلْ عَلَيْكَ…» («No habrá intérprete entre él y Él: “¿No te llegó Mi Mensajero y te transmitió [el mensaje]? ¿No te di bienes y te favorecí?…”»), y así sucesivamente. Aquí se nos hace sentir que tenemos a nuestro alcance los recursos para construir el futuro.
+
+Si trasladas esta imagen de la otra vida a una comparación de este mundo —construir una máquina para planificar el futuro—, lo primero que exige son las herramientas que voy a usar: ¿tengo estos recursos o no? Me falta un tornillo, y no sé cómo encontrar tiempo para él en la producción. Es como si el Señor de la Gloria —glorificado sea—, por boca del Profeta ﷺ en este hadiz, me hiciera sentir la cantidad de recursos que tengo a mi disposición en este universo, que permiten que el proceso de producción siga siendo útil hasta el Día de la Resurrección. Luego me enseña a ser cuidadoso en este oficio, para que no se me caiga en ningún momento. Y después me informa de adónde llevan las cosas. Imagina —Dios te honre— que vas a alguien para que te ajuste la rueda o el neumático, y te aprieta un tornillo mal. ¿Qué consecuencias tiene eso? Que la rueda se suelte o que el neumático se salga de su sitio. Es como si yo mirara los recursos disponibles: ¿están o no las máquinas que me van a ayudar? Y cuando monto algo, estoy totalmente atento para no equivocarme, y tengo presentes en la mente las consecuencias que podrían derivarse del error. Si el trabajador tiene presentes estas cosas y las reúne, su obra avanzará hacia lo que Dios le ha decretado.
+
+### El verdadero logro
+
+El Profeta ﷺ nos recuerda que el siervo, ante Dios el Día de la Resurrección, no verá más que la obra que envió por delante y con la que se preparó para el encuentro con Dios —bendito y exaltado sea—. En cambio, las filosofías que hay en la vida no son más que palabras que se repiten y luego se lleva el viento. ¿Qué es lo que logramos? ¿Qué sale de nuestras manos al final del día como producto?
+
+Imagina a un hombre que abre un restaurante enorme y lujoso, con unos medios impresionantes, y que se pasa todo el día con la escoba en la mano limpiando. Entra un cliente y le dice: «¿Tienes falafel (taʿmiyya)? ¿Tienes habas (ful)?». Y él le responde: «Estoy limpiando». Luego entran clientes y salen, entran y salen, y al final del día le dice a su socio: «¡Mira, hermano, qué belleza hemos hecho en todo el día!». Y se le responde: «Queremos dinero, queremos resultados». ¿Con qué volvió a su casa?
+
+Y hay diferencia entre un hombre que habla mucho con el cliente pero no le resuelve lo que necesita, y por tanto no cobra nada, y otro que no se ocupa de esas cortesías de palabra, sino que hace bien su trabajo, y la gente acude a él de todas partes. Le dices a uno de ellos: «¿Por qué vas a ese hombre? ¡Si no sonríe!». Y te responde: «Pero su comida es buena, su trabajo es sólido, y la calidad de lo que hace no la tiene nadie más».
+
+Es como si el Mensajero de Dios ﷺ me dijera que tengo que prestar atención al producto real con el que salgo, es decir, a los logros reales en la vida de este mundo. ¿Qué he logrado al final del día para esta mezquita, para la casa de Dios —bendito y exaltado sea—? ¿En los últimos seis meses? ¿En el último año? ¿Qué he hecho?
+
+### La mitad de un dátil
+
+Luego dice ﷺ: «ثُمَّ يَنْظُرُ قُدَّامَهُ فَلَا يَرَى غَيْرَ جَهَنَّمَ، فَمَنِ اسْتَطَاعَ أَنْ يَقِيَ وَجْهَهُ مِنَ النَّارِ وَلَوْ بِشِقِّ تَمْرَةٍ فَلْيَفْعَلْ» («Luego mirará delante de él y no verá más que el Infierno. Así pues, quien pueda proteger su rostro del Fuego, aunque sea con la mitad de un dátil, que lo haga»). Siempre que menciono este texto me pregunto: ¿dónde está la primera mitad? ¿Dónde está la otra mitad? Es imposible encontrar medio dátil en la mano de alguien, a no ser que se haya comido la primera mitad de un mordisco. No encontrarás a nadie con medio dátil en la mano y nada más, como si no poseyera de los bienes de este mundo más que eso. ¿Qué decir entonces de quien posee más? Quien posee más que eso es mucho más rico que el dueño del medio dátil. Si uno de los dos da algo en caridad y el otro no, no le decimos al rico: «¡Mashallah, qué logro ha hecho!»; al contrario, el logro del dueño del medio dátil es mayor. ¿Y qué decir de quien posee mucho, y luego es tacaño con la casa de Dios, y tacaño consigo mismo y con su propia situación? Glorificado sea el Creador, el que todo lo sabe.
+
+### Con una buena palabra
+
+Dice ﷺ: «وَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ» («Y quien no tenga, que lo haga con una buena palabra»). Glorificado sea Dios: es como una indicación de que el creyente no lleva la cuenta de lo que da. Si no hay dinero, hay una palabra, o una sonrisa, o un consejo, o una cortesía delicada, o sentimientos de afecto y confianza que te hacen sentir seguro cuando te encuentras con tu compañero. No vamos a contar lo que damos por la causa de Dios —bendito y exaltado sea—. Por eso dijo Dios —exaltado sea—: ﴿وَمَن يُوقَ شُحَّ نَفْسِهِ﴾ («Y quien sea protegido de la avaricia de su propia alma»).[^2] La cuestión no tiene que ver con los números, sino con un carácter dadivoso o un carácter que retiene. El carácter dadivoso da cualquier cosa: o mete la mano en el bolsillo y saca, o encuentras siempre la sonrisa en su rostro, una broma con los demás y una buena palabra. En cambio, la persona que retiene frunce el ceño y es tacaña incluso con los sentimientos, y no expresa lo que lleva dentro.
+
+Quizá nos baste con estas palabras, que son para nosotros, como dije, una constitución con la que avanzar en nuestra vida. Continuaremos la próxima semana, si Dios —bendito y exaltado sea— quiere. Que Dios os recompense con el bien, que Dios esté complacido con vosotros, os trate con bondad y os guarde a todos. Que la paz de Dios, Su misericordia y Sus bendiciones estén con vosotros.
+
+---
+[^1]: Referencia del editor: el texto del sermón se ha recogido tal como lo narró el orador según la transcripción automática. El editor no ha encontrado una cadena de transmisión firme para el texto con esta redacción, por lo que se atribuye al orador como transmisión suya y no se da por segura su autenticidad. En la transcripción aparecía «ليصعب», y se ha puesto «لَيُصْعَقَنَّ» según la pronunciación que dio después («يصعق»). Antes de «أَمْثَالِهَا إِلَى سَبْعِمِائَةِ ضِعْفٍ» había en la transcripción una expresión poco clara, y se ha recogido la frase sin la primera cifra de multiplicación. El orador no mencionó la fuente de la narración; y lo que dijo sobre su narrador y sobre una cita de «al-Rahiq al-Majtum» no lo hemos encontrado en una fuente abierta, por lo que se ha suprimido la atribución y la noticia se ha dejado en forma de narración.
+[^2]: Referencia del editor: el orador solo dijo «ومن يوقَ شحَّ نفسه». El versículo está en la sura al-Hashr (9) y en la sura at-Taghabun (16), y el resto del versículo no lo pronunció.
