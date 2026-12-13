@@ -7,7 +7,7 @@ slug: "nidaat-iman-13-al-imran-intro"
 readingMinutes: 14
 ---
 > Occasion: Transcription of an Isha khatira delivered on 10 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7PzomwrPObc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7PzomwrPObc)
 
 O Allah, we ask You for the good of this night, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this night, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, which is the safeguard of our affairs; set right for us our worldly life, in which is our livelihood; and set right for us our Hereafter, to which is our return; make life an increase for us in every good, and make death a rest for us from every evil. O Allah, do not let us die except upon Islam: we bear witness to You of oneness, we affirm for Your Prophet the message, and we believe in Your Book, in Your decree and destiny, and in what You have prepared for Your servants in Paradise, and we ask You not to make us taste the Fire. Make us firm, be pleased with us, guide us, mend our hearts, ease our affairs, fulfil our needs, and keep us upon what You love for Your righteous servants. O Allah, amen.
 

@@ -4,7 +4,7 @@ locale: "en"
 slug: "zahrawan-iman-calls"
 ---
 
-*From the building of al-Baqara to the guarding of Āl ʿImrān — the opening episode of the series "The Calls to the Believers." By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*From the building of al-Baqara to the guarding of Āl ʿImrān — the opening episode of the series "The Calls to the Believers." By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## The Threshold of Entry
 

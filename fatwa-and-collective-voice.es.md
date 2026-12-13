@@ -4,7 +4,7 @@
 
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Apertura: cuatro dictámenes para una sola pregunta
 

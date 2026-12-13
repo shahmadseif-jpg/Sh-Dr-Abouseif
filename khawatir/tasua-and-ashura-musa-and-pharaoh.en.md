@@ -7,7 +7,7 @@ slug: "tasua-and-ashura-musa-and-pharaoh"
 readingMinutes: 1
 ---
 > Occasion: A Fajr khatira delivered on 4 July 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=VawzMPUJKJc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=VawzMPUJKJc)
 
 On this day, the ninth of the noble and blessed month of Muḥarram, we ask Allah, glorified and exalted, to make the deliverance of the people of faith in it like the deliverance of Mūsā, upon our Prophet and upon him be blessings and peace, and of his people from the might of Pharaoh, his injustice and his brutality against those people, which took place on the day of ʿĀshūrāʾ. O Allah, amīn, O Lord of the worlds.
 

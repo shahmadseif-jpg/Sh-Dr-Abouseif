@@ -1,13 +1,13 @@
 ---
 title: "After Ramadan: Following the Obligatory with the Voluntary, and Fasting Six Days of Shawwāl"
-subtitle: "Fajr Khatira | Dr. Ahmed Abouseif | May 14, 2021"
+subtitle: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | May 14, 2021"
 date: "2021-05-14"
 locale: "en"
 slug: "sitt-shawwal-after-ramadan"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a Fajr khatira delivered on May 14, 2021, after the month of Ramadan 1442 AH  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OOUjmt4IRwg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=OOUjmt4IRwg)
 
 O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, which is the safeguard of our affairs; set right for us our worldly life, in which is our livelihood; set right for us our Hereafter, to which is our return; make life an increase for us in every good, and make death a rest for us from every evil, O Lord of the worlds.
 

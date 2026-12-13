@@ -9,7 +9,7 @@ episode: 11
 readingMinutes: 13
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Entrada: millones junto a la Casa... ¿y cuántos de ellos dentro de la Casa?
 

@@ -7,7 +7,7 @@ slug: "nidaat-al-imran-taatu-alladhina-kafaru"
 readingMinutes: 7
 ---
 > Occasion: Transcription of an evening (ʿishāʾ) khatira delivered on 30 June 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yrEBPgKmmS0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yrEBPgKmmS0)
 
 O Allah, preserve for us our sight and our insight, and make us firm with the firm word in the life of this world and in the Hereafter. Our Lord, do not entrust us to ourselves for the blink of an eye, nor for less than that. Our Lord, do not leave our hearts empty of Your remembrance, nor idle our tongues from Your Qur'an, and grant us good understanding of Your intent, and make us among those who are grateful to You, who turn to You often, who obey Your command, who stop at Your prohibition. Our Lord, do not let our hearts deviate after You have guided us, and grant us from Yourself mercy; indeed, You are the Bestower.
 

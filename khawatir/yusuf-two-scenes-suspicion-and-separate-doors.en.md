@@ -7,7 +7,7 @@ slug: "yusuf-two-scenes-suspicion-and-separate-doors"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on August 5, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dboN61cZadk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dboN61cZadk)
 
 In the story recited in the Fajr prayer we have two very quick and simple moments at which we pause; and both situations create suspicion in people's minds.
 

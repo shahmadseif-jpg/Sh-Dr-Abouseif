@@ -7,7 +7,7 @@ slug: "surat-al-nisa-taqwa-and-justice"
 readingMinutes: 17
 ---
 > Occasion: Transcript of a lecture delivered at Woodbridge on September 17, 2026.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=tkMfwtqpvyI)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=tkMfwtqpvyI)
 
 One of the Companions was walking through Madinah one day, and he began asking the people: are you sitting here while the inheritance of the Prophet Muhammad ﷺ is being handed out in the masjid? Everyone said, "What inheritance of the Prophet in the masjid?" — and they ran to take a share of it. When they arrived they found somebody sitting there, speaking to the people and teaching them. They looked around: where is the money, where is the cash, where are the credit cards? They found nothing but a man talking. So they asked him, "What have you been saying?" He answered that the Prophet ﷺ said that the prophets leave an inheritance that is not dollars, and that their inheritance is knowledge.[^1]
 

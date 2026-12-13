@@ -7,7 +7,7 @@ slug: "quran-reflection-application-children-and-masjid"
 readingMinutes: 8
 ---
 > Occasion: Transcript of an Isha lecture delivered on April 13, 2026; the place is not named in the video title.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=kbBNouoTORE)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=kbBNouoTORE)
 
 We were supposed to talk tonight, inshāʾAllāh, about mutual compassion, mutual mercy. But before that, today I received a message.
 

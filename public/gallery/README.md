@@ -15,8 +15,8 @@
 {
   src: '/gallery/khutba-aia-2024-10.jpg',
   alt: {
-    ar: 'الإمام د. أحمد أبوسيف يلقي خطبة الجمعة',
-    en: 'Imam Dr. Ahmed Abouseif delivering Jumu\'ah khutbah',
+    ar: 'الإمام د. أحمد محمد أبوسيف يلقي خطبة الجمعة',
+    en: 'Imam Dr. Ahmed Mohamed Abouseif delivering Jumu\'ah khutbah',
   },
   caption: {
     ar: 'خطبة الجمعة بمسجد أكاديمية الأئمة الأمريكية',

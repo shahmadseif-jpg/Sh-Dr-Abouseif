@@ -7,7 +7,7 @@ slug: "ma-baada-al-hijrah"
 readingMinutes: 9
 ---
 > Occasion: A summary of a Friday khutbah delivered at AIA Masjid on June 19, 2026.
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Gvf-89LqwO0)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Gvf-89LqwO0)
 
 With every new Hijri year, Muslims exchange a single phrase: «كل عامٍ وأنتم بخير» ("May you be well every year"). It runs on the tongues and echoes in the hearts, and with it in the hearts there is something of hope. Yet among the thoughtful, another question ought to accompany the greeting: what comes after the Hijrah? What follows these prayers and congratulations?
 

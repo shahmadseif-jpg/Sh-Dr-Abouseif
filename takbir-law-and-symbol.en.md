@@ -7,13 +7,13 @@ slug: "takbir-law-and-symbol"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on June 4, 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Fnejk_vxF60)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Fnejk_vxF60)
 
 We open with a supplication in which we ask Allah to set right for us our religion, which is the safeguard of our affairs, our worldly life, in which is our livelihood, and our Hereafter, to which is our return; to make life an increase for us in every good, and death a relief for us from every evil. We ask for gentleness toward the people of Palestine and every oppressed person on the earth; for lasting concealment of faults, complete well-being, and successive mercies; for a good end and a good conclusion; and that Allah overlook our slips, have mercy on our weakness, and grant us such provision of obedience as will earn His pleasure with us.
 
 ### The Day of Tarwiyah
 
-Then Dr. Ahmed Abouseif said: This day, in the sacred lands of Allah, in the land of the Two Holy Mosques, is the Day of Tarwiyah, when people set out from their dwellings to the land of Minā. It was called the Day of Tarwiyah because on it they provision themselves with what will quench their thirst, by Allah's leave, during their standing at ʿArafāt. And the people's slogan on that day is: «لبيك اللهم لبيك» ("Here I am, O Allah, here I am").[^1]
+Then Dr. Ahmed Mohamed Abouseif said: This day, in the sacred lands of Allah, in the land of the Two Holy Mosques, is the Day of Tarwiyah, when people set out from their dwellings to the land of Minā. It was called the Day of Tarwiyah because on it they provision themselves with what will quench their thirst, by Allah's leave, during their standing at ʿArafāt. And the people's slogan on that day is: «لبيك اللهم لبيك» ("Here I am, O Allah, here I am").[^1]
 
 ### The Benefit of Takbīr
 

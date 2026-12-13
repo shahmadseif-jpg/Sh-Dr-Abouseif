@@ -7,7 +7,7 @@ slug: "al-damaer-al-yaqidhah"
 readingMinutes: 9
 ---
 > Occasion: A summary of a Friday sermon delivered at AIA Masjid on May 15, 2026.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=T2YWPryFN3c).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=T2YWPryFN3c).
 
 There is a question that has lasted through the ages: What is the secret of this place? What draws hearts towards it, holds minds to it, and keeps souls remembering and longing? The Hajj season is approaching, when people travel from distant lands to the House of the Lord of all worlds. We ask Allah to let us reach it. I have chosen a title for today's sermon that suits what lies ahead: “Awake Consciences.”
 

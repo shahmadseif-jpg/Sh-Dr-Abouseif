@@ -7,7 +7,7 @@ slug: "muslim-home-prophetic-dhikr-3"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 May 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=98F0P-vo1-c)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=98F0P-vo1-c)
 
 Praise be to Allah, and blessings and peace be upon the servant of Allah and His Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and companions, abundant peace. O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You, our Lord, from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, our worldly life and our hereafter, O Lord of the worlds.
 

@@ -7,7 +7,7 @@ slug: "faith-calls-spending-tayyibat"
 readingMinutes: 8
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on 26 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=A6kJrbhZebo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=A6kJrbhZebo)
 
 O Allah, we ask You for Your good pleasure and seek refuge in You from Your displeasure; we ask You for Your well-being and seek refuge in You from Your punishment; and we ask You for deliverance from every evil, O Most Merciful of the merciful. Do not exchange for us the faith You have placed in our hearts, and do not change the tranquility and certainty You have placed in our souls. To You is praise until You are pleased, to You is praise when You are pleased, and to You is praise after being pleased.
 

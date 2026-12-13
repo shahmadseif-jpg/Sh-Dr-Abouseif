@@ -21,13 +21,13 @@ export interface YouTubeVideo {
   url: string;
   language?: 'ar' | 'en';
   type?: VideoType;
-  /** True if the video is presented by Dr. Ahmed Abouseif
+  /** True if the video is presented by Dr. Ahmed Mohamed Abouseif
    *  (solo or jointly). False if another speaker is named instead. */
   isOwn?: boolean;
 }
 
 /**
- * Name variants that identify Dr. Ahmed Abouseif as the speaker.
+ * Name variants that identify Dr. Ahmed Mohamed Abouseif as the speaker.
  * If any of these match, the video is included (covers solo videos AND
  * joint meetings where his name appears alongside other speakers).
  */

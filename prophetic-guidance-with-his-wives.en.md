@@ -7,7 +7,7 @@ slug: "prophetic-guidance-with-his-wives"
 readingMinutes: 14
 ---
 > Occasion: A transcription of a lecture delivered on December 7, 2016
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=C1Tifpm_VoY)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=C1Tifpm_VoY)
 
 We open with a supplication: that Allah gather those present in Paradise just as He gathered them in this world upon obedience to Him. Dr. Ahmed repeated the supplication: O Allah, we ask You to gather us in the Gardens of Bliss. He recalled what he had said the night before: that we did not come to this blessed land, with all the people of goodness, remembrance and obedience in it, except to leave behind us good deeds that will testify for us before Allah, Blessed and Exalted, and he asked Allah to record our steps in the scale of our good deeds.
 

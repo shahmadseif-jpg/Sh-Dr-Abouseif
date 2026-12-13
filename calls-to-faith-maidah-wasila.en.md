@@ -7,7 +7,7 @@ slug: "calls-to-faith-maidah-wasila"
 readingMinutes: 6
 ---
 > Occasion: A transcription of an Isha lecture delivered at AIA on October 6, 2026
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=xCQZJDdiDa8)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=xCQZJDdiDa8)
 
 Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, with abundant peace. Then he made a supplication: "O Allah, we ask You for Your pleasure and Paradise, and we seek refuge in You from Your wrath and the Fire. O Allah, keep us safe, make us steadfast, guide us, and make us content; mend our hearts, ease our affairs, and decree for us the means of happiness and salvation in this world and the next, through mercy, pleasure, and generosity from You, O Lord of the worlds."
 

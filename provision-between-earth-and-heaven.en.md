@@ -7,7 +7,7 @@ slug: "provision-between-earth-and-heaven"
 readingMinutes: 33
 ---
 > Occasion: A transcription of a lecture delivered at one of the gatherings of the "Arabic Book Club" on November 19, 2017, with the participation of Dr. Faisal
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=P0D3sgO4x9k)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=P0D3sgO4x9k)
 
 The gathering began with a reflection drawn from the day's events: we went and buried a noble brother from the community, in his forties. He was the twin of another brother who died twenty years ago, and he had left a will that he be buried in the same cemetery where his brother lay. The family is large, and the parents are in their eighties, yet Allah chose two of its youngest members. Glory be to Allah! There is no law that tells anyone: you are young, so you will not die, or you are old, so your turn is now. People speak at length about death, but the point here is that Allah chooses, and that everyone has an appointed time.
 

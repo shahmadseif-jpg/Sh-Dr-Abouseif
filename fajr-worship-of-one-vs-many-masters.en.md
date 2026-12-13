@@ -7,7 +7,7 @@ slug: "fajr-worship-of-one-vs-many-masters"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on August 21, 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=coey-hi2_8o)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=coey-hi2_8o)
 
 We open with a supplication: that Allah guide us to His paths, take us by our forelocks to what pleases Him, direct our minds and hearts to Him, and make us submissive to obeying Him as long as we live. Then the Doctor sought refuge with Allah from incapacity and laziness, from lack of resource and absence of a way, and asked Him for steadfastness upon guidance and right judgment in the whole matter.
 

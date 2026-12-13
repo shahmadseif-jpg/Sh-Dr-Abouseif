@@ -7,7 +7,7 @@ slug: "hearts-and-deeds"
 prayer: "fajr"
 videoUrl: "https://youtu.be/pnzhOumcc2s"
 readingMinutes: 3
-author: "Dr. Ahmed Abouseif"
+author: "Dr. Ahmed Mohamed Abouseif"
 ---
 
 In the name of Allah, and may the peace and blessings of Allah be upon the servant of Allah Most High, His Prophet and Messenger — our master and Prophet Muḥammad ﷺ, his family, and his companions.

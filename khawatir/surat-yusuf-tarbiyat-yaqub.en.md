@@ -7,7 +7,7 @@ slug: "surat-yusuf-tarbiyat-yaqub"
 readingMinutes: 14
 ---
 > Occasion: Transcription of a tahajjud khatira delivered in Ramadan 1442 AH, on May 12, 2021  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yNNusCAzfOk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yNNusCAzfOk)
 
 I do not know where to begin when I speak about Sūrat Yūsuf, upon him be peace, but glory be to the All-Creating, the All-Knowing. This sūrah can be given very many titles. You can say it is the sūrah of the family, you can call it the sūrah of the divine decrees, the sūrah of planning or strategic knowledge, the sūrah of the call to Allah, the sūrah of patience, the sūrah of seeking reward with Allah. These are all meanings, and there are many others, that fall under the various titles of this blessed sūrah.
 

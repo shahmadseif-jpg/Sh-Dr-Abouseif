@@ -7,7 +7,7 @@ slug: "satan-promise-and-gods-promise"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on July 14, 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Yi7GcEFiK3o)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Yi7GcEFiK3o)
 
 After praising Allah and invoking peace and blessings upon His Messenger ﷺ, the Doctor supplicated: O Allah, we ask You for the best of this day and the best of what is in it and the best of what follows it, and we seek refuge in You from the evil of this day and the evil of what is in it and the evil of what follows it. Set right for us our religion, our world and our Hereafter, prepare for us right guidance in our affair, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, through mercy and pleasure from You, O Lord of the worlds. Then he greeted the faces that were in wudūʾ and purity, and asked Allah to place us in the Hereafter on couches facing one another in Paradise, as He has gathered us in this world upon obedience to Him and in His houses.
 

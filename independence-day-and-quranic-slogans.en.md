@@ -7,7 +7,7 @@ slug: "independence-day-and-quranic-slogans"
 readingMinutes: 6
 ---
 > Occasion: A summary of a Friday khutbah delivered on 5 July 2019
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FEFbHysyj1Q)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=FEFbHysyj1Q)
 
 All praise is due to Allah, and peace and blessings be upon the Messenger of Allah ﷺ, who conveyed the message, fulfilled the trust, gave sincere counsel to the Ummah, and through whom Allah lifted the gloom; so may Allah reward him on our behalf and on behalf of the Ummah of Islam with the best of rewards. To proceed:
 

@@ -7,7 +7,7 @@ slug: "fajr-prophetic-dua-muslim-home-1-b"
 readingMinutes: 9
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 7 May 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=D_lVFwKne3w)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=D_lVFwKne3w)
 
 All praise is due to Allah, and peace and blessings be upon the servant of Allah and His Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and companions, with abundant peace.
 

@@ -3,7 +3,7 @@
 
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### A Light That Precedes the Footsteps
 
@@ -110,4 +110,4 @@ From here begins the foundation of civilization in the Qur'an: not from politica
 
 ---
 
-*Written by Imam Dr. Ahmed Mohamed Ali Abouseif — Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University; Founder and President of the American Imams Academy in Texas.*
+*Written by Imam Dr. Ahmed Mohamed Abouseif — Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University; Founder and President of the American Imams Academy in Texas.*

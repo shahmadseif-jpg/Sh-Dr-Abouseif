@@ -7,7 +7,7 @@ slug: "quran-sura-anfal-captives-strength-mercy"
 readingMinutes: 10
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 5 November 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=l9hNcQm0G0Y)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=l9hNcQm0G0Y)
 
 We have pointed out before that Sūrat al-Anfāl is a special school for raising a particular generation: a generation that knows its bounds in terms of beginning and end, knows its starting points in life and in faith, and understands where it is going and what its goals are in this world. This is a necessary introduction: this generation, which the Lord of the worlds, glorified is He, nurtures in Sūrat al-Anfāl, does not look upon this world as an end; rather, it is merely a means that leads it to aims more important and more sublime than the enjoyment of the life of this world. It is on this basis that the close of this blessed sūrah comes.
 

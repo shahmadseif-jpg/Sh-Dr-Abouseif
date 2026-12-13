@@ -7,7 +7,7 @@ slug: "fajr-patience-in-the-home"
 readingMinutes: 11
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 18 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=b3MVI5G3MmE)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=b3MVI5G3MmE)
 
 ### All this for the word "divorce"
 

@@ -7,7 +7,7 @@ slug: "the-ten-nights-and-what-you-know-of-them"
 readingMinutes: 14
 ---
 > Occasion: A transcription of a lecture delivered in the month of Ramadan 1441 AH, on 12 May 2020
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=GMRIYy0dUfY)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=GMRIYy0dUfY)
 
 Praise be to Allah, by whose grace good deeds are completed, and prayers and peace upon the seal of His prophets and messengers, our master and Prophet Muhammad ﷺ, and upon his family and Companions. May Allah welcome you and be pleased with you, and welcome to this blessed night. I ask Allah, Blessed and Exalted, to bring us and you to the places of His pleasure, and to preserve for us and for you well-being, safety, security, tranquility and mercy.
 

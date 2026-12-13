@@ -7,7 +7,7 @@ slug: "banner-of-praise"
 readingMinutes: 6
 ---
 > Occasion: A summary of a Friday khutbah delivered at the Imams Academy mosque on 27 November 2020
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=SUyp_oHzUK8)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=SUyp_oHzUK8)
 
 This is Friday, the day whose virtue the Prophet ﷺ taught us, and the virtue of reading Sūrat al-Kahf on it,[^1] the sūra that our Lord opened with praise. And praise is the title of gratitude for every Muslim man and woman. Between gratitude to Allah for His blessings that flood us night and day, and the caution that dwells in everyone who has come to this country and other Western lands, lest his identity and his religion dissolve, our talk today revolves around gratitude.
 

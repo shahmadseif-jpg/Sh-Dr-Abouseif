@@ -9,7 +9,7 @@ episode: 5
 readingMinutes: 16
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ## Apertura: ¿por qué se nombró la sura con el nombre del movimiento horizontal?
 

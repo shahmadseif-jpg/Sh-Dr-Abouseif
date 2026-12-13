@@ -7,7 +7,7 @@ slug: "what-after-ramadan-1"
 readingMinutes: 4
 ---
 > Occasion: A summary of a Friday sermon delivered on July 8, 2016.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=ugK5Kwr--10).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=ugK5Kwr--10).
 
 All praise belongs to Allah. We praise Him and seek His help, guidance and forgiveness. We seek refuge in Allah from the evil within ourselves and from our wrongful deeds. Whoever Allah guides, no one can lead astray; whoever He leads astray, no one can guide. We bear witness that there is no god but Allah alone, with no partner, and that our master and Prophet Muhammad is His servant, Prophet and Messenger ﷺ. He conveyed the message, fulfilled the trust, sincerely counselled the community, and strove for Allah as He should be striven for. May Allah reward him on our behalf and on behalf of the Muslim community with the finest reward. To continue:
 

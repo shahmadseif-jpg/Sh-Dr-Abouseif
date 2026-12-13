@@ -7,7 +7,7 @@ slug: "key-to-paradise"
 readingMinutes: 11
 ---
 > Occasion: Summary of a Jumuʿah khutbah delivered at Bayt Al-Karim on April 24, 2026.
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=tu5LhT4Upjo)
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=tu5LhT4Upjo)
 
 All praise belongs to Allah. We praise Him, seek His help and His forgiveness, and ask Him to increase the īmān in our hearts. I bear witness that there is no god but Allah, and that Muḥammad ﷺ is His final Messenger and Prophet.
 

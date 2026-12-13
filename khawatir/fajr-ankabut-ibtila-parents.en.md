@@ -7,7 +7,7 @@ slug: "fajr-ankabut-ibtila-parents"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on September 11, 2024  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=uq83kJaRHOo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=uq83kJaRHOo)
 
 Prayers and peace be upon the servant of Allah and His Messenger, our master and our Prophet Muhammad, and upon his family and Companions, with abundant peace.
 

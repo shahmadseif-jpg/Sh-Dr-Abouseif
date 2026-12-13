@@ -7,7 +7,7 @@ slug: "isra-18-19-seeking-the-hereafter-with-effort"
 readingMinutes: 2
 ---
 > Occasion: Transcript of an Isha khatira delivered at Bayt Al-Karim on August 19, 2026   
-> Source: Transcript of a video khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=X2NKnVzjbqc)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=X2NKnVzjbqc)
 
 We open with a supplication: that God grant us all good, in this life and the next; that He save us from disgrace in this world and from the punishment of the Hereafter; that He not tie our hearts to our worldly life but make us among those who intend the Hereafter; and that He keep our hearts safe from the scheming and whispers of Satan.
 

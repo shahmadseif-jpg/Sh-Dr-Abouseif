@@ -7,7 +7,7 @@ slug: "sulayman-and-pharaoh-two-models"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered at the American Imams Academy (AIA) on 19 September 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=9ODPe1yrTs0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=9ODPe1yrTs0)
 
 O Allah, we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it. Set right for us our religion, our worldly life and our hereafter, and prepare for us right guidance in our affairs, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the next, through Your mercy and good pleasure, O Lord of the worlds. And now, welcome to you; may Allah be pleased with you and keep you in well-being and good health.
 

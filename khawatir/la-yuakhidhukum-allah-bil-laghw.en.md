@@ -7,7 +7,7 @@ slug: "la-yuakhidhukum-allah-bil-laghw"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on October 29, 2020  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=zp1h1I_iZpk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=zp1h1I_iZpk)
 
 In the name of Allah, the Most Gracious, the Most Merciful. Praise be to Allah, and prayers and peace be upon the servant of Allah and His Messenger, our master and our Prophet Muhammad, and upon his family and Companions, and abundant peace. And now:
 

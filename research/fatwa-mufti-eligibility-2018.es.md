@@ -112,4 +112,4 @@ Y Dios, el Altísimo, es quien más sabe.
 
 ---
 
-*Lo escribió: Dr. Ahmed Abouseif — XV Conferencia de Imames, Asamblea de Juristas Musulmanes de América, Houston, 2018.*
+*Lo escribió: Dr. Ahmed Mohamed Abouseif — XV Conferencia de Imames, Asamblea de Juristas Musulmanes de América, Houston, 2018.*

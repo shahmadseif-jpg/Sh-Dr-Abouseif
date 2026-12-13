@@ -7,7 +7,7 @@ slug: "first-sermon-in-medina"
 readingMinutes: 5
 ---
 > Occasion: From a weekly lesson on the Prophetic biography and its moral lessons, whose recording was uploaded on 18 September 2024
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=c_PVRp84tVk)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=c_PVRp84tVk)
 
 The Prophet ﷺ arrived in Medina, and from that day Yathrib was named "the City of the Messenger." So what did he say to its people in the first sermon he gave them? It is related from Abū Salama ibn ʿAbd al-Raḥmān ibn ʿAwf that the first sermon the Prophet ﷺ gave in Medina was that he stood, praised Allah and extolled Him as He deserves, then said:
 

@@ -7,7 +7,7 @@ slug: "jannah-first-moments"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 24 May 2018   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=A1avmaqmEhw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=A1avmaqmEhw)
 
 Praise be to Allah, and prayers and peace be upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, with abundant peace.
 

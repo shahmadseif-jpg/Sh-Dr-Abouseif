@@ -7,7 +7,7 @@ slug: "baqarah-219-232-questions-family"
 readingMinutes: 13
 ---
 > Occasion: Transcription of a khatira delivered after Fajr on 19 May 2022  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CDL0s2wRTqI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CDL0s2wRTqI)
 
 We meet Allah, blessed and exalted, every renewed morning with a set of blessed verses, of whose understanding and content we take up a part, and we ask Him, glorified be He, to give us insight into our faults and to open before us the doors of good and safety. And the place of this khatira is the words of Allah, blessed and exalted: ﴿يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ وَإِثْمُهُمَا أَكْبَرُ مِنْ نَفْعِهِمَا﴾ (They ask you about wine and gambling. Say: In them is great sin and [yet some] benefit for people; but their sin is greater than their benefit).[^1]
 

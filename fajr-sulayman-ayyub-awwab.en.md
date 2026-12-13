@@ -7,7 +7,7 @@ slug: "fajr-sulayman-ayyub-awwab"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 14 May 2024  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UezWms8VNz0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UezWms8VNz0)
 
 May Allah welcome you with the verses we heard in the Fajr prayer, which brought together Sulaymān and Ayyūb, peace be upon them both. What are the contrasts between them, and what are the points they share?
 

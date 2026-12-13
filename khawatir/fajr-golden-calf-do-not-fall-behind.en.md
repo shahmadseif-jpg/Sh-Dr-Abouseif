@@ -7,7 +7,7 @@ slug: "fajr-golden-calf-do-not-fall-behind"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 6 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gvEhvjgwQNY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gvEhvjgwQNY)
 
 Dr. Ahmed began with a supplication: O Allah, set right for us our religion, our worldly life and our Hereafter, prepare for us right guidance in our affair, bless us in what You have provided us, protect us from the punishment of the Fire, turn away from us the causes of punishment in this world and the next, accept our repentance, forgive us, have mercy on our weakness, mend our brokenness, ease our affairs, do not disgrace us in this world or the next, and do not empower over us, because of our sins, those who do not fear You regarding us and do not have mercy on us. Then he paused at verses that were recited in the Fajr prayer.
 

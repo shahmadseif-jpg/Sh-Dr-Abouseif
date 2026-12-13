@@ -7,7 +7,7 @@ slug: "ashura-freedom"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on June 25, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=L1_QWsQbZ6c)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=L1_QWsQbZ6c)
 
 O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You, our Lord, from the evil of this day, the evil of what is in it and the evil of what comes after it. Our Lord, set right for us our religion, our worldly life and our Hereafter, grant us right guidance in our affairs, bless for us what You have provided us, and protect us, O Allah, from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by Your mercy and good pleasure, O Lord of the worlds.
 

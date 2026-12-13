@@ -4,7 +4,7 @@ locale: "en"
 slug: "hijra-umm-salama-sitr-allah"
 ---
 
-*Lessons from the Hijra on building a home on trust and on God's protective care, drawn from the family of Abū Salama and Umm Salama, may God be pleased with them. By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*Lessons from the Hijra on building a home on trust and on God's protective care, drawn from the family of Abū Salama and Umm Salama, may God be pleased with them. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 We usually think of the Hijra as a story of sacrifice: people leaving behind their wealth and their homes, and risking their lives for their faith. That is all true. But one family's story from the Hijra opens up another lesson that is just as deep. It shows us that the Hijra was also a school for strong marriages, and a clear sign of how God protects His servants, sending whatever help He wills to guard a person's honor and dignity. This is the family of Abū Salama ʿAbd Allāh ibn ʿAbd al-Asad and his wife Umm Salama, Hind bint Abī Umayya.
 

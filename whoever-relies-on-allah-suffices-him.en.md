@@ -7,7 +7,7 @@ slug: "whoever-relies-on-allah-suffices-him"
 readingMinutes: 8
 ---
 > Occasion: A summary of a Friday sermon delivered at AIA Mosque on October 16, 2026.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=CXgeppKQ9VU).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=CXgeppKQ9VU).
 
 Demonstrations fill the streets of France. Economic crises shake Europe. Inflation figures announced by the Federal Reserve rise and fall, while people do not know what lies behind them. Look further afield, and you see people who bear witness that there is no god but Allah dying under bombardment in Muslim lands. Look closer to home, and you face the worry of raising children in the West, what our children encounter at school, and campaigns launched against Muslims or claiming to speak for them. Anxiety is natural in such circumstances. We are human.
 

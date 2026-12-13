@@ -7,7 +7,7 @@ slug: "wad-allah-alladhina-amanu-minkum"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 September 2026
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6LQ1F0X2VEg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6LQ1F0X2VEg)
 
 In the Noble Qur'an there is a promise from Allah, Glory be to Him, to the believers: ﴿وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُمْ فِي الْأَرْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِن قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَىٰ لَهُمْ وَلَيُبَدِّلَنَّهُم مِّن بَعْدِ خَوْفِهِمْ أَمْنًا ۚ يَعْبُدُونَنِي لَا يُشْرِكُونَ بِي شَيْئًا﴾ (“Allah has promised those among you who believe and do righteous deeds that He will surely grant them succession in the land, as He granted it to those before them; that He will surely establish for them their religion which He has approved for them; and that He will surely replace their fear with security — they worship Me, associating nothing with Me”).[^1]
 

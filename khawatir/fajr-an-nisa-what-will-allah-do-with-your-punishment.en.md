@@ -7,7 +7,7 @@ slug: "fajr-an-nisa-what-will-allah-do-with-your-punishment"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 15 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nQkRZjEa10g)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nQkRZjEa10g)
 
 The verses recited to us today are treasures of knowledge and information, but we pause at the last of what was recited to us, in the saying of the Lord of the worlds, glory be to Him, the Exalted: ﴿مَّا يَفْعَلُ ٱللَّهُ بِعَذَابِكُمْ إِن شَكَرْتُمْ وَءَامَنتُمْ ۚ وَكَانَ ٱللَّهُ شَاكِرًا عَلِيمًا﴾ (What would Allah do with your punishment if you are grateful and believe? And Allah is ever Appreciative, All-Knowing).[^1]
 

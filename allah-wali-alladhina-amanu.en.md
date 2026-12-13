@@ -1,13 +1,13 @@
 ---
 title: "‹Allah Is the Ally of Those Who Believe›: Allah's Guardianship over the Believers"
-subtitle: "Fajr Khatira | Dr. Ahmed Abouseif | August 13, 2024"
+subtitle: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | August 13, 2024"
 date: "2024-08-13"
 locale: "en"
 slug: "allah-wali-alladhina-amanu"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on August 13, 2024  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=psYFBrG8zP8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=psYFBrG8zP8)
 
 May Allah the Almighty welcome you and be pleased with you, make us and you steadfast upon guidance and goodness, and establish His religion in His earth through us and through you. And we ask Allah the Almighty to grant us the victory of hearts over desires, the victory of minds over doubts, and the victory of bodies over the forsaking of Satan. O Allah, amen.
 

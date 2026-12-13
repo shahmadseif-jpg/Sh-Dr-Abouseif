@@ -6,7 +6,7 @@ slug: "fajr-trials-hasbuna-allah"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 25 August 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6q4mnPe6o3U)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6q4mnPe6o3U)
 
 The Doctor began the khatira by asking Allah for the good of this day, the good of what is in it and the good of what comes after it, and by seeking refuge in Him from the evil of the day, the evil of what is in it and the evil of what comes after it; that He set right for us our religion, our worldly life and our hereafter, grant us right guidance in our affairs, and turn away from us the causes of punishment in this world and the next. Then he greeted those present and asked Allah to keep us and them firm upon guidance, grant us sincerity, and write us among those who are saved in this world and on the day we stand before Him, glory be to Him.
 

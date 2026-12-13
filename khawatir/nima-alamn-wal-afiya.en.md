@@ -7,7 +7,7 @@ slug: "nima-alamn-wal-afiya"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 6 November 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=l2x0yICYlKQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=l2x0yICYlKQ)
 
 O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it. Set right for us our religion, our worldly life and our Hereafter, and prepare for us right guidance in our affair; preserve for us the well-being of our hearts and make our souls secure; keep us safe from trials, those of them that are apparent and those that are hidden; restore to us our faith complete and undiminished; and grant us steadfastness upon guidance, and take us by the forelocks to what pleases You, O Lord.
 

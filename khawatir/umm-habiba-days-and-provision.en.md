@@ -7,7 +7,7 @@ slug: "umm-habiba-days-and-provision"
 readingMinutes: 9
 ---
 > Occasion: Transcription of a khatira delivered on June 18, 2021  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wXQtA5NvOLY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wXQtA5NvOLY)
 
 Today in the Friday khutbah he told us about an incident that happened with the Mother of the Believers Ramlah bint Abī Sufyān, Umm Ḥabībah (may Allah be pleased with her), and the incident took place inside the Prophet's household. Some may imagine that it is an ordinary incident that does not deserve all this comment, but we are dealing with small incidents of daily life that can produce a big problem which one would not imagine could arise from words this simple.
 

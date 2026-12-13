@@ -4,7 +4,7 @@ locale: "es"
 slug: "pure-sincerity"
 ---
 
-*Una lectura educativa de las palabras del Altísimo: «Y nadie le ha hecho un favor que deba ser recompensado, sino que busca solo el rostro de su Señor, el Altísimo; y quedará satisfecho.» [al-Layl: 19–21]. Elaborado por: Dr. Ahmed Mohamed Ali Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
+*Una lectura educativa de las palabras del Altísimo: «Y nadie le ha hecho un favor que deba ser recompensado, sino que busca solo el rostro de su Señor, el Altísimo; y quedará satisfecho.» [al-Layl: 19–21]. Elaborado por: Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
 En un pasaje sublime de los versículos finales de la sura al-Layl, el Sagrado Corán traza un retrato del alma cuando alcanza lo más puro que puede alcanzar en su entrega: da y no espera nada, hace el bien y no lo echa en cara, ofrece sin volver la mirada hacia recompensa alguna de las criaturas. Tres aleyas concisas que condensan toda la filosofía de la dádiva: la negación de la contrapartida, luego la pureza de la intención, y finalmente la albricia de la satisfacción. Y aunque descendió a propósito de un hombre concreto, es una ley abierta a toda alma que aspire a liberarse del peso del favor que se reclama y de la humillación de aguardar el pago.
 

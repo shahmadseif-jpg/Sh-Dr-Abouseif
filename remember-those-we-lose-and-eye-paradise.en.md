@@ -7,7 +7,7 @@ slug: "remember-those-we-lose-and-eye-paradise"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 3 August 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=MQkN35Es7zI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=MQkN35Es7zI)
 
 Yesterday we were speaking about the matter of pleasing people, and how the Muslim's aim and concern is to please Allah, Blessed and Exalted, and that people's hearts turn about as their eyes turn about, and they see a person in different states just as they see night and day in their whiteness and blackness.
 

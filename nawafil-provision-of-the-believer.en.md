@@ -7,7 +7,7 @@ slug: "nawafil-provision-of-the-believer"
 readingMinutes: 10
 ---
 > Occasion: A transcription of a weekly fiqh lesson delivered before its recording was uploaded on October 20, 2021
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ZDmDleO5m5k)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ZDmDleO5m5k)
 
 Our talk in the weekly fiqh lesson is still about voluntary worship (taṭawwuʿ). We told you last week that when Allah, Blessed and Exalted, commanded us, through the tongue of His Prophet ﷺ, to perform acts of worship beyond what is obligatory upon us, we have the voluntary acts (nawāfil).
 

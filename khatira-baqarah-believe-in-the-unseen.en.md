@@ -7,7 +7,7 @@ slug: "khatira-baqarah-believe-in-the-unseen"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 23 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7ur9ovfovDA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7ur9ovfovDA)
 
 We open with a supplication: that God set right our religion, our worldly life and our hereafter; prepare for us right guidance in our affairs; bless us in what He has provided; protect us from the punishment of the Fire; and turn away from us the causes of punishment in this world and the next, out of His mercy, pleasure, generosity and kindness.
 

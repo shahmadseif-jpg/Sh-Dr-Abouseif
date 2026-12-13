@@ -4,7 +4,7 @@ locale: "en"
 slug: "scholars-and-figures"
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## Abū Isḥāq al-Shāṭibī (d. 790 AH)
 

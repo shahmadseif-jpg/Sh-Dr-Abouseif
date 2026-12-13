@@ -7,7 +7,7 @@ slug: "ramadan-and-the-eternal-battles"
 readingMinutes: 11
 ---
 > Occasion: A summary of a Friday sermon delivered at Dar al-Quran on March 6, 2026.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=tIynGoNxo_k).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=tIynGoNxo_k).
 
 Listen now to the voices of the students of the Noble Quran. Their voices fill a place that would not have existed without an elderly brother of ours, may Allah shower him with mercy, who helped bring it and its people into being. Our first words today are a renewed prayer for him: may Allah place this centre in the balance of his good deeds.
 

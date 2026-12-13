@@ -7,7 +7,7 @@ slug: "fajr-surat-al-anam-civil-society"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 29 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=KgJ6X2BJOsk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=KgJ6X2BJOsk)
 
 O Allah, keep our hearts sound for us, preserve for us the soundness of our sight and our insight, and keep us firm with the firm word in this worldly life and in the Hereafter and on the day the witnesses arise. Amen, O Lord of the worlds.
 

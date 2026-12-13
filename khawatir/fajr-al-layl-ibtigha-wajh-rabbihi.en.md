@@ -7,7 +7,7 @@ slug: "fajr-al-layl-ibtigha-wajh-rabbihi"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 6 June 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8ctD5sHUCqs)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8ctD5sHUCqs)
 
 We stop at the end of Sūrat al-Layl, at His saying, the Exalted: ﴿وَمَا لِأَحَدٍ عِندَهُ مِن نِّعْمَةٍ تُجْزَىٰ ۝ إِلَّا ابْتِغَاءَ وَجْهِ رَبِّهِ الْأَعْلَىٰ﴾ (And no one has with him any favor for which reward is expected, but only seeking the face of his Lord, the Most High)[^1]. What does that doer look to, who gave his wealth with generosity and munificence and giving, and considered it to be for Allah and not for any of the people?
 

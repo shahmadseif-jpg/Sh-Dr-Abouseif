@@ -7,7 +7,7 @@ slug: "al-haqq-ahaqqu-an-yuttaba"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday khutbah delivered at the AIA Masjid on July 10, 2026
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=jp8_FlGEIUc)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=jp8_FlGEIUc)
 
 All praise belongs to Allah; we praise Him, seek His help, ask Him for guidance and seek His forgiveness, and we seek refuge in Allah from the evils of our souls and the misdeeds of our actions. We bear witness that there is no god but Allah alone, without partner, and that our master Muḥammad is His servant and Messenger ﷺ, who conveyed the message, fulfilled the trust, gave sincere counsel to the Ummah, and through whom Allah lifted the darkness. To proceed.
 

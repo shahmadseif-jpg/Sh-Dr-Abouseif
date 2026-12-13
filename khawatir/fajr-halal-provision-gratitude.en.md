@@ -7,7 +7,7 @@ slug: "fajr-halal-provision-gratitude"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 17 August 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=9vacHScZQ7I)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=9vacHScZQ7I)
 
 The Doctor opened his khatira with a supplication that Allah accept us among His righteous servants, that He not turn us away, disgrace us or expose us before His creation, in this world or the next, and that He draw His veil over us. Then he moved to what those present had heard in the recitation.
 

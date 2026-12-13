@@ -7,7 +7,7 @@ slug: "ibrahim-sound-heart-and-thought-of-the-lord"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 October 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=0vrl1sHRdAc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=0vrl1sHRdAc)
 
 O Allah, make life an increase for us in every good, and make death a relief for us from every evil, through Your mercy and good pleasure, O Lord of the worlds.
 

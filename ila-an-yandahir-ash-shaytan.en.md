@@ -7,7 +7,7 @@ slug: "ila-an-yandahir-ash-shaytan"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a khatira delivered on 18 October 2021   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zd6WZ5SQgho)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zd6WZ5SQgho)
 
 O Allah, we ask You for pardon and well-being in our religion, our worldly life and our Hereafter; prepare for us right guidance in our affair, bless us in what You have provided us, and protect us from the punishment of the Fire.
 

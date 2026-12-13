@@ -7,7 +7,7 @@ slug: "jami-ulum-10-allah-tayyib"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on June 27, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=i4QOIVJBhAE)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=i4QOIVJBhAE)
 
 Our ḥadīth today is the tenth ḥadīth in the book “Jāmiʿ al-ʿUlūm wa-l-Ḥikam,” and its text, as it came on the authority of Abū Hurayrah (may Allah be pleased with him), who said: The Messenger of Allah ﷺ said: «إنَّ اللهَ طيِّبٌ لا يقبلُ إلا طيِّبًا، وإنَّ اللهَ أمَرَ المؤمنين بما أمَرَ به المرسَلين، فقال: ﴿يَا أَيُّهَا الرُّسُلُ كُلُوا مِنَ الطَّيِّبَاتِ وَاعْمَلُوا صَالِحًا﴾، وقال تعالى: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِنْ طَيِّبَاتِ مَا رَزَقْنَاكُمْ﴾، ثم ذكر الرجلَ يُطيل السفرَ أشعثَ أغبرَ، يمدُّ يديه إلى السماء: يا رب يا رب، ومطعمُه حرام، ومشربُه حرام، وملبسُه حرام، وغُذِّي بالحرام، فأنّى يُستجاب لذلك؟»[^1]
 

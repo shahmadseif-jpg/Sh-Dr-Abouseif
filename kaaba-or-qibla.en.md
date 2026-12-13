@@ -9,7 +9,7 @@ episode: 11
 readingMinutes: 13
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### An Opening: Millions at the House... But How Many Are Within It?
 

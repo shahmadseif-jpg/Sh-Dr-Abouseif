@@ -7,7 +7,7 @@ slug: "power-of-eman-formation-and-continuity"
 readingMinutes: 10
 ---
 > Occasion: Summary of a Jumuʿah khutbah delivered on March 27, 2026.
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=djg7h0cwxKw)
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=djg7h0cwxKw)
 
 All praise belongs to Allah. We praise Him, seek His help and His forgiveness, and ask Him to increase the īmān in our hearts and to protect us from the devils. I bear witness that there is no god but Allah, and that Muḥammad ﷺ is His final Messenger and Prophet.
 

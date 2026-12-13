@@ -7,7 +7,7 @@ slug: "jami-ulum-8-umirtu-an-uqatil-al-nas"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 17 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XQAhu7RlLZc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XQAhu7RlLZc)
 
 This is our weekly meeting with *Jāmiʿ al-ʿUlūm wa-l-Ḥikam* by Imam Ibn Rajab, may Allah have mercy on him, and today we meet with the eighth ḥadīth.
 

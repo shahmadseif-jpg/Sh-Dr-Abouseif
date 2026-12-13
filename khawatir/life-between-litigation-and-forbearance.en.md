@@ -7,7 +7,7 @@ slug: "life-between-litigation-and-forbearance"
 readingMinutes: 16
 ---
 > Occasion: Transcription of a khatira delivered on 2 August 2019   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=C_aUU8X5TRc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=C_aUU8X5TRc)
 
 ### Between Litigation and Forbearance
 

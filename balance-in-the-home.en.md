@@ -7,7 +7,7 @@ slug: "balance-in-the-home"
 readingMinutes: 24
 ---
 > Occasion: A transcription of a lecture delivered on December 12, 2017
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=4UtdEQd-8Vc)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=4UtdEQd-8Vc)
 
 In the name of Allah, the Most Gracious, the Most Merciful. Praise be to Allah, and peace and blessings upon His Messenger, our master and our Prophet Muhammad, may Allah's peace and blessings be upon him, his family, and his Companions, with abundant peace. O Allah, we ask You for pardon and well-being in our religion, our worldly life, and our Hereafter, and we ask You, our Lord, to make us content with what You make Your righteous servants content with. O Allah, we ask You to make this gathering of ours a blessed gathering, and to make our dispersal after it a protected dispersal, and not to leave among us, or of us, or between us anyone wretched or deprived, through Your mercy, O Lord of the worlds.
 

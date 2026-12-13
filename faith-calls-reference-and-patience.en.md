@@ -7,7 +7,7 @@ slug: "faith-calls-reference-and-patience"
 readingMinutes: 14
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on 29 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yCnyx-FJVZs)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yCnyx-FJVZs)
 
 We began a discussion about the calls of faith in the noble Qur’an, that is, whenever the Lord of the worlds, glory be to Him, the Most High, addressed people with the words «يا أيها الذين آمنوا» (“O you who believe”). And in the last session we reviewed the importance of the call.
 

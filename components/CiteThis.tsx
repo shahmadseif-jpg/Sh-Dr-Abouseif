@@ -53,7 +53,7 @@ export default function CiteThis({
   const key = (citeKey ?? `abouseif${year}-${slugFromUrl}`).replace(/[^A-Za-z0-9:_-]/g, '');
   const bibtex =
     `@misc{${key},\n` +
-    `  author = {Ahmed Abouseif},\n` +
+    `  author = {Ahmed Mohamed Abouseif},\n` +
     `  title = {${title}},\n` +
     `  year = {${year}},\n` +
     (src ? `  howpublished = {${src}},\n` : '') +

@@ -7,7 +7,7 @@ slug: "faith-calls-wilayah-al-maida-51"
 readingMinutes: 9
 ---
 > Occasion: Transcription of an Isha khatira delivered on 11 October 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Mn1OzezA5JA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Mn1OzezA5JA)
 
 O Allah, forgive us our sins and our excesses in our affairs, make our feet firm upon the truth, guide us in our paths, make easy for us the means of obeying You, and guide us to the best of speech and the best of character, for none guides to the best of them but You, O Most Merciful of the merciful. O Allah, amīn.
 

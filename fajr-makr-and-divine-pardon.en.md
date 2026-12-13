@@ -7,7 +7,7 @@ slug: "fajr-makr-and-divine-pardon"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 13 August 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Khw8O41I7no)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Khw8O41I7no)
 
 We open with a supplication: that Allah fulfill our needs through His mercy, kindness and generosity. Then the Doctor returned to what had been recited in the prayer, the words of the Lord of the worlds, glory be to Him: ﴿أَفَأَمِنَ الَّذِينَ مَكَرُوا السَّيِّئَاتِ أَن يَخْسِفَ اللَّهُ بِهِمُ الْأَرْضَ﴾ (Then do those who have plotted evil deeds feel secure that Allah will not cause the earth to swallow them?).[^1]
 

@@ -112,4 +112,4 @@ And God, the Most High, knows best.
 
 ---
 
-*Written by: Dr. Ahmed Abouseif — 15th Imams' Conference, Assembly of Muslim Jurists of America, Houston, 2018.*
+*Written by: Dr. Ahmed Mohamed Abouseif — 15th Imams' Conference, Assembly of Muslim Jurists of America, Houston, 2018.*

@@ -7,7 +7,7 @@ slug: "positivity-in-islam-2"
 readingMinutes: 5
 ---
 > Occasion: Summary of a Friday sermon (the second sermon) delivered on November 4, 2016
-> Source: A transcription of a video sermon by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=2FZ4nBe-_nc)
+> Source: A transcription of a video sermon by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=2FZ4nBe-_nc)
 
 In the life of Nūḥ (peace be upon him) there was not a single moment of rest, let alone an hour or a day, neither by night nor by day. He left no means by which he could offer a service to the society in which he lived, to save them from the Fire, without making the best use of it. These are the prophets of Allah. Do we have an example in anyone greater than them? Is there anyone on earth greater than them? And if they were of the greatness that the Lord of the worlds decreed for them, did their greatness show itself except through their service to people, and their being devoted to serving these individuals and the homelands in which they lived?
 

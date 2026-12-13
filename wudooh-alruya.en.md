@@ -1,13 +1,13 @@
 ---
 title: "The Principle of Clarity of Vision"
-subtitle: "Fajr Khatira — Dr. Ahmed Abouseif — 31 December 2025"
+subtitle: "Fajr Khatira — Dr. Ahmed Mohamed Abouseif — 31 December 2025"
 date: "2025-12-31"
 locale: "en"
 slug: "wudooh-alruya"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 31 December 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=AiTfwP4t6To)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=AiTfwP4t6To)
 
 I ask Allah, glory be to Him, the Exalted, not to deprive us of seeing these faces that have performed ablution for as long as we live, and to keep us among those who pray to Him, who are keen on obeying Him, and who constantly seek His good pleasure.
 

@@ -7,7 +7,7 @@ slug: "giving-more-than-taking-surah-reflection"
 readingMinutes: 5
 ---
 > Occasion: Transcript of a khatira delivered at Bayt Al-Karim on October 14, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=EHLovWAg0Qk)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=EHLovWAg0Qk)
 
 We began speaking about this surah last time, and we ask God to accept from all of us.
 

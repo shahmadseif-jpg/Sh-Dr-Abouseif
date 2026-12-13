@@ -1,13 +1,13 @@
 ---
 title: "No Excuse for Holding Back: Strength of Soul Before Equipment"
-subtitle: "Fajr Khatira | Dr. Ahmed Abouseif | 14 May 2026 | AIA"
+subtitle: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | 14 May 2026 | AIA"
 date: "2026-05-14"
 locale: "en"
 slug: "fajr-no-excuse-infir-khifafan"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 14 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=MApeonvYgN0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=MApeonvYgN0)
 
 The khatira begins at the words of the Exalted: ﴿انْفِرُوا خِفَافًا وَثِقَالًا﴾ (“March forth, light and heavy”).[^1] The Doctor said: The verses opened with the words of Allah the Exalted ﴿انْفِرُوا خِفَافًا وَثِقَالًا﴾, as though the Lord of the worlds is telling us that no one has an excuse. A person is in one of two states: either in ease or in hardship, and in both he is commanded to strive, and he has no excuse to withdraw.
 

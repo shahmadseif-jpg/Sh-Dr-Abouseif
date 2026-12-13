@@ -7,7 +7,7 @@ slug: "preparing-for-ramadan-women-gathering"
 readingMinutes: 24
 ---
 > Occasion: A transcription of a lecture delivered at the women's gathering on April 17, 2018
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=HJxuZnShaKs)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=HJxuZnShaKs)
 
 Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and His Messenger, our master and our Prophet Muḥammad, may Allah's blessings and abundant peace be upon him, his family and his Companions. O Allah, we ask You for all good, in this world and the next, and we seek refuge in You from all evil, in this world and the next, and we ask You, our Lord, for Your mercy that encompasses all things, and we seek refuge in You from Your wrath and Your vengeance, O Most Merciful of the merciful. O Allah, we ask You for pardon and well-being in our religion, our worldly life and our hereafter. O Allah, amen, O Lord of the worlds.
 

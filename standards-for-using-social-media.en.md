@@ -7,7 +7,7 @@ slug: "standards-for-using-social-media"
 readingMinutes: 19
 ---
 > Occasion: A transcription of a lecture delivered during a gathering on social media on November 30, 2019
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=csVTSUDCv8s)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=csVTSUDCv8s)
 
 Praise be to Allah for His countless, uncountable blessings, and prayers and peace upon the seal of His prophets and messengers, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, with abundant peace. To proceed: may Allah the Exalted welcome this noble gathering, and I ask Allah to place these steps toward this place in the scales of good deeds, complete and undiminished, by His leave, Mighty and Majestic, and to grant us attentive ears and sincere hearts that take in what is cast to them. Amen.
 

@@ -1,13 +1,13 @@
 ---
 title: "Sūrat al-Ḥadīd: The Two Wings of Faith and Strength"
-subtitle: "Fajr Khatira — Sūrat al-Ḥadīd: Faith and Strength — Dr. Ahmed Abouseif — 7 December 2025"
+subtitle: "Fajr Khatira — Sūrat al-Ḥadīd: Faith and Strength — Dr. Ahmed Mohamed Abouseif — 7 December 2025"
 date: "2025-12-07"
 locale: "en"
 slug: "surat-alhadid-aljanahan"
 readingMinutes: 9
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 7 December 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=21G3jlfEbkQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=21G3jlfEbkQ)
 
 I had prepared a topic on the educational lessons of terms in the litany that is repeated in prayer, but one of the brothers captured the core of my heart with Sūrat al-Ḥadīd. The first question that occurred to my mind was: why does this verse come in this sūrah? ﴿أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ﴾ (Has the time not come for those who believe that their hearts should humble themselves at the remembrance of Allah?)[^1] Had this verse appeared in a sūrah that speaks about the Resurrection, and about matters of faith in a deeper way, I would have found it quite acceptable. But in Sūrat al-Ḥadīd in particular, what is the connection?
 

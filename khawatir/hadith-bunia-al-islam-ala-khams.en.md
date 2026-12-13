@@ -7,7 +7,7 @@ slug: "hadith-bunia-al-islam-ala-khams"
 readingMinutes: 12
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 5 April 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7LzofYIPJg4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=7LzofYIPJg4)
 
 O Allah, write down our footsteps, make our feet firm on Your straight path, and do not disgrace us or forsake us, O Lord. O Allah, we ask You for Your pardon, Your gentleness, Your mercy and Your kindness. O Allah, draw over us, O Lord of the worlds, some of Your covering, and do not expose us, neither in this world nor in the Hereafter, out of Your gentleness, mercy, pardon and generosity, O Lord of the worlds.
 

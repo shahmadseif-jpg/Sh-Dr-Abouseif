@@ -4,7 +4,7 @@ locale: "ar"
 slug: "social-application"
 ---
 
-*بقلم: د. أحمد محمد علي أبوسيف، رئيس أكاديمية الأئمة بأمريكا (American Imams Academy).*
+*بقلم: د. أحمد محمد أبوسيف، رئيس أكاديمية الأئمة بأمريكا (American Imams Academy).*
 
 ## مقصد العدل: ميزان قيام المجتمع
 

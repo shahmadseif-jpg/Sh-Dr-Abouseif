@@ -7,7 +7,7 @@ slug: "muslim-family-challenges-and-solutions"
 readingMinutes: 46
 ---
 > Occasion: A transcription of a lecture delivered at the Coldwater Mosque in the state of Michigan on July 12, 2024
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CCvqGxE3RDU)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=CCvqGxE3RDU)
 
 May Allah be good to you, be pleased with you, and keep you in goodness, well-being, security, and His good pleasure and generosity. I ask Allah, the Most High, the All-Powerful, to open for us and for you the doors of His mercies, to bestow upon us His outward and inward blessings, to prepare for our souls a good that will set our hearts at ease, to guide our minds and preserve our well-being. O Allah, amen. Now: this is a blessed night in which we're illuminated by the light of these shining faces and radiant smiles. Were it not for the remembrance of Allah, no life of ours would be settled, and were it not for faith, we would sense no meaning to our existence in this world. The safety valve of our life is our religion, nothing else: our religion first and last, before everything, during it and after it, in the beginning and at the end.
 

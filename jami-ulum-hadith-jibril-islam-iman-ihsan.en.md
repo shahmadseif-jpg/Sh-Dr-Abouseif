@@ -7,7 +7,7 @@ slug: "jami-ulum-hadith-jibril-islam-iman-ihsan"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 29 March 2026
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mAz98AJ8C8A)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mAz98AJ8C8A)
 
 This is the second ḥadīth of al-Arbaʿūn al-Nawawiyyah by Imam al-Nawawī, may Allah have mercy on him, in the series “Jāmiʿ al-ʿUlūm wa'l-Ḥikam”: the ḥadīth of ʿUmar ibn al-Khaṭṭāb (may Allah be pleased with him), known as the ḥadīth of Jibrīl, peace be upon him.[^1]
 

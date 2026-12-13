@@ -7,7 +7,7 @@ slug: "calls-to-faith-eat-the-good-things"
 readingMinutes: 3
 ---
 > Occasion: A transcription of the evening lecture "Calls to Faith in the Qur’an," delivered at AIA on March 31, 2026
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=1auC32_LnZ8)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=1auC32_LnZ8)
 
 > Editor's note: This text summarizes what could be established from the lecture, which consists mostly of recited verses; no explanation that was not in the lecture has been added.
 

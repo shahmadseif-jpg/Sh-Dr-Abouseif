@@ -7,7 +7,7 @@ slug: "ghafir-forgiver-of-sin"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on July 23, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Z0sY-uAL3sY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Z0sY-uAL3sY)
 
 In Sūrat Ghāfir: "Ghāfir" (Forgiver), a word that expresses the measure of what you receive from Allah, and the first thing you receive from Allah is His mercy, and part of the perfection of His mercy is forgiving the sins of His servants and pardoning them. A generous man's nobility is not complete until he rises above people, or above their mistakes, so that he does not look at the petty things people do so much as he looks at his compassion for them, his gentleness toward them, and his mercy in their midst.
 

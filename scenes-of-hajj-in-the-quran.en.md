@@ -7,7 +7,7 @@ slug: "scenes-of-hajj-in-the-quran"
 readingMinutes: 16
 ---
 > Occasion: transcript of a lecture delivered at the Islamic Center of San Antonio on June 14, 2024.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=gUvOSpz8-Dk)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=gUvOSpz8-Dk)
 
 We also want to ask Allah, glory be to Him, to bring all of our brothers and sisters back home.
 

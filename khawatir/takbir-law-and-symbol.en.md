@@ -7,9 +7,9 @@ slug: "takbir-law-and-symbol"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on June 4, 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Fnejk_vxF60)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Fnejk_vxF60)
 
-Dr. Ahmed Abouseif opened the khatira with a supplication in which he asked Allah to set right for us our religion, which is the safeguard of our affairs, our worldly life, in which is our livelihood, and our Hereafter, to which is our return; to make life an increase for us in every good, and death a relief for us from every evil. He asked for gentleness toward every oppressed person on the earth; for lasting concealment of faults, complete well-being, and successive mercies; for a good end and a good conclusion; and that Allah overlook our slips, have mercy on our weakness, and grant us such provision of obedience as will earn His pleasure with us.
+Dr. Ahmed Mohamed Abouseif opened the khatira with a supplication in which he asked Allah to set right for us our religion, which is the safeguard of our affairs, our worldly life, in which is our livelihood, and our Hereafter, to which is our return; to make life an increase for us in every good, and death a relief for us from every evil. He asked for gentleness toward every oppressed person on the earth; for lasting concealment of faults, complete well-being, and successive mercies; for a good end and a good conclusion; and that Allah overlook our slips, have mercy on our weakness, and grant us such provision of obedience as will earn His pleasure with us.
 
 ### The Day of Tarwiyah
 

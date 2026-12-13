@@ -7,7 +7,7 @@ slug: "jami-ulum-21-qul-amantu-billah-thumma-istaqim"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 18 October 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wBZ4lbZAN30)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=wBZ4lbZAN30)
 
 Dr. Ahmed began his khatira with a supplication in which he asked Allah to turn away from us the causes of punishment in this world and the Hereafter, to write us among the people of Paradise and grant us the means to it, to bring us close to His mosques and not distance us from obedience to Him, and to make us among the people of the Qur'an and not deprive us of the delight of worshipping Him with it in His presence. Then he said: And now, in our hadith today, Abū ʿAmra Sufyān ibn ʿAbd Allāh al-Thaqafī (may Allah be pleased with him) narrates to us, saying:
 

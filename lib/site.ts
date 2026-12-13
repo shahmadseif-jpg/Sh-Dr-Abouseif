@@ -8,9 +8,9 @@ export const SITE_URL =
   'https://www.drahmedabouseif.com';
 
 export const SITE_NAME = {
-  ar: 'د. أحمد أبوسيف',
-  en: 'Dr. Ahmed Abouseif',
-  es: 'Dr. Ahmed Abouseif',
+  ar: 'د. أحمد محمد أبوسيف',
+  en: 'Dr. Ahmed Mohamed Abouseif',
+  es: 'Dr. Ahmed Mohamed Abouseif',
   ur: 'ڈاکٹر احمد ابو سیف',
 } as const;
 

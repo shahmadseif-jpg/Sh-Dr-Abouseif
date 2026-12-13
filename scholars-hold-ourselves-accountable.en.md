@@ -7,7 +7,7 @@ slug: "scholars-hold-ourselves-accountable"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a khatira delivered on August 17, 2021  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=oLyjJ7onir0)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=oLyjJ7onir0)
 
 O Allah, we ask You for lasting covering, complete well-being and successive mercies, by mercy and generosity from You, O Lord of the worlds.
 

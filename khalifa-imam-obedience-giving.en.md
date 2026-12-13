@@ -7,7 +7,7 @@ slug: "khalifa-imam-obedience-giving"
 readingMinutes: 20
 ---
 > Occasion: transcript of a lecture delivered in Woodbridge on August 13, 2026.   
-> Source: transcript of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=UURihstbQNk)
+> Source: transcript of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=UURihstbQNk)
 
 It is my pleasure to be with you. I ask Allah to accept from all of us. I want you to take two words from tonight. Take them and go if you wish, but on one condition: keep them in your mind and make them the theme of your life. What are those two words? The first is *khalīfa*, the steward. The second is *imām*, which needs no translation, though if I must explain it I would say something like leadership.
 

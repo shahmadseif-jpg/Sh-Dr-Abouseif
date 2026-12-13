@@ -1,13 +1,13 @@
 ---
 title: "Sūrat al-Nūr and the Protection of Honor: The Word That Brings Down a Society"
-subtitle: "Fajr khatira — Dr. Ahmed Abouseif"
+subtitle: "Fajr khatira — Dr. Ahmed Mohamed Abouseif"
 date: "2026-09-08"
 locale: "en"
 slug: "surat-al-nur-rumors-and-the-tongue"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 8 September 2026
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UjBmejs4oCY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UjBmejs4oCY)
 
 We seek refuge in You, our Lord, from the evil of this day, the evil of what is in it, and the evil of what comes after it. O Allah, set right for us our religion, our worldly life, and our Hereafter; prepare for us right guidance in our affair; preserve for us the well-being of hearts and bodies and the soundness of chests and minds; and ease the means of good that lie before us.
 

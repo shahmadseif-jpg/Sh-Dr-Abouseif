@@ -7,7 +7,7 @@ slug: "fajr-hashr-tomorrow"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered on June 20, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=bfN0FQLWq6E)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=bfN0FQLWq6E)
 
 O Allah, set right for us our religion, our worldly life and our Hereafter, grant us right guidance in our affairs, bless for us what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by Your mercy, good pleasure and generosity, O Lord of the worlds. Do not leave us to ourselves, nor to anyone of Your creation, pour out upon us of Your goodness, honor us with more of Your giving, do not take away from us after You have granted us, and do not deprive us after You have given us, and make us among Your servants who turned to You, were sincere to You and followed the command of Your Prophet. O Allah, amen, O Lord of the worlds.
 

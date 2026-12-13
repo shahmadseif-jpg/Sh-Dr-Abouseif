@@ -7,7 +7,7 @@ slug: "isra-18-19-man-kana-yurid-al-ajila"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 19 August 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=9tuPVpgD4Jk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=9tuPVpgD4Jk)
 
 We open with a supplication: that Allah protect us from all evil, immediate and delayed; keep our hearts and consciences sound; preserve for us the health of our eyes and our insight; make us firm with the firm word in the life of this world and in the hereafter and on the day the witnesses arise; not leave us to ourselves or to any of His creation for the blink of an eye or less; make what has been written for us of the Qur'an in this world the immediate glad tidings for us; and accept our striving and make us among the accepted before Him.
 

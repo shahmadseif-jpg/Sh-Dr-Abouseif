@@ -7,7 +7,7 @@ slug: "raising-children-as-obedience-to-allah"
 readingMinutes: 16
 ---
 > Occasion: A transcription of a lecture delivered on 7 November 2017
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=DEZxmHemsRM)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=DEZxmHemsRM)
 
 Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad, and upon his family and Companions, with abundant peace. O Allah, we ask You to set our hearts right, to guide us, and to manage our affairs for us, O Lord of the worlds, by Your mercy, Your kindness and Your generosity. O Allah, amen.
 

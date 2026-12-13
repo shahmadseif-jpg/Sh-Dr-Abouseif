@@ -7,7 +7,7 @@ slug: "seventh-call-spend-from-what-we-provided"
 readingMinutes: 11
 ---
 > Occasion: Transcription of an Isha khatira delivered on 19 April 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3WUcm5kmOJ4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3WUcm5kmOJ4)
 
 In this series we are speaking about the seventh command among the calls of faith in the Noble Qur'an, and we have already covered those before it. The verse we have today is the saying of Allah, Blessed and Exalted: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا أَنْفِقُوا مِمَّا رَزَقْنَاكُمْ مِنْ قَبْلِ أَنْ يَأْتِيَ يَوْمٌ لَا بَيْعٌ فِيهِ وَلَا خُلَّةٌ وَلَا شَفَاعَةٌ وَالْكَافِرُونَ هُمُ الظَّالِمُونَ﴾ (O you who believe, spend from what We have provided for you before a Day comes in which there is no trade, no friendship and no intercession; and the disbelievers, they are the wrongdoers).[^1] We will have several pauses with this verse.
 

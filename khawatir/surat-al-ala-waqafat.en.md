@@ -7,7 +7,7 @@ slug: "surat-al-ala-waqafat"
 readingMinutes: 11
 ---
 > Occasion: Transcription of an evening khatira delivered on 27 November 2018   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=k2SyAhxCgfo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=k2SyAhxCgfo)
 
 To You be praise until You are pleased, to You be praise when You are pleased, and to You be praise after being pleased, O Lord of the worlds.
 

@@ -7,7 +7,7 @@ slug: "laylat-al-qadr-hikmat-al-tankir"
 readingMinutes: 8
 ---
 > Occasion: Transcription of a khatira delivered on the night of the twenty-seventh of Ramadan 1442 AH, May 8, 2021, before the ʿIshāʾ prayer  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=RixBnDNn2QQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=RixBnDNn2QQ)
 
 Praise be to Allah, and prayers and peace be upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad, and upon his family and Companions, with abundant peace. O Allah, we ask You and seek refuge in You from all evil, its immediate and its delayed, and we ask You, our Lord, for the things that make Your mercy obligatory and the resolutions of Your forgiveness, for a share of every righteous deed, safety from every sin, success in attaining Paradise and deliverance from the Fire. We ask You, O Allah, to have mercy on our weakness, to overlook our slips, to prepare for us right guidance in our affair, and to preserve for us what You have placed in our hearts of faith.
 

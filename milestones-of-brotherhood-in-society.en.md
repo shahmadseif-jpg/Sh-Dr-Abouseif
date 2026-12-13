@@ -7,7 +7,7 @@ slug: "milestones-of-brotherhood-in-society"
 readingMinutes: 9
 ---
 > Occasion: A summary of a Friday sermon whose recording was uploaded on May 10, 2024.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=GYMikX7ppJc).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=GYMikX7ppJc).
 
 All praise belongs to Allah. We praise Him and seek His help, guidance and forgiveness. We seek refuge in Allah from the evil within ourselves and from our wrongful deeds. We bear witness that there is no god but Allah alone, with no partner, and that Muhammad is His servant and Messenger ﷺ. I urge you and myself to be mindful of Allah and conscious of Him in private and in public. To continue:
 

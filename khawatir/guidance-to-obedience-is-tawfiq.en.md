@@ -7,7 +7,7 @@ slug: "guidance-to-obedience-is-tawfiq"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 16 July (most likely 2025; 2015 was written in the original title)   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=o-QOithcCkc)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=o-QOithcCkc)
 
 ### Our Standing Before Allah Is a Favor from Him
 

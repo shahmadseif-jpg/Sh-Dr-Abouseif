@@ -7,7 +7,7 @@ slug: "fajr-address-people-by-their-minds-and-souls"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 5 August 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ICwx8d9Mb9g)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ICwx8d9Mb9g)
 
 The Doctor opened with a supplication: O Allah, make life an increase for us in every good, and make death a rest for us from every evil. Envelop us in Your mercy and pour out Your bounty upon us. O Allah, we ask You for safety in this world and the next, and for well-being in our bodies and our religion. We ask You, our Lord, to empty our hearts of any rancor, envy, malice or hatred toward any of the Muslims, and to fill our hearts with certainty in what You have promised, O Lord of the worlds.
 

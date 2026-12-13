@@ -8,7 +8,7 @@ series: "El Corán y la civilización"
 episode: 6
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ## Apertura: ¿por qué dedicó el Corán al desplazamiento este espacio?
 
@@ -206,7 +206,7 @@ Y por último, incluso la expulsión —si ocurre— necesita una metodología y
 
 ---
 
-*— Dr. Ahmed Abouseif, presidente de la Academia Americana de los Imanes*
+*— Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de los Imanes*
 *Mayo de 2026*
 
 [^1]: Nota del editor: La ciudadanía estadounidense se adquiere por nacimiento en suelo estadounidense o por naturalización, como en la Decimocuarta Enmienda de la Constitución de los Estados Unidos. Los nacidos fuera de los Estados Unidos son alrededor del 14 % de la población según las estimaciones de la Oficina del Censo para 2022, y más de la mitad de ellos están naturalizados. La mayoría de los estadounidenses son, pues, ciudadanos por nacimiento, aunque muchos remonten su origen a la migración; lo dicho sobre los nombres relucientes es una estimación general del autor, no una estadística documentada.

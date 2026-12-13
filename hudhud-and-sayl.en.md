@@ -9,7 +9,7 @@ episode: 3
 readingMinutes: 16
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## Prelude: The Geographic Paradox the Qur'an Itself Engineers
 

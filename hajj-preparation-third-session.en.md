@@ -7,7 +7,7 @@ slug: "hajj-preparation-third-session"
 readingMinutes: 40
 ---
 > Occasion: transcript of a lecture delivered at the American Imams Academy (AIA) on May 2, 2026, the third session in a series preparing a group for Hajj.
-> Source: transcript of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=wTOw317cCyY)
+> Source: transcript of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=wTOw317cCyY)
 
 My dear brothers and sisters, this is the third session, God willing. I do not want to call it the last one, because we will do more and more together on our journey toward Hajj. Today we will share the slides and see together what we need to do. We will go through the topic under the heading of the journey of faith and the paths of the scholars. There may be some differences among the scholars along the way, but as usual we will take Hajj step by step. We ask Allah to accept from all of us.
 

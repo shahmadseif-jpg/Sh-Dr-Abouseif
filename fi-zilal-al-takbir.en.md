@@ -7,7 +7,7 @@ slug: "fi-zilal-al-takbir"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a khatira delivered on ʿĪd al-Fiṭr 1442 AH, May 13, 2021  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=r5DIE2DYqMI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=r5DIE2DYqMI)
 
 Allah is the Greatest, Allah is the Greatest, Allah is the Greatest. There is no god but Allah. Allah is the Greatest, Allah is the Greatest, and to Allah belongs all praise. I ask Allah the Almighty to make our takbīr reach His heavens and His earth, to raise our mention in His presence, glory be to Him, and to place this witnessed day in the scales of our good deeds, complete and undiminished, through His mercy and kindness, glory be to Him.
 

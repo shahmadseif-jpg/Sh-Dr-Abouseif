@@ -7,7 +7,7 @@ slug: "and-the-outcome-belongs-to-the-righteous"
 readingMinutes: 10
 ---
 > Occasion: A summary of a Friday khutbah delivered on March 22, 2019, after the attack on worshippers in New Zealand
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tnAx3tsC7yE)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tnAx3tsC7yE)
 
 All praise belongs to Allah; we praise Him, seek His help, ask Him for guidance and seek His forgiveness, and we seek refuge in Allah from the evils of our souls and from the misdeeds of our actions. I bear witness that there is no god but Allah alone, without partner, and I bear witness that our master and Prophet Muḥammad is His servant and Messenger ﷺ. To proceed:
 

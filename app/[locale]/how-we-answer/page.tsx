@@ -65,7 +65,7 @@ const TXT: Record<Locale, Txt> = {
     basisTitle: 'مرجعية هذا المنهج',
     basisIntro: 'هذه الأصول ليست اجتهادًا عابرًا؛ هي خلاصة أبحاث نشرتها في ضبط الفتوى:',
     ask: 'أرسل سؤالك',
-    siteName: 'د. أحمد أبوسيف',
+    siteName: 'د. أحمد محمد أبوسيف',
   },
   en: {
     privacyTitle: "External services and your information",
@@ -108,7 +108,7 @@ const TXT: Record<Locale, Txt> = {
     basisIntro:
       'These principles aren’t improvised. They grow out of research I have published on the standards for issuing religious rulings (fatwa):',
     ask: 'Send your question',
-    siteName: 'Dr. Ahmed Abouseif',
+    siteName: 'Dr. Ahmed Mohamed Abouseif',
   },
   es: {
     privacyTitle: "Servicios externos y sus datos",
@@ -151,7 +151,7 @@ const TXT: Record<Locale, Txt> = {
     basisIntro:
       'Estos principios no son improvisados: resumen investigaciones que he publicado sobre las normas de la fatwa (dictamen religioso):',
     ask: 'Envíe su pregunta',
-    siteName: 'Dr. Ahmed Abouseif',
+    siteName: 'Dr. Ahmed Mohamed Abouseif',
   },
   ur: {
     privacyTitle: "بیرونی خدمات اور آپ کی معلومات",

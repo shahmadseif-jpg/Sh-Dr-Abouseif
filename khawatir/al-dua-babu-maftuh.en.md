@@ -7,7 +7,7 @@ slug: "al-dua-babu-maftuh"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 7 May 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UeYCAh7FQ14)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=UeYCAh7FQ14)
 
 O Allah, set right for us our affair, set right for us our worldly life in which is our livelihood, and set right for us our Hereafter to which is our return. O Allah, make life an increase for us in every good, and make death a rest for us from every evil. Please us and be pleased with us, overlook our misdeeds and our sins, treat us with gentleness, have mercy on our weakness, mend our brokenness, ease what is before us, fulfil our needs, and arrange our livelihoods, through mercy and good pleasure from You, O Lord of the worlds. Your gentleness, our Lord, upon every oppressed person on earth who affirms Your oneness and supports Your religion and the Sunnah of Your Prophet, through mercy and good pleasure from You, O Lord of the worlds.
 

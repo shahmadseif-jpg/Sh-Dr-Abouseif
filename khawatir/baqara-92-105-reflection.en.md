@@ -7,7 +7,7 @@ slug: "baqara-92-105-reflection"
 readingMinutes: 30
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 10 May 2022  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=MhGisiGRtIw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=MhGisiGRtIw)
 
 Praise be to Allah, and blessings and peace be upon the servant of Allah, His Prophet and His Messenger, our master Muhammad, and upon his family and companions, abundant peace. O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it; and we ask You to set right our hearts, our minds and our bodies, to seal all our deeds with good, and to make the outcome of all our affairs good.
 

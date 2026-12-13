@@ -7,7 +7,7 @@ slug: "nidaat-an-nisa-first-calls"
 readingMinutes: 15
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on 19 July 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=LHhX6HDXJlA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=LHhX6HDXJlA)
 
 The Doctor opened his session with a supplication: O Allah, we ask You for all good, the immediate and the deferred, and we seek refuge in You from all evil, the immediate and the deferred; we ask You for what necessitates Your mercy and what secures Your forgiveness, the gain of every righteous deed, safety from every sin, success in attaining Paradise and deliverance from the Fire; we ask You for soundness of sight and insight, tranquillity and purity of souls, soundness and cleanness of hearts, and that You bring us to Paradise and the means to it.
 

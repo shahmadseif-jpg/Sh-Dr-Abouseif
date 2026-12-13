@@ -7,7 +7,7 @@ slug: "rizq-wal-sadaqa"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a khatira delivered on May 9, 2021  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=y2KB5XqrRnA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=y2KB5XqrRnA)
 
 Is charity the only door that Allah has opened for us to draw near to Him? No. And we want to reconsider a group of texts that are in our hands, so that we may better understand what the Lord of the worlds, glory be to Him, the Almighty, intends.
 

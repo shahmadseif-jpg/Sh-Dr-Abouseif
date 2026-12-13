@@ -4,7 +4,7 @@ locale: "es"
 slug: "surah-al-fatiha"
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 Cada día el musulmán se yergue ante su Señor al menos diecisiete veces —las unidades de las cinco oraciones obligatorias—, y ninguna unidad le es válida sino con una Fātiḥah que recita con su lengua, o que escucha de su imam y luego dice «Āmīn». ¿Cuál es, pues, la sabiduría de que sea precisamente esta sura la indispensable que nunca se omite? ¿Y por qué eligió el Legislador plantarla en el corazón del musulmán, en su mente y en su conciencia con esta siembra repetida cada día? La pregunta es, en su esencia, orientada a los fines; no se detiene en «¿Qué dice la Fātiḥah?», sino que penetra hasta «¿Qué quiere la Fātiḥah hacer del ser humano cada día?».
 

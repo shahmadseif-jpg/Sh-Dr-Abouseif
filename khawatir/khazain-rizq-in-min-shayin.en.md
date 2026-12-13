@@ -7,7 +7,7 @@ slug: "khazain-rizq-in-min-shayin"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on August 10, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=RSD35Y9ja7k)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=RSD35Y9ja7k)
 
 We paused over what we heard in the recitation, in the saying of Allah, blessed and exalted: ﴿وَإِن مِّن شَيْءٍ إِلَّا عِندَنَا خَزَائِنُهُ وَمَا نُنَزِّلُهُ إِلَّا بِقَدَرٍ مَّعْلُومٍ﴾ ("And there is nothing but that with Us are its treasuries, and We send it down only in a known measure")[^1]. It is as though the Lord of Might, glory be to Him, sums the whole matter up for you: your wishes, your ambitions, your hopes, your dreams, your desires, and everything you want, are in His hands. And not only in His hands, but with Him are treasuries of it, not a single sample. So if some people want wealth, wealth is in Allah's hands; and if one wants a position, all of that is with Allah. He does what He wills.
 

@@ -7,7 +7,7 @@ slug: "abraham-trials-imamate"
 readingMinutes: 26
 ---
 > Occasion: Transcription of a khatira delivered after Fajr on 12 May 2022  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nKyddmZPu7M)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nKyddmZPu7M)
 
 I ask Allah, blessed and exalted, to forgive us our shortcoming in the right of His Book, and to overlook our mistakes. Today we stand at the words of Allah, blessed and exalted: ﴿وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا ۖ قَالَ وَمِن ذُرِّيَّتِي ۖ قَالَ لَا يَنَالُ عَهْدِي الظَّالِمِينَ﴾ (And [mention] when his Lord tested Ibrāhīm with words and he fulfilled them. [Allah] said: Indeed, I will make you a leader for the people. [Ibrāhīm] said: And of my descendants? [Allah] said: My covenant does not include the wrongdoers)[^1] and the verses that follow it.
 

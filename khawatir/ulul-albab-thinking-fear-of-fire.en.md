@@ -7,7 +7,7 @@ slug: "ulul-albab-thinking-fear-of-fire"
 readingMinutes: 5
 ---
 > Occasion: Transcript of an Isha khatira delivered on August 26, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=quOVi-eWdG4)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=quOVi-eWdG4)
 
 As we promised, we continue with the supplications that God Almighty described in this surah.
 

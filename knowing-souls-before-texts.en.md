@@ -4,7 +4,7 @@ locale: "en"
 slug: "knowing-souls-before-texts"
 ---
 
-*How revelation acquainted the Prophet ﷺ with the types of people at the threshold of the Medinan era, that he might convey his religion to them well and build a righteous society. By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*How revelation acquainted the Prophet ﷺ with the types of people at the threshold of the Medinan era, that he might convey his religion to them well and build a righteous society. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 At the threshold of the great endeavour of calling people to God which the Prophet ﷺ was about to undertake — the day God carried him from a hunted, hounded mission in Mecca to the building of a nation and a state in Medina — there came to him the divine acquaintance with the types of people he would meet. The first thing he received in his new era was thus a map of souls, not of soil. And perhaps in this ordering — placing the knowledge of a people before the encounter with them — there lies an eloquent secret. For the commander before whom the map of the field is spread out before battle enters it with insight, while he who knows nothing of his ground wades into it blind. So God willed for His Prophet to know souls first, before acquainting them with the texts of his religion; for knowledge of hearts is the key to applying the word soundly upon them. This relationship between the discernment of temperaments and the excellence of conveyance is the subject of this article.
 

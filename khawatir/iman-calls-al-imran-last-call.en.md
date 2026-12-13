@@ -7,7 +7,7 @@ slug: "iman-calls-al-imran-last-call"
 readingMinutes: 16
 ---
 > Occasion: Transcription of an evening (ʿishāʾ) khatira delivered on 12 July 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=rAERZR-p9DY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=rAERZR-p9DY)
 
 Tonight we stand with the last call of faith in Sūrat Āl ʿImrān, in which Allah, blessed and exalted, says: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ﴾ (O you who believe, be patient, persevere in patience, remain stationed, and be mindful of Allah, so that you may succeed).[^1]
 

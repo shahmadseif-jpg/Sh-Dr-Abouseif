@@ -9,7 +9,7 @@ episode: 2
 readingMinutes: 15
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### An Opening: "For Every Situation, a Fitting Speech"... and "For Every Speech, a Fitting Station"
 

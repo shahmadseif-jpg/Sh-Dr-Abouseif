@@ -7,7 +7,7 @@ slug: "where-do-we-stand-in-the-parse"
 readingMinutes: 7
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en AIA Masjid el 3 de abril de 2026.
-> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=GBpfZrKnieU)
+> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Mohamed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=GBpfZrKnieU)
 
 Alabado sea Allah; Lo alabamos, Le pedimos ayuda, Le pedimos guía y Le pedimos perdón, y nos refugiamos en Allah de los males de nuestras almas y de las malas obras de nuestros actos, y atestiguamos que no hay más dios que Allah, Único, sin asociado, y que Muhammad es Su siervo y Su Mensajero ﷺ. Y después:
 

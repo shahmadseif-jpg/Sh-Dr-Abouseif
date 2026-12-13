@@ -7,7 +7,7 @@ slug: "false-concepts-limited-responsibility"
 readingMinutes: 10
 ---
 > Occasion: A transcription of a lecture delivered in Coldwater (Michigan) in August 2024
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Af-aGoIpF2U)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Af-aGoIpF2U)
 
 Praise be to Allah, and peace and blessings upon His servant and messenger, our master Muhammad, and upon his family and Companions. O Allah, we ask You for the good of this night, the good of what is in it, and the good of what comes after it, and we seek refuge in You from the evil of this night, the evil of what is in it, and the evil of what comes after it. O Allah, set right for us our religion, our worldly life, and our hereafter, prepare for us right guidance in our affairs, write us among Your servants who race ahead, and join us to the caravan of those devoted in worship.
 

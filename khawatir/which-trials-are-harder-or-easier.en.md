@@ -7,7 +7,7 @@ slug: "which-trials-are-harder-or-easier"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a khatira delivered on 2018-08-08   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fbhPmE6qAKg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fbhPmE6qAKg)
 
 ### The Trial We Do Not Know the Content Of
 

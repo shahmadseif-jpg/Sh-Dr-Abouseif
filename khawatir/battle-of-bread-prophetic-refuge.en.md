@@ -7,7 +7,7 @@ slug: "battle-of-bread-prophetic-refuge"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 11 May 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5jgVWUXIFNQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5jgVWUXIFNQ)
 
 After praising Allah and sending blessings upon the Prophet ﷺ, Dr. Ahmed began with the morning supplication: «اللهم إنا نسألك خير هذا اليوم وخير ما فيه وخير ما بعده، ونعوذ بك من شر هذا اليوم وشر ما فيه وشر ما بعده. اللهم أصلح لنا ديننا الذي هو عصمة أمرنا، وأصلح لنا دنيانا التي فيها معاشنا، وأصلح لنا آخرتنا التي إليها معادنا، واجعل الحياة زيادةً لنا في كل خير، واجعل الموت راحةً لنا من كل شر» ("O Allah, we ask You for the good of this day, the good of what is in it and the good of what comes after it, and we seek refuge in You from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, which is the safeguard of our affairs; set right for us our worldly life, in which is our livelihood; set right for us our Hereafter, to which is our return; make life an increase for us in every good, and make death a rest for us from every evil"). Then he said that today he is speaking about a new heading from the book *The Art of Dhikr and Supplication*.
 

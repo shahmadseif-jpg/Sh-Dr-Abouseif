@@ -7,7 +7,7 @@ slug: "secrets-of-prophetic-supplication-2025-05-19"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on May 19, 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zd8ux4zje2c)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Zd8ux4zje2c)
 
 We had spoken about the hardship a person endures in his day to earn his provision at the end of his day, and we mentioned that the Prophet ﷺ beautified and completed each one of our days with further supplications.
 

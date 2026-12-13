@@ -7,7 +7,7 @@ slug: "hijrah-then-and-now"
 readingMinutes: 10
 ---
 > Occasion: Summary of a Jumuʿah khutbah delivered at Dar Alhadith USA on July 3, 2026
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=KfK4gH1n3Bc)
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=KfK4gH1n3Bc)
 
 When I think about the Hijrah, the first question that comes to mind is a strange one. The Prophet Muhammad ﷺ left Makkah for Madīnah to escape the struggle over the religion. But Madīnah was there from the very beginning. Why did Allah not send him there directly, without all the hardship in Makkah? Why did He give His Prophet thirteen years of difficulty first?
 

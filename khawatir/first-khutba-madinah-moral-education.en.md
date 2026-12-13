@@ -1,5 +1,5 @@
 ---
-title: "Khatira [Moral Education through the Prophetic Biography – The Prophet's ﷺ First Sermon in Madinah] | Dr. Ahmed Abouseif"
+title: "Khatira [Moral Education through the Prophetic Biography – The Prophet's ﷺ First Sermon in Madinah] | Dr. Ahmed Mohamed Abouseif"
 subtitle: "From the weekly lessons on the Prophetic biography: three movements in the first sermon in Madinah"
 date: "2024-09-18"
 locale: "en"
@@ -7,7 +7,7 @@ slug: "first-khutba-madinah-moral-education"
 readingMinutes: 11
 ---
 > Occasion: Transcription of a khatira delivered at the weekly session of lessons on the Prophetic biography; its date is not given in the source  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=c_PVRp84tVk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=c_PVRp84tVk)
 
 This is our weekly meeting with the lessons of the biography of the Prophet ﷺ and the moral lessons we learn from it. We had gone through some of the events of the Hijrah, and I want to move ahead to the Prophet's ﷺ entry into Madinah. After the Jumuʿah the Prophet ﷺ entered Madinah, and from that day the town of Yathrib was named "the City of the Messenger ﷺ".
 

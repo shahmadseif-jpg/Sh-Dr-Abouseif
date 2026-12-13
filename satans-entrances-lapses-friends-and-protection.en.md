@@ -7,7 +7,7 @@ slug: "satans-entrances-lapses-friends-and-protection"
 readingMinutes: 21
 ---
 > Occasion: A transcription of a lecture (second half) delivered on October 11, 2018  
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=cmWXx0SSV_k)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=cmWXx0SSV_k)
 
 Let us continue what we began. We agreed in the first half of the lecture that we are speaking about "Satan's entrances," and we have not yet moved beyond the first story: the dialogue that took place between the Lord of Might, glory and exaltation be to Him, and Adam, peace be upon him, and Satan. We drew from it a number of important lessons, and I will recall the ones we need before we move on.
 

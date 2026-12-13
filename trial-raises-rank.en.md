@@ -7,7 +7,7 @@ slug: "trial-raises-rank"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 24 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I5_s5B6u1-w)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I5_s5B6u1-w)
 
 In a ḥadīth of the Prophet ﷺ, Allah decrees for a servant a rank in Paradise that he cannot reach by his deeds, so Allah afflicts him with a calamity in his person, his wealth or his child, and then grants him patience through it until he reaches that rank by means of it.[^1] In this noble text there is a healing explanation of many of the events that befall us in our lives.
 

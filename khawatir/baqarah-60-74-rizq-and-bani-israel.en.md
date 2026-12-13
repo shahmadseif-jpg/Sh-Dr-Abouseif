@@ -7,7 +7,7 @@ slug: "baqarah-60-74-rizq-and-bani-israel"
 readingMinutes: 20
 ---
 > Occasion: Transcription of a khatira delivered after Fajr on 8 May 2022  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I03IBnJaw4s)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=I03IBnJaw4s)
 
 O Allah, we ask You for pardon and well-being in our religion, our worldly life and our Hereafter. O Allah, prepare for us right guidance in our affair, and bless us in what You have provided us, and protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter. Be gentle with us, and have mercy on our weakness, and mend our brokenness, and ease our affair, and guide us to our paths, and take charge of our affair, and arrange what is in our hands, O Lord of the worlds. Fulfill our needs, and settle our debts for us, and draw Your covering over us as long as we live, and cause us to die as Muslims, O Lord of the worlds.
 

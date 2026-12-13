@@ -7,7 +7,7 @@ slug: "so-take-heed-o-people-of-insight"
 readingMinutes: 9
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en TMC Masjid el 10 de octubre de 2025.
-> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=dYxpsfdBNrc)
+> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Mohamed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=dYxpsfdBNrc)
 
 Alabado sea Allah; Lo alabamos, buscamos Su ayuda, Su guía y Su perdón, y nos refugiamos en Allah de los males de nuestras almas y de nuestras malas obras. A quien Allah guía, nadie puede extraviarlo, y a quien Él deja extraviarse, nadie puede guiarlo. Atestiguo que no hay más dios que Allah, Único, sin asociado; Suyo es el dominio y Suya es la alabanza; en Su mano están las llaves de los cielos y de la tierra, y Él tiene poder sobre todas las cosas. Atestiguo que nuestro señor y Profeta Muhammad es Su siervo, Su Profeta y Su Mensajero; que Allah lo bendiga a él, a su familia y a sus Compañeros y les conceda abundante paz. Y después, oh hermanos en el islam:
 

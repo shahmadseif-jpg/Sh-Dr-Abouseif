@@ -7,7 +7,7 @@ slug: "three-men-in-the-cave"
 readingMinutes: 7
 ---
 > Occasion: Summary of a Jumuʿah khutbah delivered on March 30, 2018.
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=Ai75pmsxgAM)
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=Ai75pmsxgAM)
 
 Praise belongs to Allah. We praise Him, seek His help and ask His forgiveness, and we ask Him to increase the blessing in this masjid and in the people who come to it. I bear witness that there is no god but Allah, and that Muḥammad ﷺ is His servant and the last of His messengers.
 

@@ -4,7 +4,7 @@ locale: "en"
 slug: "social-application"
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## The Objective of Justice: The Balance of Society's Standing
 

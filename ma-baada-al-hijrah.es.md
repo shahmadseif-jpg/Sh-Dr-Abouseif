@@ -7,7 +7,7 @@ slug: "ma-baada-al-hijrah"
 readingMinutes: 9
 ---
 > Ocasión: Resumen de una jutba del viernes pronunciada en AIA Masjid el 19 de junio de 2026.
-> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=Gvf-89LqwO0)
+> Fuente: Transcripción de una jutba en vídeo del Dr. Ahmed Mohamed Abouseif — [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=Gvf-89LqwO0)
 
 Con cada nuevo año de la Hégira, los musulmanes intercambian una misma frase: «كل عامٍ وأنتم بخير» («Que estéis bien cada año»). Corre por las lenguas y resuena en los corazones, y con ella hay en los corazones algo de esperanza. Sin embargo, entre las personas sensatas otra pregunta debería acompañar la felicitación: ¿qué viene después de la Hégira? ¿Qué sigue a estas súplicas y felicitaciones?
 

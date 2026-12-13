@@ -7,7 +7,7 @@ slug: "how-the-quran-moves-a-community"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday sermon delivered at Al-Isra Islamic Center on March 30, 2018.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=1rsrNfwZn58).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=1rsrNfwZn58).
 
 Why are we in the mosque? What do we take away from it? What do we do in our shops and homes, when we are busy and when we are free? Where are we going, and what will we leave this world with?
 

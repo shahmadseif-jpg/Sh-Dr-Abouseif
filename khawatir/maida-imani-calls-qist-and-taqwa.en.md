@@ -7,7 +7,7 @@ slug: "maida-imani-calls-qist-and-taqwa"
 readingMinutes: 7
 ---
 > Occasion: Transcription of an ʿIshāʾ khatira delivered on 20 September 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3_S4JLcBWuQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3_S4JLcBWuQ)
 
 O Allah, grant us a share of the spoils of every righteous deed, safety from every sin, the winning of Paradise, and salvation from the Fire. O Allah, be for us and not against us, make our affairs easy, and enable us to do good deeds and the means to them, O Lord of the worlds.
 

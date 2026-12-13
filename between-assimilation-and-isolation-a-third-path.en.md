@@ -7,7 +7,7 @@ slug: "between-assimilation-and-isolation-a-third-path"
 readingMinutes: 18
 ---
 > Occasion: a transcript of a lecture delivered at ICEP on July 11, 2025 (the place is given as written in the video title).
-> Source: transcription of a recorded lecture by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=teErZwZ2SfU)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=teErZwZ2SfU)
 
 I am glad to be with you again, and I ask Allah to accept from all of us. I am going to need your help tonight. As we announced, we need to decide together where our position is in this country: what we are doing here, why we are here, and what influence we can have on the community around us. Are you with me on that?
 

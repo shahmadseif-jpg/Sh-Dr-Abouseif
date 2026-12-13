@@ -7,7 +7,7 @@ slug: "our-homes-from-within"
 readingMinutes: 6
 ---
 > Occasion: Transcript of an Isha lecture delivered at Masjid Al-Ikhlas on April 17, 2026.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=0GIOiKSuKFA)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=0GIOiKSuKFA)
 
 > Note on the text: the automatic transcript of this lecture is badly damaged. Much of it is a repeated phrase and a good part of the English commentary is cut into fragments. Only what could be heard with confidence is set down here, and nothing has been added to fill the gaps.
 

@@ -7,7 +7,7 @@ slug: "gratitude-for-provision-qarun"
 readingMinutes: 7
 ---
 > Occasion: Transcription of a Fajr khatira delivered on May 20, 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Dh4j3GX5vsk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Dh4j3GX5vsk)
 
 O Allah, for Palestine and its people, gentleness, pardon, good pleasure, victory, support, and aid; O Allah, be for them a helper and an ally; O Allah, help them in what lies before them, be gentle with them, and have mercy on their weakness, O Most Merciful of the merciful; and for every oppressed person on the earth and everyone who asks You, O Possessor of Majesty and Honor.
 

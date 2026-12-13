@@ -1,13 +1,13 @@
 ---
 title: "Intention and Deed: What Allah Looks At in the Believer"
-subtitle: "Khatira [ Gatherings of Remembrance ] | Dr. Ahmed Abouseif | 20 April 2015"
+subtitle: "Khatira [ Gatherings of Remembrance ] | Dr. Ahmed Mohamed Abouseif | 20 April 2015"
 date: "2015-04-20"
 locale: "en"
 slug: "intention-and-deed-allah-looks-at-hearts"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a khatira delivered on 20 April 2015   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pnzhOumcc2s)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=pnzhOumcc2s)
 
 In the name of Allah, and blessings and peace upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, and abundant peace. To proceed:
 

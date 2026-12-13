@@ -7,7 +7,7 @@ slug: "fajr-munafiqun-infaq"
 readingMinutes: 2
 ---
 > Occasion: A Fajr khatira delivered on 22 January 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gj0ELDJN2WA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=gj0ELDJN2WA)
 
 Sūrat al-Munāfiqūn calls for a contemplative look in order to study the character of the hypocrite, and our Lord, glorified and exalted is He, gives us in this surah the full indicators so that we may understand the pattern of the hypocrites, their type, their conduct and their reactions. But let us look at one verse near the end of the surah, because it touches the lives of all of us, in the words of Allah, blessed and exalted: ﴿وَأَنفِقُوا مِن مَّا رَزَقْنَاكُم مِّن قَبْلِ أَن يَأْتِيَ أَحَدَكُمُ الْمَوْتُ فَيَقُولَ رَبِّ لَوْلَا أَخَّرْتَنِي إِلَىٰ أَجَلٍ قَرِيبٍ فَأَصَّدَّقَ وَأَكُن مِّنَ الصَّالِحِينَ﴾ ("And spend from what We have provided you before death comes to one of you and he says, 'My Lord, if only You would delay me for a short term so I would give charity and be among the righteous.'").[^1]
 

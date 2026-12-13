@@ -4,7 +4,7 @@ locale: "en"
 slug: "reformers-never-cease"
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 Great calls are born from the womb of hardship, and reforming missions rise upon the shoulders of men who know no path to despair. Reform, in its truth, is not a passing cry, nor a stirring sermon, nor an impassioned stand that blazes for an hour and then dies down; it is a long planting, a continuous striving, an attempt followed by an attempt, until God permits what He wills to sprout, and when He wills it to bear fruit, and how He wills it to reach its full reach.
 

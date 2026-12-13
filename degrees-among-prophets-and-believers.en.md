@@ -7,7 +7,7 @@ slug: "degrees-among-prophets-and-believers"
 readingMinutes: 16
 ---
 > Occasion: A transcription of a lecture delivered in Ramadan 1441 AH, on April 26, 2020
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Iy9f-UuaGtU)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Iy9f-UuaGtU)
 
 Praise be to Allah, who has blessed us with the blessing of Islam, and has poured out upon us of His goodness, His grace, His blessings and His gifts, which cannot be counted or enumerated. Rather, praise be to Allah who taught us that His blessings cannot be counted or enumerated: ﴿وَإِن تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا﴾ (And if you should count the favor of Allah, you could not enumerate it).[^12] Praise be to Allah for the blessing of fasting, for the blessing of the night prayer, for the blessing of Islam, and for the blessing of the Qur'an. Praise be to Allah who made us among those who were guided by His guidance and walked the path of His Messenger ﷺ, and who poured out upon us of what He poured out upon His righteous servants, the keeping close to the Qur'an and its people. And we ask Him, Glorified be He, to grant us understanding of His Book, and to guide us to the true tracks of His Messenger ﷺ, so that we walk behind them and on their paths, and keep to the very steps on which the Prophet ﷺ walked.
 

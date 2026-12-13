@@ -7,7 +7,7 @@ slug: "prophetic-upbringing-four-pillars"
 readingMinutes: 32
 ---
 > Occasion: A transcription of a lecture delivered at Masjid Al-Huda in Dearborn, Michigan, uploaded as a recording on July 28, 2024 (the date of delivery is not stated)
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=BHHEAkBqDuU)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=BHHEAkBqDuU)
 
 Our talk tonight, by the permission of Allah, Blessed and Exalted, is about the educational principles of the Prophetic way of upbringing. And our first question is: why do we need to get to know how the Prophet ﷺ educated people?
 

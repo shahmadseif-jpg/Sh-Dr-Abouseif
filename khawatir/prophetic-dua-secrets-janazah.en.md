@@ -7,7 +7,7 @@ slug: "prophetic-dua-secrets-janazah"
 readingMinutes: 2
 ---
 > Occasion: A Fajr khatira delivered on 19 June 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XLOWp0kVBrI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=XLOWp0kVBrI)
 
 Yesterday we spoke about some of the supplications with which the Prophet ﷺ would open his prayer, and then we moved on to the supplication of istikhāra, and how the Prophet ﷺ used these words, humbly beseeching Allah, Blessed and Exalted, in every matter of his life and in every detail of this world.
 

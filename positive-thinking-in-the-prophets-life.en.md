@@ -7,7 +7,7 @@ slug: "positive-thinking-in-the-prophets-life"
 readingMinutes: 16
 ---
 > Occasion: A transcription of a lecture delivered after the Isha prayer and the night prayer (qiyām) on October 28, 2016   
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yY54qB1YwSA)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=yY54qB1YwSA)
 
 Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and Messenger, our master Muhammad ﷺ, and upon his family and Companions. May Allah welcome you and bless your steps to this blessed place, and I ask Allah, the Most High, the Almighty, that just as He has gathered us in this world upon obedience to Him and upon what pleases Him, He gather us in Paradise.
 

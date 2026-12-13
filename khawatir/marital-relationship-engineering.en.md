@@ -1,13 +1,13 @@
 ---
 title: "Fajr Khatira [The Engineering of the Relationship Between Spouses]"
-subtitle: "Fajr khatira | Dr. Ahmed Abouseif | 23 June 2026"
+subtitle: "Fajr khatira | Dr. Ahmed Mohamed Abouseif | 23 June 2026"
 date: "2026-06-23"
 locale: "en"
 slug: "marital-relationship-engineering"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 23 June 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3tqgagscQxQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3tqgagscQxQ)
 
 Inner peace between spouses is something a person builds by his own will, or tears down by his own will. In the verses recited to us in the Fajr prayer, the Lord of the worlds, glorified and exalted be He, addresses His Prophet ﷺ, saying: ﴿يَا أَيُّهَا النَّبِيُّ لِمَ تُحَرِّمُ مَا أَحَلَّ اللَّهُ لَكَ﴾ (O Prophet, why do you prohibit what Allah has made lawful for you), and this is a first question. Then comes the second: ﴿تَبْتَغِي مَرْضَاتَ أَزْوَاجِكَ﴾ (seeking the approval of your wives). Seeking the approval of the wives is a psychological matter for the Prophet ﷺ, meaning that he wants to please his wives; and contentment is something a person builds within himself, so that he sees everything in the other party as good, or sees everything in them as bad.
 

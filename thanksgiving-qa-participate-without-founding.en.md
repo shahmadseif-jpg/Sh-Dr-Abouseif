@@ -7,7 +7,7 @@ slug: "thanksgiving-qa-participate-without-founding"
 readingMinutes: 6
 ---
 > Occasion: A transcription of a lecture (question and answer) delivered on November 23, 2017, which is the continuation of the preceding lecture
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=_lNplk8bwnw)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=_lNplk8bwnw)
 
 Some of these social occasions are good: I may have a social occasion that carries a good significance. And I may have another social occasion that may carry a bad significance, like Halloween: what is its origin and what are its details, which devils and which spirits, and are you going in this direction or that one?
 

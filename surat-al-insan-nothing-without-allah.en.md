@@ -7,7 +7,7 @@ slug: "surat-al-insan-nothing-without-allah"
 readingMinutes: 22
 ---
 > Occasion: Transcript of a class delivered at AIA on March 31, 2026
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=c-6XjRL-Zfk)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=c-6XjRL-Zfk)
 
 Why are we here? We announced that we would talk about the Book of Allah, and that means we are talking about the most important thing in our lives. So let me begin with a question for you. What is the importance of the Qur’an? Answer from what you know, or from what you think.
 

@@ -1,13 +1,13 @@
 ---
 title: "Man's Purpose and Station from the Story of Adam in al-Baqarah"
-subtitle: "Qur'anic Reflections After Fajr | Sūrat al-Baqarah 26–39 | Dr. Ahmed Abouseif | 6 May 2022"
+subtitle: "Qur'anic Reflections After Fajr | Sūrat al-Baqarah 26–39 | Dr. Ahmed Mohamed Abouseif | 6 May 2022"
 date: "2022-05-06"
 locale: "en"
 slug: "baqarah-26-39-purpose-station-adam"
 readingMinutes: 10
 ---
 > Occasion: Transcription of a Qur'anic khatira after Fajr delivered on 6 May 2022   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=66DK6MZs7HQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=66DK6MZs7HQ)
 
 Dr. Ahmed opened his khatira with blessings and peace upon the Prophet ﷺ, then with a supplication: O Allah, we ask You for pardon, mercy, forgiveness and good pleasure. O Allah, grant us refuge from disgrace in this world and from the punishment of the Hereafter, and do not set over us, because of our sins, those who do not fear You regarding us and do not have mercy on us. Draw Your veil over us, envelop us in Your pardon, and be gentle with us through Your generosity. O Allah, we seek refuge in You from worry and grief, we seek refuge in You from incapacity and laziness, we seek refuge in You from cowardice and stinginess, and we seek refuge in You from being overcome by debt and from the domination of men, through Your mercy, O Lord of the worlds.
 

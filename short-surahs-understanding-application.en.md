@@ -7,7 +7,7 @@ slug: "short-surahs-understanding-application"
 readingMinutes: 4
 ---
 > Occasion: a khatira delivered at Bayt Al-Karim on May 11, 2026.
-> Source: a transcript of a recorded khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=53UpJP5aVEY)
+> Source: a transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=53UpJP5aVEY)
 
 Today, God willing, we have a short talk about what we studied a few days ago: what is the difference between two words that look alike, and yet are worlds apart?[^1]
 

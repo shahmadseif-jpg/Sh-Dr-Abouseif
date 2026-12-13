@@ -7,7 +7,7 @@ slug: "surat-fatir-opening-praise"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 7 October 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=S0-BX_VDTJY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=S0-BX_VDTJY)
 
 Sūrat Fāṭir, and what will make you know what Sūrat Fāṭir is! Every verse of it needs pauses.
 

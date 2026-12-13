@@ -4,7 +4,7 @@ locale: "en"
 slug: "tafsir-and-its-siblings"
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## First: Objective-Based Tafsīr and "the Objectives of the Qur'an"
 

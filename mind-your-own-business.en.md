@@ -7,7 +7,7 @@ slug: "mind-your-own-business"
 readingMinutes: 10
 ---
 > Occasion: Transcription of a Fajr khatira delivered at the American Imams Academy (AIA) on July 19, 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fHyNInWqLtw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=fHyNInWqLtw)
 
 After asking Allah for the best of the day and the best of what is in it and the best of what follows it, and for the soundness of religion, this world and the Hereafter, and that He prepare for us right guidance in our affair, we move on to the twelfth ḥadīth of the book "Jāmiʿ al-ʿUlūm wa-l-Ḥikam," which is the ḥadīth of Abū Hurayrah (may Allah be pleased with him), who said: The Messenger of Allah ﷺ said: «مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ» (Part of the excellence of a person's Islam is his leaving that which does not concern him).
 

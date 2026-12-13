@@ -4,7 +4,7 @@ locale: "en"
 slug: "companions-and-knowledge"
 ---
 
-*An educational reading of the scholarly method of the first generation, and how it bore the inheritance of prophethood. By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy (AIA).*
+*An educational reading of the scholarly method of the first generation, and how it bore the inheritance of prophethood. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy (AIA).*
 
 In the first Muslim society, knowledge was never a cultural pursuit detached from life, nor a body of learning sought for the mere luxury of the intellect or for social prestige. In the awareness of the Companions it was the very root of the religion, the spirit of the Message, and the bridge of guidance between heaven and earth. From this conviction there grew, in the school of prophethood, a scholarly experience so singular that history has known no equal to it; for there graduated from it a generation that combined the honor of receiving knowledge, the sincerity of understanding it, the trustworthiness of transmitting it, and a sublime readiness to sacrifice in order to attain it, preserve it, and convey it.
 

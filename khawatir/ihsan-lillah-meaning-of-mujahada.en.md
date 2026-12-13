@@ -7,7 +7,7 @@ slug: "ihsan-lillah-meaning-of-mujahada"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 4 August 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8JgztLi0tOk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8JgztLi0tOk)
 
 Today's Fajr prayer was concluded with the words of the Exalted: ﴿وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ﴾ (And those who strive for Us, We will surely guide them to Our ways; and indeed Allah is with the doers of good).[^1] And I truly wonder: what kind of striving (mujāhada) did the Lord of the worlds, glory be to Him, the Exalted, intend as He concludes this blessed surah for us?
 

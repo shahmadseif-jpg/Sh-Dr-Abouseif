@@ -7,7 +7,7 @@ slug: "angels-in-our-lives"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 1 January 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=kHbqUnUfIJg)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=kHbqUnUfIJg)
 
 At the beginning of Sūrat al-Shūrā there is a particular discussion of the angels, and of how they seek forgiveness for those on earth.[^1] And you reflect on this great Qur'anic scene: why do the angels come to seek forgiveness for those on earth? You find no answer except that it is one of the forms of the mercy of Allah, Blessed and Exalted, toward human beings.
 

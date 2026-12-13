@@ -4,7 +4,7 @@
 
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### Opening: A Mosque Without Memory
 
@@ -140,6 +140,6 @@ Then choose one disease you all agree is the most dangerous, and work on remedyi
 
 ---
 
-*Written by Imam Dr. Ahmed Mohamed Ali Abouseif — Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University, former Director of the General Department of Religious Guidance at the Egyptian Ministry of Awqāf, and Founder and President of the American Imams Academy in Plano, Texas.*
+*Written by Imam Dr. Ahmed Mohamed Abouseif — Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University, former Director of the General Department of Religious Guidance at the Egyptian Ministry of Awqāf, and Founder and President of the American Imams Academy in Plano, Texas.*
 
 *Episode Three of the series "The Imam in the West — A School in Crafting the Leader."*

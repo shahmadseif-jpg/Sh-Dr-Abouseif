@@ -7,7 +7,7 @@ slug: "pauses-with-surat-al-furqan"
 readingMinutes: 20
 ---
 > Occasion: A transcription of a lecture delivered on November 7, 2019, as part of Reflections on Surat al-Furqan
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nHKcu1aWfe0)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=nHKcu1aWfe0)
 
 Praise be to Allah, and peace and blessings upon His servant, His Prophet and His Messenger, our master Muhammad, and upon his family and Companions, with abundant peace. O Allah, we ask You for the good of this gathering and its blessing, and we ask You for sincerity in word and deed, truthfulness in intention, excellence in performance, well-being of hearts and bodies, soundness of minds, Your covering and the continuance of Your covering. To proceed:
 

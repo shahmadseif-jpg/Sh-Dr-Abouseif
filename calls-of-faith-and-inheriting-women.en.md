@@ -7,7 +7,7 @@ slug: "calls-of-faith-and-inheriting-women"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture (the Isha lesson) delivered at AIA on July 14, 2026   
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=U6ljD4b2Hfk)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=U6ljD4b2Hfk)
 
 The speaker was at the close of a supplication he was making: «…نا بالقولِ الثابت في الحياة الدنيا وفي الآخرة» (…us with the firm word in this worldly life and in the Hereafter), "and on the day the witnesses stand," then: «ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا، وثبّت اللهم على الحق أقدامنا، واهدنا سبلنا، وأجرنا من خزي الدنيا وعذاب الآخرة، يا رب العالمين» (Our Lord, forgive us our sins and our excess in our affairs, make our feet firm, O Allah, upon the truth, guide us to our paths, and protect us from disgrace in this world and the punishment of the Hereafter, O Lord of the worlds).[^1]
 

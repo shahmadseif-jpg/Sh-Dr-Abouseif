@@ -7,7 +7,7 @@ slug: "seeking-help-from-allah-alone"
 readingMinutes: 6
 ---
 > Occasion: A summary of a Friday khutbah delivered at AlIman on December 19, 2025
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dMf_5LWRTPo)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dMf_5LWRTPo)
 
 > Editor's note: This text summarizes what could be established from the lecture and is not a verbatim transcript; no explanation that was not in the lecture has been added.
 

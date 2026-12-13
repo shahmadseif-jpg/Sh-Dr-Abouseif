@@ -7,7 +7,7 @@ slug: "calls-to-faith-baqarah-worship-and-transactions"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture delivered after the ʿIshāʾ prayer at AIA on May 5, 2026, part of the series "Calls to Faith in the Qur’an" (12)
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=QTXwx7cMj94)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=QTXwx7cMj94)
 
 > Editor's note: This text summarizes what could be established from the lecture, which consists mostly of recited verses; no explanation that was not in the lecture has been added.
 

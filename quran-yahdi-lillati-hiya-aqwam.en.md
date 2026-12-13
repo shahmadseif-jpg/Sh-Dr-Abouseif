@@ -7,7 +7,7 @@ slug: "quran-yahdi-lillati-hiya-aqwam"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 12 September 2026
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=VAE93ibMC4I)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=VAE93ibMC4I)
 
 Allah, Blessed and Exalted, said in Sūrat al-Isrāʾ: ﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾ (“Indeed, this Qur'an guides to that which is most upright”).[^1] “Aqwam” comes from qiyām and qawām, meaning without any crookedness. And the Qur'an guides people who want guidance and who seek, through it, the bounty of Allah, Glory be to Him.
 

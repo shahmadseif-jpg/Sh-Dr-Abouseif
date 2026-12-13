@@ -7,7 +7,7 @@ slug: "calls-to-faith-baqarah-infaq"
 readingMinutes: 5
 ---
 > Occasion: A transcription of a lecture after the Isha prayer, delivered at AIA on April 21, 2026, as part of the series "The Calls to Faith in the Qur'an" (episode 8)   
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=n2K8yctI_Yo)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=n2K8yctI_Yo)
 
 > Editor's note: This transcript contains clearly spoken verses and short passages of the speaker's words, interspersed with fragmentary English phrases and side remarks in colloquial Arabic. Only what is established as spoken has been kept, in the order in which it came, and nothing the speaker did not say has been added by way of explanation.
 

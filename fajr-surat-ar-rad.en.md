@@ -7,7 +7,7 @@ slug: "fajr-surat-ar-rad"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 17 November 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Sng5d0SEwuo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Sng5d0SEwuo)
 
 We open with a supplication: that Allah bless us in what He has provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment by His mercy in this world and the Hereafter, and that He save us from disgrace in this world and from the punishment of the Hereafter. The Doctor prayed that Allah continue His gentleness and be gentle with our people in Palestine, have mercy on their weakness, pardon their stumbles, make them firm with the firm word, support them with aid from Himself, and inspire them with their right guidance, so that He neither disgraces them nor exposes them nor gives His enemy and their enemy power over them. Then he greeted the noble, blessed faces, and asked Allah to write for us and for them the causes of good in this world and the Hereafter.
 

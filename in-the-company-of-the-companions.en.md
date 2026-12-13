@@ -7,7 +7,7 @@ slug: "in-the-company-of-the-companions"
 readingMinutes: 35
 ---
 > Occasion: Transcript of a lecture delivered at WCIC on October 2, 2026.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=0C66PgkEPPw)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=0C66PgkEPPw)
 
 Alhamdulillah. My dear brothers and sisters in Islam, it is my pleasure to be with you tonight, with these beautiful faces that came only for the sake of Allah, to sit in a mosque, in one of the houses of Allah. You spent your time and your miles and your gas to be here, and I ask Allah to reward every one of you. Tonight our subject is the company of the Companions, the Companions of the Prophet Muhammad ﷺ.
 

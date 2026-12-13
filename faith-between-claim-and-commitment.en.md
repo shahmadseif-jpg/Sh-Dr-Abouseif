@@ -7,7 +7,7 @@ slug: "faith-between-claim-and-commitment"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday sermon delivered at Al-Huda Mosque on September 12, 2025.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=p05Ep4HCDR8).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=p05Ep4HCDR8).
 
 By the Quran's measure, faith is the one cause of happiness in worldly life and bliss in the Hereafter. Its equation is brief and allows no appeal, in the meaning of the verse: “Whoever turns away from My remembrance will have a life of hardship” [Ta-Ha 20:124].
 

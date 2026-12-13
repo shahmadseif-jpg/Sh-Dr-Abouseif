@@ -7,7 +7,7 @@ slug: "calls-to-faith-taqwa"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture delivered after the ʿIshāʾ prayer at AIA on June 16, 2026, as part of the series "Calls to Faith in the Qur’an" (16)
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=K0sc6y1468w)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=K0sc6y1468w)
 
 > Editor's note: This text summarizes what could be established from the lecture, which consists mostly of recited verses; no explanation that was not in the lecture has been added.
 

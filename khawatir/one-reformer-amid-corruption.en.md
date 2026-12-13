@@ -7,7 +7,7 @@ slug: "one-reformer-amid-corruption"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 30 July 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8QnpY65L20s)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=8QnpY65L20s)
 
 Today, two scenes from the Noble Qur'an were presented to us, scenes before which the Muslim mind pauses to consider the dimensions of these words that the Lord of the worlds, glory be to Him, the Exalted, sets before us.
 

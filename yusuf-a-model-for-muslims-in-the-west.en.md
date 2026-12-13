@@ -7,7 +7,7 @@ slug: "yusuf-a-model-for-muslims-in-the-west"
 readingMinutes: 6
 ---
 > Occasion: Summary of a Jumuʿah khutbah delivered at Masjid Salahadeen of North Texas on May 2, 2025
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=7Z8iT8Qoh9E)
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=7Z8iT8Qoh9E)
 >
 > The title is inferred from the content of the khutbah. The recording begins mid-khutbah.
 

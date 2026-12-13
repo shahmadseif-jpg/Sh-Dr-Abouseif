@@ -9,7 +9,7 @@ episode: 5
 readingMinutes: 14
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Entrada: el análisis sintáctico en el texto, y el análisis sintáctico en el acontecimiento
 

@@ -7,7 +7,7 @@ slug: "parable-of-worldly-life-rain"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 19 July 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6tXPiLULbgI)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6tXPiLULbgI)
 
 ### A Parable Repeated Twice
 

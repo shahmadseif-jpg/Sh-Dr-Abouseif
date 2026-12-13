@@ -7,7 +7,7 @@ slug: "trials-are-the-doors-of-gifts"
 readingMinutes: 9
 ---
 > Occasion: A transcription of a lecture delivered in Union, New Jersey on May 18, 2024
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5PYhHpn0SEM)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=5PYhHpn0SEM)
 
 Peace be upon you, and the mercy of Allah and His blessings. Praise be to Allah, and peace and blessings upon the servant and Messenger of Allah, our master and our Prophet Muḥammad, may Allah bless him, his family and his Companions, and grant them abundant peace. O Allah, we ask You for pardon and well-being in our religion, our worldly life and our hereafter. O Allah, prepare for us right guidance in our affair, bless us in what You have provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the next, by Your mercy and good pleasure, O Lord of the worlds.
 

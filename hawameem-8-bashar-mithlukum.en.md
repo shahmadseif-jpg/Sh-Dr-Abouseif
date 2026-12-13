@@ -7,7 +7,7 @@ slug: "hawameem-8-bashar-mithlukum"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a khatira delivered on 3 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3pTzpW8eQ5I)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3pTzpW8eQ5I)
 
 This khatira is from the series on the "Ḥawāmīm," that is, the surahs that begin with "Ḥā Mīm." In it he referred to Sūrat Ghāfir and what it contains of Pharaoh and Mūsā, peace be upon him, then recited: ﴿فَلَمْ يَكُ يَنْفَعُهُمْ إِيمَانُهُمْ لَمَّا رَأَوْا بَأْسَنَا﴾ (But their belief did not benefit them once they saw Our punishment) ﴿سُنَّتَ اللَّهِ الَّتِي قَدْ خَلَتْ فِي عِبَادِهِ﴾ (The established way of Allah which has preceded among His servants).[^1]
 

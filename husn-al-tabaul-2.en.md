@@ -7,7 +7,7 @@ slug: "husn-al-tabaul-2"
 readingMinutes: 11
 ---
 > Occasion: A summary of a Friday khuṭbah delivered at the American Imams Academy Masjid on May 3, 2024.
-> Source: A transcription of a video khuṭbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=rKq1djEU7MY)
+> Source: A transcription of a video khuṭbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=rKq1djEU7MY)
 
 Praise be to Allah; we praise Him, seek His help, seek His guidance and seek His forgiveness, and we seek refuge in Allah from the evils of our souls and from our bad deeds. Whomever Allah guides, none can lead astray, and whomever He leaves astray, none can guide. We bear witness that there is no god but Allah alone, without partner, and that Muhammad is His servant, His Prophet and His Messenger ﷺ. To proceed:
 

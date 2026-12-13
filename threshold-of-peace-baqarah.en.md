@@ -4,7 +4,7 @@ locale: "en"
 slug: "threshold-of-peace-baqarah"
 ---
 
-*A purpose-oriented, structural reading of the central axis of Sūrat al-Baqara, revealing how the longest sura of the Qurʾan turns upon the verse ﴿Enter into peace wholly﴾. By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*A purpose-oriented, structural reading of the central axis of Sūrat al-Baqara, revealing how the longest sura of the Qurʾan turns upon the verse ﴿Enter into peace wholly﴾. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ## Introduction
 

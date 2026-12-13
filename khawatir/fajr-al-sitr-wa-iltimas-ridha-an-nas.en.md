@@ -1,5 +1,5 @@
 ---
-title: "Fajr Khatira | Dr. Ahmed Abouseif | 9 September 2025"
+title: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | 9 September 2025"
 subtitle: "Concealment is from Allah, and seeking people's approval is bankruptcy"
 date: "2025-09-09"
 locale: "en"
@@ -7,7 +7,7 @@ slug: "fajr-al-sitr-wa-iltimas-ridha-an-nas"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 9 September 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dBgEbBKv2ko)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dBgEbBKv2ko)
 
 O Allah, make life an increase for us in every good, and make death a relief for us from every evil. O Allah, do not let us taste the taste of our own selves; keep us firm upon guidance, and mend our brokenness, O Most Merciful of the merciful. O Allah, You are the Subtle, the Loving, the Benevolent, the Merciful; envelop us in Your grace and mercy, and draw Your covering over us in both abodes, O Lord, O Bestower, O Possessor of Majesty and Honour.
 

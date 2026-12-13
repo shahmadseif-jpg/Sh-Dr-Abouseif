@@ -7,7 +7,7 @@ slug: "shaping-the-future"
 readingMinutes: 9
 ---
 > Occasion: A summary of a Friday sermon delivered on September 28, 2018.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=hy3lMEAKe7Q).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=hy3lMEAKe7Q).
 
 All praise belongs to Allah. We praise Him and seek His help, guidance and forgiveness. We seek refuge in Allah from the evil within ourselves and from our wrongful deeds. I bear witness that there is no god but Allah alone, with no partner. His is all sovereignty and all praise. In His hand are the keys of the heavens and the earth, and He has power over all things. I bear witness that our master and Prophet Muhammad is His servant and Messenger, His chosen one from among His creation and His beloved. He conveyed the message, fulfilled the trust and gave sincere counsel to the community. Through him Allah lifted its distress. May Allah grant him the best reward on our behalf and on behalf of the Muslim community. To continue:
 

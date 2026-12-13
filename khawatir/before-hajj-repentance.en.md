@@ -7,7 +7,7 @@ slug: "before-hajj-repentance"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a khatira delivered on 6 August 2018   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=U5Jh3v5I0DQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=U5Jh3v5I0DQ)
 
 These days people are busy with the works of Ḥajj, those whom Allah, the Most High, has chosen to visit His House. And we ask Allah, mighty and majestic, to complete the affair of every longing person, to bring the pilgrims to 'Arafāt, and to establish their faith for them.
 

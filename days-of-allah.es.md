@@ -9,7 +9,7 @@ episode: 7
 readingMinutes: 15
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
 
 ### Entrada: «Y recuérdales los Días de Dios»
 
@@ -121,6 +121,6 @@ Y el cierre de estas lecciones es que la pandemia no vino sino para recordarnos 
 
 ¡Oh, Dios! Te pedimos la salud mientras nos hagas vivir, Te pedimos el buen final, Te pedimos el velo en el mundo y la otra vida, y el perdón y la salud en nuestra religión, nuestro mundo y nuestra otra vida. Dispón para nosotros, de nuestro asunto, una buena dirección, bendícenos lo que nos has provisto, y presérvanos del castigo del Fuego.
 
-> Este artículo está adaptado de un sermón del viernes que pronunció el shayj Dr. Ahmed Abouseif un año después del comienzo de la pandemia de coronavirus, que recuerda los «Días de Dios» que pasan sobre la humanidad y descubren Sus leyes magnas, y extrae de ella seis lecciones para el corazón reflexivo.
+> Este artículo está adaptado de un sermón del viernes que pronunció el shayj Dr. Ahmed Mohamed Abouseif un año después del comienzo de la pandemia de coronavirus, que recuerda los «Días de Dios» que pasan sobre la humanidad y descubren Sus leyes magnas, y extrae de ella seis lecciones para el corazón reflexivo.
 
 [^1]: Nota del editor: Esto describe la calma aparente de las calles durante el confinamiento, no un dato estadístico general; la delincuencia no cesó en ese periodo, y las estadísticas de criminalidad del FBI de 2020 informaron de que los homicidios en los Estados Unidos aumentaron en torno a un 29,4 % respecto del año anterior. Ello no significa que el confinamiento mismo causara ese aumento.

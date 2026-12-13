@@ -7,7 +7,7 @@ slug: "fa-la-qtahama-al-aqabah"
 readingMinutes: 7
 ---
 > Occasion: A summary of a Friday sermon delivered at Dearborn Mosque on March 7, 2025.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=6mTEGCTy72Q).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=6mTEGCTy72Q).
 
 Imagine a hungry child looking at his father and asking, “Father, aren't we Muslims?” “Yes, my son,” he replies. “Then why are we in this condition?” His father answers, “Allah is testing us through this hunger.” The child asks again, “Father, didn't Allah command the community to help one another?” “Yes.” “Then where is the Muslim community?” Can we expect a child in this position to keep his sense of belonging to his faith when the people of that faith have abandoned him?
 

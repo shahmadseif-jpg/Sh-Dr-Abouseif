@@ -9,7 +9,7 @@ episode: 5
 readingMinutes: 14
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### An Opening: Parsing in the Sentence, and Parsing in the Event
 

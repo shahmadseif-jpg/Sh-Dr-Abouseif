@@ -7,7 +7,7 @@ slug: "fajr-sirr-prophetic-dua"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 17 June 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=4160WBNwTWA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=4160WBNwTWA)
 
 In this khatira I pause at topics from the book *The Art of Remembrance and Supplication and the Reality of "Glory Be to Allah"*, and I am keen to complete this book even though we are only picking out some of its topics, for what it says is very important, because it helps toward greater attachment to Allah, Blessed and Exalted.
 

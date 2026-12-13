@@ -7,7 +7,7 @@ slug: "ahd-ma-allah-wa-nabi"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a video khatira (the date of delivery was not stated)  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=d7lNkO8MRM8)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=d7lNkO8MRM8)
 
 ### The first covenant
 

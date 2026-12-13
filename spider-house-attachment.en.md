@@ -6,7 +6,7 @@ slug: "spider-house-attachment"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 24 September 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=LKfY3fF6vGY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=LKfY3fF6vGY)
 
 And grant us right guidance in our affairs, bless us in what You have provided for us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by Your mercy and good pleasure, Your kindness and generosity, O Lord of the worlds. Turn to us in forgiveness and guide us, spread Your covering over us, preserve for us Your well-being, and make us secure in ourselves and our families. O Allah, do not try us with more evil deeds, and forgive us what You know better than we, O Most Merciful of the merciful, keep us firm upon guidance, and mend our hearts with greater nearness to You.
 

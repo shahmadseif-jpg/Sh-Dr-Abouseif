@@ -7,7 +7,7 @@ slug: "servitude-between-station-and-claim"
 readingMinutes: 23
 ---
 > Occasion: A transcription of a lecture delivered at Masjid al-Qassam in Florida on October 11, 2025
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=hSNn_TILa_8)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=hSNn_TILa_8)
 
 We open with praise: Praise be to Allah, who created and proportioned, who decreed and guided; praise be to Allah, who brought forth the pasture; praise be to Allah in all our affairs. To Him belongs praise in this life and the next, and to Him belongs praise on the day the heavens and the earth stand before Him on the Day of Resurrection. «اللهم لك الحمد حمدًا كثيرًا طيبًا مباركًا، اللهم لك الحمد على ما أنعمتَ وعلى ما تفضّلتَ، لك الحمد حتى ترضى، ولك الحمد إذا رضيتَ» (O Allah, to You belongs much praise, good and blessed; O Allah, to You belongs praise for what You have bestowed and what You have granted; to You belongs praise until You are pleased, and to You belongs praise when You are pleased).
 

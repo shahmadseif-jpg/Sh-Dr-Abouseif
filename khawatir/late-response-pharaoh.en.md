@@ -7,7 +7,7 @@ slug: "late-response-pharaoh"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 12 November 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=HRGL9ZQprlM)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=HRGL9ZQprlM)
 
 ### The Late Response
 

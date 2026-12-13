@@ -1,13 +1,13 @@
 ---
 title: "The Horizons of Allah's Power: What Is Asked of Us After We Hear the Verses?"
-subtitle: "Fajr Khatira [ The Horizons of Allah's Power ] | Dr. Ahmed Abouseif | 27 October 2025 (No. 244)"
+subtitle: "Fajr Khatira [ The Horizons of Allah's Power ] | Dr. Ahmed Mohamed Abouseif | 27 October 2025 (No. 244)"
 date: "2025-10-27"
 locale: "en"
 slug: "horizons-of-gods-power"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 27 October 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=L6deEeY4voM)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=L6deEeY4voM)
 
 And we seek refuge in You, our Lord, from the evil of this day, the evil of what is in it and the evil of what comes after it. O Allah, set right for us our religion, our worldly life and our Hereafter, and prepare for us right guidance in our affair, and preserve for us the well-being of our hearts and make our souls secure. O Allah, we ask You to absolve us of every form of shirk, to deliver us from every wrong, and to preserve for us the well-being of faith in full. O Allah, amen, O Lord of the worlds.
 

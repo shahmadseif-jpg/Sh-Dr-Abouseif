@@ -266,4 +266,4 @@ Y, al presentarse esta ponencia como una etapa fundacional, abre un horizonte pa
 
 ---
 
-*Pedimos a Dios el éxito y nos refugiamos en Él del fracaso. Escrito por: Dr. Ahmed Abouseif — en los recintos de la Mezquita Sagrada, La Meca.*
+*Pedimos a Dios el éxito y nos refugiamos en Él del fracaso. Escrito por: Dr. Ahmed Mohamed Abouseif — en los recintos de la Mezquita Sagrada, La Meca.*

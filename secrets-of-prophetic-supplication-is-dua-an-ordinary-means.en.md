@@ -7,9 +7,9 @@ slug: "secrets-of-prophetic-supplication-is-dua-an-ordinary-means"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 8 June 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tT99WmW38ck)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tT99WmW38ck)
 
-In this khatira Dr. Ahmed Abouseif continued what he had begun on the art of remembrance and supplication, or the secrets of the prophetic supplication, under the title: Is supplication one of the ordinary means?
+In this khatira Dr. Ahmed Mohamed Abouseif continued what he had begun on the art of remembrance and supplication, or the secrets of the prophetic supplication, under the title: Is supplication one of the ordinary means?
 
 ### The Supplication of Noah, Peace Be Upon Him
 

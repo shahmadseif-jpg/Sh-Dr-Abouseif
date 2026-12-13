@@ -1,13 +1,13 @@
 ---
 title: "Not a Slave but a Servant by Choice: Walking the Straight Path"
-subtitle: "Isha Khatira | Dr. Ahmed Abou Seif | October 29, 2025 (series no. 242)"
+subtitle: "Isha Khatira | Dr. Ahmed Mohamed Abouseif | October 29, 2025 (series no. 242)"
 date: "2025-10-29"
 locale: "en"
 slug: "servant-not-slave-straight-path"
 readingMinutes: 8
 ---
 > Occasion: Transcript of an Isha khatira delivered on October 29, 2025.
-> Source: Transcript of a recorded khatira by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=7OqBr1fHglM)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=7OqBr1fHglM)
 
 The verses recited to us in the prayer lead us to an ayah just before the one we stopped at, in which Allah teaches His Prophet ﷺ a lesson and gives him a specific task: He tells him to say something, to announce it, to repeat it to the people.[^1] I do not want to translate those words so much as reach for what they mean.
 

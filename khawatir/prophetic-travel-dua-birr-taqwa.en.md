@@ -7,7 +7,7 @@ slug: "prophetic-travel-dua-birr-taqwa"
 readingMinutes: 6
 ---
 > Occasion: Transcription of a Fajr khatira delivered on May 22, 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tSZ9uCRQ-Vk)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=tSZ9uCRQ-Vk)
 
 O Allah, deliverance for Your oppressed servants on the earth, O Lord of the worlds, and an answer for Your servants who seek Your protection; O Allah, make them firm, help them, ease what lies before them, and fulfill their needs. And now, we are on the journey of travel as we began in our talks about the supplications of the Prophet ﷺ.
 

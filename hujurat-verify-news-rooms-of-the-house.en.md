@@ -7,7 +7,7 @@ slug: "hujurat-verify-news-rooms-of-the-house"
 readingMinutes: 9
 ---
 > Occasion: Transcription of an Isha khatira delivered on 20 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=jz0VIfLiMlM)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=jz0VIfLiMlM)
 
 Glory be to Allah, in the verses that were recited to us is a complete method for building a cohesive society. The first thing the reciter began to recite was the saying of Allah, the Exalted: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ﴾ (“O you who believe, if there comes to you a transgressor with news, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.”)[^1]. This verse awakens in us a set of human faculties, so focus with me for a moment.
 

@@ -7,7 +7,7 @@ slug: "sharh-sadr-expanded-heart"
 readingMinutes: 8
 ---
 > Occasion: Transcript of an Isha khatira delivered on September 7, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=OHJ02kraSJs)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=OHJ02kraSJs)
 
 One of the greatest blessings God gave to the Prophet Muhammad ﷺ is mentioned in the surah we recited in the second rak'ah. Do you remember it? What does the word *sharh* mean in Arabic? Expansion. And expansion carries two meanings: opening, and making bigger.[^1]
 

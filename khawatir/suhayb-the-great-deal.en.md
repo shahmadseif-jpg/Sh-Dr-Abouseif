@@ -7,7 +7,7 @@ slug: "suhayb-the-great-deal"
 readingMinutes: 10
 ---
 > Occasion: Transcript of an Isha khatira delivered on October 7, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=fdoPS9I_IZw)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=fdoPS9I_IZw)
 
 Tonight, God willing, we continue speaking about one of the Companions. The purpose is to inspire ourselves to imitate such people, to act as they acted, to carry the same conduct, and to draw closer to the Prophet Muhammad ﷺ. They were close to him physically, and we cannot be. But at least we can feel that he is with us, as God, glory be to Him, described in the Qur'an: the Prophet ﷺ is among you, and he is meant to be within you, not merely around you.[^1] How do we reach that position? When we feel that we are acting like him and imitating him ﷺ.
 

@@ -7,7 +7,7 @@ slug: "seven-who-complete-one-another"
 readingMinutes: 9
 ---
 > Occasion: A transcription of a lecture delivered on November 26, 2017
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WTKls6JszTw)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=WTKls6JszTw)
 
 O Allah, we ask You for the good of this night, the good of what it holds and the good of what follows it, and we seek refuge in You from its evil, the evil of what it holds and the evil of what follows it, by a mercy and honor from You, O Lord of the worlds. O Allah, we ask You for pardon and well-being in our religion, our worldly life and our hereafter. O Allah, prepare for us right guidance in our affair, preserve for us the well-being of our hearts, make us firm upon the truth, make us content with Your pleasure, and overlook our misdeeds and our errors, by a mercy, kindness and generosity from You, O Lord of the worlds.
 

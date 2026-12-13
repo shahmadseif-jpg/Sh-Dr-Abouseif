@@ -7,7 +7,7 @@ slug: "hearts-and-deeds"
 prayer: "fajr"
 videoUrl: "https://youtu.be/pnzhOumcc2s"
 readingMinutes: 3
-author: "Dr. Ahmed Abouseif"
+author: "Dr. Ahmed Mohamed Abouseif"
 ---
 
 En el nombre de Dios, y que la paz y las bendiciones de Dios sean sobre el siervo de Dios Altísimo, Su Profeta y Mensajero —nuestro señor y Profeta Muhammad ﷺ, su familia, y sus compañeros.

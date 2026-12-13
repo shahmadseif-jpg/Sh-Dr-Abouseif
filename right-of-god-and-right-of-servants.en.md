@@ -6,8 +6,8 @@ locale: "en"
 slug: "right-of-god-and-right-of-servants"
 readingMinutes: 16
 ---
-> Occasion: A transcription of a lecture delivered on October 6, 2017, in which Dr. Ahmed Abouseif returned to the discussion of the ḥadīth after some brothers asked him to explain it in detail
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6VqlvcaeNa0)
+> Occasion: A transcription of a lecture delivered on October 6, 2017, in which Dr. Ahmed Mohamed Abouseif returned to the discussion of the ḥadīth after some brothers asked him to explain it in detail
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6VqlvcaeNa0)
 
 After praising Allah and invoking blessings on His Prophet ﷺ, we open with a supplication: that Allah gather us in His house upon obedience to Him, then gather us in Paradise, that He write our time in the scales of our good deeds, make our deeds sincerely for His sake, prepare for us right guidance in our affair, and preserve for us the soundness of our hearts, the security of our souls and the safety of our chests.
 

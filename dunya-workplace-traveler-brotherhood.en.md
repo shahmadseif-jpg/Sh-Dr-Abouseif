@@ -7,7 +7,7 @@ slug: "dunya-workplace-traveler-brotherhood"
 readingMinutes: 12
 ---
 > Occasion: Transcript of an Isha khatira delivered at Bayt Al-Karim on October 12, 2026  
-> Source: Transcript of a video khatira by Dr. Ahmed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=Mxd_7niJKFs)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=Mxd_7niJKFs)
 
 ### A big company and a long working day
 

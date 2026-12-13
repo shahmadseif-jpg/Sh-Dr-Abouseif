@@ -4,7 +4,7 @@ locale: "en"
 slug: "overlooking-slips-of-the-virtuous"
 ---
 
-*A literary, spiritual, and formative essay on how the Ummah ought to bear itself toward the lapses of its people of merit: from the scene of Ḥāṭib ibn Abī Baltaʿa to the rule laid down by the masters of verification, and the scales of pardon and its limits. By Dr. Ahmed Abouseif, President of the American Imams Academy.*
+*A literary, spiritual, and formative essay on how the Ummah ought to bear itself toward the lapses of its people of merit: from the scene of Ḥāṭib ibn Abī Baltaʿa to the rule laid down by the masters of verification, and the scales of pardon and its limits. By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 There is a strange trait in the human soul: it sees the black speck upon the white garment, and scarcely sees the garment at all. Let a man of merit slip but once, and people forget his ocean and pass around his one murky drop; they fold up the record of a lifetime of good at a single line that ran crooked in it.
 

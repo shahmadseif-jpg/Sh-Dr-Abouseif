@@ -7,7 +7,7 @@ slug: "fajr-al-qamar-surah-notes"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 13 March 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=h6xTwLYUwN4)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=h6xTwLYUwN4)
 
 Dr. Ahmed recited from Sūrat al-Qamar and made his khatira a series of pauses at its verses.
 

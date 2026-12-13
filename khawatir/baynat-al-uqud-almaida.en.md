@@ -7,7 +7,7 @@ slug: "baynat-al-uqud-almaida"
 readingMinutes: 5
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 22 April 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=w8yOsKq1CgA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=w8yOsKq1CgA)
 
 In the recitation read to us in the Fajr prayer, hundreds of thoughts leap to mind. Why did Allah the Exalted open Sūrat al-Māʾidah with His words: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ﴾ (O you who believe, fulfil the contracts)? The calls that come in this blessed surah tell the people of faith to look where they place their hands, with whom they speak, negotiate and make promises, and of whom they should beware; where their steps are heading, where their striving is going, and how they move upon the earth.[^1]
 

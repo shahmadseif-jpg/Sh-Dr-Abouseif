@@ -1,5 +1,5 @@
 ---
-title: "Fajr Khatira | Dr. Ahmed Abouseif | 22 September 2025"
+title: "Fajr Khatira | Dr. Ahmed Mohamed Abouseif | 22 September 2025"
 subtitle: "\"Would that I were dust\": from the scene of the Resurrection to the reckoning of the day"
 date: "2025-09-22"
 locale: "en"
@@ -7,7 +7,7 @@ slug: "fajr-naba-ya-laytani-kuntu-turaban"
 readingMinutes: 3
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 22 September 2025  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=4dSpE_z_6yo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=4dSpE_z_6yo)
 
 O Allah, set right for us our religion, our worldly life and our Hereafter, prepare for us right guidance in our affair, and preserve for us the well-being of our hearts. O Allah, we ask You for victory, honor and support for the oppressed among the Muslims everywhere. O Allah, be a support and a helper for them, O Lord of the worlds; protect their blood and their honor, and keep safe their families, their children and their elders. O Allah, help us to do more work in the path of obedience to You.
 

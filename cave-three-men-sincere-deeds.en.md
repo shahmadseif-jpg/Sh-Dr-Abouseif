@@ -6,7 +6,7 @@ slug: "cave-three-men-sincere-deeds"
 readingMinutes: 10
 ---
 > Occasion: Transcript of an Isha khatira delivered at Bayt Al-Karim on October 14, 2026   
-> Source: Transcript of a video khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=M03k_-4fE3I)
+> Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=M03k_-4fE3I)
 
 Tonight, in sha Allah, we go over one of the hadiths of the Prophet ﷺ. He gave us a short story that carries a great deal of benefit.[^1] Perhaps you have heard it before, but we need to remind ourselves where it all ends up, what the last point of it is, as the Prophet ﷺ explained to us.
 

@@ -7,7 +7,7 @@ slug: "so-take-heed-o-people-of-insight"
 readingMinutes: 9
 ---
 > Occasion: A summary of a Friday khuṭbah delivered at TMC Masjid on October 10, 2025.
-> Source: A transcription of a video khuṭbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dYxpsfdBNrc)
+> Source: A transcription of a video khuṭbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=dYxpsfdBNrc)
 
 Praise be to Allah; we praise Him, seek His help, seek His guidance and seek His forgiveness, and we seek refuge in Allah from the evils of our souls and from our bad deeds. Whomever Allah guides, none can lead astray, and whomever He leaves astray, none can guide. I bear witness that there is no god but Allah alone, without partner; His is the dominion and His is the praise; in His hand are the keys of the heavens and the earth, and He has power over all things. I bear witness that our master and Prophet Muhammad is His servant, His Prophet and His Messenger, may Allah bless him, his family and his Companions and grant them abundant peace. To proceed, O brothers in Islam:
 

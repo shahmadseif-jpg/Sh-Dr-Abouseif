@@ -7,7 +7,7 @@ slug: "fajr-wasbir-nafsaka-maa-alladhina-yadun"
 readingMinutes: 3
 ---
 > Occasion: A Fajr khatira delivered on 6 July 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=_wgBaQuAHbE)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=_wgBaQuAHbE)
 
 In the blessed verses we listened to there is a divine instruction to the Prophet ﷺ, as the Lord of Might, glory and exaltation be to Him, directs him with His saying: ﴿وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُم بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ﴾ ("And keep yourself patiently with those who call upon their Lord morning and evening, seeking His face")[^1] as though the Lord of Might, glory be to Him, is addressing all the callers to Allah.
 

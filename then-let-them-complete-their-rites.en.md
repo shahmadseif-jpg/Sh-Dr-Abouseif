@@ -7,7 +7,7 @@ slug: "then-let-them-complete-their-rites"
 readingMinutes: 6
 ---
 > Occasion: A summary of a Friday khutbah delivered at Albuquerque I. C. on 30 May 2025
-> Source: A transcription of a video khutbah by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=egrDfUVPWOM)
+> Source: A transcription of a video khutbah by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=egrDfUVPWOM)
 
 A strange word at which the people of the language themselves paused when it passed them in the Qur'an: "al-tafath." What is it? And what does Allah want the pilgrim to do with it? And what concern is it of ours, we who are in our homes, far from Makkah, that there is a verse in Sūrat al-Ḥajj?
 

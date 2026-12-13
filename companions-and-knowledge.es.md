@@ -4,7 +4,7 @@ locale: "es"
 slug: "companions-and-knowledge"
 ---
 
-*Una lectura educativa del método científico de la primera generación, y de cómo portó la herencia de la Profecía. Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
+*Una lectura educativa del método científico de la primera generación, y de cómo portó la herencia de la Profecía. Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
 En la primera sociedad islámica, el saber no fue una actividad cultural desligada de la vida, ni un conocimiento que se buscara por mero lujo intelectual o por vanagloria social; fue, en la conciencia de los Compañeros, el fundamento de la religión, el espíritu del Mensaje y el puente de la guía entre el cielo y la tierra. De ahí surgió, en la escuela de la Profecía, una experiencia científica singular sin parangón en la historia: en ella se formó una generación que reunió el honor de la recepción, la sinceridad de la comprensión, la fidelidad en la transmisión y un inmenso sacrificio en la búsqueda del saber, en su preservación y en su difusión.
 

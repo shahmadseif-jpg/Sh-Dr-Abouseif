@@ -7,7 +7,7 @@ slug: "comfort-zone-at-home"
 readingMinutes: 5
 ---
 > Occasion: Transcript of an Isha khatira delivered on August 3, 2026  
-> Source: Transcript of a recorded khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=hoSpTOUSYZk)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=hoSpTOUSYZk)
 
 Tonight I want to focus on the comfort zone of each one of us. What does "comfort zone" mean? We have comfort zones in many ways. Each of us has clothes he feels comfortable in, clothes that make him happy because they match his style, his body, the weather. Each of us may have a special chair at home where he likes to sit or lie down. Some of us feel at ease in a particular place, or when sitting with friends, or when talking with a certain kind of person who gives him strength.
 

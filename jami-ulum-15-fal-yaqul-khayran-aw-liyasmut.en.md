@@ -7,7 +7,7 @@ slug: "jami-ulum-15-fal-yaqul-khayran-aw-liyasmut"
 readingMinutes: 9
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 16 August 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mCSlpX_S4qw)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mCSlpX_S4qw)
 
 We open with a comprehensive supplication: that we ask Allah for all good, immediate and delayed, and seek refuge in Him from all evil, immediate and delayed; that He protect us in all our affairs, make us firm with the firm word in the life of this world and in the hereafter, inspire us with our right guidance, not leave us to ourselves or to any of His creation, and take charge of all our affairs through mercy and pleasure from Him.
 

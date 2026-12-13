@@ -6,7 +6,7 @@ slug: "abu-bakr-race-to-goodness"
 readingMinutes: 4
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 25 April 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=M4pYWWaPJLo)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=M4pYWWaPJLo)
 
 The Prophet Muḥammad ﷺ was sitting among his Companions, and one day he told them that whoever spends a pair in the way of Allah will enter from whichever of the gates of Paradise he wishes; whoever is of the people of prayer will enter from the gate of prayer, whoever is of the people of charity will enter from the gate of charity, and whoever is of the people of fasting will enter from the gate of al-Rayyān.[^1] Abū Bakr al-Ṣiddīq (may Allah be pleased with him) asked the Prophet ﷺ: Will anyone enter from whichever of the eight gates of Paradise he wishes, O Messenger of Allah? He ﷺ said: «نعم، وأرجو أن تكون منهم» ("Yes, and I hope that you will be among them").
 

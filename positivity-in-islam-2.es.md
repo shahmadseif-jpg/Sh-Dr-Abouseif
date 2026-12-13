@@ -7,7 +7,7 @@ slug: "positivity-in-islam-2"
 readingMinutes: 5
 ---
 > Ocasión: Resumen de un sermón del viernes (el segundo sermón) pronunciado el 4 de noviembre de 2016
-> Fuente: Transcripción de un sermón en video del Dr. Ahmed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=2FZ4nBe-_nc)
+> Fuente: Transcripción de un sermón en video del Dr. Ahmed Mohamed Abouseif — [Ver el video original en YouTube](https://www.youtube.com/watch?v=2FZ4nBe-_nc)
 
 En la vida de Nūḥ (la paz sea con él) no hubo un solo instante de descanso, y mucho menos una hora o un día, ni de noche ni de día. No dejó medio alguno con el que pudiera prestar un servicio a la sociedad en la que vivía, para salvarlos del Fuego, sin aprovecharlo de la mejor manera. Estos son los profetas de Allah. ¿Tenemos un modelo en alguien más grande que ellos? ¿Hay sobre la tierra alguien más grande que ellos? Y si tenían la grandeza que el Señor de los mundos les asignó, ¿se manifestó su grandeza sino a través de su servicio a la gente y de estar dedicados a servir a estas personas y a las patrias en las que vivían?
 

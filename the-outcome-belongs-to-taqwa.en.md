@@ -7,7 +7,7 @@ slug: "the-outcome-belongs-to-taqwa"
 readingMinutes: 8
 ---
 > Occasion: A summary of a Friday sermon delivered at Al-Nahda Mosque, Illinois, on October 17, 2025.
-> Source: A transcript of a video sermon by Dr. Ahmed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=zcIxsMWOIXY).
+> Source: A transcript of a video sermon by Dr. Ahmed Mohamed Abouseif. [Watch the original video on YouTube](https://www.youtube.com/watch?v=zcIxsMWOIXY).
 
 We praise Allah, glorified is He, and seek His help, guidance and forgiveness. We seek refuge in Allah, blessed and exalted is He, from the evil within ourselves and from our wrongful deeds. Whoever Allah guides, no one can lead astray; whoever He leads astray, no one can guide. We bear witness that there is no god but Allah alone, with no partner. His is all sovereignty and all praise. In His hand are the keys of the heavens and the earth, and He has power over all things. We bear witness that our master and Prophet Muhammad is His servant, Prophet and Messenger ﷺ. May Allah bless him, his family, his Companions and all who follow his path until the Day of Judgement. To continue:
 

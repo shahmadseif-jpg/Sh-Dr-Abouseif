@@ -7,7 +7,7 @@ slug: "fajr-law-la-duaukum"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a Fajr khatira delivered on 14 September 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Nljdw5rFwrA)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Nljdw5rFwrA)
 
 At the end of Sūrat al-Furqān there is a verse that, whenever I pass over it, shakes my standing in prayer: ﴿قُلْ مَا يَعْبَأُ بِكُمْ رَبِّي لَوْلَا دُعَاؤُكُمْ فَقَدْ كَذَّبْتُمْ﴾ ("Say, 'My Lord would not care for you were it not for your supplication. But you have denied'")[^1]. And in reflecting on this meaning you see that Allah, Blessed and Exalted, warns in very strong terms. Imagine what He warns you of! He warns you that He will lift His care from you, and then you have no refuge but to rely upon Him, Glorified is He. So imagine that my Lord, Glorified is He, is speaking to me with His words: «لولا دعاؤكم» ("were it not for your supplication").
 

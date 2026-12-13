@@ -1,9 +1,9 @@
 {
   "site": {
-    "name": "Imam Dr. Ahmed Abouseif",
-    "title": "Imam Dr. Ahmed Abouseif - Doctor en Tafsīr y Ciencias Coránicas",
+    "name": "Imam Dr. Ahmed Mohamed Abouseif",
+    "title": "Imam Dr. Ahmed Mohamed Abouseif - Doctor en Tafsīr y Ciencias Coránicas",
     "tagline": "Imam y Fundador · Academia Americana de Imames",
-    "description": "Sitio oficial del Imam Dr. Ahmed Abouseif, Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, portador de ijāzas coránicas con cadena de transmisión conectada, y Fundador y Presidente de la Academia Americana de Imames en Texas."
+    "description": "Sitio oficial del Imam Dr. Ahmed Mohamed Abouseif, Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, portador de ijāzas coránicas con cadena de transmisión conectada, y Fundador y Presidente de la Academia Americana de Imames en Texas."
   },
   "nav": {
     "home": "Inicio",
@@ -26,7 +26,7 @@
   },
   "hero": {
     "role": "Imam y Fundador · Academia Americana de Imames",
-    "name": "Dr. Ahmed Abouseif",
+    "name": "Dr. Ahmed Mohamed Abouseif",
     "description": "Doctorado en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, con ijāzas coránicas de cadena conectada (isnād) hasta el Profeta ﷺ. Ex Director del Departamento General de Orientación Religiosa del Ministerio de Awqāf de Egipto. Más de tres décadas de experiencia en el imamato, la docencia universitaria, la investigación académica y la orientación familiar entre Egipto y los Estados Unidos.",
     "cta_primary": "Ver conferencias",
     "cta_secondary": "Sobre la Academia"
@@ -78,7 +78,7 @@
   "about": {
     "title": "Biografía y CV académico",
     "subtitle": "Formación azharí, servicio de daʿwa, producción académica y liderazgo institucional",
-    "intro": "El Imam Dr. Ahmed Abouseif es Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar (2008), con una ijāza coránica en la recitación de Ḥafṣ por las vías Shāṭibiyyah y Ṭayyibah, con cadena de transmisión (isnād) conectada hasta el Profeta ﷺ. Es Fundador y Presidente de la Academia Americana de Imames en Plano, Texas (desde marzo de 2017), y se desempeña como Imam y Director de Asuntos Religiosos de la Mezquita de la Academia (desde noviembre de 2021). Su trayectoria abarca más de tres décadas en el imamato, la docencia universitaria, la investigación académica, el liderazgo institucional y la labor mediática, tanto en Egipto como en los Estados Unidos.",
+    "intro": "El Imam Dr. Ahmed Mohamed Abouseif es Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar (2008), con una ijāza coránica en la recitación de Ḥafṣ por las vías Shāṭibiyyah y Ṭayyibah, con cadena de transmisión (isnād) conectada hasta el Profeta ﷺ. Es Fundador y Presidente de la Academia Americana de Imames en Plano, Texas (desde marzo de 2017), y se desempeña como Imam y Director de Asuntos Religiosos de la Mezquita de la Academia (desde noviembre de 2021). Su trayectoria abarca más de tres décadas en el imamato, la docencia universitaria, la investigación académica, el liderazgo institucional y la labor mediática, tanto en Egipto como en los Estados Unidos.",
     "sections": {
       "academic": "Titulaciones académicas e ijāzas",
       "scholarly": "Contribuciones académicas y mediáticas",
@@ -286,7 +286,7 @@
     "search": "Buscar en el sitio"
   },
   "ui": {
-    "siteOwner": "Dr. Ahmed Abouseif",
+    "siteOwner": "Dr. Ahmed Mohamed Abouseif",
     "academyShort": "Academia de Imames",
     "mainNav": "Navegación principal",
     "languageSwitcher": "Elegir idioma",
@@ -319,7 +319,7 @@
     "fbPoint2": "Transmisiones en directo de clases y jutbas",
     "fbPoint3": "Participa en una comunidad musulmana activa",
     "fbVisit": "Visitar en Facebook",
-    "fbFrameTitle": "Página de Facebook del Dr. Ahmed Abouseif"
+    "fbFrameTitle": "Página de Facebook del Dr. Ahmed Mohamed Abouseif"
   },
   "newsletter": {
     "title": "Boletín",
@@ -336,7 +336,7 @@
   },
   "consultationsPage": {
     "title": "Servicio de Asesoramiento Familiar",
-    "subtitle": "Patrocinado por el Dr. Ahmed Abouseif",
+    "subtitle": "Patrocinado por el Dr. Ahmed Mohamed Abouseif",
     "intro": "Un servicio especializado de asesoramiento familiar islámico para nuestra comunidad musulmana. Se atiende a hermanos y hermanas en dos franjas semanales en cualquiera de las dos mezquitas indicadas, previa confirmación de la cita mediante contacto directo.",
     "select_location": "Elige el lugar de tu consulta",
     "aia_name": "Mezquita de la Academia Americana de Imames",

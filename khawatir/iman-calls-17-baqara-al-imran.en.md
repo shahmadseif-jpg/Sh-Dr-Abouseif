@@ -7,7 +7,7 @@ slug: "iman-calls-17-baqara-al-imran"
 readingMinutes: 10
 ---
 > Occasion: Transcription of an Isha khatira delivered on 21 June 2026  
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ts-1BcS09kY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=ts-1BcS09kY)
 
 We begin with another logic, the logic of the beginning of Qur'anic revelation. There are two approaches: either the reader begins with the beginnings of revelation, to see how the Lord of the worlds, glorified be He, built a Muslim society, entity, culture and life; or he begins from the start of the Muṣḥaf, because it is the final order the Lord of the worlds approved for people. If we want to combine the two approaches, how is that to be done?
 

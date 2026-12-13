@@ -7,7 +7,7 @@ slug: "every-son-of-adam-errs"
 readingMinutes: 23
 ---
 > Occasion: A transcription of a lecture delivered on October 30, 2016, in Arabic with simultaneous interpretation into English
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=feNpYZFUqsQ)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=feNpYZFUqsQ)
 
 Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and His Messenger, our master Muhammad ﷺ, and upon his family and Companions, with abundant peace. May Allah greet you and bless this gathering of yours, and I ask Allah, Exalted, to gather us in this world upon obedience to Him, and to gather us in the Hereafter in Paradise and in the places of His good pleasure, Glorified be He. This is an area familiar and beloved to me for five years and more, and its people have a great effect on our souls, and a dear homeland in our hearts; truly we cannot deny that as long as we live, by Allah's permission. And I ask Allah that hearts remain connected, and that affection remain as it has been known.
 

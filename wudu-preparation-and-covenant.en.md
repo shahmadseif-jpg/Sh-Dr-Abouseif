@@ -7,7 +7,7 @@ slug: "wudu-preparation-and-covenant"
 readingMinutes: 13
 ---
 > Occasion: Transcript of an ʿIshāʾ lecture delivered at AIA on September 15, 2026.
-> Source: transcription of a recorded lecture by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=_0auI7M9GR8)
+> Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=_0auI7M9GR8)
 
 The third call of faith, the third "O you who believe," comes with an instruction everybody knows.[^1]
 

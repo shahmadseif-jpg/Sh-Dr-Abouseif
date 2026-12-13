@@ -7,7 +7,7 @@ slug: "fajr-musa-imam-service"
 readingMinutes: 4
 ---
 > Occasion: Fajr khatira delivered on 12 February 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=IRwUYNTdhBQ)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=IRwUYNTdhBQ)
 
 In the recitation we reviewed two great scenes of Moses, upon our Prophet and upon him be prayers and peace: ﴿وَإِذِ اسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِ فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ﴾ (“And [recall] when Moses prayed for water for his people, so We said, ‘Strike with your staff the stone’”), and there is ﴿وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً﴾ (“And [recall] when Moses said to his people, ‘Indeed, Allah commands you to slaughter a cow’”).[^1] So I ask: Moses represents an imam for these people at that time, so what is the role of the imam in truth?
 
