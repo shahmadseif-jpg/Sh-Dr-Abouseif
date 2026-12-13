@@ -7,7 +7,7 @@ slug: "life-between-litigation-and-forbearance"
 readingMinutes: 16
 ---
 > المناسبة: تفريغ خاطرة أُلقيت بتاريخ 2 أغسطس 2019م   
-> المصدر: تفريغ خاطرة مرئية لـ د. أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=C_aUU8X5TRc)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=C_aUU8X5TRc)
 
 ### بين التقاضي والتغاضي
 

@@ -7,7 +7,7 @@ slug: "fajr-hadd-al-kifaya-ghina-al-nafs"
 readingMinutes: 2
 ---
 > المناسبة: تفريغ خاطرة فجر أُلقيت بتاريخ 2025-09-10م   
-> المصدر: تفريغ خاطرة مرئية لـ د. أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=nrPZykcM1eQ)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=nrPZykcM1eQ)
 
 ### سؤال عن حدّ الكفاية
 
