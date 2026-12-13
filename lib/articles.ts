@@ -25,6 +25,8 @@ export interface ArticleMeta {
   excerpt: LocalizedText;
   /** Optional cover image (path under /public, e.g. "/articles/slug/cover.jpg") */
   coverImage?: string;
+  /** Image for link previews (Open Graph / X / JSON-LD), 1200×630; falls back to coverImage. */
+  shareImage?: string;
   /** Optional caption displayed under the cover image */
   coverCaption?: LocalizedText;
   draft?: boolean;
@@ -2386,6 +2388,7 @@ export const articlesMeta: ArticleMeta[] = [
       ur: 'ایک مقولہ جو زبان زد عام ہے اور لوگوں نے قبولِ عام سے اسے اپنایا ہے: «الحکمۃ ضالّۃ المؤمن، أینما وجدھا فھو أحق بھا» (حکمت مومن کی گمشدہ متاع ہے؛ وہ جہاں بھی اسے پائے، وہ اس کا سب سے زیادہ حق دار ہے)۔',
     },
     coverImage: '/articles/wisdom-lost-property/tmc-flyer.png',
+    shareImage: '/articles/wisdom-lost-property/share-cover.jpg',
     coverCaption: {
       ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في مسجد TMC بمدينة تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 10 أكتوبر 2025م، ضمن زيارة د. أحمد أبو سيف لرعاية أبناء الجالية المسلمة.',
       en: 'This article is a written distillation of the evening lecture delivered at TMC Masjid in Tampa, Florida (USA) on Friday, October 10, 2025, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
