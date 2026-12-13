@@ -73,7 +73,7 @@ const TXT: Record<Locale, Txt> = {
     eyebrow: 'Questions & Answers',
     title: 'How We Answer',
     intro:
-      'We welcome your questions about faith and everyday life, and we answer them with what we judge to be closest to what is right, seeking God’s help and following these principles.',
+      'We welcome your questions about faith and everyday life, and we answer them with the view we judge closest to what is right, seeking God’s help and following these principles.',
     principles: [
       {
         title: 'The Qur’an and Sunnah come first',
@@ -112,11 +112,11 @@ const TXT: Record<Locale, Txt> = {
   },
   es: {
     privacyTitle: "Servicios externos y sus datos",
-    privacyBody: "Las preguntas, los comentarios y las solicitudes del boletín pasan por FormSubmit para llegar al correo del imam. La solicitud de consulta abre un borrador en su aplicación de correo; al enviarlo, pasa por los proveedores del remitente y del destinatario. El sitio utiliza Google Fonts y carga el programa de análisis Plausible; las imágenes y los contenidos integrados pueden conectarse con YouTube y Facebook. Una cookie guarda su elección de idioma. Evite enviar datos sensibles; el correo no garantiza una confidencialidad absoluta.",
-    eyebrow: 'Preguntas y Respuestas',
+    privacyBody: "Las preguntas, los comentarios y las solicitudes del boletín pasan por FormSubmit para llegar al correo del imam. La solicitud de consulta abre un borrador en tu aplicación de correo; al enviarlo, pasa por los proveedores del remitente y del destinatario. El sitio utiliza Google Fonts y carga el programa de análisis Plausible; las imágenes y los contenidos integrados pueden conectarse con YouTube y Facebook. Una cookie guarda tu elección de idioma. Evita enviar datos sensibles; el correo no garantiza una confidencialidad absoluta.",
+    eyebrow: 'Preguntas y respuestas',
     title: 'Cómo respondemos',
     intro:
-      'Recibimos sus preguntas sobre la religión y la vida cotidiana, y las respondemos según lo que consideramos más cercano a lo correcto, pidiendo la ayuda de Dios y siguiendo estos principios.',
+      'Recibimos tus preguntas sobre la religión y la vida cotidiana, y las respondemos según lo que consideramos más cercano a lo correcto, pidiendo la ayuda de Dios y siguiendo estos principios.',
     principles: [
       {
         title: 'Primero el Corán y la Sunna',
@@ -145,12 +145,12 @@ const TXT: Record<Locale, Txt> = {
     ],
     caseTitle: 'Respuesta general y caso personal',
     caseBody:
-      'Las respuestas publicadas aquí son una orientación general para quien comparte la misma cuestión. Si su caso tiene que ver con un divorcio, un conflicto familiar, una herencia complicada o algo que requiere detalles y seguimiento, le conviene más una consulta personal que una respuesta escrita.',
+      'Las respuestas publicadas aquí son una orientación general para quien comparte la misma cuestión. Si tu caso tiene que ver con un divorcio, un conflicto familiar, una herencia complicada o algo que requiere detalles y seguimiento, te conviene más una consulta personal que una respuesta escrita.',
     caseCta: 'Reservar una consulta familiar',
     basisTitle: 'El fundamento de este método',
     basisIntro:
       'Estos principios no son improvisados: resumen investigaciones que he publicado sobre las normas de la fatwa (dictamen religioso):',
-    ask: 'Envíe su pregunta',
+    ask: 'Envía tu pregunta',
     siteName: 'Dr. Ahmed Mohamed Abouseif',
   },
   ur: {

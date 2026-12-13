@@ -10,7 +10,7 @@ readingMinutes: 4
 author: "Dr. Ahmed Mohamed Abouseif"
 ---
 
-Las aleyas se abrieron hoy con nosotros con el dicho del Señor de los mundos, glorificado y exaltado sea:
+Los versículos de hoy comenzaron con las palabras del Señor de los mundos, glorificado y exaltado sea:
 
 > ﴾Partid, ligeros o pesados, y esforzaos con vuestros bienes y vuestras personas en la senda de Dios —eso es mejor para vosotros﴿.
 
@@ -18,7 +18,7 @@ Es como si el Señor de los mundos, glorificado sea, nos dijera que no hay excus
 
 Imaginad —que Dios os agracie— cuando hay un soldado en una batalla: ¿acaso puede venir y decir: «por Dios, las condiciones son duras y no puedo completar el combate»? Avanza, querido mío, dondequiera que estés, allá donde estés, comoquiera que estés; no hay excusa para que te rezagues de tu primera misión en esta vida, que es que estás en el campo de batalla y has de acometer las metas que tienes ante ti.
 
-Luego la noble aleya trata las distintas psicologías de las gentes: de ellas hay quien aguarda los números y la preparación, y de ellas hay quien tiene el impulso y el deseo de moverse, pero se le desanima. Por ello nos habla, glorificado sea, con esta frase sencilla y muy grácil —sencilla incluso en su modo de persuadir a las gentes— cuando dice:
+Luego el noble versículo trata los distintos caracteres de la gente: hay quien espera a tener número y preparación, y hay quien tiene el impulso y el deseo de moverse, pero se le desanima. Por ello nos habla, glorificado sea, con esta frase sencilla y muy grácil —sencilla incluso en su modo de persuadir a las gentes— cuando dice:
 
 > ﴾Y si hubieran querido salir, habrían preparado para ello un equipo. Pero Dios aborreció su partida, así que los retuvo﴿.
 
@@ -28,13 +28,13 @@ Luego nos habla nuestro Señor, glorificado sea:
 
 > ﴾Si hubieran salido entre vosotros, no os habrían añadido sino confusión﴿.
 
-¿A quién trata esta aleya? Trata a la facción activa que se mueve; trata a la facción que quiere sacrificarse por Dios y mira al número: ¿quién nos defraudó y quién caminó con nosotros? No te preocupes: parte tú. Pues aquel con cuyo auxilio te ilusionas puede ser de los de almas débiles.
+¿A quién se dirige este versículo? Al grupo activo, el que se mueve; al grupo que quiere sacrificarse por Dios y mira al número: ¿quién nos defraudó y quién caminó con nosotros? No te preocupes: parte tú. Pues aquel con cuyo auxilio te ilusionas puede ser de los de almas débiles.
 
 Por ello, si tienes un hijo que se dispone a un bien, no lo retengas de una obra que quiere mientras esté en el bien y la obediencia. No digas: no podrá, o el clima es frío. Pues el lema de los hombres en esta vida es Su dicho, el Altísimo: ﴾Partid, ligeros o pesados, y esforzaos con vuestros bienes y vuestras personas en la senda de Dios —eso es mejor para vosotros﴿.
 
 Pues el desenlace está en Dios, y los resultados están en Su mano, glorificado y exaltado sea, y quien recompensa no es sino el Señor de la Majestad, glorificado sea en Su altura.
 
-Pido a Dios, el Altísimo, el Poderoso, que bendiga para nosotros unos anhelos que Le pedimos deposite en nuestras almas, que no los desanime en ningún estado, y que nos provea una sinceridad con la que Lo encontremos el Día de Su encuentro. ¡Oh, Dios! Amén.
+Pido a Dios, el Altísimo, el Poderoso, que bendiga los anhelos que Le pedimos que ponga en nuestras almas, que no deje que se apaguen en ningún estado, y que nos provea una sinceridad con la que Lo encontremos el Día de Su encuentro. ¡Oh, Dios! Amén.
 
 Que Dios os recompense con el bien, que Dios os bendiga, y que Dios esté complacido con vosotros. Y la paz sea con vosotros, y la misericordia de Dios y Sus bendiciones.
 

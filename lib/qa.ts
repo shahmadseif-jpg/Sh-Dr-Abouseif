@@ -55,11 +55,11 @@ export const qaMeta: QAMeta[] = [
     },
     "questionFull": {
       "ar": "السلام عليكم\nبحال تركيب شريحة منع الحمل الأصل فيها أنها تمنع الدورة الشهرية، لكن ببعض الحالات يصير في تغيّر بالهرمونات بسببها، مع أخذ حبوب تنظيم هرمونات يوميًّا للسيطرة على التبقيع. والأطباء كلهم بيحكوا إنه ممكن تكون دورة شهرية وممكن تكون تغيّر هرمونات، لأنه خصائص النزيف مختلفة جدًّا، أقرب للتنقيط وليس للدورة، ولا يوجد وقت محدد، النزيف عشوائي وعدد الأيام في كل مرة مختلف. الآن ما الأصح: الصلاة والصوم واعتبار أي نزيف استحاضة، أو الانقطاع عن العبادات واعتباره عذرًا شرعيًّا؟\nوإذا كان يُعتبر استحاضة والمرأة انقطعت عن الصلاة بظنّها أنه عذر شرعي، تأثم؟\nما الأصح بهذه الحالة، خاصة مع اقتراب شهر رمضان؟",
-      "en": "Peace be upon you. A contraceptive implant normally prevents menstruation, but in some cases it causes hormonal changes. I take daily hormone-regulating pills to control spotting. All the doctors say the bleeding could be menstruation or a hormonal change; its characteristics are very different from my period, it is more like spotting, it has no fixed time, and its duration varies. Should I pray and fast, treating the bleeding as istiḥāḍah, or stop these acts of worship and consider it a religious excuse? If it is istiḥāḍah and a woman has missed prayers believing she was excused, is she sinful? What is correct in this situation, especially with Ramadan approaching?"
+      "en": "Peace be upon you. A contraceptive implant normally prevents menstruation, but in some cases it causes hormonal changes. I take daily hormone-regulating pills to control spotting. All the doctors say the bleeding could be menstruation or a hormonal change; its characteristics are very different from my period, it is more like spotting, it has no fixed time, and its duration varies. Should I pray and fast, treating the bleeding as istiḥāḍah (non-menstrual bleeding), or stop these acts of worship and consider it a religious excuse? If it is istiḥāḍah and a woman has missed prayers believing she was excused, is she sinful? What is correct in this situation, especially with Ramadan approaching?"
     },
     "summary": {
       "ar": "تعتبر المرأة أيام عادتها حيضًا، وما سوى ذلك من النزيف العشوائي استحاضةً لا تمنع الصلاة ولا الصوم، مع بيان حكم قضاء العبادات.",
-      "en": "The woman counts the days of her usual period as menstruation; other irregular bleeding is istiḥāḍah and does not prevent prayer or fasting. The answer also discusses making up missed worship.",
+      "en": "The woman counts the days of her usual period as menstruation; other irregular bleeding is istiḥāḍah (non-menstrual bleeding) and does not prevent prayer or fasting. The answer also discusses making up missed worship.",
       "es": "La mujer sigue su hábito menstrual establecido; el resto del sangrado irregular es istiḥāḍah y no impide rezar ni ayunar. La respuesta aclara también el dictamen sobre recuperar los actos de adoración.",
       "ur": "عورت اپنی عادت کے ایام کو حیض شمار کرے، اور اس کے علاوہ بے قاعدہ خون استحاضہ ہے جو نماز اور روزے سے نہیں روکتا؛ ساتھ ہی چھوٹی ہوئی عبادات کی قضا کا حکم بھی بیان کیا گیا ہے۔"
     },
@@ -82,14 +82,14 @@ export const qaMeta: QAMeta[] = [
     question: {
       ar: "هل يجوز قراءة القرآن من الهاتف بدل المصحف الورقيّ؟",
       en: "Is it permissible to read the Qur’an from a phone instead of a printed muṣḥaf?",
-      es: "¿Es lícito leer el Corán desde el teléfono en lugar del muṣḥaf impreso?",
+      es: "¿Es lícito leer el Corán desde el teléfono en lugar de un ejemplar impreso (muṣḥaf)?",
       ur: "کیا مطبوع مصحف کی بجائے فون سے قرآن پڑھنا جائز ہے؟",
     },
     summary: {
       ar: "القراءة من تطبيقات الهاتف جائزةٌ ويُؤجَر عليها القارئ، وللمصحف الورقيّ فضلُ مسِّ الطهارة وجمعِ القلب.",
-      en: "Reading from phone apps is permissible and rewarded; the printed muṣḥaf retains the merit of ritual purity and focus.",
+      en: "Reading from phone apps is permissible and rewarded; the printed muṣḥaf (copy of the Qur’an) keeps its own merit: it is touched in ritual purity and helps the heart focus.",
       es: "Leer desde aplicaciones del teléfono es lícito y recompensado; el muṣḥaf impreso conserva el mérito de tocarlo en estado de pureza ritual y de la concentración del corazón.",
-      ur: "فون ایپ سے پڑھنا جائز ہے اور قاری ثواب پاتا ہے؛ مطبوع مصحف کو طہارت کی فضیلت اور یکسوئی کا امتیاز حاصل رہتا ہے۔",
+      ur: "فون ایپ سے پڑھنا جائز ہے اور پڑھنے والے کو ثواب ملتا ہے؛ البتہ مطبوع مصحف کو یہ فضیلت حاصل رہتی ہے کہ اسے طہارت کے ساتھ چھوا جاتا ہے اور اس سے دل زیادہ یکسو رہتا ہے۔",
     },
     tags: ["قرآن", "هاتف", "مصحف", "تلاوة"],
   },
@@ -100,15 +100,15 @@ export const qaMeta: QAMeta[] = [
     date: { ar: 'يونيو ٢٠٢٦', en: 'June 2026', es: 'Junio de 2026', ur: 'جون ۲۰۲۶ء' },
     question: {
       ar: 'كيف أُحبّب الصلاة إلى أبنائي وأنا أربّيهم في بيئة الغرب؟',
-      en: 'How do I endear prayer to my children while raising them in the West?',
+      en: 'How can I help my children love prayer while raising them in the West?',
       es: '¿Cómo hago que mis hijos amen la oración mientras los crío en Occidente?',
       ur: 'مغرب میں پرورش کرتے ہوئے بچوں کے دل میں نماز کی محبت کیسے ڈالوں؟',
     },
     summary: {
       ar: 'بالقدوة والرفق والتدرّج وربطِ الصلاة بالفرح لا بالعقاب، وجعلِ البيت بيئةً حاضنةً للعبادة.',
-      en: 'Through example, gentleness, gradual habituation, and tying prayer to joy rather than punishment, and making the home an environment that nurtures worship.',
+      en: 'Through example, gentleness, a step-by-step approach, linking prayer to joy rather than punishment, and making the home a place that nurtures worship.',
       es: 'Mediante el ejemplo, la suavidad, la habituación gradual y vinculando la oración con la alegría, no con el castigo, y haciendo del hogar un entorno que acoja la adoración.',
-      ur: 'نمونہ، نرمی، تدریج اور نماز کو سزا کی بجائے خوشی سے جوڑ کر، اور گھر کو عبادت کو پروان چڑھانے والا ماحول بنا کر۔',
+      ur: 'اچھے نمونے، نرمی اور تدریج سے، نماز کو سزا کے بجائے خوشی سے جوڑ کر، اور گھر کو ایسا ماحول بنا کر جس میں عبادت پروان چڑھے۔',
     },
     tags: ['تربية', 'أبناء', 'صلاة', 'الغرب'],
   },
@@ -126,8 +126,8 @@ export const qaMeta: QAMeta[] = [
     summary: {
       ar: 'المسألة من مواضع الخلاف المعتبر؛ والأصل إخراجها طعامًا، ويُرخَّص في النقد عند الحاجة والمصلحة كما هو الحال غالبًا في الغرب.',
       en: 'A recognized point of scholarly difference; the default is food, with money permitted where need and benefit call for it — often the case in the West.',
-      es: 'Un punto reconocido de diferencia entre los sabios; lo originario es darlo en alimento, y se permite el dinero cuando la necesidad y el beneficio lo requieren, como suele ocurrir en Occidente.',
-      ur: 'یہ ایک معتبر اختلافی مسئلہ ہے؛ اصل طعام ہے، اور ضرورت و مصلحت کی صورت میں نقد کی رخصت ہے جیسا کہ مغرب میں اکثر ہوتا ہے۔',
+      es: 'Un punto reconocido de diferencia entre los sabios; la norma de base es darlo en alimento, y se permite el dinero cuando la necesidad y el beneficio lo requieren, como suele ocurrir en Occidente.',
+      ur: 'یہ ایک معتبر اختلافی مسئلہ ہے؛ اصل یہ ہے کہ اسے کھانے کی صورت میں دیا جائے، اور ضرورت و مصلحت ہو تو نقد دینے کی رخصت ہے، جیسا کہ مغرب میں اکثر ہوتا ہے۔',
     },
     tags: ['زكاة الفطر', 'فقه', 'الغرب', 'نقد'],
   },
@@ -138,7 +138,7 @@ export const qaMeta: QAMeta[] = [
     date: { ar: "يونيو ٢٠٢٦", en: "June 2026", es: "Junio de 2026", ur: "جون ۲۰۲۶ء" },
     question: {
       ar: "ما حدود الخروج وممنوعات العدّة للمرأة المتوفّى عنها زوجها؟",
-      en: "What are the limits of going out and the restrictions of the ʿiddah for a widow?",
+      en: "When may a widow leave the house during her ʿiddah, and what must she avoid?",
       es: "¿Cuáles son los límites de salir y las restricciones de la ʿidda para una viuda?",
       ur: "بیوہ عورت کے لیے عدت میں نکلنے کی حدود اور ممنوعات کیا ہیں؟",
     },
@@ -181,12 +181,12 @@ export const qaCategoryLabels: Record<Loc, Record<QACategory, string>> = {
     family: 'Family & Parenting',
     transactions: 'Transactions',
     creed: 'Creed',
-    'west-nawazil': 'Issues of the West',
+    'west-nawazil': 'New Issues in the West',
     general: 'General',
   },
   es: {
     worship: 'Adoración',
-    family: 'Familia y Educación',
+    family: 'Familia y crianza',
     transactions: 'Transacciones',
     creed: 'Credo',
     'west-nawazil': 'Cuestiones de Occidente',
@@ -197,7 +197,7 @@ export const qaCategoryLabels: Record<Loc, Record<QACategory, string>> = {
     family: 'خاندان اور تربیت',
     transactions: 'معاملات',
     creed: 'عقیدہ',
-    'west-nawazil': 'مغرب کے نوازل',
+    'west-nawazil': 'مغرب کے نئے مسائل',
     general: 'عام',
   },
 };

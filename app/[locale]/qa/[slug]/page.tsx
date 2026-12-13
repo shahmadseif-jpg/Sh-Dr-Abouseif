@@ -31,8 +31,8 @@ export function generateStaticParams() {
 const TXT = {
   ar: { back: 'العودة إلى سؤال وجواب', question: 'السؤال', answer: 'إجابة الشيخ', more: 'أسئلةٌ ذاتُ صلة', ask: 'أرسل سؤالك' },
   en: { back: 'Back to Q&A', question: 'The question', answer: 'The Shaykh’s answer', more: 'Related questions', ask: 'Ask your question' },
-  es: { back: 'Volver a Preguntas y Respuestas', question: 'La pregunta', answer: 'La respuesta del Shaykh', more: 'Preguntas relacionadas', ask: 'Envía tu pregunta' },
-  ur: { back: 'سوال و جواب کی طرف واپس', question: 'سوال', answer: 'شیخ کا جواب', more: 'متعلقہ سوالات', ask: 'اپنا سوال بھیجیے' },
+  es: { back: 'Volver a Preguntas y respuestas', question: 'La pregunta', answer: 'La respuesta del Shaykh', more: 'Preguntas relacionadas', ask: 'Envía tu pregunta' },
+  ur: { back: 'سوال و جواب کی طرف واپس', question: 'سوال', answer: 'شیخ کا جواب', more: 'متعلقہ سوالات', ask: 'اپنا سوال بھیجیں' },
 };
 
 export async function generateMetadata({

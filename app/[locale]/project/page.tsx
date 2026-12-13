@@ -72,7 +72,7 @@ const TXT: Record<Locale, Txt> = {
     tracks: [
       { title: 'Qur’anic interpretation', body: 'From editing classical manuscripts, to critically assessing the methods of the commentators, to asking what tafsīr looks like in the age of AI.' },
       { title: 'Religious rulings (fatwa)', body: 'Eight years on one issue: who is qualified to issue a fatwa, and how fatwa can be kept sound in the American context and the digital age.' },
-      { title: 'The fiqh of Muslims in the West and its new issues (nawāzil)', body: 'Real questions Muslims face in Western societies, studied with an approach that is both rooted in the sources and attentive to reality.' },
+      { title: 'Fiqh for Muslims in the West and the new issues they face (nawāzil)', body: 'Real questions Muslims face in Western societies, studied with an approach that is both rooted in the sources and attentive to reality.' },
     ],
     seriesTitle: 'Major series',
     articles: (n) => `${n} articles`,
@@ -84,7 +84,7 @@ const TXT: Record<Locale, Txt> = {
       'Este proyecto parte de una sola pregunta: ¿cómo puede el Corán volver a ser una fuente de lucidez con la que el musulmán lea su propia vida, y no solo un texto que se recita para obtener bendición? La pregunta se vuelve más urgente para el musulmán que vive en Occidente, que afronta cuestiones de identidad, familia y sociedad lejos del entorno en que nacieron la jurisprudencia y la exégesis. De ahí la unión entre la investigación académica y la labor diaria de predicación: la investigación da rigor al método, y el púlpito y la orientación ponen a prueba el sentido en la realidad de la gente.',
     methodTitle: 'El método: la lectura orientada a los fines',
     method:
-      'La lectura orientada a los fines no se detiene en el sentido aparente de la aleya, sino que pregunta por su propósito: ¿qué quiere construir en la persona y en la sociedad? Reúne cada aleya con sus semejantes, extrae las leyes (sunan) que rigen a individuos y naciones, y lleva el sentido del texto al corazón, y del corazón a la conducta. Es una lectura fiel a los fundamentos del tafsīr y al legado de los exegetas, y a la vez atenta a las preguntas de nuestro tiempo.',
+      'La lectura orientada a los fines no se detiene en el sentido aparente del versículo, sino que pregunta por su propósito: ¿qué quiere construir en la persona y en la sociedad? Reúne cada versículo con los que tratan lo mismo, extrae las leyes (sunan) que rigen a individuos y naciones, y lleva el sentido del texto al corazón, y del corazón a la conducta. Es una lectura fiel a los fundamentos del tafsīr y al legado de los exegetas, y a la vez atenta a las preguntas de nuestro tiempo.',
     fieldsTitle: 'Campos de trabajo',
     tracksTitle: 'Líneas de investigación',
     tracksIntro: 'Investigaciones que se enlazan entre sí; cada línea gira en torno a una misma pregunta a lo largo de los años.',
@@ -100,17 +100,17 @@ const TXT: Record<Locale, Txt> = {
   ur: {
     startTitle: 'نقطۂ آغاز',
     start:
-      'یہ منصوبہ ایک ہی سوال سے شروع ہوتا ہے: قرآن دوبارہ کیسے بصیرت کا وہ سرچشمہ بنے جس کی روشنی میں مسلمان اپنی زندگی کو سمجھے، نہ کہ صرف برکت کے لیے پڑھا جانے والا متن؟ یہ سوال مغرب میں رہنے والے مسلمان کے لیے اور بھی شدید ہے، جو شناخت، خاندان اور معاشرے کے سوالات کا سامنا اُس ماحول سے دور کرتا ہے جس میں فقہ اور تفسیر پروان چڑھے۔ اسی لیے یہ کام علمی تحقیق اور روزمرہ دعوتی سرگرمی کو یکجا کرتا ہے: تحقیق منہج کو منضبط رکھتی ہے، اور منبر و مشاورت معنی کو لوگوں کی حقیقی زندگی میں پرکھتے ہیں۔',
-    methodTitle: 'منہج: مقاصدی قراءت',
+      'یہ منصوبہ ایک ہی سوال سے شروع ہوتا ہے: قرآن دوبارہ کیسے بصیرت کا وہ سرچشمہ بنے جس کی روشنی میں مسلمان اپنی زندگی کو سمجھے، نہ کہ صرف برکت کے لیے پڑھا جانے والا متن؟ یہ سوال مغرب میں رہنے والے مسلمان کے لیے اور بھی شدید ہے، جو شناخت، خاندان اور معاشرے کے سوالات کا سامنا اُس ماحول سے دور کرتا ہے جس میں فقہ اور تفسیر پروان چڑھے۔ اسی لیے یہ کام علمی تحقیق اور روزمرہ دعوتی سرگرمی کو یکجا کرتا ہے: تحقیق طریقۂ کار کو درست اور منظم رکھتی ہے، اور منبر و مشاورت معنی کو لوگوں کی حقیقی زندگی میں پرکھتے ہیں۔',
+    methodTitle: 'منہج: مقاصدی مطالعہ',
     method:
-      'مقاصدی قراءت آیت کے ظاہری مفہوم پر نہیں رُکتی، بلکہ اس کا مقصد پوچھتی ہے: یہ آیت انسان اور معاشرے میں کیا تعمیر کرنا چاہتی ہے؟ وہ آیت کو اس کی ہم معنی آیات کے ساتھ جمع کرتی ہے، افراد اور قوموں پر حاکم سنتیں نکالتی ہے، اور پھر معنی کو متن سے دل تک، اور دل سے عمل تک پہنچاتی ہے۔ یہ قراءت اصولِ تفسیر اور مفسرین کے ورثے کی پابند ہے، اور ساتھ ہی عصرِ حاضر کے سوالات کو غور سے سنتی ہے۔',
+      'مقاصدی مطالعہ آیت کے ظاہری مفہوم پر نہیں رُکتا، بلکہ اس کا مقصد پوچھتا ہے: یہ آیت انسان اور معاشرے میں کیا تعمیر کرنا چاہتی ہے؟ وہ آیت کو اس کی ہم معنی آیات کے ساتھ جمع کرتا ہے، افراد اور قوموں پر لاگو ہونے والی اللہ کی سنتیں نکالتا ہے، اور پھر معنی کو متن سے دل تک، اور دل سے عمل تک پہنچاتا ہے۔ یہ مطالعہ اصولِ تفسیر اور مفسرین کے ورثے کا پابند ہے، اور ساتھ ہی آج کے سوالات کو غور سے سنتا ہے۔',
     fieldsTitle: 'میدانِ کار',
-    tracksTitle: 'تحقیقی سلسلے',
-    tracksIntro: 'ایک دوسرے سے جڑی تحقیقات؛ ہر سلسلہ برسوں تک ایک ہی سوال کے گرد گھومتا ہے۔',
+    tracksTitle: 'تحقیقی راستے',
+    tracksIntro: 'ایک دوسرے سے جڑی تحقیقات؛ ہر راستہ برسوں تک ایک ہی سوال کے گرد گھومتا ہے۔',
     tracks: [
-      { title: 'تفسیر', body: 'تراث کی تحقیق سے، مفسرین کے مناہج کے تنقیدی جائزے تک، اور پھر مصنوعی ذہانت کے دور میں تفسیر کے سوال تک۔' },
-      { title: 'فتویٰ', body: 'ایک ہی مسئلے پر آٹھ سال: فتویٰ دینے کا اہل کون ہے، اور امریکی تناظر اور ڈیجیٹل دور میں فتویٰ کو کیسے منضبط رکھا جائے۔' },
-      { title: 'مغرب میں مسلمان کی فقہ اور نوازل', body: 'وہ مسائل جن سے مغربی معاشروں میں مسلمان دوچار ہے، اور جن کا مطالعہ ایسے منہج سے کیا جاتا ہے جو تأصیل اور حالات کی رعایت دونوں کو جمع کرتا ہے۔' },
+      { title: 'تفسیر', body: 'قدیم علمی ورثے (مخطوطات) کی تحقیق سے، مفسرین کے مناہج کے تنقیدی جائزے تک، اور پھر مصنوعی ذہانت کے دور میں تفسیر کے سوال تک۔' },
+      { title: 'فتویٰ', body: 'ایک ہی مسئلے پر آٹھ سال: فتویٰ دینے کا اہل کون ہے، اور امریکی تناظر اور ڈیجیٹل دور میں فتویٰ کو کیسے درست ضوابط کا پابند رکھا جائے۔' },
+      { title: 'مغرب میں مسلمان کی فقہ اور نئے مسائل (نوازل)', body: 'وہ مسائل جن سے مغربی معاشروں میں مسلمان دوچار ہے، اور جن کا مطالعہ ایسے منہج سے کیا جاتا ہے جو شرعی دلائل سے جڑا بھی ہو اور حالات کی رعایت بھی کرے۔' },
     ],
     seriesTitle: 'بڑے سلسلے',
     articles: (n) => `${n} مضامین`,

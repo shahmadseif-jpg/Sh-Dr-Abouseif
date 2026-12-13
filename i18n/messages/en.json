@@ -3,7 +3,7 @@
     "name": "Dr. Ahmed Mohamed Abouseif",
     "title": "Imam Dr. Ahmed Mohamed Abouseif - Doctor of Tafsīr & Qur'anic Sciences",
     "tagline": "Imam & Founder · American Imams Academy",
-    "description": "Official website of Imam Dr. Ahmed Mohamed Abouseif, Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University, holder of connected Qur'anic ijazahs, and Founder and President of the American Imams Academy."
+    "description": "Official website of Imam Dr. Ahmed Mohamed Abouseif, Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University, holder of Qur'anic ijazahs (recitation licenses) with an unbroken chain of transmission, and Founder and President of the American Imams Academy."
   },
   "nav": {
     "home": "Home",
@@ -27,20 +27,20 @@
   "hero": {
     "role": "Imam & Founder · American Imams Academy",
     "name": "Dr. Ahmed Mohamed Abouseif",
-    "description": "Doctorate in Tafsīr and Qur'anic Sciences from Al-Azhar University, holding connected Qur'anic ijazahs (isnād) to the Prophet ﷺ. Former Director of the General Department of Religious Guidance at the Egyptian Ministry of Awqāf. Over three decades of experience in imamate, university teaching, scholarly research, and family counseling across Egypt and the United States.",
+    "description": "Doctorate in Tafsīr and Qur'anic Sciences from Al-Azhar University, and holder of Qur'anic ijazahs (recitation licenses) with an unbroken chain of transmission (isnād) back to the Prophet ﷺ. Former Director of the General Department of Religious Guidance at the Egyptian Ministry of Awqāf. Over three decades of experience as an imam and in university teaching, scholarly research, and family counseling across Egypt and the United States.",
     "cta_primary": "Browse Lectures",
     "cta_secondary": "About the Academy"
   },
   "mission": {
     "eyebrow": "The Intellectual Project",
     "title": "A Qur'anic, Educational, Civilizational Project",
-    "body": "A purpose-driven (maqāṣidī) reading of the Qur'an that connects revelation to the human being and to lived reality — carrying the verse from the text into life: in building the individual, the renaissance of the ummah, and the jurisprudence of the contemporary Muslim in the West. Not passing exhortation, but an insight by which life itself is read.",
+    "body": "A purpose-driven (maqāṣidī) reading of the Qur'an that connects revelation to people and to real life. It carries the verse from the text into life: in building the individual, in the revival of the ummah, and in the fiqh of the Muslim living in the West today. It is not a passing sermon, but an insight through which life itself is read.",
     "pillar_1_title": "The Qur'an",
-    "pillar_1_desc": "A structural, purpose-driven reading that draws out the laws of revelation.",
+    "pillar_1_desc": "A structural, purpose-driven reading that draws out the patterns (sunan) set out in revelation.",
     "pillar_2_title": "Education",
     "pillar_2_desc": "Carrying meaning from the text to the heart and to conduct.",
     "pillar_3_title": "Civilization",
-    "pillar_3_desc": "The jurisprudence of nations' rise and the Muslim's place in the West."
+    "pillar_3_desc": "Understanding how nations rise, and the Muslim's place in the West."
   },
   "projects": {
     "eyebrow": "Reading Paths",
@@ -49,10 +49,10 @@
     "explore": "Explore this path",
     "count_label": "articles",
     "desc": {
-      "prophetic-light": "Glimmers from the Prophetic guidance on the jurisprudence of reform, steadfastness, and perseverance along the path of daʿwah.",
-      "civilization": "A structural reading of the laws governing the rise and fall of nations as the Qur'an presents them, and the Muslim's jurisprudence in engaging his reality.",
+      "prophetic-light": "Glimmers from the Prophetic guidance on the right way to pursue reform, to stand firm, and to persevere on the path of daʿwah.",
+      "civilization": "A structural reading of the laws governing the rise and fall of nations as the Qur'an presents them, and how the Muslim should understand and contend with the reality he lives in.",
       "wisdom-insights": "Qur'anic, educational reflections that carry the verse to the heart and to the human journey toward God.",
-      "imamship": "Crafting the contemporary imam in the West — in knowledge, management, and pastoral care — and the issues of the daʿwah household.",
+      "imamship": "Forming the contemporary imam in the West — in knowledge, management, and pastoral care — and the issues of the daʿwah household.",
       "family": "The jurisprudence of the Muslim family and raising children between Prophetic guidance and the reality of the West.",
       "fiqh": "Questions of contemporary jurisprudence and thought through a purpose-driven method."
     }
@@ -72,13 +72,13 @@
   },
   "cta": {
     "title": "Join the Imams Academy",
-    "description": "Specialized training programs in Islamic sciences and da'wah leadership for imams and seekers of knowledge.",
+    "description": "Specialized training programs in Islamic sciences and daʿwah leadership for imams and seekers of knowledge.",
     "button": "Learn more"
   },
   "about": {
     "title": "Biography & Academic CV",
-    "subtitle": "Azhar formation, daʿwah service, scholarly production, and institutional leadership",
-    "intro": "Imam Dr. Ahmed Mohamed Abouseif holds a Ph.D. in Tafsīr and Qur'anic Sciences from Al-Azhar University (2008), along with a Qur'anic ijazah in the recitation of Hafs through the Shāṭibiyyah and Ṭayyibah transmissions, with a connected isnād to the Prophet ﷺ. He is the Founder and President of the American Imams Academy in Plano, Texas (since March 2017), and serves as Imam and Director of Religious Affairs at the Academy's Mosque (since November 2021). His career spans more than three decades across imamate, university teaching, scholarly research, institutional leadership, and media engagement in both Egypt and the United States.",
+    "subtitle": "Azhar education, daʿwah service, scholarly production, and institutional leadership",
+    "intro": "Imam Dr. Ahmed Mohamed Abouseif holds a Ph.D. in Tafsīr and Qur'anic Sciences from Al-Azhar University (2008). He also holds an ijazah (license) to recite the Qur'an in the Hafs reading, through the Shāṭibiyyah and Ṭayyibah lines of transmission, with an unbroken chain (isnād) back to the Prophet ﷺ. He is the Founder and President of the American Imams Academy in Plano, Texas (since March 2017), and serves as Imam and Director of Religious Affairs at the Academy's Mosque (since November 2021). His career spans more than three decades of work as an imam and in university teaching, scholarly research, institutional leadership, and media in both Egypt and the United States.",
     "sections": {
       "academic": "Academic Qualifications & Ijazahs",
       "scholarly": "Scholarly & Media Contributions",
@@ -87,14 +87,14 @@
   },
   "lectures": {
     "title": "Video Library",
-    "subtitle": "Lectures, khutbahs, and khatiras in Arabic and English",
+    "subtitle": "Lectures, khutbahs, and short reflections in Arabic and English",
     "filter_all": "All",
     "filter_arabic": "Arabic",
     "filter_english": "English",
     "type_all": "All",
     "type_lecture": "Lectures",
     "type_khutbah": "Khutbahs",
-    "type_khatira": "Khatiras",
+    "type_khatira": "Reflections",
     "label_type": "Type",
     "label_language": "Language",
     "search_placeholder": "Search recent videos...",
@@ -103,7 +103,7 @@
   },
   "articles": {
     "title": "Articles & Blog",
-    "subtitle": "Writings on jurisprudence, thought, and da'wah",
+    "subtitle": "Writings on jurisprudence, thought, and daʿwah",
     "read_more": "Read more",
     "no_articles": "No articles published yet. Stay tuned."
   },
@@ -171,7 +171,7 @@
     "social": "Follow us on"
   },
   "gallery": {
-    "title": "Moments in Da'wah",
+    "title": "Moments in Daʿwah",
     "subtitle": "Glimpses from a journey of daʿwah, teaching, and institutional service",
     "all": "All",
     "categories": {
@@ -195,11 +195,11 @@
       "Creed (Aqeedah)",
       "Purification & Prayer",
       "Fasting",
-      "Zakah",
+      "Zakat",
       "Hajj & Umrah",
       "Financial dealings",
       "Family matters (marriage/divorce)",
-      "Tafsir & Quranic sciences",
+      "Tafsīr & Qur'anic sciences",
       "Ethics & conduct",
       "Other"
     ],
@@ -217,17 +217,17 @@
     "disclaimer": "Note: Answers are general scholarly opinions based on the information provided and do not replace direct consultation for complex or private matters. Selected questions and answers may later be published in the fatwa archive without your personal data.",
     "submit": "Send question",
     "sending": "Sending...",
-    "success": "The sending service accepted your question and forwarded it to the Imam's inbox. This confirms sending only — it is not an answer yet; the reply will come to the e-mail you gave, God willing.",
+    "success": "The sending service accepted your question and forwarded it to the Imam's inbox. This only confirms that it was sent; it is not an answer yet. The reply will come to the email address you gave, God willing.",
     "error": "Sending failed. Your text is still in the fields — please try again or use the contact page.",
     "requiredNote": "Fields marked * are required.",
     "policyLink": "How we handle and publish questions",
     "consentLegend": "Consent",
-    "consentProcessing": "I agree that my question and contact details are sent through the external service FormSubmit to the Imam’s inbox so it can be answered.",
-    "consentPublish": "Optional: I allow my question and its answer to be published in the site archive after my name, e-mail and any identifying details are removed.",
+    "consentProcessing": "I agree that my question and contact details may be sent through the external service FormSubmit to the Imam’s inbox so it can be answered.",
+    "consentPublish": "Optional: I allow my question and its answer to be published in the site archive after my name, email and any identifying details are removed.",
     "errRequired": "This field is required.",
-    "errEmail": "Enter a valid e-mail address, e.g. name@example.com.",
+    "errEmail": "Enter a valid email address, e.g. name@example.com.",
     "errTooLong": "The text is longer than allowed.",
-    "errConsent": "The question cannot be sent without agreeing to it being e-mailed to the Imam.",
+    "errConsent": "Your question cannot be sent unless you agree to it being emailed to the Imam.",
     "errSummary": "Please correct the highlighted fields and send again.",
     "activation": "Your question has not been delivered yet: the receiving inbox has not activated this form with the sending service. Your text is still in the fields — please try again later or write to us via the contact page.",
     "timeout": "The sending service did not respond in time. Your text is still in the fields; please try again.",
@@ -274,7 +274,7 @@
     "moderationNote": "We hope the article has benefited you, and we welcome your comment and advice. The information you enter is sent through the external service FormSubmit for delivery to the Imam’s inbox. Do not send sensitive information or details that identify other people.",
     "replyLabel": "Sheikh's reply",
     "errRequired": "This field is required.",
-    "errEmail": "Enter a valid e-mail address or leave the field empty.",
+    "errEmail": "Enter a valid email address or leave the field empty.",
     "errTooLong": "The text is longer than allowed.",
     "activation": "Your comment has not been delivered yet because the receiving form is not activated with the sending service. Your text is kept; please try again later.",
     "timeout": "The sending service did not respond in time. Your text is kept; please try again."
@@ -315,7 +315,7 @@
     "shareOn": "Share on {network}",
     "fbTitle": "Follow us on Facebook",
     "fbSubtitle": "Over 86K followers — join our community",
-    "fbPoint1": "Daily lectures and source-grounded posts",
+    "fbPoint1": "Daily lectures and posts rooted in the Islamic sources",
     "fbPoint2": "Live streaming of lessons and khutbahs",
     "fbPoint3": "Engage with an active Muslim community",
     "fbVisit": "Visit on Facebook",
@@ -323,16 +323,16 @@
   },
   "newsletter": {
     "title": "Newsletter",
-    "desc": "Leave your e-mail to ask to be told about new articles and research. The request goes to the Imam's inbox; there is no automatic mailing list yet. The information you enter is sent through the external service FormSubmit for delivery to the Imam’s inbox. Do not send sensitive information or details that identify other people.",
-    "label": "Your e-mail address",
+    "desc": "Leave your email address to ask to be notified of new articles and research. The request goes to the Imam's inbox; there is no automatic mailing list yet. The information you enter is sent through the external service FormSubmit for delivery to the Imam’s inbox. Do not send sensitive information or details that identify other people.",
+    "label": "Your email address",
     "ph": "Your email",
     "btn": "Send request",
     "sending": "Sending…",
     "ok": "Your request reached the Imam's inbox. It is a request to be informed, not an automatic subscription; to withdraw it, write to us via the contact page.",
-    "errEmail": "Enter a valid e-mail address.",
-    "activation": "Your request was not delivered yet because the receiving form is not activated. Please try later.",
+    "errEmail": "Enter a valid email address.",
+    "activation": "Your request has not been delivered yet because the receiving form is not activated. Please try again later.",
     "timeout": "The sending service did not respond in time. Please try again.",
-    "error": "Could not send, please try later."
+    "error": "Could not send. Please try again later."
   },
   "consultationsPage": {
     "title": "Family Consultation Service",
@@ -345,7 +345,7 @@
     "bayt_name": "Bayt Al-Karim Islamic Center",
     "bayt_address": "Bayt Al-Karim Islamic Center, Fort Worth, TX",
     "bayt_hours": "Thursday after Maghrib · Sunday afternoon",
-    "form_title": "Prepare a consultation request (e-mail)",
+    "form_title": "Prepare a consultation request (email)",
     "name_label": "Full name",
     "email_label": "Email",
     "phone_label": "Phone number",
@@ -356,7 +356,7 @@
     "type_other": "Other",
     "message_label": "Consultation topic in brief (optional; no sensitive details)",
     "message_placeholder": "Give only the topic, without other people’s names or sensitive health, financial or family details.",
-    "submit": "Open the e-mail draft",
+    "submit": "Open the email draft",
     "note_title": "Important notes",
     "notes": [
       "Include only contact details and the consultation topic in your initial booking request",
@@ -365,10 +365,10 @@
       "Sessions may be rescheduled in case of emergencies",
       "Please book at least 24 hours in advance"
     ],
-    "success": "An e-mail draft should now be open in your mail app. Your request is not sent until you send that e-mail, and no appointment is booked until you receive a confirmation reply. If no mail app opened, write to us directly at:",
-    "mailto_note": "This form does not book an appointment and sends nothing by itself: it prepares an e-mail in the mail app on your device, addressed to {email}. Nothing is sent until you press Send there, and an appointment is confirmed only when you receive a reply confirming it. Do not send sensitive personal information or details that identify other people. Email passes through the sender’s and recipient’s email providers; absolute confidentiality cannot be guaranteed.",
+    "success": "An email draft should now be open in your mail app. Your request is not sent until you send that email, and no appointment is booked until you receive a confirmation reply. If no mail app opened, write to us directly at:",
+    "mailto_note": "This form does not book an appointment and sends nothing by itself: it prepares an email in the mail app on your device, addressed to {email}. Nothing is sent until you press Send there, and an appointment is confirmed only when you receive a reply confirming it. Do not send sensitive personal information or details that identify other people. Email passes through the sender’s and recipient’s email providers; absolute confidentiality cannot be guaranteed.",
     "err_required": "This field is required.",
-    "err_email": "Enter a valid e-mail address."
+    "err_email": "Enter a valid email address."
   },
   "qaList": {
     "search": "Search questions…",
@@ -377,7 +377,7 @@
     "read": "Read the answer",
     "count": "{count, plural, one {{n} question} other {{n} questions}}",
     "ask_title": "Didn’t find your question?",
-    "ask_body": "Send your question to the Shaykh's inbox; if you allow it, the answer may be published here after anything that identifies you is removed.",
+    "ask_body": "Send your question to the Sheikh's inbox; if you allow it, the answer may be published here after anything that identifies you is removed.",
     "ask_cta": "Ask your question"
   },
   "articlePagination": {

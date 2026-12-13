@@ -33,11 +33,11 @@ This is a respected position held by serious scholars, and it flows from genuine
 
 ### Position Two: Permissibility and Recommendation
 
-This is the position of a significant body of investigators including Sheikh Yusuf al-Qaradawi (may God have mercy on him), the Fiqh Council of North America (FCNA), the European Council for Fatwa and Research, and many scholars working in the West.
+This is the position of many scholars who have studied the question closely, including Sheikh Yusuf al-Qaradawi (may God have mercy on him), the Fiqh Council of North America (FCNA), the European Council for Fatwa and Research, and many scholars working in the West.
 
 Their argument rests on three pillars:
 
-**First — the general interest of Muslims.** Political participation produces real, measurable benefits: protection of religious freedom, defense of mosques and Islamic schools, influence over laws that directly shape Muslim daily life. Protecting these interests is an established religious duty on which no one disagrees.
+**First — the general interest of Muslims.** Political participation produces real, measurable benefits: protection of religious freedom, defense of mosques and Islamic schools, influence over laws that directly shape Muslim daily life. Protecting these interests is an established religious duty about which there is no disagreement.
 
 **Second — choosing the lesser of two harms.** When no ideal candidate exists and no genuine Sharia-based alternative is available, the choice becomes one between two candidates, one of whom is less harmful to Muslims. Islamic jurisprudence, by its texts and principles, guides toward choosing the lesser harm, not toward a silence that may empower the more harmful.
 
@@ -45,7 +45,7 @@ Their argument rests on three pillars:
 
 ---
 
-## Part Three: A Maqasid Reading
+## Part Three: A Reading in Light of the Higher Objectives (Maqasid)
 
 The five universal objectives of Sharia are not insulated from the Muslim's political choices — they are directly shaped by them:
 
@@ -59,7 +59,7 @@ The five universal objectives of Sharia are not insulated from the Muslim's poli
 
 **Preserving property:** Economic policies, anti-discrimination in employment, government support for small businesses in Muslim communities — these are shaped by who reaches legislative office.
 
-Surveying these five objectives together, the Muslim who does not participate does not protect his religion — he surrenders his decision to others who do show up.
+Taken together, these five objectives show that the Muslim who does not participate does not protect his religion — he surrenders his decision to others who do show up.
 
 ---
 
@@ -77,9 +77,9 @@ American history is full of communities that learned too late that their silence
 
 Saying that participation is permissible — indeed encouraged — does not mean entering politics without standards, or dissolving Muslim identity into partisan machinery. Conditions must govern participation to preserve both integrity and effectiveness:
 
-**Loyalty to interest, not to party.** The Muslim in the West is not necessarily Republican or Democrat. He evaluates candidates and policies on the scale of the interest of his Muslim community and the interest of humanity, not partisan loyalty. Whoever harms Muslims deserves opposition; whoever defends their rights deserves support, regardless of party banner.
+**Loyalty to interest, not to party.** The Muslim in the West is not necessarily Republican or Democrat. He weighs candidates and policies by the interest of his Muslim community and of humanity, not by party loyalty. Whoever harms Muslims deserves opposition; whoever defends their rights deserves support, regardless of party banner.
 
-**Clear evaluation criteria.** Religious freedom and freedom of expression, foreign policy and its stance toward Muslims around the world, social justice and equality, immigration law — these are the real axes of evaluation, not empty campaign slogans.
+**Clear evaluation criteria.** Religious freedom and freedom of expression, foreign policy and its stance toward Muslims around the world, social justice and equality, immigration law — these are the real standards for judging candidates, not empty campaign slogans.
 
 **Guarding against electoral exploitation.** Some politicians approach Muslim communities at election season and forget them after. Mature participation means accountability after the vote, not only before it — building sustained institutional relationships with decision-makers.
 
@@ -91,7 +91,7 @@ Saying that participation is permissible — indeed encouraged — does not mean
 
 God says: "Prepare against them whatever force you can" (8:60). Force in every era comes through the available means of that era. In the age of the modern state and representative democracy, among the available means of force are: the ballot box, legislative representation, and civic engagement.
 
-The Muslim in the West does not live waiting for a caliphate to arise on American or European soil. She builds her presence now, in the society she chose or was born into, with the tools available in this historical moment. Withdrawal in the name of religion has never brought Muslims closer to Sharia — but it has moved them further from the protection of their basic interests in the society where they live.
+The Muslim in the West does not live waiting for a caliphate to arise on American or European soil. He builds his presence now, in the society she chose or was born into, with the tools available in this historical moment. Withdrawal in the name of religion has never brought Muslims closer to Sharia — but it has moved them further from the protection of their basic interests in the society where they live.
 
 Presence is an obligation. The vote is a trust. And squandering a trust in the name of religion does not clear the conscience — it burdens it.
 

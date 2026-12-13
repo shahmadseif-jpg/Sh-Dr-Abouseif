@@ -33,7 +33,7 @@ Es una postura respetable, sostenida por sabios reconocidos, y nace de un celo s
 
 ### Segunda postura: es lícito y además recomendable
 
-La han sostenido numerosos sabios de peso, entre ellos el jeque Yūsuf al-Qaraḍāwī (Dios tenga misericordia de él), el Consejo de Fiqh de Norteamérica (FCNA), el Consejo Europeo de Fatwa e Investigación y muchos sabios que trabajan en Occidente.
+La han sostenido numerosos sabios de peso, entre ellos el Shaykh Yūsuf al-Qaraḍāwī (Dios tenga misericordia de él), el Consejo de Fiqh de Norteamérica (FCNA), el Consejo Europeo de Fatwa e Investigación y muchos sabios que trabajan en Occidente.
 
 Su argumento se apoya en tres pilares:
 
