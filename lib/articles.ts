@@ -66,6 +66,19 @@ export const articlesMeta: ArticleMeta[] = [
     },
   },
   {
+    slug: 'nurture-or-organize-our-children',
+    category: 'family',
+    isoDate: '2026-12-13',
+    date: { ar: '١٣ ديسمبر ٢٠٢٦', en: 'December 13, 2026', es: '13 de diciembre de 2026', ur: '13 دسمبر 2026' },
+    readingMinutes: 9,
+    title: { ar: 'أنُربّي أولادنا أم نُنظّم لهم حياتهم؟', en: 'Are We Raising Our Children, or Just Organizing Their Lives?' },
+    subtitle: { ar: 'التنظيم يضبط الجدول، والتربية تصنع الإنسان', en: 'Organizing sets the schedule; upbringing shapes the person' },
+    excerpt: {
+      ar: 'ننظّم لأولادنا المدرسة والمواعيد والنشاطات، ثم نظنّ أن التربية قد تمّت. قراءة في الفرق بين التنظيم والتربية: البيت سَكَنًا، وفهم الطبع والمرحلة، ودرس لقمان، ومتى نسلّمهم الراية.',
+      en: 'We organize school, schedules and activities for our children, then assume the upbringing is done. On the difference between organizing and raising: the home as refuge, knowing each child, Luqman\'s lesson, and when to hand over the banner.',
+    },
+  },
+  {
     slug: 'fatherhood-in-quran-ya-bunayya',
     category: 'family',
     isoDate: '2026-10-31',
