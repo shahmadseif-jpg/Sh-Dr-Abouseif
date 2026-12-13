@@ -1881,7 +1881,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 11,
+    episode: 12,
     title: {
       ar: 'كعبةٌ أم قِبلة؟',
       en: 'A Kaaba or a Qiblah?',
@@ -1912,7 +1912,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 10,
+    episode: 11,
     title: {
       ar: 'تَسويةُ القُلوبِ قبلَ الصُّفوف',
       en: 'Straightening the Hearts Before the Rows',
@@ -1943,7 +1943,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 9,
+    episode: 10,
     title: {
       ar: 'شَهوةُ الطَّاعة',
       en: 'The Appetite for Obedience',
@@ -1974,7 +1974,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 8,
+    episode: 9,
     title: {
       ar: 'ثُمَّ لْيَقْضُوا تَفَثَهُمْ',
       en: 'Then Let Them Complete Their Cleansing',
@@ -2005,7 +2005,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 7,
+    episode: 8,
     title: {
       ar: 'وذَكِّرهم بأيّامِ الله',
       en: 'Remind Them of the Days of Allah',
@@ -2036,7 +2036,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 6,
+    episode: 7,
     title: {
       ar: 'الشيطان والإنسان: غاية ووسيلة',
       en: 'Satan and Man: Goal and Means',
@@ -2098,7 +2098,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 5,
+    episode: 6,
     title: {
       ar: 'موقعنا من الإعراب',
       en: 'Where We Stand in the Sentence of History',
@@ -2296,7 +2296,7 @@ export const articlesMeta: ArticleMeta[] = [
       en: 'Wisdoms & Insights',
       es: 'Sabidurías y Perspectivas',
     },
-    episode: 4,
+    episode: 5,
     title: {
       ar: 'الاستمرارية بين دلالة النصوص وتجاوب النفوس',
       en: 'Steadfastness Between the Indications of the Sacred Texts and the Response of the Human Soul',
