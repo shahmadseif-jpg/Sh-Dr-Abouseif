@@ -2,7 +2,7 @@
 
 This feeling is familiar to many Muslims in the West: you wake to an unusual pain and think twice before calling the doctor. Not because the pain is manageable, but because you know that one night in an American emergency room can run to twenty thousand dollars. So you treat yourself with prayer and paracetamol, delay the visit, and remain suspended in a quiet dread.
 
-Then comes the moment that allows no delay: a car accident, a sudden diagnosis, a bone broken on the playground. You find yourself looking at a bill with numbers you can barely read. Or you think about what becomes of your family if you disappear one day, leaving behind only memory and debt.
+Then comes the moment that allows no delay: a car accident, a sudden diagnosis, your child's bone broken on the playground. You find yourself looking at a bill with numbers you can barely read. Or you think about what becomes of your family if you disappear one day, leaving behind only memory and debt.
 
 And the question surfaces again in Muslim conversations and gatherings: is insurance permissible?
 
@@ -24,13 +24,13 @@ This distinction is not academic luxury; it is the key to understanding everythi
 
 ---
 
-## Part Two: Jurisprudential Positions
+## Part Two: Jurisprudential Positions — Presentation and Assessment
 
 ### Position One: Prohibition
 
 A large number of scholars across the Islamic world hold this position, resting their case on three core objections:
 
-**Gharar (uncertainty):** Ignorance of the final amounts to be paid and received, which falls under the category of gharar prohibited by the Prophet's hadith: "The Messenger of God, peace be upon him, forbade transactions of gharar."
+**Gharar (uncertainty):** Ignorance of the final amounts to be paid and received, which falls under the category of gharar prohibited by the Prophet's hadith: "The Messenger of God ﷺ forbade transactions of gharar."
 
 **Maysir (gambling):** Some forms of insurance resemble gambling in the structure of profit and loss on probability, and God has explicitly prohibited maysir.
 
@@ -46,11 +46,11 @@ A wide range of contemporary scholars who have examined the practical need and t
 
 **The European Council for Fatwa and Research (ECFR):** Determined that the general need of Muslims in Europe and North America permits commercial insurance in its various forms, provided it does not contain explicit riba and the need is genuine and not merely a preference.
 
-**The shared jurisprudential basis:** The principle of removing hardship established in the verse: *"He has placed no hardship upon you in the religion"* (22:78); the rule that general sustained need descends to the level of necessity; and the specific context of minorities living in an economic environment without accessible alternatives.
+**The shared jurisprudential basis:** The principle of removing hardship established in the verse: *"He has placed no hardship upon you in the religion"* (22:78); the rule that need is treated as necessity in removing hardship; and the specific context of minorities living in an economic environment without accessible alternatives.
 
 ---
 
-## Part Three: A Maqasid Reading
+## Part Three: A Maqasid Reading — Insurance in the Balance of the Universals
 
 When the major types of insurance are examined through the lens of Islamic objectives (maqasid), the picture looks quite different from what short fatwas tend to suggest.
 
@@ -64,7 +64,7 @@ There are important distinctions every Muslim in America should understand:
 
 **Medicaid** for lower-income families: A fully government program that functions more like a public civil service than insurance in the jurisprudential sense.
 
-**Private health insurance:** This is where the genuine dispute lies. The position of investigating scholars is that it falls under the category of general need for Muslims in the West when no Sharia-compliant alternative is accessible.
+**Private health insurance:** This is where the genuine dispute lies. The answer closest to correct according to the meticulous scholars is that it falls under the category of general need for Muslims in the West when no Sharia-compliant alternative is accessible.
 
 ### Life Insurance
 

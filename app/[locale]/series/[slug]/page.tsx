@@ -26,7 +26,7 @@ const L = {
     ur: (n: number) => `${n} مضامین`,
   },
   all: { ar: 'كل السلاسل', en: 'All series', es: 'Todas las series', ur: 'تمام سلسلے' },
-  start: { ar: 'ابدأ من الحلقة الأولى', en: 'Start with the first episode', es: 'Empezar por el primer episodio', ur: 'پہلے قسط سے شروع کریں' },
+  start: { ar: 'ابدأ من الحلقة الأولى', en: 'Start with the first episode', es: 'Empezar por el primer episodio', ur: 'پہلی قسط سے شروع کریں' },
 } as const;
 
 const lc = (locale: string): Loc => (['ar', 'en', 'es', 'ur'].includes(locale) ? (locale as Loc) : 'ar');

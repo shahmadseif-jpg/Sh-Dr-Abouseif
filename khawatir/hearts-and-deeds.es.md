@@ -10,7 +10,7 @@ readingMinutes: 3
 author: "Dr. Ahmed Mohamed Abouseif"
 ---
 
-En el nombre de Dios, y que la paz y las bendiciones de Dios sean sobre el siervo de Dios Altísimo, Su Profeta y Mensajero —nuestro señor y Profeta Muhammad ﷺ, su familia, y sus compañeros.
+En el nombre de Dios, y que la paz y las bendiciones de Dios sean sobre el siervo de Dios Altísimo, Su Profeta y Mensajero —nuestro señor y Profeta Muhammad ﷺ—, y sobre su familia y sus compañeros, con abundante paz.
 
 A continuación:
 

@@ -35,7 +35,7 @@ const PATH_DESC: Record<ArticleCategory, LocalizedText> = {
     ar: 'قراءةٌ بنيويّةٌ في سُنن نهوض الأمم وسقوطها كما يعرضها القرآن.',
     en: "A structural reading of the laws of nations' rise and fall in the Qur'an.",
     es: 'Una lectura estructural de las leyes del auge y la caída de las naciones en el Corán.',
-    ur: 'قرآن میں امتوں کے عروج و زوال کی سنتوں کی بنیادی قراءت۔',
+    ur: 'قرآن میں امتوں کے عروج و زوال کی سنتوں کی ساختی قراءت۔',
   },
   'quranic-concepts': {
     ar: 'دراسةُ المفاهيم الإيمانية الكبرى بين دلالتها في اللغة والوحي وتطبيقها في حياة الإنسان.',
@@ -45,14 +45,14 @@ const PATH_DESC: Record<ArticleCategory, LocalizedText> = {
   },
   'wisdom-insights': {
     ar: 'تأمّلاتٌ قرآنيّةٌ تربويّةٌ تنقل الآيةَ إلى القلب ومسيرةِ الإنسان إلى الله.',
-    en: "Qur'anic, educational reflections carrying the verse to the heart.",
-    es: 'Reflexiones coránicas y educativas que llevan el versículo al corazón.',
+    en: "Qur'anic, educational reflections carrying the verse to the heart and to the human journey toward God.",
+    es: 'Reflexiones coránicas y educativas que llevan el versículo al corazón y al camino del ser humano hacia Dios.',
     ur: 'قرآنی تربیتی تأملات جو آیت کو دل اور اللہ کی طرف انسان کے سفر تک پہنچاتے ہیں۔',
   },
   imamship: {
     ar: 'صناعةُ الإمام والداعية، وقضايا بيت الدعوة، وفقهُ الإصلاح والثبات.',
     en: 'Crafting the imam and the caller, the daʿwah household, and the fiqh of reform and steadfastness.',
-    es: 'La formación del imam y del predicador, las cuestiones del hogar de la daʿwa y el fiqh de la reforma.',
+    es: 'La formación del imam y del predicador, las cuestiones del hogar de la daʿwa y el fiqh de la reforma y la constancia.',
     ur: 'امام اور داعی کی تعمیر، دعوتی گھر کے مسائل، اور اصلاح و ثبات کا فقہ۔',
   },
   family: {
@@ -63,9 +63,9 @@ const PATH_DESC: Record<ArticleCategory, LocalizedText> = {
   },
   fiqh: {
     ar: 'مسائلُ المسلم في الغرب بين الفقه المعاصر والمقاصد الشرعية — حضور، هوية، تكيُّف وتميُّز.',
-    en: 'Islamic jurisprudence for Muslim minorities in the West — identity, civic presence, and navigating modernity.',
-    es: 'Jurisprudencia islámica para las minorías musulmanas en Occidente — identidad, presencia cívica y modernidad.',
-    ur: 'مغرب میں مسلم اقلیتوں کے لیے اسلامی فقہ — شناخت، شہری حضور، اور جدیدیت میں راستہ۔',
+    en: 'Issues facing Muslims in the West between contemporary fiqh and the higher objectives of the Sharīʿah — presence, identity, adaptation, and distinctiveness.',
+    es: 'Las cuestiones del musulmán en Occidente entre el fiqh contemporáneo y los fines de la Sharía — presencia, identidad, adaptación y singularidad.',
+    ur: 'مغرب میں مسلمان کے مسائل، معاصر فقہ اور مقاصدِ شریعت کے درمیان — حضور، شناخت، ہم آہنگی اور امتیاز۔',
   },
   'maqasid-tafsir': {
     ar: 'سلسلةٌ في قراءة القرآن على أساس مقاصده وغاياته.',

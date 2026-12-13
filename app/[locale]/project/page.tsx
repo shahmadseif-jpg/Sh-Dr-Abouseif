@@ -62,7 +62,7 @@ const TXT: Record<Locale, Txt> = {
   en: {
     startTitle: 'Where it starts',
     start:
-      'This project begins with one question: how can the Qur’an become, once again, a source of insight that Muslims use to make sense of their lives — not just a text recited for blessing? That question is sharpest for Muslims living in the West, who face questions of identity, family, and community far from the setting in which Islamic law and Qur’anic interpretation first took shape. That is why this work brings scholarship and everyday community work together: research keeps the method sound, while the pulpit and the counseling room test the meaning against people’s real lives.',
+      'This project begins with one question: how can the Qur’an become, once again, a source of insight that Muslims use to make sense of their lives — not just a text recited for blessing? That question is sharpest for Muslims living in the West, who face questions of identity, family, and community far from the setting in which Islamic law and Qur’anic interpretation first took shape. That is why this work brings scholarship and everyday daʿwah work together: research keeps the method sound, while the pulpit and the counseling room test the meaning against people’s real lives.',
     methodTitle: 'The method: reading for purpose',
     method:
       'A purpose-driven reading doesn’t stop at the surface of a verse. It asks what the verse is meant to build in a person and in a community. It reads each verse alongside related verses, draws out the patterns (sunan) that shape individuals and nations, and then carries the meaning from the text to the heart, and from the heart into how we live. It stays anchored in the principles of tafsīr and the legacy of the classical commentators, while listening closely to the questions of our time.',
@@ -72,7 +72,7 @@ const TXT: Record<Locale, Txt> = {
     tracks: [
       { title: 'Qur’anic interpretation', body: 'From editing classical manuscripts, to critically assessing the methods of the commentators, to asking what tafsīr looks like in the age of AI.' },
       { title: 'Religious rulings (fatwa)', body: 'Eight years on one issue: who is qualified to issue a fatwa, and how fatwa can be kept sound in the American context and the digital age.' },
-      { title: 'Muslim life in the West', body: 'Real questions Muslims face in Western societies, studied with an approach that is both rooted in the sources and attentive to reality.' },
+      { title: 'The fiqh of Muslims in the West and its new issues (nawāzil)', body: 'Real questions Muslims face in Western societies, studied with an approach that is both rooted in the sources and attentive to reality.' },
     ],
     seriesTitle: 'Major series',
     articles: (n) => `${n} articles`,
@@ -91,7 +91,7 @@ const TXT: Record<Locale, Txt> = {
     tracks: [
       { title: 'Exégesis coránica', body: 'De la edición crítica del legado clásico, al examen de los métodos de los exegetas, hasta la pregunta por el tafsīr en la era de la inteligencia artificial.' },
       { title: 'La fatwa', body: 'Ocho años en torno a una sola cuestión: quién está capacitado para emitir una fatwa y cómo regularla en el contexto estadounidense y en la era digital.' },
-      { title: 'El musulmán en Occidente y sus cuestiones', body: 'Cuestiones que vive el musulmán en las sociedades occidentales, estudiadas con un método que une la fundamentación en las fuentes y la atención a la realidad.' },
+      { title: 'El fiqh del musulmán en Occidente y sus nuevas cuestiones (nawāzil)', body: 'Cuestiones que vive el musulmán en las sociedades occidentales, estudiadas con un método que une la fundamentación en las fuentes y la atención a la realidad.' },
     ],
     seriesTitle: 'Grandes series',
     articles: (n) => `${n} artículos`,
@@ -110,7 +110,7 @@ const TXT: Record<Locale, Txt> = {
     tracks: [
       { title: 'تفسیر', body: 'تراث کی تحقیق سے، مفسرین کے مناہج کے تنقیدی جائزے تک، اور پھر مصنوعی ذہانت کے دور میں تفسیر کے سوال تک۔' },
       { title: 'فتویٰ', body: 'ایک ہی مسئلے پر آٹھ سال: فتویٰ دینے کا اہل کون ہے، اور امریکی تناظر اور ڈیجیٹل دور میں فتویٰ کو کیسے منضبط رکھا جائے۔' },
-      { title: 'مغرب میں مسلمان کی فقہ اور نوازل', body: 'وہ مسائل جن سے مغربی معاشروں میں مسلمان دوچار ہے، ایسے منہج سے جو نصوص میں جڑ اور حالات کی رعایت دونوں کو جمع کرتا ہے۔' },
+      { title: 'مغرب میں مسلمان کی فقہ اور نوازل', body: 'وہ مسائل جن سے مغربی معاشروں میں مسلمان دوچار ہے، اور جن کا مطالعہ ایسے منہج سے کیا جاتا ہے جو تأصیل اور حالات کی رعایت دونوں کو جمع کرتا ہے۔' },
     ],
     seriesTitle: 'بڑے سلسلے',
     articles: (n) => `${n} مضامین`,

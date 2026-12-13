@@ -46,7 +46,7 @@ La respalda un amplio espectro de estudiosos contemporáneos que han examinado l
 
 **El Consejo Europeo para la Fatwa e Investigación (ECFR)**: resolvió que la necesidad general de los musulmanes en Europa y América del Norte permite el seguro comercial en sus diversas formas, con la condición de que no contenga ribā explícita y de que la necesidad sea real, no una mera preferencia.
 
-**El fundamento jurídico común**: el principio de eliminar la dificultad establecido por el versículo coránico: {وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ} ("Y no os ha impuesto en la religión ninguna dificultad"), la norma de la necesidad que se equipara a la urgencia extrema para levantar el perjuicio, y el contexto de las minorías que viven en un entorno económico donde no existen alternativas disponibles.
+**El fundamento jurídico común**: el principio de eliminar la dificultad establecido por el versículo coránico: {وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ} ("Y no os ha impuesto en la religión ninguna dificultad"), la norma de la necesidad que se equipara a la urgencia extrema para levantar la dificultad (mashaqqa), y el contexto de las minorías que viven en un entorno económico donde no existen alternativas disponibles.
 
 ---
 
@@ -60,7 +60,7 @@ La atención sanitaria en América es una de las ecuaciones más complejas: la f
 
 Hay diferencias importantes que todo musulmán en América debe conocer:
 
-**Medicare federal** (para mayores de sesenta y cinco años): la parte A cubre hospitalizaciones, la parte B cubre consultas y médicos, y la parte C es el programa ampliado (Medicare Advantage) gestionado por compañías privadas mediante contrato con el gobierno. Los estudiosos que han investigado la naturaleza de este tipo concluyen que se asemeja más a un sistema de impuestos y derechos civiles que a un contrato de seguro comercial puro.
+**Medicare federal** (para mayores de sesenta y cinco años, y para algunos menores de esa edad con discapacidad o con insuficiencia renal permanente): la parte A cubre hospitalizaciones, la parte B cubre consultas y médicos, y la parte C es el programa ampliado (Medicare Advantage) gestionado por compañías privadas mediante contrato con el gobierno. Los estudiosos que han investigado la naturaleza de este tipo concluyen que se asemeja más a un sistema de impuestos y derechos civiles que a un contrato de seguro comercial puro.
 
 **Medicaid** para familias de ingresos limitados: un programa gubernamental cuya naturaleza se asemeja más a un servicio público civil que al seguro comercial en su sentido jurídico.
 
@@ -78,7 +78,7 @@ El juicio práctico: si eres el único sostén de tu familia en Occidente y no l
 
 ### Seguro de Automóvil (Auto Insurance)
 
-En la mayoría de los estados americanos y en muchos países occidentales, el seguro de automóvil es legalmente obligatorio. Aquí el debate jurídico se reduce notablemente: cuando el Estado te obliga a algo y te expone a sanciones por no cumplirlo, esto entra en la categoría de la "necesidad coercitiva" (iḍtirār), cuyo juicio es distinto al de la libre elección. No se conoce entre los juristas de las minorías ninguna fatwa que prohíba al musulmán asegurar obligatoriamente su vehículo.
+En la mayoría de los estados americanos y en muchos países occidentales, el seguro de automóvil es legalmente obligatorio. Aquí el debate jurídico se reduce notablemente: cuando el Estado te obliga a algo y te expone a sanciones por no cumplirlo, esto entra en la categoría de la "necesidad coercitiva" (iḍtirār), cuyo juicio es distinto al de la libre elección. No se conoce entre los juristas de las minorías ninguna fatwa que prohíba al musulmán contratar el seguro obligatorio de su vehículo.
 
 ### Seguro de Responsabilidad Profesional (Professional Liability)
 
@@ -104,9 +104,9 @@ Si decimos que el seguro comercial es permisible dentro de los límites de la ne
 
 Dijo Allah, Exaltado sea: {يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ} ("Allah quiere para vosotros la facilidad y no quiere para vosotros la dificultad"), y dijo: {وَلَا تُلْقُوا بِأَيْدِيكُمْ إِلَى التَّهْلُكَةِ} ("Y no os arrojéis con vuestras propias manos a la perdición"). La Sharia vino para dar vida a la existencia de las personas y protegerla, no para paralizarla y amenazarla.
 
-El musulmán en Occidente que rechaza el seguro médico por piedad y luego se encuentra ante una factura hospitalaria que destruye a su familia — no ha actuado bien en su religiosidad. Y el musulmán que acepta la concesión sin discernimiento ni reflexión no ha ejercido bien el fiqh. La posición intermedia es la del musulmán sensato: evalúa la necesidad con precisión, busca la alternativa lícita con seriedad, se acoge a la opinión de los estudiosos verificadores que conocen el contexto de las minorías, y permanece en la búsqueda del takaful siempre que sea posible.
+El musulmán en Occidente que rechaza el seguro médico por piedad y luego se encuentra ante una factura hospitalaria que destruye a su familia — no ha actuado bien en su religiosidad. Y el musulmán que acepta la concesión sin discernimiento ni reflexión no ha ejercido bien el fiqh. La posición intermedia es la del musulmán sensato: valora la necesidad en su justa medida, busca la alternativa lícita con seriedad, se acoge a la opinión de los estudiosos verificadores que conocen el contexto de las minorías, y permanece en la búsqueda del takaful siempre que sea posible.
 
-El seguro en Occidente no es una pregunta sencilla. Pero es una pregunta que tiene respuestas, y tiene estudiosos que le han dedicado la investigación y el ijtihad que merece. El musulmán no debe quedarse atrapado entre los polos del "prohibición absoluta" y el "permisión absoluta", sino aprender a distinguir entre un tipo y otro, entre la necesidad y el lujo, y entre el contexto en que se formuló la fatwa y el contexto en que él vive.
+El seguro en Occidente no es una pregunta sencilla. Pero es una pregunta que tiene respuestas, y tiene estudiosos que le han dedicado la investigación y el ijtihad que merece. El musulmán no debe quedarse atrapado entre los polos de la "prohibición absoluta" y la "licitud absoluta", sino aprender a distinguir entre un tipo y otro, entre la necesidad y el lujo, y entre el contexto en que se formuló la fatwa y el contexto en que él vive.
 
 ---
 

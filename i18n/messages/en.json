@@ -1,9 +1,9 @@
 {
   "site": {
-    "name": "Imam Dr. Ahmed Mohamed Abouseif",
+    "name": "Dr. Ahmed Mohamed Abouseif",
     "title": "Imam Dr. Ahmed Mohamed Abouseif - Doctor of Tafsīr & Qur'anic Sciences",
     "tagline": "Imam & Founder · American Imams Academy",
-    "description": "Official website of Imam Dr. Ahmed Mohamed Abouseif, Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University, holder of connected Qur'anic ijazahs, and Founder and President of the American Imams Academy in Texas."
+    "description": "Official website of Imam Dr. Ahmed Mohamed Abouseif, Doctor of Tafsīr and Qur'anic Sciences from Al-Azhar University, holder of connected Qur'anic ijazahs, and Founder and President of the American Imams Academy."
   },
   "nav": {
     "home": "Home",
@@ -16,7 +16,7 @@
     "research": "Research",
     "events": "Events",
     "gallery": "Moments",
-    "consultations": "Consultations",
+    "consultations": "Family Consultations",
     "contact": "Contact",
     "fatwa": "Fatwa Q&A",
     "qa": "Q&A",
@@ -113,7 +113,7 @@
     "reading_time": "min read"
   },
   "khawatir": {
-    "title": "Dawah Reflections",
+    "title": "Daʿwah Reflections",
     "subtitle": "Transcripts of brief reflections delivered after the prayers and at general gatherings",
     "filter_all": "All",
     "no_khawatir": "No reflections published yet. Stay tuned.",
@@ -172,7 +172,7 @@
   },
   "gallery": {
     "title": "Moments in Da'wah",
-    "subtitle": "Glimpses from a journey of teaching, leadership, and institutional service",
+    "subtitle": "Glimpses from a journey of daʿwah, teaching, and institutional service",
     "all": "All",
     "categories": {
       "lectures": "Lectures & Classes",
@@ -214,10 +214,10 @@
     "emailPlaceholder": "example@email.com",
     "countryPlaceholder": "Country",
     "questionPlaceholder": "Write your question clearly...",
-    "disclaimer": "Note: Answers are general scholarly opinions based on the information provided and do not replace direct consultation for complex or private matters. Selected questions and answers may later be published in the archive without your personal data.",
+    "disclaimer": "Note: Answers are general scholarly opinions based on the information provided and do not replace direct consultation for complex or private matters. Selected questions and answers may later be published in the fatwa archive without your personal data.",
     "submit": "Send question",
     "sending": "Sending...",
-    "success": "The sending service accepted your question and forwarded it to the Imam's inbox. This confirms sending only — it is not an answer yet; the reply will come to the e-mail you gave.",
+    "success": "The sending service accepted your question and forwarded it to the Imam's inbox. This confirms sending only — it is not an answer yet; the reply will come to the e-mail you gave, God willing.",
     "error": "Sending failed. Your text is still in the fields — please try again or use the contact page.",
     "requiredNote": "Fields marked * are required.",
     "policyLink": "How we handle and publish questions",
@@ -248,7 +248,7 @@
     "placeholder": "Type to search…",
     "prompt": "Type one or more words to start searching.",
     "noResults": "No matching results.",
-    "results": "{count} results",
+    "results": "{count, plural, one {# result} other {# results}}",
     "type_article": "Article",
     "type_research": "Research",
     "type_khatra": "Reflection",
@@ -259,7 +259,7 @@
   },
   "comments": {
     "title": "Comments",
-    "subtitle": "Share a benefit or a thought about the article — we welcome your view.",
+    "subtitle": "Share a useful insight or a remark about the article — we welcome your view.",
     "name": "Name",
     "namePlaceholder": "Your name",
     "email": "Email (optional, not published)",
@@ -315,7 +315,7 @@
     "shareOn": "Share on {network}",
     "fbTitle": "Follow us on Facebook",
     "fbSubtitle": "Over 86K followers — join our community",
-    "fbPoint1": "Daily lectures and educational posts",
+    "fbPoint1": "Daily lectures and source-grounded posts",
     "fbPoint2": "Live streaming of lessons and khutbahs",
     "fbPoint3": "Engage with an active Muslim community",
     "fbVisit": "Visit on Facebook",
@@ -336,7 +336,7 @@
   },
   "consultationsPage": {
     "title": "Family Consultation Service",
-    "subtitle": "Sponsored by Dr. Ahmed Mohamed Abouseif",
+    "subtitle": "Under the supervision of Dr. Ahmed Mohamed Abouseif",
     "intro": "A specialized Islamic family-counseling service for our Muslim community. Brothers and sisters are welcome at two weekly slots at either masjid below, after an appointment is confirmed through direct contact.",
     "select_location": "Choose your consultation location",
     "aia_name": "American Imams Academy Masjid",
@@ -361,7 +361,7 @@
     "notes": [
       "Include only contact details and the consultation topic in your initial booking request",
       "Email passes through the sender’s and recipient’s email providers; absolute confidentiality cannot be guaranteed through this channel",
-      "Brothers meet the Sheikh; sisters are received by a female counselor",
+      "Brothers meet the Sheikh; sisters are received by a woman who acts on his behalf",
       "Sessions may be rescheduled in case of emergencies",
       "Please book at least 24 hours in advance"
     ],

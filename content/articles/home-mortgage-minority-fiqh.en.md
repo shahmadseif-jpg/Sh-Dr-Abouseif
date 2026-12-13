@@ -1,4 +1,4 @@
-## To Own Your Home Is to Own Your Ground
+## To Live in Your Own Home Is to Own Yourself
 
 Many Muslims in the West pay rent their entire lives and end up with nothing. They raise children in temporary apartments, move from neighborhood to neighborhood whenever the rent goes up, unable to plant family traditions in any single place, unable to leave their children so much as a corner of the earth to call their own.
 
@@ -14,7 +14,7 @@ The mortgages available in the West come in two distinct forms that must be dist
 
 **The first type: the conventional mortgage.** You borrow from a bank to purchase a home, then repay in installments that include a predetermined interest charge. This is the actual subject of jurisprudential debate.
 
-**The second type: Islamic finance products.** These rest on Sharia-compliant structures such as murabaha (cost-plus financing), diminishing musharaka (declining co-ownership), and ijara muntahiya bil-tamleek (lease-to-own). In principle these are permissible with their conditions met, and they are available in a number of Western countries. They must be the first option every Muslim pursues.
+**The second type: Islamic finance products.** These rest on Sharia-compliant structures such as murabaha (cost-plus financing), diminishing musharaka (declining co-ownership), and ijara muntahiya bil-tamleek (lease-to-own). In principle these are permissible with their conditions met, and they are available in a number of Western countries. They must be every Muslim's first option whenever they are accessible to him.
 
 The problem is that Islamic financing is not available in every state or every country, and sometimes its conditions or its costs make it practically impossible. The question therefore remains open: is the conventional mortgage permissible when it is the only real option available?
 
@@ -24,28 +24,28 @@ The problem is that Islamic financing is not available in every state or every c
 
 ### Position One: Absolute Prohibition
 
-This is the position of a large number of contemporary scholars, built on a firm and uncontested foundation: riba is prohibited by the explicit and mutawatir texts of the Quran and Sunnah. The interest stipulated in a conventional mortgage falls squarely in this category, and no need changes that prohibition, since shelter is available through rental even if one does not own.
+This is the position of a large number of contemporary scholars, built on a firm and uncontested foundation: riba is prohibited by the explicit and mutawatir texts of the Quran and Sunnah. In their view, the interest stipulated in a conventional mortgage falls into this category, whether or not it is accompanied by necessity, since shelter is available through rental even if one does not own.
 
-This position is respected and authoritative, and must be where any serious student of the question begins.
+This position is respected and authoritative, and should be the starting point for anyone examining the question, not a barrier to deep thinking.
 
 ### Position Two: Permissibility on the Grounds of Genuine Need
 
 A number of investigating scholars have argued that the conventional mortgage is permissible for Muslims in the West within defined limits. Among those who have addressed this:
 
 - **The Fiqh Council of North America (FCNA)**, which issued a fatwa permitting it for Muslims in permanent residence, within the bounds of genuine need.
-- **Sheikh Yusuf al-Qaradawi** (may God have mercy on him), who developed the concept of general public need (hajah ammah) as it applies to minority Muslim communities.
+- **Sheikh Yusuf al-Qaradawi** (may God have mercy on him), who broadened the application of the principle of necessity and general need (hajah ammah) to minority issues.
 - **Dr. Jamal al-Din Atiyya** and other scholars of minority fiqh, who built on the category of sustained general need.
-- **Fiqh bodies in Europe and North America** that recognized that minority Muslims inhabit a specific juridical context that cannot be addressed by simply transplanting classical-era fiqh without contextual adjustment.
+- **Fiqh bodies in Europe and North America** that recognized that minority Muslims inhabit a specific juridical context that cannot be addressed by simply transplanting the fiqh of Muslim lands as it is.
 
 The core argument rests on three pillars:
 
-**First pillar -- minority fiqh.** The Muslim in the West inhabits a historical, legal, and economic context fundamentally unlike that of a Muslim in Muslim-majority lands. He does not possess the same range of alternatives. Scholars have addressed this specific context under the rubric of "minority fiqh" (fiqh al-aqalliyyat), which takes seriously the consequences of Islamic law as actually lived by communities in non-Muslim environments.
+**First pillar -- minority fiqh.** The Muslim in the West inhabits a historical, legal, and economic context fundamentally unlike that of a Muslim in Muslim-majority lands. He does not possess the same range of alternatives. Scholars have addressed this specific context under the rubric of "minority fiqh" (fiqh al-aqalliyyat), which takes into account the consequences of circumstances and the interests of the Muslim community in an environment that differs from those of classical legislation.
 
-**Second pillar -- the principle of need.** Leading jurists, including al-Juwayni, al-Ghazali, and al-Shatibi, established that sustained general need descends to the level of necessity in removing hardship when that need is widespread and not limited to a single individual. Al-Shatibi writes in al-Muwafaqat: "The 'need-based' (hajiyyat) category consists of what is required in the interest of ease and the removal of hardship that leads, generally, to constraint and difficulty when the needed thing is absent, though it does not reach the level of the pervasive corruption that attaches to general necessities."
+**Second pillar -- the principle of need.** Leading jurists, including al-Juwayni, al-Ghazali, and al-Shatibi, established that sustained general need descends to the level of necessity in removing hardship when that need is widespread and not limited to a single individual. Al-Shatibi writes in al-Muwafaqat: "The hajiyyat are what is needed for the sake of latitude and the removal of constriction that generally leads to hardship and difficulty upon missing what is sought; if they are not taken into account, hardship and difficulty enter upon the legally responsible in general, but this does not reach the degree of ordinary corruption expected in the general interests."
 
 Housing for a Muslim in the West -- in a society driven by the laws of private property and governed by high-priced real estate markets -- is a general and recurring need, whose extent you grasp when you know that in many Western cities rent paid over about fifteen years adds up to more than the actual price of the home.
 
-**Third pillar -- consequences and objectives.** When the consequences of lifelong renting are examined, one finds that the Muslim expends wealth equivalent to the full price of a home without generating any lasting family or communal asset. Ownership, by contrast, fulfills several major maqasid: preserving lineage through family stability, preserving wealth through genuine investment, and strengthening the Muslim community's civic rootedness in the West.
+**Third pillar -- consequences and objectives.** When the consequences of lifelong renting are examined, one finds that the Muslim expends wealth equivalent to the full price of a home without generating any lasting family or communal asset. Ownership, by contrast, fulfills several major maqasid: preserving lineage through family stability, preserving wealth through investment in the most stable form of saving, and strengthening the Muslim community's civic rootedness in the West.
 
 ---
 
@@ -71,7 +71,7 @@ The psychological security of stable housing is among the conditions of dignifie
 
 ---
 
-## Part Four: Conditions and Controls
+## Part Four: Conditions and Controls — For Those Who Adopt the Permissibility Position
 
 If one accepts the position that the conventional mortgage is permissible in the limits of genuine need, the following conditions must be observed:
 
@@ -93,9 +93,9 @@ If you find yourself suspended between the two positions and cannot settle your 
 
 **Consult a credible scholar in minority fiqh** who has genuine connection to the lived reality of Muslims in the West -- not a scholar based in Muslim-majority lands who does not know the economic structure of Western housing markets or understand what renting forever means in societies where prices double every decade.
 
-There is a meaningful difference between a scholar who discusses riba from a context where Islamic banks are on every block and housing prices are within reach of ordinary people -- and a scholar who understands that a Muslim family in New Jersey has paid $3,000 a month in rent for ten years, and at the end of that decade will have nothing to show for it but a returned key.
+There is a meaningful difference between a scholar who discusses riba from a context where Islamic banks are on every block and housing prices are within reach of ordinary people -- and a scholar who understands that a Muslim family in New Jersey, London, or Toronto has paid $3,000 a month in rent for ten years, and at the end of that decade will have nothing to show for it but a returned key.
 
-Do not take your fatwa from a social media clip without context. Do not rush to comfort yourself. And do not think the inquiry is complete just because you heard a quick prohibition.
+Do not take your fatwa from a social media clip without context. Do not rush to comfort yourself. Jurisprudential ijtihad needs someone who understands your reality, not someone who merely memorizes opinions.
 
 ---
 

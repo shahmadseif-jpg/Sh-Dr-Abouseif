@@ -1,6 +1,6 @@
 ---
 title: "Partid, ligeros o pesados"
-subtitle: "Una reflexión del Fajr — Ninguna excusa para nadie de rezagarse en el esfuerzo"
+subtitle: "Una reflexión del Fajr — Nadie tiene excusa para rezagarse en el esfuerzo"
 date: "2026-05-14"
 locale: "es"
 slug: "go-forth-light-or-heavy"
@@ -20,9 +20,9 @@ Imaginad —que Dios os agracie— cuando hay un soldado en una batalla: ¿acaso
 
 Luego la noble aleya trata las distintas psicologías de las gentes: de ellas hay quien aguarda los números y la preparación, y de ellas hay quien tiene el impulso y el deseo de moverse, pero se le desanima. Por ello nos habla, glorificado sea, con esta frase sencilla y muy grácil —sencilla incluso en su modo de persuadir a las gentes— cuando dice:
 
-> ﴾Y si hubieran querido salir, habrían preparado para ello un equipo. Pero Dios aborreció su envío, así que los retuvo﴿.
+> ﴾Y si hubieran querido salir, habrían preparado para ello un equipo. Pero Dios aborreció su partida, así que los retuvo﴿.
 
-Y la pregunta: el asunto del envío (al-inbiʿāth), ¿está ligado a la capacidad psicológica de salir, o a la capacidad y la preparación material para salir? Es un asunto ligado al alma. ﴾Dios aborreció su envío, así que los retuvo﴿. Esta retención está ligada a la psicología. Pues hay un alma fuerte que puede moverse en cualquier tierra y bajo cualquier condición, y hay un alma débil que, por más que se dispongan los medios entre sus manos, no puede.
+Y la pregunta: el asunto de la partida (al-inbiʿāth), ¿está ligado a la capacidad psicológica de salir, o a la capacidad y la preparación material para salir? Es un asunto ligado al alma. ﴾Dios aborreció su partida, así que los retuvo﴿. Esta retención está ligada a la psicología. Pues hay un alma fuerte que puede moverse en cualquier tierra y bajo cualquier condición, y hay un alma débil que, por más que se dispongan los medios entre sus manos, no puede.
 
 Luego nos habla nuestro Señor, glorificado sea:
 

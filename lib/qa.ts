@@ -55,13 +55,13 @@ export const qaMeta: QAMeta[] = [
     },
     "questionFull": {
       "ar": "السلام عليكم\nبحال تركيب شريحة منع الحمل الأصل فيها أنها تمنع الدورة الشهرية، لكن ببعض الحالات يصير في تغيّر بالهرمونات بسببها، مع أخذ حبوب تنظيم هرمونات يوميًّا للسيطرة على التبقيع. والأطباء كلهم بيحكوا إنه ممكن تكون دورة شهرية وممكن تكون تغيّر هرمونات، لأنه خصائص النزيف مختلفة جدًّا، أقرب للتنقيط وليس للدورة، ولا يوجد وقت محدد، النزيف عشوائي وعدد الأيام في كل مرة مختلف. الآن ما الأصح: الصلاة والصوم واعتبار أي نزيف استحاضة، أو الانقطاع عن العبادات واعتباره عذرًا شرعيًّا؟\nوإذا كان يُعتبر استحاضة والمرأة انقطعت عن الصلاة بظنّها أنه عذر شرعي، تأثم؟\nما الأصح بهذه الحالة، خاصة مع اقتراب شهر رمضان؟",
-      "en": "Peace be upon you. A contraceptive implant normally prevents menstruation, but in some cases it causes hormonal changes. I take daily hormone-regulating pills to control spotting. Doctors say the bleeding could be menstruation or a hormonal change; its characteristics are very different from my period, it is more like spotting, it has no fixed time, and its duration varies. Should I pray and fast, treating the bleeding as istiḥāḍah, or stop these acts of worship and consider it a religious excuse? If it is istiḥāḍah and a woman has missed prayers believing she was excused, is she sinful? What is correct in this situation, especially with Ramadan approaching?"
+      "en": "Peace be upon you. A contraceptive implant normally prevents menstruation, but in some cases it causes hormonal changes. I take daily hormone-regulating pills to control spotting. All the doctors say the bleeding could be menstruation or a hormonal change; its characteristics are very different from my period, it is more like spotting, it has no fixed time, and its duration varies. Should I pray and fast, treating the bleeding as istiḥāḍah, or stop these acts of worship and consider it a religious excuse? If it is istiḥāḍah and a woman has missed prayers believing she was excused, is she sinful? What is correct in this situation, especially with Ramadan approaching?"
     },
     "summary": {
       "ar": "تعتبر المرأة أيام عادتها حيضًا، وما سوى ذلك من النزيف العشوائي استحاضةً لا تمنع الصلاة ولا الصوم، مع بيان حكم قضاء العبادات.",
-      "en": "The woman follows her established menstrual habit; other irregular bleeding is istiḥāḍah and does not prevent prayer or fasting. The answer also discusses making up missed worship.",
-      "es": "La mujer sigue su hábito menstrual establecido; el otro sangrado irregular es istiḥāḍah y no impide rezar ni ayunar.",
-      "ur": "عورت اپنی معروف ماہواری کی عادت کا لحاظ کرے؛ اس کے علاوہ بے قاعدہ خون استحاضہ ہے جو نماز اور روزے سے نہیں روکتا۔"
+      "en": "The woman counts the days of her usual period as menstruation; other irregular bleeding is istiḥāḍah and does not prevent prayer or fasting. The answer also discusses making up missed worship.",
+      "es": "La mujer sigue su hábito menstrual establecido; el resto del sangrado irregular es istiḥāḍah y no impide rezar ni ayunar. La respuesta aclara también el dictamen sobre recuperar los actos de adoración.",
+      "ur": "عورت اپنی عادت کے ایام کو حیض شمار کرے، اور اس کے علاوہ بے قاعدہ خون استحاضہ ہے جو نماز اور روزے سے نہیں روکتا؛ ساتھ ہی چھوٹی ہوئی عبادات کی قضا کا حکم بھی بیان کیا گیا ہے۔"
     },
     "tags": [
       "استحاضة",
@@ -88,7 +88,7 @@ export const qaMeta: QAMeta[] = [
     summary: {
       ar: "القراءة من تطبيقات الهاتف جائزةٌ ويُؤجَر عليها القارئ، وللمصحف الورقيّ فضلُ مسِّ الطهارة وجمعِ القلب.",
       en: "Reading from phone apps is permissible and rewarded; the printed muṣḥaf retains the merit of ritual purity and focus.",
-      es: "Leer desde aplicaciones del teléfono es lícito y recompensado; el muṣḥaf impreso conserva el mérito de la pureza ritual y la concentración.",
+      es: "Leer desde aplicaciones del teléfono es lícito y recompensado; el muṣḥaf impreso conserva el mérito de tocarlo en estado de pureza ritual y de la concentración del corazón.",
       ur: "فون ایپ سے پڑھنا جائز ہے اور قاری ثواب پاتا ہے؛ مطبوع مصحف کو طہارت کی فضیلت اور یکسوئی کا امتیاز حاصل رہتا ہے۔",
     },
     tags: ["قرآن", "هاتف", "مصحف", "تلاوة"],
@@ -106,9 +106,9 @@ export const qaMeta: QAMeta[] = [
     },
     summary: {
       ar: 'بالقدوة والرفق والتدرّج وربطِ الصلاة بالفرح لا بالعقاب، وجعلِ البيت بيئةً حاضنةً للعبادة.',
-      en: 'Through example, gentleness, gradual habituation, and tying prayer to joy rather than punishment.',
-      es: 'Mediante el ejemplo, la suavidad, la habituación gradual y vinculando la oración con la alegría, no con el castigo.',
-      ur: 'نمونہ، نرمی، تدریجی عادت اور نماز کو سزا کی بجائے خوشی سے جوڑ کر، اور گھر کو عبادت کا پرورش نگہداشت کرنے والا ماحول بنا کر۔',
+      en: 'Through example, gentleness, gradual habituation, and tying prayer to joy rather than punishment, and making the home an environment that nurtures worship.',
+      es: 'Mediante el ejemplo, la suavidad, la habituación gradual y vinculando la oración con la alegría, no con el castigo, y haciendo del hogar un entorno que acoja la adoración.',
+      ur: 'نمونہ، نرمی، تدریج اور نماز کو سزا کی بجائے خوشی سے جوڑ کر، اور گھر کو عبادت کو پروان چڑھانے والا ماحول بنا کر۔',
     },
     tags: ['تربية', 'أبناء', 'صلاة', 'الغرب'],
   },
@@ -126,7 +126,7 @@ export const qaMeta: QAMeta[] = [
     summary: {
       ar: 'المسألة من مواضع الخلاف المعتبر؛ والأصل إخراجها طعامًا، ويُرخَّص في النقد عند الحاجة والمصلحة كما هو الحال غالبًا في الغرب.',
       en: 'A recognized point of scholarly difference; the default is food, with money permitted where need and benefit call for it — often the case in the West.',
-      es: 'Un punto reconocido de diferencia entre los sabios; lo predeterminado es alimento, y se permite el dinero cuando la necesidad y el beneficio lo requieren, como suele ocurrir en Occidente.',
+      es: 'Un punto reconocido de diferencia entre los sabios; lo originario es darlo en alimento, y se permite el dinero cuando la necesidad y el beneficio lo requieren, como suele ocurrir en Occidente.',
       ur: 'یہ ایک معتبر اختلافی مسئلہ ہے؛ اصل طعام ہے، اور ضرورت و مصلحت کی صورت میں نقد کی رخصت ہے جیسا کہ مغرب میں اکثر ہوتا ہے۔',
     },
     tags: ['زكاة الفطر', 'فقه', 'الغرب', 'نقد'],
@@ -144,14 +144,14 @@ export const qaMeta: QAMeta[] = [
     },
     questionFull: {
       ar: "السلام عليكم شيخ أحمد. أسأل عن ممنوعات وقت العدّة، فكلُّ شيخٍ — بحسب اجتهاده وعلمه — يقول نعم أو لا في أشياء مختلفة، حتى احترتُ. هل يجوز أن أبيت عند ابنتي، وهي على بُعد ساعتين إلا ربعًا من بيتي؟ وهل أسافر للعمرة مع شريف؟ وهل أزور المقبرة؟ ولو كنتُ عند ابنتي فخرجت هي وأولادها إلى مطعم، هل أذهب معهم؟ ولستُ أدري ما المسموح وغير المسموح على وجه التحديد، وهل لفقه المغتربين خصوصيةٌ في ذلك؟ جزاكم الله خيرًا، وإن كان ثَمّ ما يُفيدني في الباب فأرجو إضافته.",
-      en: "Peace be upon you, Shaykh Ahmed. I am asking about what is prohibited during the ʿiddah. Every shaykh — according to his own reasoning and knowledge — says yes or no to different things, until I have become confused. May I spend the night at my daughter’s home, which is about two hours and forty-five minutes from my house? May I travel for ʿumrah with Sharif? May I visit the cemetery? And if I am at my daughter’s and she goes out with her children to a restaurant, may I go with them? I honestly do not know exactly what is permitted and what is not, and whether the fiqh of those living abroad has any particularity in this. May God reward you, and if there is anything else of benefit in this matter, please add it.",
-      es: "La paz sea contigo, Shaykh Ahmed. Pregunto sobre lo que está prohibido durante la ʿidda. Cada shaykh —según su propio razonamiento y conocimiento— dice sí o no a cosas distintas, hasta el punto de que me he confundido. ¿Puedo pernoctar en casa de mi hija, que está a unas dos horas y cuarenta y cinco minutos de mi casa? ¿Puedo viajar para la ʿumra con Sharif? ¿Puedo visitar el cementerio? Y si estoy en casa de mi hija y ella sale con sus hijos a un restaurante, ¿puedo ir con ellos? Sinceramente no sé exactamente qué está permitido y qué no, y si el fiqh de quienes viven en el extranjero tiene alguna particularidad en esto. Que Dios te recompense, y si hay algo más de beneficio en este asunto, por favor añádelo.",
-      ur: "السلام علیکم شیخ احمد۔ میں عدت کے دوران ممنوع چیزوں کے بارے میں پوچھ رہی ہوں۔ ہر شیخ اپنے اجتہاد اور علم کے مطابق مختلف چیزوں میں ہاں یا نہ کہتا ہے، یہاں تک کہ میں پریشان ہوگئی ہوں۔ کیا میں اپنی بیٹی کے پاس رات گزار سکتی ہوں جو میرے گھر سے پونے دو گھنٹے کی دوری پر ہے؟ کیا میں شریف کے ساتھ عمرہ کے لیے سفر کر سکتی ہوں؟ کیا میں قبرستان جا سکتی ہوں؟ اور اگر میں اپنی بیٹی کے پاس ہوں اور وہ بچوں کے ساتھ ریستوران جائے تو کیا میں بھی جا سکتی ہوں؟ مجھے ٹھیک سے نہیں معلوم کہ کیا جائز ہے اور کیا نہیں، اور کیا مہاجرین کے فقہ میں اس میں کوئی خصوصیت ہے؟ اللہ آپ کو جزائے خیر دے، اور اگر اس باب میں کوئی مفید بات ہو تو براہ کرم اضافہ فرمائیں۔",
+      en: "Peace be upon you, Shaykh Ahmed. I am asking about what is prohibited during the ʿiddah. Every shaykh — according to his own reasoning and knowledge — says yes or no to different things, until I have become confused. May I spend the night at my daughter’s home, which is about an hour and forty-five minutes from my house? May I travel for ʿumrah with Sharif? May I visit the cemetery? And if I am at my daughter’s and she goes out with her children to a restaurant, may I go with them? I honestly do not know exactly what is permitted and what is not, and whether the fiqh of those living abroad has any particularity in this. May God reward you, and if there is anything else of benefit in this matter, please add it.",
+      es: "La paz sea contigo, Shaykh Ahmed. Pregunto sobre lo que está prohibido durante la ʿidda. Cada shaykh —según su propio razonamiento y conocimiento— dice sí o no a cosas distintas, hasta el punto de que me he confundido. ¿Puedo pernoctar en casa de mi hija, que está a una hora y cuarenta y cinco minutos de mi casa? ¿Puedo viajar para la ʿumra con Sharif? ¿Puedo visitar el cementerio? Y si estoy en casa de mi hija y ella sale con sus hijos a un restaurante, ¿puedo ir con ellos? Sinceramente no sé exactamente qué está permitido y qué no, y si el fiqh de quienes viven en el extranjero tiene alguna particularidad en esto. Que Dios te recompense, y si hay algo más de beneficio en este asunto, por favor añádelo.",
+      ur: "السلام علیکم شیخ احمد۔ میں عدت کے دوران ممنوع چیزوں کے بارے میں پوچھ رہی ہوں۔ ہر شیخ اپنے اجتہاد اور علم کے مطابق مختلف چیزوں میں ہاں یا نہ کہتا ہے، یہاں تک کہ میں پریشان ہوگئی ہوں۔ کیا میں اپنی بیٹی کے پاس رات گزار سکتی ہوں جو میرے گھر سے پونے دو گھنٹے کی دوری پر ہے؟ کیا میں شریف کے ساتھ عمرہ کے لیے سفر کر سکتی ہوں؟ کیا میں قبرستان جا سکتی ہوں؟ اور اگر میں اپنی بیٹی کے پاس ہوں اور وہ بچوں کے ساتھ ریستوران جائے تو کیا میں بھی جا سکتی ہوں؟ مجھے ٹھیک سے نہیں معلوم کہ کیا جائز ہے اور کیا نہیں، اور کیا بیرونِ ملک مقیم لوگوں کی فقہ میں اس بارے میں کوئی خصوصیت ہے؟ اللہ آپ کو جزائے خیر دے، اور اگر اس باب میں کوئی مفید بات ہو تو براہ کرم اضافہ فرمائیں۔",
     },
     summary: {
       ar: "العدّة وفاءٌ وسكينةٌ لا حبسٌ ولا تهمة؛ فيُمنع خروج الزينة والتبرّج، ويُباح الخروج نهارًا للحاجة وما يُؤنس القلب مع المبيت في البيت.",
-      en: "The ʿiddah is fidelity and tranquility, not confinement or suspicion; the going-out of adornment is forbidden, while leaving by day for need and comfort is permitted, with the night spent at home.",
-      es: "La ʿidda es fidelidad y serenidad, no encierro ni sospecha; se prohíbe la salida del adorno, y se permite salir de día para la necesidad y el consuelo, pernoctando en casa.",
+      en: "The ʿiddah is fidelity and tranquility, not confinement or suspicion; going out adorned and on display is forbidden, while leaving by day for need and comfort is permitted, with the night spent at home.",
+      es: "La ʿidda es fidelidad y serenidad, no encierro ni sospecha; se prohíbe salir con adorno y ostentación, y se permite salir de día para la necesidad y el consuelo, pernoctando en casa.",
       ur: "عدت وفاداری اور سکون ہے نہ کہ قید یا الزام؛ زیب و زینت کے ساتھ نکلنا ممنوع ہے، دن میں ضرورت اور دل کو اطمینان دینے والے کام کے لیے نکلنا جائز ہے جبکہ رات گھر میں گزارنی ہے۔",
     },
     tags: ['العدة', 'الإحداد', 'المتوفى عنها زوجها', 'مقاصد', 'الغرب', 'فقه الأسرة'],

@@ -73,7 +73,7 @@ const TXT: Record<Locale, Txt> = {
     eyebrow: 'Questions & Answers',
     title: 'How We Answer',
     intro:
-      'We welcome your questions about faith and everyday life, and we answer them as faithfully as we can, seeking God’s help and following these principles.',
+      'We welcome your questions about faith and everyday life, and we answer them with what we judge to be closest to what is right, seeking God’s help and following these principles.',
     principles: [
       {
         title: 'The Qur’an and Sunnah come first',
@@ -89,7 +89,7 @@ const TXT: Record<Locale, Txt> = {
       },
       {
         title: 'Ease without cutting corners',
-        body: 'When a well-supported position relieves people of hardship, we choose it. But we don’t go looking for loopholes just to make things easy.',
+        body: 'When a well-supported position relieves people of hardship, we choose it. But we don’t seek out concessions (rukhaṣ) merely to make things easy.',
       },
       {
         title: 'Referring to specialists',

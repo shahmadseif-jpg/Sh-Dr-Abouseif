@@ -1,9 +1,9 @@
 {
   "site": {
-    "name": "Imam Dr. Ahmed Mohamed Abouseif",
+    "name": "Dr. Ahmed Mohamed Abouseif",
     "title": "Imam Dr. Ahmed Mohamed Abouseif - Doctor en Tafsīr y Ciencias Coránicas",
     "tagline": "Imam y Fundador · Academia Americana de Imames",
-    "description": "Sitio oficial del Imam Dr. Ahmed Mohamed Abouseif, Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, portador de ijāzas coránicas con cadena de transmisión conectada, y Fundador y Presidente de la Academia Americana de Imames en Texas."
+    "description": "Sitio oficial del Imam Dr. Ahmed Mohamed Abouseif, Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, portador de ijāzas coránicas con cadena de transmisión conectada, y Fundador y Presidente de la Academia Americana de Imames."
   },
   "nav": {
     "home": "Inicio",
@@ -16,7 +16,7 @@
     "research": "Investigación",
     "events": "Eventos",
     "gallery": "Momentos",
-    "consultations": "Consultas",
+    "consultations": "Consultas familiares",
     "contact": "Contacto",
     "fatwa": "Fetuas",
     "qa": "Preguntas y Respuestas",
@@ -132,7 +132,7 @@
     "subtitle": "Investigaciones, contribuciones a congresos y libros sobre jurisprudencia y pensamiento islámico",
     "filter_all": "Todo",
     "featured": "Destacado",
-    "venue": "Sede",
+    "venue": "Institución",
     "location": "Lugar",
     "date": "Fecha",
     "publisher": "Editorial",
@@ -172,7 +172,7 @@
   },
   "gallery": {
     "title": "Momentos de daʿwa",
-    "subtitle": "Destellos de un camino de enseñanza, liderazgo y servicio institucional",
+    "subtitle": "Escenas de un camino de daʿwa, enseñanza y labor institucional",
     "all": "Todo",
     "categories": {
       "lectures": "Conferencias y clases",
@@ -214,10 +214,10 @@
     "emailPlaceholder": "example@email.com",
     "countryPlaceholder": "País",
     "questionPlaceholder": "Escriba su pregunta con claridad...",
-    "disclaimer": "Nota: Las respuestas son opiniones académicas generales basadas en la información proporcionada y no sustituyen una consulta directa en asuntos complejos o privados. Algunas preguntas y respuestas podrán publicarse en el archivo sin sus datos personales.",
+    "disclaimer": "Nota: Las respuestas son opiniones académicas generales basadas en la información proporcionada y no sustituyen una consulta directa en asuntos complejos o privados. Algunas preguntas y respuestas podrán publicarse más adelante en el archivo de fetuas sin sus datos personales.",
     "submit": "Enviar pregunta",
     "sending": "Enviando...",
-    "success": "El servicio de envío aceptó su pregunta y la remitió al buzón del Imam. Esto solo confirma el envío, todavía no es una respuesta; la respuesta llegará al correo que indicó.",
+    "success": "El servicio de envío aceptó su pregunta y la remitió al buzón del Imam. Esto solo confirma el envío, todavía no es una respuesta; la respuesta llegará al correo que indicó, si Dios quiere.",
     "error": "Error al enviar. Su texto sigue en los campos; inténtelo de nuevo o use la página de contacto.",
     "requiredNote": "Los campos marcados con * son obligatorios.",
     "policyLink": "Cómo tratamos y publicamos las preguntas",
@@ -271,8 +271,8 @@
     "success": "Tu comentario ha sido recibido y se publicará tras su revisión, si Dios quiere. Que Dios te recompense.",
     "error": "No se pudo enviar. Tu texto se conserva; inténtalo de nuevo.",
     "empty": "Aún no hay comentarios publicados. Sé el primero en comentar.",
-    "moderationNote": "Esperamos que el artículo te haya sido de provecho, y agradecemos tu comentario y tu consejo. La información que introduce se envía mediante el servicio externo FormSubmit al correo del imam. No envíe datos sensibles ni detalles que identifiquen a otras personas.",
-    "replyLabel": "Respuesta del jeque",
+    "moderationNote": "Esperamos que el artículo te haya sido de provecho, y agradecemos tu comentario y tu consejo. La información que introduces se envía mediante el servicio externo FormSubmit al correo del imam. No envíes datos sensibles ni detalles que identifiquen a otras personas.",
+    "replyLabel": "Respuesta del Shaykh",
     "errRequired": "Este campo es obligatorio.",
     "errEmail": "Escribe un correo válido o deja el campo vacío.",
     "errTooLong": "El texto supera la longitud permitida.",
@@ -292,7 +292,7 @@
     "languageSwitcher": "Elegir idioma",
     "menuOpen": "Abrir menú",
     "menuClose": "Cerrar menú",
-    "askSheikh": "Pregunta al Jeque",
+    "askSheikh": "Pregunta al Shaykh",
     "textSize": "Tamaño del texto",
     "textSmaller": "Reducir texto",
     "textLarger": "Ampliar texto",
@@ -305,7 +305,7 @@
     "readArticle": "Leer el artículo",
     "readReflection": "Leer la reflexión",
     "containsVideo": "Contiene vídeo",
-    "muslimsWest": "Islam en Occidente",
+    "muslimsWest": "Musulmanes de Occidente",
     "episode": "Ep.",
     "readingMinutes": "{count, plural, one {{n} min} other {{n} min}}",
     "articleCount": "{count, plural, one {{n} artículo} other {{n} artículos}}",
@@ -315,7 +315,7 @@
     "shareOn": "Compartir en {network}",
     "fbTitle": "Síguenos en Facebook",
     "fbSubtitle": "Más de 86 mil seguidores — únete a nuestra comunidad",
-    "fbPoint1": "Conferencias diarias y publicaciones educativas",
+    "fbPoint1": "Conferencias diarias y publicaciones de fundamentación en las fuentes",
     "fbPoint2": "Transmisiones en directo de clases y jutbas",
     "fbPoint3": "Participa en una comunidad musulmana activa",
     "fbVisit": "Visitar en Facebook",
@@ -323,7 +323,7 @@
   },
   "newsletter": {
     "title": "Boletín",
-    "desc": "Deja tu correo para pedir que te avisemos de nuevos artículos e investigaciones. La solicitud llega al buzón del Imam; aún no hay una lista de correo automática. La información que introduce se envía mediante el servicio externo FormSubmit al correo del imam. No envíe datos sensibles ni detalles que identifiquen a otras personas.",
+    "desc": "Deja tu correo para pedir que te avisemos de nuevos artículos e investigaciones. La solicitud llega al buzón del Imam; aún no hay una lista de correo automática. La información que introduces se envía mediante el servicio externo FormSubmit al correo del imam. No envíes datos sensibles ni detalles que identifiquen a otras personas.",
     "label": "Tu correo electrónico",
     "ph": "Tu correo electrónico",
     "btn": "Enviar solicitud",
@@ -336,7 +336,7 @@
   },
   "consultationsPage": {
     "title": "Servicio de Asesoramiento Familiar",
-    "subtitle": "Patrocinado por el Dr. Ahmed Mohamed Abouseif",
+    "subtitle": "Bajo el auspicio del Dr. Ahmed Mohamed Abouseif",
     "intro": "Un servicio especializado de asesoramiento familiar islámico para nuestra comunidad musulmana. Se atiende a hermanos y hermanas en dos franjas semanales en cualquiera de las dos mezquitas indicadas, previa confirmación de la cita mediante contacto directo.",
     "select_location": "Elige el lugar de tu consulta",
     "aia_name": "Mezquita de la Academia Americana de Imames",
@@ -361,12 +361,12 @@
     "notes": [
       "En la solicitud inicial, incluya solo sus datos de contacto y el tema de la consulta",
       "El correo pasa por los proveedores del remitente y del destinatario; este medio no garantiza una confidencialidad absoluta",
-      "A los hermanos los recibe el Shaij; a las hermanas las recibe una asesora",
+      "A los hermanos los recibe el Shaykh; a las hermanas las recibe una asesora designada por él",
       "Las sesiones pueden reprogramarse en caso de emergencia",
-      "Por favor, reserva con al menos 24 horas de antelación"
+      "Se recomienda reservar con al menos 24 horas de antelación"
     ],
     "success": "Ahora debería estar abierto un borrador en tu aplicación de correo. Tu solicitud no se envía hasta que envíes ese correo, y no hay cita reservada hasta recibir una respuesta de confirmación. Si no se abrió ninguna aplicación de correo, escríbenos directamente a:",
-    "mailto_note": "Este formulario no reserva una cita ni envía nada por sí mismo: prepara un correo en la aplicación de correo de tu dispositivo, dirigido a {email}. No se envía nada hasta que pulses Enviar allí, y la cita solo queda confirmada cuando recibas una respuesta que la confirme. No envíe datos personales sensibles ni detalles que identifiquen a otras personas. El correo pasa por los proveedores del remitente y del destinatario; no se puede garantizar una confidencialidad absoluta.",
+    "mailto_note": "Este formulario no reserva una cita ni envía nada por sí mismo: prepara un correo en la aplicación de correo de tu dispositivo, dirigido a {email}. No se envía nada hasta que pulses Enviar allí, y la cita solo queda confirmada cuando recibas una respuesta que la confirme. No envíes datos personales sensibles ni detalles que identifiquen a otras personas. El correo pasa por los proveedores del remitente y del destinatario; no se puede garantizar una confidencialidad absoluta.",
     "err_required": "Este campo es obligatorio.",
     "err_email": "Escribe un correo electrónico válido."
   },

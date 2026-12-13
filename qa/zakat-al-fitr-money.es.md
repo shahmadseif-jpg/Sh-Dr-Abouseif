@@ -4,7 +4,7 @@ locale: "es"
 slug: "zakat-al-fitr-money"
 ---
 
-Esta cuestión es de los asuntos de diferencia reconocida entre los sabios, antaño y hoy, y la diferencia en ella es una diferencia de diversidad y de criterio en la realización del propósito, no una diferencia de oposición en el fundamento mismo de su legitimidad. Pues el zakāt al-fiṭr es una obligación establecida por la Sunna; dijo Ibn ʿUmar (que Dios esté complacido con ambos): «El Mensajero de Dios ﷺ prescribió el zakāt al-fiṭr: un ṣāʿ de dátiles o un ṣāʿ de cebada» (acordado), y el Profeta ﷺ aclaró su propósito al decir: «Una purificación para el ayunante de la vana palabra y la obscenidad, y un alimento para los necesitados» (narrado por Abū Dāwūd; un hadiz aceptable [ḥasan]).
+Esta cuestión es de los asuntos de diferencia reconocida entre los sabios, antaño y hoy, y la diferencia en ella es una diferencia de diversidad y de criterio en la realización del propósito, no una diferencia de oposición en el fundamento mismo de su legitimidad. Pues el zakāt al-fiṭr es una obligación establecida por la Sunna; dijo Ibn ʿUmar (que Dios esté complacido con ambos): «El Mensajero de Dios ﷺ prescribió el zakāt al-fiṭr: un ṣāʿ de dátiles o un ṣāʿ de cebada» (acordado: muttafaq ʿalayh), y el Profeta ﷺ aclaró su propósito al decir: «Una purificación para el ayunante de la vana palabra y la obscenidad, y un alimento para los necesitados» (narrado por Abū Dāwūd; un hadiz aceptable [ḥasan]).
 
 Los juristas han diferido sobre darlo en dinero en dos opiniones bien conocidas:
 
