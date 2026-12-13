@@ -1724,7 +1724,6 @@ export const articlesMeta: ArticleMeta[] = [
     title: { ar: "التفسير المقاصدي: تحرير المفهوم وضبط المصطلح", en: "Objective-Based Tafsīr: Clarifying the Concept and Defining the Term", es: "Tafsīr orientado a los fines: clarificar el concepto y precisar el término",
       ur: 'مقاصدی تفسیر: تصور کی وضاحت اور اصطلاح کی تعریف', },
     excerpt: { ar: "ما أكثرَ من يقرأ القرآنَ طلباً للحُكم، وما أقلَّ من يقرؤه طلباً للحِكمة! وما أكثرَ من يسأل: ماذا أمر الله؟ وما أقلَّ من يَزيد: ولماذا أمر؟ وبين السؤالَين مسافةٌ بعيدة؛ مسافةُ ما بين أن تَحمل الآيةَ في حافظتك، وأن تَحمِلَك الآيةُ إلى مرادها.", en: "How many read the Qur'an seeking a ruling, and how few seeking wisdom! Between 'What did God command?' and 'Why did He command it?' lies a great distance. This opening article clarifies the concept of objective-based tafsīr and defines its term — the key to the whole series.", es: "¡Cuántos leen el Corán buscando un dictamen, y qué pocos buscando sabiduría! Entre «¿Qué ordenó Dios?» y «¿Por qué lo ordenó?» hay una gran distancia. Este artículo inaugural clarifica el concepto del tafsīr orientado a los fines y precisa su término —la llave de toda la serie.", ur: 'کتنے قرآن پڑھتے ہیں حکم ڈھونڈنے کو، اور کتنے کم حکمت ڈھونڈنے کو! «اللہ نے کیا حکم دیا؟» اور «کیوں حکم دیا؟» کے درمیان ایک بڑا فاصلہ ہے۔ یہ ابتدائی مقالہ مقاصدی تفسیر کے تصور کو واضح کرتا اور اس کی اصطلاح کو ضبط کرتا ہے — پورے سلسلے کی کلید۔' },
-    coverImage: '/articles/concept-and-term/cover.jpg',
   },
   {
     slug: 'tafsir-and-its-siblings',
