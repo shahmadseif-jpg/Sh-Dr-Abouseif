@@ -1,0 +1,112 @@
+---
+title: "Jāmiʿ al-ʿUlūm wa-l-Ḥikam 16: «No te enfades», un consejo que da forma a toda una vida"
+subtitle: "«No te enfades»: un consejo que da forma a toda una vida y una atadura que impide que la razón se desboque"
+date: "2026-08-23"
+locale: "es"
+slug: "jami-ulum-16-la-taghdab"
+readingMinutes: 13
+---
+> Ocasión: transcripción de una reflexión del Fajr (la oración del alba) pronunciada el 23 de agosto de 2026   
+> Fuente: transcripción de una reflexión en vídeo del Dr. Ahmed Mohamed Abouseif, [ver el vídeo original en YouTube](https://www.youtube.com/watch?v=vUD8yLvwk-8)
+
+Comenzamos con una súplica en la que pedimos a Dios que nos prepare en nuestros asuntos un camino de rectitud, que bendiga lo que nos ha concedido, que nos proteja del castigo del Fuego y aparte de nosotros las causas del castigo, por una misericordia, un favor y una complacencia que vienen de Él, y que nos escriba el bien que Él conoce mejor que nadie, para que nuestro estado y nuestros bienes sean buenos. Después, el Dr. Ahmed dijo que empezaría con unas breves palabras en inglés y que luego hablaría en árabe lo que le fuera posible.
+
+### La ira nos saca de nuestra conciencia
+
+En sus breves palabras en inglés dijo que la ira es un estado que saca a la persona de su conciencia, y que esa salida nos revela en qué punto está la persona en el momento en que actúa. Señaló que la mayor parte de las desgracias que vemos son actos que se cometen en ese estado: un hombre que se divorcia de su esposa, otro que mata, un tercero que golpea a alguien, un cuarto que grita, y todos los demás comportamientos de este tipo.
+
+### El hadiz: «Aconséjame»
+
+Luego pasó al árabe y citó el hadiz de Abū Hurayra (Dios esté complacido con él): un hombre le dijo al Profeta ﷺ: «Aconséjame». Y él ﷺ le dijo: «No te enfades»[^1]. El hombre repitió su petición varias veces, y cada vez el Profeta ﷺ le decía: «No te enfades».
+
+Se detuvo en la palabra «aconséjame» (awṣinī) y explicó que, en la lengua de los árabes, la waṣiyya (el consejo de vida, el legado) es algo relativamente distinto de la naṣīḥa (el consejo corriente). La naṣīḥa puede referirse a unas palabras útiles para un provecho pasajero o algo parecido. La waṣiyya, en cambio, como sabéis, indica un camino para toda la vida. Cuando una persona deja a sus hijos, o a cualquier otra persona, una waṣiyya escrita para después de su muerte, les está trazando un camino de vida. ﴿وَوَصَّىٰ بِهَا إِبْرَاهِيمُ بَنِيهِ وَيَعْقُوبُ﴾ («Y Abraham se lo encomendó a sus hijos, y también Jacob»)[^2]: no les estaba dando un consejo útil para un tiempo concreto, sino que les trazaba un camino de vida. Lo mismo ocurre con el hombre que vino a preguntar al Profeta ﷺ: no dijo «dame un consejo» (unṣuḥnī), sino «aconséjame» (awṣinī), y el consejo de vida del Profeta ﷺ fue que no se enfadara.
+
+### Tres versiones: «Aconséjame», «Enséñame», «Guíame»
+
+Mencionó otra versión, que atribuyó a at-Tirmidhī, cuyo sentido es que un hombre vino al Profeta ﷺ y le dijo: «Oh Mensajero de Dios, enséñame algo, y no me digas mucho, para que quizá pueda retenerlo». Hizo notar que la primera vez el hombre dijo «aconséjame», y en esta dijo «enséñame algo», y añadió: «y no me digas mucho». Es decir: dame solo lo que me fije una forma de vida, y dime qué debo hacer.
+
+Puso como ejemplo a nuestros estudiantes de la universidad. Antes de inscribirse en una asignatura o en una especialidad, el estudiante va al orientador académico de la universidad y le dice: «Estas son mis notas y estas mis asignaturas; he hecho esto, tengo esta experiencia y quiero esto otro. ¿Adónde voy?». Y el orientador le dice: «Puedes seguir esta línea: estudias esto y esto, y no tomes tal camino». El compañero del Profeta (Dios esté complacido con él) le dice al Profeta ﷺ lo mismo: «Quiero elegir un camino y seguirlo sin desviarme de él ni a la derecha ni a la izquierda; quiero este camino y nada más». Y el Profeta ﷺ le dijo: «No te enfades», y lo repitió varias veces.
+
+En otro hadiz, el hombre dijo: «Dije: Oh Mensajero de Dios, guíame a una obra que me haga entrar en el Paraíso, y no me digas mucho». Así que, hasta ahora, las versiones son tres: «Aconséjame», «Enséñame» y «Guíame a una obra que me haga entrar en el Paraíso».
+
+Después dijo: si alguien que quiere ir a un lugar concreto viene y te dice: «Indícame el camino», y tú se lo indicas y le dices que el camino es por aquí, ¿tiene sentido que vuelva y tome otro camino, o que vaya en dirección contraria, cuando tú eres para él una persona de confianza y tu indicación tiene valor para él? No. Irá por ese camino y asunto terminado. Aquí el Profeta ﷺ repite el mismo consejo y le dice a su compañero: «No te enfades».
+
+### ¿Quién preguntaba? Un estudio de la personalidad de Abū ad-Dardāʾ
+
+Luego dijo: me han planteado una pregunta. En algunas versiones, quien pregunta en este hadiz es Abū ad-Dardāʾ. Así que empecé a investigar una cuestión sencilla: ¿cómo era la personalidad de Abū ad-Dardāʾ (Dios esté complacido con él), y cuáles eran sus rasgos psicológicos? Tengo además una inquietud: lo que transmitió cada compañero del Profeta (Dios esté complacido con todos ellos) no fue algo al azar.
+
+Lo explicó con un ejemplo: si hoy te sientas conmigo y hablamos de varios temas, cuando salgas, ¿qué vas a contar de lo que dije? ¿Van a transmitir todos la misma información con las mismas palabras, o cada uno elegirá un aspecto? A uno se le quedó en la cabeza la pregunta «guíame a una obra que me haga entrar en el Paraíso», porque lo que le preocupa es estar en el Paraíso. Otro echa de menos a alguien que le dé consejos de vida, echa de menos personas que llenen su vida, y quiere tener un compañero y alguien con quien sentirse acompañado; llena su pecho de esa compañía y dice «aconséjame». Así, uno sale y transmite «aconséjame», otro transmite «enséñame» y otro transmite «guíame al Paraíso».
+
+¿Por qué, entonces, la pregunta vino de Abū ad-Dardāʾ? Tenemos algunos indicios. Si reúnes lo que transmitió Abū ad-Dardāʾ (Dios esté complacido con él), que es mucho, y empiezas a hacer con ello un estudio de caso sobre lo que esas narraciones tienen en común, como hace el investigador en el laboratorio cuando reúne diez puntos y luego se pregunta qué tienen en común, encontrarás que entre sus rasgos más importantes están estos:
+
+**Primero: se vigilaba a sí mismo.** Siempre se vigilaba y se advertía contra el desvío, y hay distintas narraciones sobre esto; sería largo mencionarlas.
+
+**Segundo: un gran temor a ser interrogado ante el Señor de los mundos, glorificado sea.** Siempre se recordaba a sí mismo y recordaba a la gente que comparecerían ante el Señor de la Majestad, glorificado sea.
+
+**Tercero: una tendencia a reflexionar a fondo sobre las cosas.** Tenía una mente analítica; no tomaba cualquier palabra que le llegaba para seguir sin más. Lo aclaró con un ejemplo: puede venirte alguien y decirte: «¿Cuál es la obra de un musulmán en su vida que más esperanza da?». Tú le dices: «La oración». Él toma tu palabra y se pone en marcha: «Dios es el más grande», y reza cuatro rakʿas (unidades de oración), y seis, y ocho, y cien. Y hay otra persona que empieza a pensar: ¿por qué la oración? ¿Cuáles son sus secretos? ¿Qué resulta de ella? ¿Cómo influye en el alma de la persona, en su mente, en su corazón y en sus sentimientos? Así, la oración deja de ser para él una simple obra y se convierte en una manera de pensar: saca de ella los puntos de fuerza que hay en él y con ellos sigue adelante en su vida. ¿Cuál es la diferencia entre los dos? Uno tomó la forma externa de la obra; el otro reflexionó sobre el efecto de esa obra en la persona y en la sociedad, y empezó a actuar a partir de ello. Abū ad-Dardāʾ (Dios esté complacido con él) tenía este tipo de reflexión personal sobre todo lo que tenía delante.
+
+**Cuarto: libre del yugo de la dependencia de la gente.** Es un rasgo que noté en algunas narraciones de Abū ad-Dardāʾ, y si Dios quiere, nuestro Señor nos permitirá hacer un estudio dedicado a Abū ad-Dardāʾ. Esto quiere decir lo siguiente: ves a una persona a la que le dices: «¿Qué te parece si hacemos tal cosa?», y te responde: «¿Y qué dirá la gente?». Le dices: «Pongámonos en marcha», y te responde: «Puede que nos lo critiquen». Estas personas tienen más en cuenta a la gente que a sí mismas, y a veces más que al Señor de los mundos, glorificado sea. Les importa más lo que dice la gente y cómo los mira que el beneficio que podrían sacar, hasta el punto de que uno pierde todo lo que le conviene, y puede incluso llevarse a la ruina por miedo a que la gente hable de él por algo así.
+
+Si llegamos a Abū ad-Dardāʾ y vemos en él estos rasgos, es muy natural que hiciera una pregunta como esta, aunque la repitiera (Dios esté complacido con él).
+
+### Retener y comprender
+
+En otro hadiz tenemos que un hombre dijo: «Oh Mensajero de Dios, dime algo, y que sea poco, para que quizá pueda comprenderlo (aʿqiluh)». En la primera versión dijo: «para que quizá pueda retenerlo (aʿīh)». ¿Cuál es la diferencia entre retener (waʿy, captar con conciencia) y comprender (taʿaqqul)? ¿Hay diferencia entre las dos palabras? Sin duda, el waʿy es abarcar una cuestión en su conjunto. (Y dijo, bromeando con los presentes: «Hoy lo que digo es algo difícil, y veo a algunos muy concentrados conmigo. Invocad la bendición sobre el Guía, el portador de buenas noticias ﷺ».)
+
+Luego preguntó: ¿de dónde viene la palabra ʿaql (razón)? Que Dios te lo pague con el bien, pero ¿de dónde viene este nombre? ¿Qué indica la palabra ʿaql? El ʿiqāl, ¿qué significa? La atadura: atas algo para que no se mueva. El nombre ʿaql viene de que la razón «ata» (taʿqil) lo que le llega: un conocimiento, un dato o cualquier otra cosa. Cuando entra en la razón un conocimiento o un dato, lo ata por dentro, y no sale si no es para ejecutarse o para ser rechazado. Lo ilustró así: viene alguien y te dice: «Ven, vamos a pasar la noche en tal sitio, vamos a hacer esto y la noche va a ser movida». ¿Qué hace la razón? Toma ese dato, lo pone dentro, trabaja sobre él y lo ata: ¿esto es lícito o ilícito? ¿Es correcto o es un error? Luego, a partir de ahí, emite su dictamen y dice: «No, esto no me conviene; voy a ir a mi mezquita y pasaré la noche aquí», por ejemplo. El ʿaql (la razón) por el que preguntó el compañero del Profeta equivale a la comprensión (taʿaqqul), y por eso dijo: «para que quizá pueda comprenderlo». Una vez dice «para que quizá pueda retenerlo»: necesito un camino que estudie y que asiente en mí; y otra vez: necesito un dato al que agarrarme y dentro de cuyo marco moverme.
+
+### La ira reúne todo el mal
+
+En una versión, un hombre de los compañeros del Profeta ﷺ dijo: «Dije: Oh Mensajero de Dios, aconséjame». Dijo: «No te enfades». El hombre dijo: «Pensé, cuando el Profeta ﷺ dijo lo que dijo, y vi que la ira reúne todo el mal». Y tenemos una versión que recogió el imam Aḥmad, del hadiz de ʿAbdallāh ibn ʿAmr, según la cual preguntó al Profeta ﷺ: «¿Qué me aleja de la ira de Dios?». Y el Profeta ﷺ dijo: «No te enfades». La ira acerca a la ira de Dios, glorificado y exaltado sea. Gloria al Altísimo, el Todopoderoso.
+
+Estas son cinco versiones: una habla de un camino al Paraíso; la segunda, de alejarse de la ira de Dios; la tercera es un consejo de vida; la cuarta dice «para que quizá pueda retenerlo»; y la quinta, «comprenderlo». Que haya varias versiones así te dibuja una imagen general de lo que trae consigo la ira.
+
+¿Qué es la ira? La ira es salirse de la manera habitual de pensar. Tú piensas de esta forma y te guías por ella; cuando te enfadas, sales de ese marco y se suelta la atadura. Y cuando se suelta la atadura, los actos salen sin que uno se dé cuenta, sin tener en cuenta las consecuencias, y no entiendes lo que dices. Viene alguien llorando y dice: «Me he divorciado de ella». Le digo: «¿Y qué hiciste?». Me dice: «Me sacó de quicio y perdí la conciencia». Le digo: «Alabado sea Dios, nuestro Señor nos ha protegido; solo dijimos la palabra divorcio, por ejemplo». Pero hay otro que sacará un cuchillo, o sacará una pistola y disparará; y esa bala que salió, esa puñalada que se dio o esa palabra dicha en estado de ira, no tienen vuelta atrás.
+
+### «El buen carácter» es no enfadarse
+
+Luego mencionó otra escena y dijo: imagina —gloria a Dios, el Todopoderoso— que viene uno y le dice: «Oh Mensajero de Dios, ¿cuál es la mejor obra?». Y el Profeta ﷺ dice: «El buen carácter». Viene un segundo y pregunta: «Oh Mensajero de Dios, ¿cuál es la mejor obra?». Y dice: «El buen carácter». Luego viene un tercero y dice: «Oh Mensajero de Dios, ¿cuál es la mejor obra?». Entonces se detuvo a preguntar: ¿por qué repite el compañero la misma pregunta? ¿Cuál es la razón? Imagina que quiere una segunda respuesta. ¿Por qué? Quizá pensó que esto es algo fácil, que encaja con la naturaleza de la gente corriente, y que él quiere algo por encima del nivel de la gente corriente. Para la gente como nosotros, lo normal es tener buen carácter. Es como si me dijeras con toda sencillez: «¿Cómo hago para que mi negocio tenga éxito?», y yo te dijera: «Con buena mercancía». Lo normal es que yo ya tenga buena mercancía; ¿qué me has dicho de nuevo? Y resulta que el Profeta ﷺ le dice: «El buen carácter es que no te enfades, si puedes».[^5] Es como si el Profeta ﷺ hubiera sabido que el hombre había recibido una respuesta general y quería que se le concretara, o que quería subir del nivel de lo que tiene en común con el resto de la gente a un nivel algo más alto; y el Profeta ﷺ le concretó la respuesta y dijo: el buen carácter es que no te enfades.
+
+Tenemos un dicho sobre esto: «El ojo del agrado no ve ningún defecto, pero el ojo del enojo saca a relucir las faltas». Significa que, cuando tratas con alguien y estás contento con él, no ves sus defectos: le dices todo tipo de palabras bonitas y lo alabas por cualquier cosa que haga mientras está contigo. Pero si surge una disputa entre vosotros, empiezas a buscarle los defectos y a sacarlos a la luz. Cuando la persona sale de su estado normal y habitual de sensatez, empieza a buscar lo que lleva a la perdición. Por eso el Profeta ﷺ dice: el buen carácter; estarás en el mejor de los estados, muy bien, mientras mantengas el control de tu razón, de tu lógica y de tu carácter.
+
+### ﴿وَإِذَا مَا غَضِبُوا هُمْ يَغْفِرُونَ﴾ («y cuando se enfadan, perdonan»)
+
+Luego dijo: no quiero alargarme demasiado con vosotros, pero imaginad las palabras del Señor de los mundos, glorificado sea: ﴿وَإِذَا مَا غَضِبُوا هُمْ يَغْفِرُونَ﴾ («y cuando se enfadan, perdonan»)[^3]. Y preguntó: ¿qué relación hay entre las dos cosas? Este perdón, ¿sale de una persona en su sano juicio o de una persona fuera de sí? Si tú eres el que perdona, el que va a tener la generosidad de conceder ese perdón, ¿eres el que tiene el derecho o el que está en deuda? Algunos de los presentes dijeron: «Es renunciar a un derecho». Dijo: «Bien, excelente».
+
+El que se enfada y luego perdona puede ser una parte en un asunto de dos lados. Lo ilustró así: estas son mis gafas, y tú dices: no, estas gafas son mías; y yo, que sé lo que es mío, te digo: no, son mías. Vamos a ver la marca, y luego discutimos sobre el asunto, y tú me dices: «Bueno, espera, cálmate un poco, vamos a mirar la receta médica, que es la que decide la cuestión». ¿Cómo voy a perdonar yo, si soy el que está en deuda, el que reclama equivocadamente? ¿Cómo puede salir de mí el perdón? Mirad cualquier discusión, disputa o asunto que surge entre dos partes: siempre deja algún daño, aunque sea pequeño, sea cual sea. Que una persona saque eso de su pecho es una nobleza que no está al alcance de mucha gente.
+
+E imaginad al ser querido diciendo a su compañero: «Lo siento». Luego hablamos del asunto: ¿por qué no, y por qué tal cosa? Y alguien dice: «¿Qué modales son estos? ¿Y qué Shaykh es este que lo cuenta?». Si sale y habla de ello, se está excediendo al contar lo que pasó. Y si cuenta lo que pasó y sale a la gente y lo oyen, ¿todo el que lo oye entiende exactamente lo que ocurrió? ¿O empiezan a variar las interpretaciones? En cambio, si hay perdón, el asunto termina en su sitio y salimos con el alma limpia, ni siquiera recordamos esas escenas: ﴿وَإِذَا مَا غَضِبُوا هُمْ يَغْفِرُونَ﴾ («y cuando se enfadan, perdonan»).
+
+O bien el que se enfada es el que tiene el derecho, pero la discusión que se produjo delante de él vino de alguien muy dado a la polémica y a la porfía, y aun así perdona. Y el Señor de los mundos, glorificado sea, dice: ﴿وَالْكَاظِمِينَ الْغَيْظَ﴾ («y los que contienen la rabia»)[^4]: aquellos ante quienes algunas personas cometen actos necios, y aun así los pasan por alto. No todo el que se enfada está en deuda; esta es la conclusión de lo dicho: no todo el que se enfada está en deuda, y no todo el que se enfada tiene mal carácter.
+
+### ¿Se enfadaba el Profeta ﷺ?
+
+Y preguntó: ¿el Profeta ﷺ se enfadaba o no se enfadaba? La narración dice —o la descripción dice— que no se enfadaba por sí mismo, sino que se enfadaba cuando se violaban las cosas sagradas de Dios, bendito y exaltado sea. Así que él ﷺ sí se enfadaba, pero con una ira que no saca a quien la siente del marco de la conciencia ni deja que las cosas se escapen del límite de la razón. Así conciliamos las narraciones.
+
+### El remedio de la ira: el recuerdo de Dios, buscar refugio en Él y la ablución
+
+Luego expuso los tipos de remedio que describió el Profeta ﷺ. La ira es una brasa de Satanás que se mueve dentro de la persona. Quien recuerda a Dios mantiene cerradas esas entradas, y Satanás siempre anda buscando una puerta por la que entrar; si falta el recuerdo de Dios, o se interrumpe por un momento, el radar se enciende y le dice a Satanás: «¡Corre, ven, hay una oportunidad, entra!». Y Satanás —gloria al Creador, el Omnisciente— sabe hacer muy bien su trabajo. Lo explicó con un ejemplo: imagina un médico hábil en su oficio, que lleva cincuenta años trabajando en este campo, con mucha experiencia. Lo lleváis a tal sitio, en tal situación, encuentra lo que encuentra y no dice ni una palabra, porque tiene una experiencia precisa y domina su trabajo. Si este médico lleva cincuenta años trabajando en esto, ¿cuántos años lleva Satanás haciendo su oficio? Desde hace muchísimo tiempo. Así que sabe exactamente lo que hace, y sabe cómo tratar a cada uno de nosotros hasta llevarlo a su perdición. Dios nos libre.
+
+Por eso el remedio vino en forma de pedir ayuda al Grandioso, al Sustentador de todo: «Pido perdón a Dios, el Grandioso; me refugio en Dios de Satanás el maldito». Cuando nuestro señor el Profeta ﷺ vio delante de él una pelea entre dos personas, explicó que conocía una palabra que, si el que estaba enfadado la decía, se le iría lo que sentía, y es: «Me refugio en Dios de Satanás el maldito».[^6] Pero ¿quién es esa persona sensata que se refugia en Dios de Satanás el maldito para devolver a su alma el apoyo firme de su razón y volver a ser dueña de sí misma?
+
+Y junto a buscar refugio en Dios tenemos la ablución. Se ha transmitido del Profeta ﷺ que la ira es una brasa de Satanás y que el fuego solo lo apaga el agua.[^7] Cuando el agua toca la piel, se calma la ira que hay dentro. Un remedio natural de lo más sencillo.
+
+### Un trago de rabia llena el interior de fe
+
+Luego terminó con el hadiz del trago de rabia, que, según lo citó, dice: «No hay trago más amado por Dios que un trago de rabia que un siervo contiene; ningún siervo lo contiene por Dios sin que Él le llene el interior de fe».[^8] No hay persona que contenga dentro de sí un trago de ira sin que Dios, bendito y exaltado sea, le llene el corazón de fe.
+
+Y mencionó una escena que ocurrió entre ʿUmar ibn ʿAbd al-ʿAzīz y su hijo, que narra el Shaykh Ibn Raŷab: ʿUmar se enfadó, y cuando se enfadó, su hijo le dijo: «¿Alguien como tú, con esa fe tuya, se enfada?». Él le respondió: «¿Y tú no te enfadas?». El hijo se llamaba ʿAbd al-Malik. Y le dijo: «¿Para qué me habría ensanchado Dios el pecho, si no es para que la ira vaya y venga dentro de él hasta que se calme?».
+
+Explicó este sentido con un ejemplo muy sencillo: imagina que estás en el club donde golpean la pelota con la raqueta. La golpeas con fuerza y va a la pared, luego rebota y vuelve a chocar contra la pared. Pero ¿sigue así para siempre? Va una vez, dos, tres y media, cuatro y cuarto, y antes de llegar a la quinta ya se ha quedado quieta; bota un poco en el suelo y luego se para. Es como si nos describiera el movimiento de la ira: se mueve dentro del pecho, y el pecho de los creyentes, en principio, está lleno de fe; cuando la ira se mueve dentro de la fe, al cabo de un tiempo se calma.
+
+Y terminó pidiendo a Dios, glorificado sea, que nos haga estar contentos, a nosotros y a vosotros, con Su complacencia, y que nos dé firmeza con la palabra…
+
+---
+[^1]: Documentación del editor: el hadiz «Aconséjame. Dijo: No te enfades» lo recogió al-Bujārī, del hadiz de Abū Hurayra (Dios esté complacido con él). Las demás versiones que mencionó el conferenciante (atribuyó una a at-Tirmidhī y otra a Aḥmad, del hadiz de ʿAbdallāh ibn ʿAmr) se han transmitido aquí por su sentido y según aparecen en sus palabras, sin verificar su texto ni sus cadenas de transmisión.
+[^2]: Documentación del editor: al-Baqara 2:132. El conferenciante citó solo el comienzo del versículo.
+[^3]: Documentación del editor: ash-Shūrā 42:37.
+[^4]: Documentación del editor: Āl ʿImrān 3:134.
+[^5]: Documentación del editor: no se ha verificado el texto «El buen carácter es que no te enfades, si puedes», ni la historia de la pregunta repetida y la respuesta concretada; se han transmitido según aparecen en las palabras del conferenciante.
+[^6]: Documentación del editor: el hadiz original está en los dos Ṣaḥīḥ (al-Bujārī y Muslim), del hadiz de Sulaymān ibn Ṣurad (Dios esté complacido con él), y su texto es: «Conozco una palabra que, si la dijera, se le iría lo que siente; si dijera: Me refugio en Dios de Satanás el maldito». El conferenciante lo citó por su sentido, por eso aquí se ha redactado sin comillas.
+[^7]: Documentación del editor: este sentido aparece en la Sunan de Abū Dāwūd, con una cadena de transmisión discutida, y su texto es: «Cuando uno de vosotros se enfade, que haga la ablución». El conferenciante lo citó por su sentido, sin indicar la fuente.
+[^8]: Documentación del editor: algo con este sentido aparece en Aḥmad e Ibn Māŷah, del hadiz de Ibn ʿUmar (Dios esté complacido con ambos); el texto que figura aquí es el que pronunció el conferenciante, sin indicar la fuente.
