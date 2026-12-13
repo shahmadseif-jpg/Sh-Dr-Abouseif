@@ -1,5 +1,6 @@
 import { useTranslations, useLocale } from 'next-intl';
-import { pageMetadata } from '@/lib/seo';
+import { absoluteUrl, jsonLdString, pageMetadata } from '@/lib/seo';
+import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { researchMeta, researchTypeLabels } from '@/lib/research';
@@ -136,7 +137,51 @@ export default async function AboutPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <AboutContent />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(personJsonLd(locale)) }} />
+      <AboutContent />
+    </>
+  );
+}
+
+/**
+ * Structured data for search engines (schema.org ProfilePage + Person).
+ * Facts mirror the CV content on this page; keep them in step when it changes.
+ */
+function personJsonLd(locale: string) {
+  const l = (['ar', 'en', 'es', 'ur'].includes(locale) ? locale : 'ar') as Loc;
+  const jobTitle: Record<Loc, string> = {
+    ar: 'مؤسس أكاديمية الأئمة الأمريكية ومديرها التنفيذي',
+    en: 'Founder and Executive Director, American Imams Academy',
+    es: 'Fundador y Director Ejecutivo, Academia Americana de Imames',
+    ur: 'بانی و ایگزیکٹو ڈائریکٹر، امریکن ائمہ اکیڈمی',
+  };
+  const sameAs = [siteConfig.social.youtube, siteConfig.social.facebook, siteConfig.social.telegram, siteConfig.social.twitter, siteConfig.social.instagram].filter(Boolean);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    url: absoluteUrl(`/${l}/about`),
+    inLanguage: l,
+    mainEntity: {
+      '@type': 'Person',
+      '@id': `${SITE_URL}/#person`,
+      name: SITE_NAME[l],
+      alternateName: ['Ahmed Abouseif', 'أحمد أبوسيف', 'Ahmed Mohamed Ali Abouseif'],
+      url: SITE_URL,
+      image: absoluteUrl('/dr-ahmed.jpg'),
+      jobTitle: jobTitle[l],
+      worksFor: { '@type': 'EducationalOrganization', name: 'American Imams Academy', url: siteConfig.contact.academy },
+      alumniOf: { '@type': 'CollegeOrUniversity', name: 'Al-Azhar University' },
+      hasCredential: [
+        { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: 'PhD in Tafsīr and Qurʾanic Sciences (2008)', recognizedBy: { '@type': 'CollegeOrUniversity', name: 'Al-Azhar University' } },
+        { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: 'MA in Tafsīr and Qurʾanic Sciences (2003)', recognizedBy: { '@type': 'CollegeOrUniversity', name: 'Al-Azhar University' } },
+      ],
+      knowsAbout: ['Tafsīr', 'Qurʾanic Sciences', 'Maqāṣid al-Sharīʿah', 'Imam training', 'Islamic family counseling'],
+      knowsLanguage: ['ar', 'en'],
+      sameAs,
+    },
+  };
 }
 
 function AboutContent() {
