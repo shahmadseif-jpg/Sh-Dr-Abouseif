@@ -15,6 +15,7 @@ import ReadingTools from '@/components/ReadingTools';
 import ArticleComments from '@/components/ArticleComments';
 import ContentLanguageNotice from '@/components/ContentLanguageNotice';
 import { getApprovedComments } from '@/lib/comments';
+import { seriesNavFor } from '@/lib/series';
 
 // Content and approved comments ship with the deployment. Build every
 // published slug up front instead of generating it on the first visit.
@@ -116,6 +117,14 @@ export default async function ArticlePage({
   );
   const otherArticles = [...sameSeries, ...sameCategory, ...rest].slice(0, 3);
 
+  // Series page link and previous/next episode (series with a page only).
+  const seriesNav = seriesNavFor(slug);
+  const NAV_LABEL = {
+    prev: { ar: 'الحلقة السابقة', en: 'Previous episode', es: 'Episodio anterior', ur: 'پچھلی قسط' },
+    next: { ar: 'الحلقة التالية', en: 'Next episode', es: 'Episodio siguiente', ur: 'اگلی قسط' },
+    all: { ar: 'كل حلقات السلسلة', en: 'All episodes in this series', es: 'Todos los episodios de la serie', ur: 'سلسلے کی تمام اقساط' },
+  } as const;
+
   // Approved reader comments (moderated; stored in content/comments/<slug>.json)
   const approvedComments = getApprovedComments(slug);
 
@@ -171,7 +180,13 @@ export default async function ArticlePage({
             <div className="text-xs uppercase tracking-[0.2em] text-gold-500 mb-1">
               {locale === 'ar' ? 'سلسلة' : locale === 'es' ? 'Serie' : locale === 'ur' ? 'سلسلہ' : 'Series'} {meta.episode ? `· ${locale === 'ar' ? 'الحلقة' : locale === 'es' ? 'Episodio' : locale === 'ur' ? 'قسط' : 'Episode'} ${meta.episode}` : ''}
             </div>
-            <div className="text-sm text-navy-500 italic">{localize(meta.series, lang)}</div>
+            {seriesNav ? (
+              <Link href={`/${locale}/series/${seriesNav.series.slug}`} className="text-sm text-navy-500 italic hover:text-gold-500 transition-colors">
+                {localize(meta.series, lang)}
+              </Link>
+            ) : (
+              <div className="text-sm text-navy-500 italic">{localize(meta.series, lang)}</div>
+            )}
           </div>
         )}
 
@@ -247,6 +262,31 @@ export default async function ArticlePage({
         <div lang={content.resolvedLocale} dir={bodyIsRtl ? 'rtl' : 'ltr'} className={`article-prose ${bodyIsRtl ? 'article-rtl' : 'article-ltr'}`}>
           {renderMarkdown(doc, { locale: content.resolvedLocale, headingShift })}
         </div>
+
+        {/* Previous / next episode in the series */}
+        {seriesNav && (
+          <nav aria-label={localize(meta.series!, lang)} className="mt-12 pt-8 border-t border-navy-100">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {seriesNav.prev ? (
+                <Link href={`/${locale}/articles/${seriesNav.prev.slug}`} rel="prev" className="block border border-navy-100 rounded-lg p-4 card-hover">
+                  <span className="block text-xs text-gold-500 mb-1">{NAV_LABEL.prev[lang]}</span>
+                  <span className="block text-sm font-medium text-navy-700 leading-snug">{localize(seriesNav.prev.title, lang)}</span>
+                </Link>
+              ) : <span className="hidden sm:block" />}
+              {seriesNav.next && (
+                <Link href={`/${locale}/articles/${seriesNav.next.slug}`} rel="next" className="block border border-navy-100 rounded-lg p-4 card-hover sm:text-end">
+                  <span className="block text-xs text-gold-500 mb-1">{NAV_LABEL.next[lang]}</span>
+                  <span className="block text-sm font-medium text-navy-700 leading-snug">{localize(seriesNav.next.title, lang)}</span>
+                </Link>
+              )}
+            </div>
+            <div className="mt-4 text-center">
+              <Link href={`/${locale}/series/${seriesNav.series.slug}`} className="text-sm text-navy-500 hover:text-gold-500 transition-colors">
+                {NAV_LABEL.all[lang]} ({lang === 'ar' ? toArabicDigits(seriesNav.series.articles.length) : seriesNav.series.articles.length})
+              </Link>
+            </div>
+          </nav>
+        )}
 
         {/* Share bar */}
         <div className="mt-12 pt-8 border-t border-navy-100">
