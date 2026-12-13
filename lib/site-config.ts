@@ -6,7 +6,7 @@
 export const siteConfig = {
   // Identity
   name: {
-    ar: 'د. أحمد أبو سيف',
+    ar: 'د. أحمد أبوسيف',
     en: 'Dr. Ahmed Abouseif',
   },
   url: 'https://drahmedabouseif.com', // Update when domain is ready
