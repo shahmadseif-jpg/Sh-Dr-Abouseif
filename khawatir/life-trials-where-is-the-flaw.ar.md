@@ -7,7 +7,7 @@ slug: "life-trials-where-is-the-flaw"
 readingMinutes: 7
 ---
 > المناسبة: تفريغ خاطرة أُلقيت بتاريخ 2018-11-29   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبو سيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=I_pmcT8LlZo)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=I_pmcT8LlZo)
 
 ### أين الخلل؟
 

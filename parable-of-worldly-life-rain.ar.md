@@ -7,7 +7,7 @@ slug: "parable-of-worldly-life-rain"
 readingMinutes: 6
 ---
 > المناسبة: تفريغ خاطرة فجر أُلقيت بتاريخ ١٩ يوليو ٢٠٢٥م   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبو سيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=6tXPiLULbgI)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=6tXPiLULbgI)
 
 ### مثلٌ يتكرر مرتين
 

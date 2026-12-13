@@ -7,7 +7,7 @@ slug: "which-trials-are-harder-or-easier"
 readingMinutes: 3
 ---
 > المناسبة: تفريغ خاطرة أُلقيت بتاريخ 2018-08-08   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبو سيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=fbhPmE6qAKg)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=fbhPmE6qAKg)
 
 ### الابتلاء الذي لا ندري ما فيه
 

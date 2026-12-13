@@ -7,7 +7,7 @@ slug: "religion-is-sincere-advice-jami-ulum-7"
 readingMinutes: 10
 ---
 > المناسبة: تفريغ خاطرة فجر أُلقيت بتاريخ ١٠ مايو ٢٠٢٦م   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبو سيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=chsBDsLY3Eg)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=chsBDsLY3Eg)
 
 ### افتتاحية
 
