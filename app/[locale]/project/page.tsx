@@ -62,7 +62,7 @@ const TXT: Record<Locale, Txt> = {
   en: {
     startTitle: 'Where it starts',
     start:
-      'This project begins with one question: how can the Qur’an become, once again, a source of insight that Muslims use to make sense of their lives — not just a text recited for blessing? That question is sharpest for Muslims living in the West, who face questions of identity, family, and community far from the setting in which Islamic law and Qur’anic interpretation first took shape. That is why this work brings scholarship and everyday community work together: research keeps the method sound, while the pulpit and the counseling room test the meaning against people’s real lives.',
+      'This project begins with one question: how can the Qur’an become, once again, a source of insight that Muslims use to make sense of their lives — not just a text recited for blessing? That question is sharpest for Muslims living in the West, who face questions of identity, family, and community far from the setting in which Islamic law and Qur’anic interpretation first took shape. That is why this work brings scholarship and everyday daʿwah work together: research keeps the method sound, while the pulpit and the counseling room test the meaning against people’s real lives.',
     methodTitle: 'The method: reading for purpose',
     method:
       'A purpose-driven reading doesn’t stop at the surface of a verse. It asks what the verse is meant to build in a person and in a community. It reads each verse alongside related verses, draws out the patterns (sunan) that shape individuals and nations, and then carries the meaning from the text to the heart, and from the heart into how we live. It stays anchored in the principles of tafsīr and the legacy of the classical commentators, while listening closely to the questions of our time.',
@@ -72,7 +72,7 @@ const TXT: Record<Locale, Txt> = {
     tracks: [
       { title: 'Qur’anic interpretation', body: 'From editing classical manuscripts, to critically assessing the methods of the commentators, to asking what tafsīr looks like in the age of AI.' },
       { title: 'Religious rulings (fatwa)', body: 'Eight years on one issue: who is qualified to issue a fatwa, and how fatwa can be kept sound in the American context and the digital age.' },
-      { title: 'Muslim life in the West', body: 'Real questions Muslims face in Western societies, studied with an approach that is both rooted in the sources and attentive to reality.' },
+      { title: 'Fiqh for Muslims in the West and the new issues they face (nawāzil)', body: 'Real questions Muslims face in Western societies, studied with an approach that is both rooted in the sources and attentive to reality.' },
     ],
     seriesTitle: 'Major series',
     articles: (n) => `${n} articles`,
@@ -84,14 +84,14 @@ const TXT: Record<Locale, Txt> = {
       'Este proyecto parte de una sola pregunta: ¿cómo puede el Corán volver a ser una fuente de lucidez con la que el musulmán lea su propia vida, y no solo un texto que se recita para obtener bendición? La pregunta se vuelve más urgente para el musulmán que vive en Occidente, que afronta cuestiones de identidad, familia y sociedad lejos del entorno en que nacieron la jurisprudencia y la exégesis. De ahí la unión entre la investigación académica y la labor diaria de predicación: la investigación da rigor al método, y el púlpito y la orientación ponen a prueba el sentido en la realidad de la gente.',
     methodTitle: 'El método: la lectura orientada a los fines',
     method:
-      'La lectura orientada a los fines no se detiene en el sentido aparente de la aleya, sino que pregunta por su propósito: ¿qué quiere construir en la persona y en la sociedad? Reúne cada aleya con sus semejantes, extrae las leyes (sunan) que rigen a individuos y naciones, y lleva el sentido del texto al corazón, y del corazón a la conducta. Es una lectura fiel a los fundamentos del tafsīr y al legado de los exegetas, y a la vez atenta a las preguntas de nuestro tiempo.',
+      'La lectura orientada a los fines no se detiene en el sentido aparente del versículo, sino que pregunta por su propósito: ¿qué quiere construir en la persona y en la sociedad? Reúne cada versículo con los que tratan lo mismo, extrae las leyes (sunan) que rigen a individuos y naciones, y lleva el sentido del texto al corazón, y del corazón a la conducta. Es una lectura fiel a los fundamentos del tafsīr y al legado de los exegetas, y a la vez atenta a las preguntas de nuestro tiempo.',
     fieldsTitle: 'Campos de trabajo',
     tracksTitle: 'Líneas de investigación',
     tracksIntro: 'Investigaciones que se enlazan entre sí; cada línea gira en torno a una misma pregunta a lo largo de los años.',
     tracks: [
       { title: 'Exégesis coránica', body: 'De la edición crítica del legado clásico, al examen de los métodos de los exegetas, hasta la pregunta por el tafsīr en la era de la inteligencia artificial.' },
       { title: 'La fatwa', body: 'Ocho años en torno a una sola cuestión: quién está capacitado para emitir una fatwa y cómo regularla en el contexto estadounidense y en la era digital.' },
-      { title: 'El musulmán en Occidente y sus cuestiones', body: 'Cuestiones que vive el musulmán en las sociedades occidentales, estudiadas con un método que une la fundamentación en las fuentes y la atención a la realidad.' },
+      { title: 'El fiqh del musulmán en Occidente y sus nuevas cuestiones (nawāzil)', body: 'Cuestiones que vive el musulmán en las sociedades occidentales, estudiadas con un método que une la fundamentación en las fuentes y la atención a la realidad.' },
     ],
     seriesTitle: 'Grandes series',
     articles: (n) => `${n} artículos`,
@@ -100,17 +100,17 @@ const TXT: Record<Locale, Txt> = {
   ur: {
     startTitle: 'نقطۂ آغاز',
     start:
-      'یہ منصوبہ ایک ہی سوال سے شروع ہوتا ہے: قرآن دوبارہ کیسے بصیرت کا وہ سرچشمہ بنے جس کی روشنی میں مسلمان اپنی زندگی کو سمجھے، نہ کہ صرف برکت کے لیے پڑھا جانے والا متن؟ یہ سوال مغرب میں رہنے والے مسلمان کے لیے اور بھی شدید ہے، جو شناخت، خاندان اور معاشرے کے سوالات کا سامنا اُس ماحول سے دور کرتا ہے جس میں فقہ اور تفسیر پروان چڑھے۔ اسی لیے یہ کام علمی تحقیق اور روزمرہ دعوتی سرگرمی کو یکجا کرتا ہے: تحقیق منہج کو منضبط رکھتی ہے، اور منبر و مشاورت معنی کو لوگوں کی حقیقی زندگی میں پرکھتے ہیں۔',
-    methodTitle: 'منہج: مقاصدی قراءت',
+      'یہ منصوبہ ایک ہی سوال سے شروع ہوتا ہے: قرآن دوبارہ کیسے بصیرت کا وہ سرچشمہ بنے جس کی روشنی میں مسلمان اپنی زندگی کو سمجھے، نہ کہ صرف برکت کے لیے پڑھا جانے والا متن؟ یہ سوال مغرب میں رہنے والے مسلمان کے لیے اور بھی شدید ہے، جو شناخت، خاندان اور معاشرے کے سوالات کا سامنا اُس ماحول سے دور کرتا ہے جس میں فقہ اور تفسیر پروان چڑھے۔ اسی لیے یہ کام علمی تحقیق اور روزمرہ دعوتی سرگرمی کو یکجا کرتا ہے: تحقیق طریقۂ کار کو درست اور منظم رکھتی ہے، اور منبر و مشاورت معنی کو لوگوں کی حقیقی زندگی میں پرکھتے ہیں۔',
+    methodTitle: 'منہج: مقاصدی مطالعہ',
     method:
-      'مقاصدی قراءت آیت کے ظاہری مفہوم پر نہیں رُکتی، بلکہ اس کا مقصد پوچھتی ہے: یہ آیت انسان اور معاشرے میں کیا تعمیر کرنا چاہتی ہے؟ وہ آیت کو اس کی ہم معنی آیات کے ساتھ جمع کرتی ہے، افراد اور قوموں پر حاکم سنتیں نکالتی ہے، اور پھر معنی کو متن سے دل تک، اور دل سے عمل تک پہنچاتی ہے۔ یہ قراءت اصولِ تفسیر اور مفسرین کے ورثے کی پابند ہے، اور ساتھ ہی عصرِ حاضر کے سوالات کو غور سے سنتی ہے۔',
+      'مقاصدی مطالعہ آیت کے ظاہری مفہوم پر نہیں رُکتا، بلکہ اس کا مقصد پوچھتا ہے: یہ آیت انسان اور معاشرے میں کیا تعمیر کرنا چاہتی ہے؟ وہ آیت کو اس کی ہم معنی آیات کے ساتھ جمع کرتا ہے، افراد اور قوموں پر لاگو ہونے والی اللہ کی سنتیں نکالتا ہے، اور پھر معنی کو متن سے دل تک، اور دل سے عمل تک پہنچاتا ہے۔ یہ مطالعہ اصولِ تفسیر اور مفسرین کے ورثے کا پابند ہے، اور ساتھ ہی آج کے سوالات کو غور سے سنتا ہے۔',
     fieldsTitle: 'میدانِ کار',
-    tracksTitle: 'تحقیقی سلسلے',
-    tracksIntro: 'ایک دوسرے سے جڑی تحقیقات؛ ہر سلسلہ برسوں تک ایک ہی سوال کے گرد گھومتا ہے۔',
+    tracksTitle: 'تحقیقی راستے',
+    tracksIntro: 'ایک دوسرے سے جڑی تحقیقات؛ ہر راستہ برسوں تک ایک ہی سوال کے گرد گھومتا ہے۔',
     tracks: [
-      { title: 'تفسیر', body: 'تراث کی تحقیق سے، مفسرین کے مناہج کے تنقیدی جائزے تک، اور پھر مصنوعی ذہانت کے دور میں تفسیر کے سوال تک۔' },
-      { title: 'فتویٰ', body: 'ایک ہی مسئلے پر آٹھ سال: فتویٰ دینے کا اہل کون ہے، اور امریکی تناظر اور ڈیجیٹل دور میں فتویٰ کو کیسے منضبط رکھا جائے۔' },
-      { title: 'مغرب میں مسلمان کی فقہ اور نوازل', body: 'وہ مسائل جن سے مغربی معاشروں میں مسلمان دوچار ہے، ایسے منہج سے جو نصوص میں جڑ اور حالات کی رعایت دونوں کو جمع کرتا ہے۔' },
+      { title: 'تفسیر', body: 'قدیم علمی ورثے (مخطوطات) کی تحقیق سے، مفسرین کے مناہج کے تنقیدی جائزے تک، اور پھر مصنوعی ذہانت کے دور میں تفسیر کے سوال تک۔' },
+      { title: 'فتویٰ', body: 'ایک ہی مسئلے پر آٹھ سال: فتویٰ دینے کا اہل کون ہے، اور امریکی تناظر اور ڈیجیٹل دور میں فتویٰ کو کیسے درست ضوابط کا پابند رکھا جائے۔' },
+      { title: 'مغرب میں مسلمان کی فقہ اور نئے مسائل (نوازل)', body: 'وہ مسائل جن سے مغربی معاشروں میں مسلمان دوچار ہے، اور جن کا مطالعہ ایسے منہج سے کیا جاتا ہے جو شرعی دلائل سے جڑا بھی ہو اور حالات کی رعایت بھی کرے۔' },
     ],
     seriesTitle: 'بڑے سلسلے',
     articles: (n) => `${n} مضامین`,

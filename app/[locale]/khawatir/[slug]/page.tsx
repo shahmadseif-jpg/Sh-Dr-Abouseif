@@ -33,7 +33,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
   const meta = getKhatraMeta(slug);
-  if (!meta) return { title: locale === 'ar' ? 'خاطرة غير موجودة' : locale === 'es' ? 'Reflexión no encontrada' : locale === 'ur' ? 'خاطرہ نہیں ملا' : 'Reflection not found' };
+  if (!meta) return { title: locale === 'ar' ? 'خاطرة غير موجودة' : locale === 'es' ? 'Reflexión no encontrada' : locale === 'ur' ? 'یہ قلبی خیال نہیں ملا' : 'Reflection not found' };
   const content = getKhatraContent(slug, locale);
   return pageMetadata({
     locale,
@@ -99,7 +99,7 @@ export default async function KhatraPage({
             }`}
           >
             <span className="h-1.5 w-1.5 rounded-full bg-current opacity-60" />
-            {locale === 'ar' ? 'خاطرة' : locale === 'es' ? 'Reflexión' : locale === 'ur' ? 'خاطرہ' : 'Reflection'} · {pl[meta.prayer]}
+            {locale === 'ar' ? 'خاطرة' : locale === 'es' ? 'Reflexión' : locale === 'ur' ? 'قلبی خیال' : 'Reflection'} · {pl[meta.prayer]}
           </span>
         </div>
 
@@ -135,7 +135,7 @@ export default async function KhatraPage({
               />
             </div>
             <figcaption className="mt-3 text-xs text-navy-500 text-center">
-              {locale === 'ar' ? 'الفيديو الأصلي للخاطرة' : locale === 'es' ? 'Vídeo original de la reflexión' : locale === 'ur' ? 'خاطرے کی اصل ویڈیو' : 'Original video of the reflection'}
+              {locale === 'ar' ? 'الفيديو الأصلي للخاطرة' : locale === 'es' ? 'Vídeo original de la reflexión' : locale === 'ur' ? 'اس قلبی خیال کی اصل ویڈیو' : 'Original video of the reflection'}
             </figcaption>
           </figure>
         )}

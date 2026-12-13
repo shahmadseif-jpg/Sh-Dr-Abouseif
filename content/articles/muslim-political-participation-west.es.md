@@ -33,7 +33,7 @@ Es una postura respetable, sostenida por sabios reconocidos, y nace de un celo s
 
 ### Segunda postura: es lícito y además recomendable
 
-La han sostenido numerosos sabios de peso, entre ellos el jeque Yūsuf al-Qaraḍāwī (Dios tenga misericordia de él), el Consejo de Fiqh de Norteamérica (FCNA), el Consejo Europeo de Fatwa e Investigación y muchos sabios que trabajan en Occidente.
+La han sostenido numerosos sabios de peso, entre ellos el Shaykh Yūsuf al-Qaraḍāwī (Dios tenga misericordia de él), el Consejo de Fiqh de Norteamérica (FCNA), el Consejo Europeo de Fatwa e Investigación y muchos sabios que trabajan en Occidente.
 
 Su argumento se apoya en tres pilares:
 
@@ -61,7 +61,7 @@ Los cinco grandes fines (*maqāṣid*) de la sharía no están separados de la d
 
 **Proteger la razón:** las leyes sobre drogas, alcohol y juegos de azar, las normas que regulan los medios y el contenido digital que moldea la mente de los jóvenes, y la libertad de investigación y de expresión en las universidades. Todo eso se decide en órganos elegidos, y su efecto alcanza la mente del musulmán y la de sus hijos.
 
-**Proteger la familia y la descendencia:** los programas de las escuelas públicas, el derecho de los padres a educar religiosamente a sus hijos, las políticas sobre divorcio, custodia y adopción. No son asuntos solo religiosos; también son asuntos políticos.
+**Proteger la descendencia:** los programas de las escuelas públicas, el derecho de los padres a educar religiosamente a sus hijos, las políticas sobre divorcio, custodia y adopción. No son asuntos solo religiosos; también son asuntos políticos.
 
 **Proteger los bienes:** la política económica, la lucha contra la discriminación laboral, el apoyo público a las pequeñas empresas en las comunidades musulmanas. En todo ello influye quien llega a los órganos legislativos.
 
@@ -109,4 +109,4 @@ Estar presentes es una obligación. El voto es una responsabilidad que se nos ha
 
 ---
 
-*Este artículo es una reflexión desde el fiqh y los fines de la sharía (*maqāṣid*), independiente de cualquier partido o candidato.*
+*Este artículo es una reflexión desde el fiqh y los fines de la sharía (maqāṣid), independiente de cualquier partido o candidato.*

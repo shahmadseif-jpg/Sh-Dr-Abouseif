@@ -39,7 +39,7 @@ const ui: Record<Loc, Record<string, string>> = {
     print: 'Download CV (PDF)',
     currentH: 'Current Roles',
     eduH: 'Education & Academic Qualifications',
-    formationH: 'Ijāzas & Specialized Formation',
+    formationH: 'Ijazahs & Specialized Training',
     pubH: 'Research, Books & Scholarly Contributions',
     teachingH: 'Teaching, Daʿwah & Media',
     leadershipH: 'Professional & Leadership Experience',
@@ -56,7 +56,7 @@ const ui: Record<Loc, Record<string, string>> = {
     print: 'Descargar CV (PDF)',
     currentH: 'Cargos actuales',
     eduH: 'Formación y titulaciones académicas',
-    formationH: 'Iŷāzas y formación especializada',
+    formationH: 'Ijāzas y formación especializada',
     pubH: 'Investigaciones, libros y contribuciones académicas',
     teachingH: 'Docencia, daʿwa y medios',
     leadershipH: 'Experiencia profesional y de liderazgo',
@@ -78,8 +78,8 @@ const ui: Record<Loc, Record<string, string>> = {
     teachingH: 'تدریس، دعوت اور ذرائع ابلاغ',
     leadershipH: 'عملی و قائدانہ تجربات',
     membershipH: 'رکنیتیں اور ادارہ جاتی اقدامات',
-    articlesH: 'مقالات اور علمی سلسلے',
-    viewAll: 'تمام مقالات دیکھیں',
+    articlesH: 'مضامین اور علمی سلسلے',
+    viewAll: 'تمام مضامین دیکھیں',
     lecturesL: 'لیکچرز و دروس (تخمینہ)',
     yearsL: 'سالِ خدمت',
     langsL: 'زبانیں',
@@ -88,14 +88,14 @@ const ui: Record<Loc, Record<string, string>> = {
 };
 
 const articleCategoryLabels: Record<ArticleCategory, Record<Loc, string>> = {
-  'maqasid-tafsir': { ar: 'التفسير المقاصدي', en: 'Maqāṣid-Based Tafsīr', es: 'Tafsir basado en los objetivos', ur: 'مقاصدی تفسیر' },
+  'maqasid-tafsir': { ar: 'التفسير المقاصدي', en: 'Objective-Based Tafsīr', es: 'Tafsīr orientado a los fines', ur: 'مقاصدی تفسیر' },
   'quranic-concepts': { ar: 'المفاهيم الإيمانية', en: 'Concepts of Faith', es: 'Conceptos de la Fe', ur: 'ایمانی مفاہیم' },
-  'wisdom-insights': { ar: 'حِكَمٌ وبصائر', en: 'Wisdom & Insights', es: 'Sabiduría y perspicacias', ur: 'حکمتیں اور بصیرتیں' },
+  'wisdom-insights': { ar: 'حِكَمٌ وبصائر', en: 'Wisdom & Insights', es: 'Sabidurías y Perspectivas', ur: 'حکمتیں اور بصیرتیں' },
   'prophetic-light': { ar: 'قبسٌ من نور النبوّة', en: 'Glimmers of Prophetic Light', es: 'Destellos de la Luz Profética', ur: 'نورِ نبوّت کی کرنیں' },
   imamship: { ar: 'الإمامة والقيادة', en: 'Imamship & Leadership', es: 'Imamato y liderazgo', ur: 'امامت و قیادت' },
   civilization: { ar: 'القرآن والحضارة', en: "Qur'an & Civilization", es: 'El Corán y la Civilización', ur: 'قرآن اور تہذیب' },
   family: { ar: 'الأسرة', en: 'Family', es: 'Familia', ur: 'خاندان' },
-  fiqh: { ar: 'الفقه', en: 'Fiqh', es: 'Jurisprudencia', ur: 'فقہ الاقلیات' },
+  fiqh: { ar: 'الفقه', en: 'Fiqh', es: 'Jurisprudencia', ur: 'فقہ' },
 };
 
 const educationDegrees: { slug: string; degree: Record<Loc, string> }[] = [
@@ -105,7 +105,7 @@ const educationDegrees: { slug: string; degree: Record<Loc, string> }[] = [
       ar: 'العالَميّة (الدكتوراه) في التفسير وعلوم القرآن',
       en: 'Doctorate (al-ʿĀlamiyya) in Tafsīr & Qurʾanic Sciences',
       es: 'Doctorado (al-ʿĀlamiyya) en Tafsir y Ciencias Coránicas',
-      ur: 'العالمیۃ (ڈاکٹریٹ) — تفسیر اور علوم القرآن',
+      ur: 'پی ایچ ڈی (درجۂ عالمیت) — تفسیر اور علوم القرآن',
     },
   },
   {
@@ -114,7 +114,7 @@ const educationDegrees: { slug: string; degree: Record<Loc, string> }[] = [
       ar: 'التخصّص (الماجستير) في التفسير وعلوم القرآن',
       en: "Master’s (al-Takhaṣṣuṣ) in Tafsīr & Qurʾanic Sciences",
       es: 'Maestría (al-Takhaṣṣuṣ) en Tafsir y Ciencias Coránicas',
-      ur: 'التخصّص (ماجستیر) — تفسیر اور علوم القرآن',
+      ur: 'ایم اے (درجۂ تخصص) — تفسیر اور علوم القرآن',
     },
   },
 ];
@@ -155,7 +155,7 @@ function personJsonLd(locale: string) {
     ar: 'مؤسس أكاديمية الأئمة الأمريكية ومديرها التنفيذي',
     en: 'Founder and Executive Director, American Imams Academy',
     es: 'Fundador y Director Ejecutivo, Academia Americana de Imames',
-    ur: 'بانی و ایگزیکٹو ڈائریکٹر، امریکن ائمہ اکیڈمی',
+    ur: 'بانی و ایگزیکٹو ڈائریکٹر، امریکن امامز اکیڈمی',
   };
   const sameAs = [siteConfig.social.youtube, siteConfig.social.facebook, siteConfig.social.telegram, siteConfig.social.twitter, siteConfig.social.instagram].filter(Boolean);
   return {
@@ -236,24 +236,24 @@ function AboutContent() {
         "M.A. in Tafsīr and Qur'anic Sciences — Al-Azhar University, 2003. Thesis: \"Imam al-Māturīdī's Taʾwīlāt Ahl al-Sunnah — Critical Edition and Study of Sūrat al-Aʿrāf\"",
         'B.A. in Uṣūl al-Dīn and Islamic Daʿwah (Department of Daʿwah & Islamic Culture) — Faculty of Uṣūl al-Dīn, Ṭanṭā, Al-Azhar University, 1996',
         'Full Azhar education (Primary / Preparatory / Secondary) — Qutur Azhar Institute',
-        "Qur'an Ijazah (Hafs) through the Shāṭibiyyah and Ṭayyibah transmissions with a connected isnād to the Prophet ﷺ",
+        "Qur'an Ijazah (license to recite) in the Hafs reading through the Shāṭibiyyah and Ṭayyibah lines of transmission, with an unbroken chain (isnād) back to the Prophet ﷺ",
         'Pioneer Imams Scientific Course — Ministry of Awqāf (Egypt), 2004',
-        'Mufti-Formation Courses — Dar al-Iftāʾ al-Miṣriyyah (2007 — 2010)',
-        'Specialized Studies in Islamic Heritage (Analysis & Research) — Cognitive Studies Center under Prof. Taha Jabir al-ʿAlwānī',
+        'Mufti Training Courses — Dar al-Iftāʾ al-Miṣriyyah (2007 — 2010)',
+        'Specialized Courses in the Study and Analysis of the Islamic Heritage — Cognitive Studies Center under Prof. Taha Jabir al-ʿAlwānī',
         'Family Counseling & Conflict-Resolution Program — under Dr. Mahrous Shehata',
         'Dispute-Resolution Training — Assembly of Muslim Jurists of America (AMJA), 2015',
         'Youth Engagement in the West — Specialized Course, 2016',
       ],
       scholarly: [
         'Lecturer at Al-Azhar Mosque and Amr ibn al-ʿĀṣ Mosque (2007 — 2010)',
-        'Television contributions on: Azhari, Iqraa, ʿAin, Family & Child, Health & Beauty, Al-Nas, Al-Rahma, Al-Baraka, Al-Hafez, Al-Hayah, Al-Mehwar, Nile TV',
-        'Radio contributions on: Qur\'an Karim, Middle East, Youth & Sports',
+        'Television appearances on: Azhari, Iqraa, ʿAin, Family & Child, Health & Beauty, Al-Nas, Al-Rahma, Al-Baraka, Al-Hafez, Al-Hayah, Al-Mehwar, Nile TV',
+        'Radio appearances on: Holy Qur\'an Radio, Middle East Radio, Youth & Sports Radio',
         'Represented the Ministry of Awqāf at national and international conferences',
         'Research presentations and fiqh-training programs with organizations across North America',
-        '"People of the Book\'s Sacrificial Rulings in Qur\'anic Discourse" — Council of Islamic Jurists in North America',
+        'Published research: "The Slaughter of the People of the Book in the Qurʾanic Approach" — Council of Islamic Jurists in North America',
         '"Women and Daʿwah in Western Society" — Council of Islamic Jurists in North America',
-        '"Daʿwah Issues Pertaining to New Muslims in America" — Assembly of Muslim Jurists in America (AMJA)',
-        '"Fatwa: The Mufti\'s Qualification versus the Chaos of Iftāʾ" — Assembly of Muslim Jurists in America (AMJA)',
+        '"Emerging Daʿwah Issues (Nawāzil) of New Muslims in America" — Assembly of Muslim Jurists of America (AMJA)',
+        '"Fatwa: The Mufti\'s Qualification versus the Chaos of Iftāʾ" — Assembly of Muslim Jurists of America (AMJA)',
         '"The Reality of Fatwa in the United States in the Age of Artificial Intelligence" — Dar al-Iftāʾ al-Miṣriyyah, Tenth Conference (2025)',
       ],
       leadership: [
@@ -266,7 +266,7 @@ function AboutContent() {
         "Imam & Director of Religious Affairs — Mesquite Islamic Center, TX (April 2016 — October 2021)",
         "Imam & Director, Qur'an Institute — Toledo Muslim Community Center (TMCC), OH (2011 — 2016)",
         'Director, General Department of Religious Guidance — Ministry of Awqāf, Egypt (July 2007 — January 2011)',
-        'Lecturer, Institute for Imam Preparation — Ministry of Awqāf, Egypt (2008 — 2011)',
+        'Lecturer, Institute for the Preparation of Preachers (Duʿāt) — Ministry of Awqāf, Egypt (2008 — 2011)',
         'Imam & Director of Religious Affairs — Saad Mosque, Toledo, OH (September 2006 — June 2007)',
         'Imam & Khatīb — Ministry of Awqāf, Egypt (1997 — 2006)',
       ],
@@ -277,7 +277,7 @@ function AboutContent() {
         'Máster en Tafsīr y Ciencias Coránicas — Universidad de Al-Azhar, 2003. Tesis: «Las Taʾwīlāt Ahl al-Sunnah del Imam al-Māturīdī — Edición crítica y estudio de la sura de Al-Aʿrāf»',
         'Licenciatura en Uṣūl al-Dīn y Daʿwa Islámica (Departamento de Daʿwa y Cultura Islámica) — Facultad de Uṣūl al-Dīn, Ṭanṭā, Universidad de Al-Azhar, 1996',
         'Educación azharí completa (Primaria / Preparatoria / Secundaria) — Instituto Azharí de Qutur',
-        'Iŷāza coránica (Ḥafṣ) por las transmisiones Shāṭibiyya y Ṭayyiba, con isnād conectado hasta el Profeta ﷺ',
+        'Ijāza coránica (Ḥafṣ) por las transmisiones Shāṭibiyya y Ṭayyiba, con isnād conectado hasta el Profeta ﷺ',
         'Curso científico de los Imames Pioneros — Ministerio de Awqāf (Egipto), 2004',
         'Cursos de formación de muftíes — Dar al-Iftāʾ de Egipto (2007 — 2010)',
         'Estudios especializados en el legado islámico (análisis e investigación) — Centro de Estudios Cognitivos bajo la supervisión del Prof. Taha Yabir al-ʿAlwānī',
@@ -291,7 +291,7 @@ function AboutContent() {
         'Participaciones radiofónicas en: Radio del Sagrado Corán, Radio de Oriente Medio, Radio de la Juventud y el Deporte',
         'Representación del Ministerio de Awqāf de Egipto en conferencias nacionales e internacionales',
         'Participaciones de investigación y programas de formación jurídica con entidades especializadas en Norteamérica',
-        'Investigación publicada: «Las reses sacrificadas por las Gentes del Libro en el enfoque coránico» — Consejo de Juristas Islámicos en Norteamérica',
+        'Investigación publicada: «Los animales sacrificados por la Gente del Libro en el enfoque coránico» — Consejo de Juristas Islámicos en Norteamérica',
         'Investigación: «La mujer y la daʿwa en la sociedad occidental» — Consejo de Juristas Islámicos en Norteamérica',
         'Investigación: «Las nuevas circunstancias (nawāzil) de la daʿwa para los nuevos musulmanes en América» — Asamblea de Juristas Musulmanes de América (AMJA)',
         'Investigación: «La fatwa: entre la idoneidad del muftí y el caos de la emisión de dictámenes» — Asamblea de Juristas Musulmanes de América (AMJA)',
@@ -309,46 +309,46 @@ function AboutContent() {
         'Director del Departamento General de Orientación Religiosa — Ministerio de Awqāf de Egipto (julio de 2007 — enero de 2011)',
         'Conferenciante, Instituto para la Preparación de Imames — Ministerio de Awqāf de Egipto (2008 — 2011)',
         'Imam y Director de Asuntos Religiosos — Mezquita Saad, Toledo, Ohio (septiembre de 2006 — junio de 2007)',
-        'Imam y Jaṭīb — Ministerio de Awqāf de Egipto (1997 — 2006)',
+        'Imam y predicador (jaṭīb) — Ministerio de Awqāf de Egipto (1997 — 2006)',
       ],
     },
     ur: {
       academic: [
-        'پی ایچ ڈی (درجۂ عالَمیّت) — تفسیر اور علوم القرآن — جامعہ ازہر، ۲۰۰۸ء۔ مقالے کا عنوان: «امام ابن جُزَیّ الکلبی کے تفسیر التسہیل لعلوم التنزیل میں ترجیحات — دراسۃ وتقویم»',
-        "ماجستیر (درجۂ تخصّص) — تفسیر اور علوم القرآن — جامعہ ازہر، ۲۰۰۳ء۔ مقالے کا عنوان: «امام ماتریدی کی تفسیر 'تأویلات أہل السنّۃ' — سورۃ الأعراف کی تحقیق و دراسۃ»",
+        'پی ایچ ڈی (درجۂ عالَمیّت) — تفسیر اور علوم القرآن — جامعہ ازہر، ۲۰۰۸ء۔ مقالے کا عنوان: «امام ابن جُزَیّ الکلبی کی تفسیر التسہیل لعلوم التنزیل میں ترجیحات — دراسۃ وتقویم»',
+        "ایم اے (درجۂ تخصّص) — تفسیر اور علوم القرآن — جامعہ ازہر، ۲۰۰۳ء۔ مقالے کا عنوان: «امام ماتریدی کی تفسیر 'تأویلات أہل السنّۃ' — سورۃ الأعراف کی تحقیق و دراسۃ»",
         'لیسانس (بی اے) — اصول الدین اور دعوۂ اسلامی، شعبۂ دعوۃ و ثقافتِ اسلامی — کلیۂ اصول الدین، طنطا، جامعہ ازہر، ۱۹۹۶ء',
         'مکمّل ازہری تعلیم (ابتدائی / اعدادی / ثانوی) — معہد قُطور الازہری',
         'اجازۂ قرآنیہ بروایتِ حفص از طریق الشاطبیۃ والطیبۃ، سندِ متصل کے ساتھ نبی کریم ﷺ تک',
         'دورۂ علمیہ برائے پیش رو ائمہ — وزارتِ اوقاف مصر، ۲۰۰۴ء',
-        'دوراتِ تکوین المفتین — دارالافتاء المصریہ (۲۰۰۷ — ۲۰۱۰ء)',
-        'اسلامی ورثے کے تجزیے و تحقیق میں تخصصی دورات — مرکز الدراسات المعرفیۃ بزیر نگرانی پروفیسر طہ جابر العلوانی',
+        'مفتیوں کی تیاری کے تربیتی کورسز — دارالافتاء المصریہ (۲۰۰۷ — ۲۰۱۰ء)',
+        'اسلامی ورثے کے تجزیے و تحقیق میں تخصصی کورسز — مرکز الدراسات المعرفیۃ بزیر نگرانی پروفیسر طہ جابر العلوانی',
         'خاندانی مشاورت اور تنازعات کے حل کا تخصصی پروگرام — بزیر نگرانی ڈاکٹر محروس شحاتۃ',
         'تصفیۂ نزاعات کا تخصصی دورہ — مجمع فقہاء الشریعۃ بأمریکا (AMJA)، ۲۰۱۵ء',
-        'مغرب میں نوجوانوں کے ساتھ تعامل — تخصصی دورہ، ۲۰۱۶ء',
+        'مغرب میں نوجوانوں کے ساتھ کام کرنے کا تخصصی کورس، ۲۰۱۶ء',
       ],
       scholarly: [
-        'جامعۂ ازہر اور مسجد عمرو بن العاص میں محاضر (۲۰۰۷ — ۲۰۱۰ء)',
+        'جامع ازہر اور مسجد عمرو بن العاص میں لیکچرر (۲۰۰۷ — ۲۰۱۰ء)',
         'متعدد ٹیلی ویژن چینلوں میں شراکتیں: ازہری، اقرأ، عین، الأسرۃ والطفل، الصحۃ والجمال، الناس، الرحمۃ، البرکۃ، الحافظ، الحیاۃ، المحور، Nile TV',
         'ریڈیو پروگراموں میں شراکتیں: اذاعۃ القرآن الکریم، اذاعۃ الشرق الأوسط، اذاعۃ الشباب والریاضۃ',
         'قومی اور بین الاقوامی کانفرنسوں میں وزارتِ اوقاف مصر کی نمائندگی',
-        'شمالی امریکہ کے تخصصی اداروں کے ساتھ تحقیقی شراکتیں اور فقہی تأہیل کے پروگرام',
-        'شائع شدہ تحقیق: «اہل کتاب کے ذبائح قرآنی تناول میں» — مجلس فقہاء شمالی امریکہ',
-        'تحقیق: «مغربی معاشرے میں خاتون اور دعوہ» — مجلس فقہاء شمالی امریکہ',
+        'شمالی امریکہ کے تخصصی اداروں کے ساتھ تحقیقی شراکتیں اور فقہی تربیت کے پروگرام',
+        'شائع شدہ تحقیق: «قرآنی بیان میں اہلِ کتاب کے ذبائح» — مجلس فقہاء شمالی امریکہ',
+        'تحقیق: «مغربی معاشرے میں عورت اور دعوت» — مجلس فقہاء شمالی امریکہ',
         'تحقیق: «امریکہ میں نومسلموں کے دعوتی نوازل» — مجمع فقہاء الشریعۃ بأمریکا (AMJA)',
         'تحقیق: «فتویٰ: مفتی کی اہلیت اور فتویٰ دینے کی افراتفری کے درمیان» — مجمع فقہاء الشریعۃ بأمریکا (AMJA)',
-        'تحقیق: «مصنوعی ذہانت کے دور میں ریاست ہائے متحدہ امریکہ میں فتویٰ کی واقعیت» — دارالافتاء المصریہ، دسواں بین الاقوامی کانفرنس (۲۰۲۵ء)',
+        'تحقیق: «مصنوعی ذہانت کے دور میں ریاست ہائے متحدہ امریکہ میں فتویٰ کی واقعیت» — دارالافتاء المصریہ، دسویں کانفرنس (۲۰۲۵ء)',
       ],
       leadership: [
         'بانی اور چیف ایگزیکٹیو آفیسر — امریکن امامز اکیڈمی، پلانو، ٹیکساس (مارچ ۲۰۱۷ء — حال)',
         'امام اور ڈائریکٹر برائے دینی امور — مسجد امامز اکیڈمی (نومبر ۲۰۲۱ء — حال)',
         'بانی — المجلس الأعلیٰ للشؤون الاسلامیۃ فی أمریکا الشمالیۃ',
-        'رکن — مجمع فقہاء الشریعۃ بأمریکا (AMJA)',
-        'سابق رکن، ایگزیکٹیو کمیٹی — North American Imams Federation (NAIF)',
-        'محاضر، اسلامی علوم پروگرام — IANT قرآنی اکیڈمی، ریچرڈسن، ٹیکساس (جنوری ۲۰۱۹ — ۲۰۲۱ء)',
-        'امام اور ڈائریکٹر برائے دینی امور — مسکوئی اسلامک سینٹر، ٹیکساس (اپریل ۲۰۱۶ — اکتوبر ۲۰۲۱ء)',
+        'رکنِ مشارک (ایسوسی ایٹ رکن) — مجمع فقہاء الشریعۃ بأمریکا (AMJA)',
+        'سابق رکن، ایگزیکٹیو کمیٹی — اتحادِ ائمہ شمالی امریکہ (NAIF)',
+        'لیکچرر، اسلامی علوم پروگرام — IANT قرآنی اکیڈمی، ریچرڈسن، ٹیکساس (جنوری ۲۰۱۹ — ۲۰۲۱ء)',
+        'امام اور ڈائریکٹر برائے دینی امور — میسکیٹ اسلامک سینٹر، ٹیکساس (اپریل ۲۰۱۶ — اکتوبر ۲۰۲۱ء)',
         'امام اور ڈائریکٹر، قرآن انسٹی ٹیوٹ — ٹولیڈو مسلم کمیونٹی سینٹر (TMCC)، اوہایو (۲۰۱۱ — ۲۰۱۶ء)',
         'ڈائریکٹر، جنرل ڈیپارٹمنٹ برائے دینی رہنمائی — وزارتِ اوقاف مصر (جولائی ۲۰۰۷ — جنوری ۲۰۱۱ء)',
-        'محاضر، معہدِ اعداد الدعاۃ — وزارتِ اوقاف مصر (۲۰۰۸ — ۲۰۱۱ء)',
+        'لیکچرر، معہدِ اعداد الدعاۃ — وزارتِ اوقاف مصر (۲۰۰۸ — ۲۰۱۱ء)',
         'امام اور ڈائریکٹر برائے دینی امور — مسجد سعد، ٹولیڈو، اوہایو (ستمبر ۲۰۰۶ — جون ۲۰۰۷ء)',
         'امام اور خطیب — وزارتِ اوقاف مصر (۱۹۹۷ — ۲۰۰۶ء)',
       ],
@@ -417,7 +417,7 @@ function AboutContent() {
         </p>
         <p className="mb-10 print:hidden">
           <Link href="/project" className="text-navy-700 font-medium underline hover:text-gold-600">
-            {({ ar: 'تعرّف على المشروع الفكري ومساراته البحثية', en: 'Explore the intellectual project and its lines of research', es: 'Conozca el proyecto intelectual y sus líneas de investigación', ur: 'فکری منصوبہ اور اس کے تحقیقی سلسلے دیکھیں' } as Record<string, string>)[loc]}
+            {({ ar: 'تعرّف على المشروع الفكري ومساراته البحثية', en: 'Explore the intellectual project and its lines of research', es: 'Conoce el proyecto intelectual y sus líneas de investigación', ur: 'فکری منصوبہ اور اس کے تحقیقی راستے دیکھیں' } as Record<string, string>)[loc]}
           </Link>
         </p>
 
@@ -425,7 +425,7 @@ function AboutContent() {
           {[
             {
               n: `+${getEstimatedLectureCount().toLocaleString(
-                loc === 'ar' ? 'ar-EG' : 'en-US'
+                loc === 'ar' ? 'ar-EG' : loc === 'es' ? 'es-ES' : 'en-US'
               )}`,
               l: labels.lecturesL,
             },

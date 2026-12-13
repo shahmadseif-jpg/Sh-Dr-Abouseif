@@ -6,7 +6,7 @@ import { Link } from '@/i18n/routing';
 const READ_MORE: Record<string, string> = {
   ar: 'اقرأ المشروع كاملًا',
   en: 'Read about the full project',
-  es: 'Conozca el proyecto completo',
+  es: 'Conoce el proyecto completo',
   ur: 'پورا منصوبہ پڑھیں',
 };
 

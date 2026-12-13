@@ -39,13 +39,13 @@ export const khawatirMeta: KhatraMeta[] = [
     subtitle: {
       ar: 'خاطرة فجر — لا عُذرَ لأَحَدٍ في التَّخَلُّف عن السَّعي',
       en: 'A Fajr reflection — No excuse for anyone to lag behind in striving',
-      es: 'Una reflexión del Fajr — Ninguna excusa para nadie de rezagarse en el esfuerzo',
+      es: 'Una reflexión del Fajr — Nadie tiene excusa para rezagarse en el esfuerzo',
       ur: 'فجر کا ایک مختصر تأمل — سعی میں پیچھے رہنے کا کوئی عذر نہیں',
     },
     excerpt: {
       ar: 'تأمُّلٌ في قول الله تعالى ﴿انفِروا خِفافاً وثِقالاً﴾: لا عُذرَ لأَحَدٍ في يُسرٍ أو عُسر، وأن قضيَّة الانبعاث قضيَّةٌ نفسيَّةٌ قبل أن تكون مادِّيَّة. فإذا كَرِهَ الله انبعاثَ أقوامٍ ثبَّطهم؛ والمؤمنُ يَمضي حيثُما كان، فالعاقبةُ عند الله والمُجازي ربُّ العزَّة.',
       en: "A reflection on Allah's command ﴿Go forth, light or heavy﴾: there is no excuse for anyone, in ease or hardship. The matter of being sent forth (al-inbiʿāth) is psychological before it is material. The believer moves forward wherever he is — for the outcome rests with Allah, and the One who rewards is the Lord of Might.",
-      es: 'Una reflexión sobre la orden de Dios ﴾Partid, ligeros o pesados﴿: no hay excusa para nadie, en la holgura o en la dificultad, y el asunto del ponerse en marcha (al-inbiʿāth) es psicológico antes de ser material. Si Dios aborreció el envío de unas gentes, las retuvo; y el creyente avanza dondequiera que esté, pues el desenlace está en Dios y quien recompensa es el Señor de la Majestad.',
+      es: 'Una reflexión sobre la orden de Dios ﴾Partid, ligeros o pesados﴿: no hay excusa para nadie, en la holgura o en la dificultad, y el asunto de ponerse en marcha (al-inbiʿāth) es psicológico antes de ser material. Si Dios aborreció la partida de unas gentes, las retuvo; y el creyente avanza dondequiera que esté, pues el desenlace está en Dios y quien recompensa es el Señor de la Majestad.',
       ur: 'اللہ تعالیٰ کے ارشاد ﴿انفِرُوا خِفَافاً وَثِقَالاً﴾ پر تأمل: آسانی میں ہو یا تنگی میں، کسی کو بھی عذر نہیں۔ انبعاث کا معاملہ مادی سے پہلے نفسیاتی ہے۔ جب اللہ نے کسی قوم کا نکلنا ناپسند کیا تو انہیں روک دیا؛ اور مومن جہاں بھی ہو آگے بڑھتا رہتا ہے — کیونکہ انجام اللہ کے پاس ہے اور بدلہ دینے والا ربِ عزت ہے۔',
     },
     videoUrl: 'https://www.youtube.com/watch?v=IcmdcI2SQFk',
@@ -66,7 +66,7 @@ export const khawatirMeta: KhatraMeta[] = [
       ar: 'خاطرة فجر — تأمُّل في حديث «لا يَنظُرُ إلى أَجسامِكُم ولكن إلى قُلوبِكُم وأَعمالِكُم»',
       en: "A Fajr reflection on the hadith 'Allah does not look at your bodies, but at your hearts and your deeds'",
       es: 'Una reflexión del Fajr sobre el hadiz «Dios no mira vuestros cuerpos, sino vuestros corazones y vuestras obras»',
-      ur: 'فجر کا ایک مختصر تأمل — حدیث «وَلَكِنْ يَنظُرُ إلى قُلُوبِكُمْ وَأَعمَالِكُمْ» پر',
+      ur: 'فجر کا ایک مختصر تأمل — حدیث «لا يَنظُرُ إلى أَجسامِكُم ولكن إلى قُلوبِكُم وأَعمالِكُم» پر',
     },
     excerpt: {
       ar: 'في حديث أبي هريرة رضي الله عنه: «إنَّ اللهَ لا يَنظُرُ إلى أَجسامِكُم ولا إلى صُوَرِكُم، ولكِنْ يَنظُرُ إلى قُلوبِكُم وأَعمالِكُم». تأمُّلٌ في الرُّكنَين اللَّذَين لا يَستَغني المُؤمِنُ عن أَحَدِهِما: النِّيَّةِ في القَلب، والعَمَلِ الَّذي يُثمِر في الحياة. فما المُؤمِنُ إلَّا أَداةٌ لفِعلِ الطَّيِّباتِ وإِنجازِ الصَّالِحات.',
