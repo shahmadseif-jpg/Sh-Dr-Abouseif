@@ -15,7 +15,7 @@
 {
   src: '/gallery/khutba-aia-2024-10.jpg',
   alt: {
-    ar: 'الإمام د. أحمد أبو سيف يلقي خطبة الجمعة',
+    ar: 'الإمام د. أحمد أبوسيف يلقي خطبة الجمعة',
     en: 'Imam Dr. Ahmed Abouseif delivering Jumu\'ah khutbah',
   },
   caption: {

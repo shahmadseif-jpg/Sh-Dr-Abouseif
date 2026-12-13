@@ -7,7 +7,7 @@ slug: "go-forth-light-or-heavy"
 prayer: "fajr"
 videoUrl: "https://www.youtube.com/watch?v=IcmdcI2SQFk"
 readingMinutes: 4
-author: "د. أحمد أبو سيف"
+author: "د. أحمد أبوسيف"
 ---
 
 افتُتِحَتِ الآياتُ مَعَنا اليَومَ بِقَولِ رَبِّ العالَمين سُبحانَهُ وَتَعالى:

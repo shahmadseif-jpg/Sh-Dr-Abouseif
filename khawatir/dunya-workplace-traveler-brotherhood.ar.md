@@ -7,7 +7,7 @@ slug: "dunya-workplace-traveler-brotherhood"
 readingMinutes: 12
 ---
 > المناسبة: تفريغ خاطرة عشاء ألقيت بتاريخ ١٢ أكتوبر ٢٠٢٦  
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبو سيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=Mxd_7niJKFs)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=Mxd_7niJKFs)
 
 ### شركة كبيرة ويوم عمل طويل
 

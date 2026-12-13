@@ -7,7 +7,7 @@ slug: "pleasing-people-unattainable"
 readingMinutes: 4
 ---
 > المناسبة: تفريغ خاطرة فجر أُلقيت بتاريخ ١ أغسطس ٢٠٢٥م   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبو سيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=JlfZ0uURl1A)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=JlfZ0uURl1A)
 
 ### وغر الصدور
 

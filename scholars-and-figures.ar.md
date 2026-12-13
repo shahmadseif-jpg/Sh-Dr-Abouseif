@@ -4,7 +4,7 @@ locale: "ar"
 slug: "scholars-and-figures"
 ---
 
-*بقلم: د. أحمد محمد علي أبو سيف، رئيس أكاديمية الأئمة بأمريكا (American Imams Academy).*
+*بقلم: د. أحمد محمد علي أبوسيف، رئيس أكاديمية الأئمة بأمريكا (American Imams Academy).*
 
 ## أبو إسحاق الشاطبي (ت ٧٩٠هـ)
 
