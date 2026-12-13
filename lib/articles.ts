@@ -1760,6 +1760,7 @@ export const articlesMeta: ArticleMeta[] = [
     title: { ar: "التفسير المقاصدي: تحرير المفهوم وضبط المصطلح", en: "Objective-Based Tafsīr: Clarifying the Concept and Defining the Term", es: "Tafsīr orientado a los fines: clarificar el concepto y precisar el término",
       ur: 'مقاصدی تفسیر: تصور کی وضاحت اور اصطلاح کی تعریف', },
     excerpt: { ar: "ما أكثرَ من يقرأ القرآنَ طلباً للحُكم، وما أقلَّ من يقرؤه طلباً للحِكمة! وما أكثرَ من يسأل: ماذا أمر الله؟ وما أقلَّ من يَزيد: ولماذا أمر؟ وبين السؤالَين مسافةٌ بعيدة؛ مسافةُ ما بين أن تَحمل الآيةَ في حافظتك، وأن تَحمِلَك الآيةُ إلى مرادها.", en: "How many read the Qur'an seeking a ruling, and how few seeking wisdom! Between 'What did God command?' and 'Why did He command it?' lies a great distance. This opening article clarifies the concept of objective-based tafsīr and defines its term — the key to the whole series.", es: "¡Cuántos leen el Corán buscando un dictamen, y qué pocos buscando sabiduría! Entre «¿Qué ordenó Dios?» y «¿Por qué lo ordenó?» hay una gran distancia. Este artículo inaugural clarifica el concepto del tafsīr orientado a los fines y precisa su término —la llave de toda la serie.", ur: 'کتنے قرآن پڑھتے ہیں حکم ڈھونڈنے کو، اور کتنے کم حکمت ڈھونڈنے کو! «اللہ نے کیا حکم دیا؟» اور «کیوں حکم دیا؟» کے درمیان ایک بڑا فاصلہ ہے۔ یہ ابتدائی مقالہ مقاصدی تفسیر کے تصور کو واضح کرتا اور اس کی اصطلاح کو ضبط کرتا ہے — پورے سلسلے کی کلید۔' },
+    shareImage: '/articles/concept-and-term/share-cover.jpg',
   },
   {
     slug: 'tafsir-and-its-siblings',
@@ -2121,6 +2122,7 @@ export const articlesMeta: ArticleMeta[] = [
       ar: 'هذا المَقال خُلاصَةُ خُطبَة الجُمعَة بِعُنوان «موقعنا من الإعراب» (Where Do We Stand?) الَّتي أَلقاها د. أحمد أبوسيف في «مَسجد أكاديميَّة الأَئمَّة بأمريكا» (AIA Masjid) بِمَدينَة Sachse، ولاية تكساس (الولايات المتَّحدة الأَمريكيَّة)، يوم الجُمعَة 3 أبريل 2026م المُوافِق 15 شَوّال 1447هـ، ضِمن مَهامِّه في رِعايَة أَبناء الجاليَة المُسلِمَة.',
       en: "This article is a written distillation of the Friday sermon 'Where Do We Stand?' (موقعنا من الإعراب) delivered by Dr. Ahmed Abouseif at the American Imams Academy (AIA) Masjid in Sachse, Texas (USA) on Friday, April 3, 2026 (15 Shawwāl 1447 AH), as part of his pastoral service to the Muslim community.",
     },
+    shareImage: '/articles/where-we-stand/share-cover.jpg',
   },
   {
     slug: 'engineering-of-hope',
@@ -2281,6 +2283,7 @@ export const articlesMeta: ArticleMeta[] = [
       ar: 'الفلاير الرسمي لمقال «أبناءُ الأئمة بين المِنحة والمِحنة» — قَضايا الإمام، الحلقة الأولى.',
       en: 'Official cover for the article "Children of the Imams: Between Grace and Trial" — Issues of the Imam, Episode 1.',
     },
+    shareImage: '/articles/children-of-imams-grace-and-trial/share-cover.jpg',
   },
   {
     slug: 'steadfastness-texts-and-souls',
@@ -2317,6 +2320,7 @@ export const articlesMeta: ArticleMeta[] = [
       ar: 'هذا المقال خلاصة كلمة أُلقيت في اللقاء الشهري بمسجد الأكاديمية الأمريكية للأئمة (AIA Masjid) بمدينة سخسي، ولاية تكساس (الولايات المتحدة الأمريكية)، يوم الجمعة 3 إبريل 2026م، بين المغرب والعشاء، تلاها قيام بعد العشاء.',
       en: 'This article is a written distillation of the talk delivered at the monthly gathering of the American Imams Academy Masjid (AIA) in Sachse, Texas (USA) on Friday, April 3, 2026, between Maghrib and ʻIshāʾ, followed by Qiyām after ʻIshāʾ.',
     },
+    shareImage: '/articles/steadfastness-texts-and-souls/share-cover.jpg',
   },
   {
     slug: 'best-nation-best-religion',
@@ -2353,6 +2357,7 @@ export const articlesMeta: ArticleMeta[] = [
       ar: 'هذا المقال خُلاصةُ خُطبة الجمعة التي أُلقيتْ في «مسجد التَّوبة» — مَركز شارلوت الإسلاميِّ (ICC) بولاية كارولينا الشَّماليَّة (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 16 أغسطس 2024م، ضِمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
       en: 'This article is a written distillation of the Friday sermon delivered at Masjid al-Tawbah — the Islamic Center of Charlotte (ICC) in North Carolina (USA) on Friday, August 16, 2024, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
     },
+    shareImage: '/articles/best-nation-best-religion/share-cover.jpg',
   },
   {
     slug: 'servitude-deed-and-word',
@@ -2389,6 +2394,7 @@ export const articlesMeta: ArticleMeta[] = [
       ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في «مسجد القَسَّام» — مَركز الجالية الإسلاميَّة في تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم السبت 11 أكتوبر 2025م، ضِمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
       en: 'This article is a written distillation of the evening lecture delivered at Masjid al-Qassam — the Islamic Community of Tampa, Florida (USA) on Saturday, October 11, 2025, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
     },
+    shareImage: '/articles/servitude-deed-and-word/share-cover.jpg',
   },
   {
     slug: 'wisdom-lost-property',
