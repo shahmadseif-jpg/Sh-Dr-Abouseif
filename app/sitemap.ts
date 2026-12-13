@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { articlePageCount, articlePagePath } from '@/lib/article-pagination';
 import { getAllArticles } from '@/lib/articles';
+import { getAllSeries } from '@/lib/series';
 import { getAllKhawatir } from '@/lib/khawatir';
 import { getAllResearch } from '@/lib/research';
 import { getAllQA } from '@/lib/qa';
@@ -14,6 +15,7 @@ const STATIC_PATHS = [
   '',
   '/about',
   '/articles',
+  '/series',
   '/khawatir',
   '/research',
   '/qa',
@@ -43,7 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     Object.fromEntries(Object.entries(languages).map(([k, v]) => [k, abs(v)]));
 
   const archivePaths = Array.from({ length: articlePageCount(getAllArticles().length) - 1 }, (_, i) => articlePagePath(i + 2));
-  for (const path of [...STATIC_PATHS, ...archivePaths]) {
+  const seriesPaths = getAllSeries().map((s) => `/series/${s.slug}`);
+  for (const path of [...STATIC_PATHS, ...archivePaths, ...seriesPaths]) {
     for (const locale of SITE_LOCALES) {
       const policy = languagePolicy({ locale, path });
       entries.push({
