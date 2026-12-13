@@ -65,7 +65,7 @@ export async function generateMetadata({
     available: availableLocales('articles', slug),
     resolvedLocale: content?.resolvedLocale,
     ogType: 'article',
-    image: meta.coverImage,
+    image: meta.shareImage ?? meta.coverImage,
     publishedTime: meta.isoDate,
   });
 }
@@ -121,7 +121,7 @@ export default async function ArticlePage({
 
   // Sharing + structured data
   const shareUrl = `${SITE_URL}/${locale}/articles/${slug}`;
-  const ogImage = absoluteUrl(meta.coverImage || '/dr-ahmed.jpg');
+  const ogImage = absoluteUrl(meta.shareImage || meta.coverImage || '/dr-ahmed.jpg');
   // Structured data describes the text actually shown: its language is the
   // resolved body language, and its URL is the canonical one. No
   // dateModified: there is no recorded modification date distinct from
