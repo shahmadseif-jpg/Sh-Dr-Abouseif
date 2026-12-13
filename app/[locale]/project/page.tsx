@@ -57,7 +57,7 @@ const TXT: Record<Locale, Txt> = {
     ],
     seriesTitle: 'السلاسل الكبرى',
     articles: (n) => `${n} مقالًا`,
-    siteName: 'د. أحمد أبو سيف',
+    siteName: 'د. أحمد أبوسيف',
   },
   en: {
     startTitle: 'Where it starts',

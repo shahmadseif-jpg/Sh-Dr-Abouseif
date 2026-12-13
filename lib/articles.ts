@@ -42,19 +42,53 @@ export const articlesMeta: ArticleMeta[] = [
     date: {
       ar: '١ ديسمبر ٢٠٢٦',
       en: 'December 1, 2026',
+      es: '1 de diciembre de 2026',
+      ur: '1 دسمبر 2026',
     },
     readingMinutes: 12,
     title: {
       ar: 'مُعَكِّراتُ النُّفوس',
       en: 'What Clouds the Soul',
+      es: 'Lo que enturbia el alma',
+      ur: 'دل کو گدلا کرنے والی چیزیں',
     },
     subtitle: {
       ar: 'في فقه صيانة الصفاء واسترداد السكينة',
-      en: 'On the fiqh of preserving inner clarity and recovering tranquility',
+      en: 'On keeping the soul clear and getting its peace back',
+      es: 'Cómo mantener el alma clara y recuperar la paz',
+      ur: 'دل کی صفائی کی حفاظت اور اس کا سکون واپس پانے کی سمجھ',
     },
     excerpt: {
       ar: 'قد تتوافر للمرء أسباب النعيم ويُحال بينه وبين الانتفاع بها لعارضٍ أصاب نفسه. مقالٌ في معكِّرات النفوس: من أين تتسلل إليها، وما الفرق بينها وبين الحزن المشروع، وكيف تُصان النفس ويُستردّ صفاؤها وسكينتها.',
       en: 'A person may have every means of comfort and still be kept from enjoying them by some affliction of the soul. An article on what clouds the soul: where these disturbances creep in, how they differ from legitimate grief, and how clarity and tranquility are protected and recovered.',
+      es: 'Una persona puede tener todo lo necesario para vivir bien y, aun así, no poder disfrutarlo porque algo le ha pasado a su alma. Un artículo sobre lo que enturbia el alma: por dónde entra, en qué se diferencia de la tristeza legítima, y cómo se cuida el alma y se recupera su claridad y su paz.',
+      ur: 'کبھی انسان کے پاس خوشی کے سارے اسباب ہوتے ہیں، پھر بھی وہ ان سے فائدہ نہیں اٹھا پاتا کیونکہ اس کے دل کو کچھ ہو گیا ہوتا ہے۔ یہ مضمون بتاتا ہے کہ دل کو گدلا کرنے والی چیزیں کہاں سے آتی ہیں، جائز غم سے ان کا کیا فرق ہے، اور دل کی صفائی اور سکون کی حفاظت اور واپسی کیسے ہو۔',
+    },
+  },
+  {
+    slug: 'fatherhood-in-quran-ya-bunayya',
+    category: 'family',
+    isoDate: '2026-10-31',
+    date: { ar: '٣١ أكتوبر ٢٠٢٦', en: 'October 31, 2026', es: '31 de octubre de 2026', ur: '31 اکتوبر 2026' },
+    readingMinutes: 16,
+    title: { ar: 'يَا بُنَيَّ: الأبوة في القرآن', en: '“Dear Son”: Fatherhood in the Qurʾan' },
+    subtitle: { ar: 'من رعاية الأجساد إلى صناعة النفوس', en: 'From caring for bodies to shaping souls' },
+    excerpt: {
+      ar: 'من السهل أن يكون الإنسان أبًا بالميلاد، ولكن أن يكون أبًا بالرسالة والتربية والبناء، فذلك شأن آخر، ومسؤولية تتجاوز حدود الإنفاق والرعاية، وتمتد إلى عالم القلوب والعقول والمشاعر والضمائر.',
+      en: 'It is easy to be a father by birth; to be a father by mission, upbringing and formation is another matter: a responsibility that reaches beyond providing and caring into the world of hearts, minds, feelings and consciences.',
+    },
+  },
+  {
+    slug: 'motherhood-in-quran-a-good-growth',
+    category: 'family',
+    isoDate: '2026-10-31',
+    date: { ar: '٣١ أكتوبر ٢٠٢٦', en: 'October 31, 2026', es: '31 de octubre de 2026', ur: '31 اکتوبر 2026' },
+    readingMinutes: 16,
+    title: { ar: 'وَأَنبَتَهَا نَبَاتًا حَسَنًا: الأمومة في القرآن', en: '“And Made Her Grow in a Good Way”: Motherhood in the Qurʾan' },
+    subtitle: { ar: 'من آلام الحمل والوضع إلى بناء النفوس وصناعة الأجيال', en: 'From the pains of pregnancy and childbirth to building souls and shaping generations' },
+    excerpt: {
+      ar: 'ليست الأمومة مجرد رحلة تبدأ بالحمل وتنتهي بالولادة، ولا هي مسؤولية جسدية تنحصر في الإرضاع والإطعام والرعاية، وإنما هي علاقة إنسانية فريدة، تتداخل فيها الفطرة بالرحمة، والتضحية بالمحبة، والخوف بالرجاء، وتمتد آثارها من الجسد إلى النفس، ومن الطفولة إلى الكهولة، ومن حياة الأم إلى ما بعد رحيلها.',
+      en: 'Motherhood is not merely a journey that begins with pregnancy and ends with birth, nor a bodily duty confined to nursing and feeding; it is a unique human bond in which instinct meets mercy, sacrifice meets love, and fear meets hope.',
     },
   },
   // ===== بنك ٤: مفاهيم من سورة يوسف (سُجِّل 2026-10-07) =====
@@ -1726,7 +1760,6 @@ export const articlesMeta: ArticleMeta[] = [
     title: { ar: "التفسير المقاصدي: تحرير المفهوم وضبط المصطلح", en: "Objective-Based Tafsīr: Clarifying the Concept and Defining the Term", es: "Tafsīr orientado a los fines: clarificar el concepto y precisar el término",
       ur: 'مقاصدی تفسیر: تصور کی وضاحت اور اصطلاح کی تعریف', },
     excerpt: { ar: "ما أكثرَ من يقرأ القرآنَ طلباً للحُكم، وما أقلَّ من يقرؤه طلباً للحِكمة! وما أكثرَ من يسأل: ماذا أمر الله؟ وما أقلَّ من يَزيد: ولماذا أمر؟ وبين السؤالَين مسافةٌ بعيدة؛ مسافةُ ما بين أن تَحمل الآيةَ في حافظتك، وأن تَحمِلَك الآيةُ إلى مرادها.", en: "How many read the Qur'an seeking a ruling, and how few seeking wisdom! Between 'What did God command?' and 'Why did He command it?' lies a great distance. This opening article clarifies the concept of objective-based tafsīr and defines its term — the key to the whole series.", es: "¡Cuántos leen el Corán buscando un dictamen, y qué pocos buscando sabiduría! Entre «¿Qué ordenó Dios?» y «¿Por qué lo ordenó?» hay una gran distancia. Este artículo inaugural clarifica el concepto del tafsīr orientado a los fines y precisa su término —la llave de toda la serie.", ur: 'کتنے قرآن پڑھتے ہیں حکم ڈھونڈنے کو، اور کتنے کم حکمت ڈھونڈنے کو! «اللہ نے کیا حکم دیا؟» اور «کیوں حکم دیا؟» کے درمیان ایک بڑا فاصلہ ہے۔ یہ ابتدائی مقالہ مقاصدی تفسیر کے تصور کو واضح کرتا اور اس کی اصطلاح کو ضبط کرتا ہے — پورے سلسلے کی کلید۔' },
-    coverImage: '/articles/concept-and-term/cover.jpg',
     shareImage: '/articles/concept-and-term/share-cover.jpg',
   },
   {
@@ -2086,7 +2119,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     coverImage: '/articles/where-we-stand/aia-flyer.jpg',
     coverCaption: {
-      ar: 'هذا المَقال خُلاصَةُ خُطبَة الجُمعَة بِعُنوان «موقعنا من الإعراب» (Where Do We Stand?) الَّتي أَلقاها د. أحمد أبو سيف في «مَسجد أكاديميَّة الأَئمَّة بأمريكا» (AIA Masjid) بِمَدينَة Sachse، ولاية تكساس (الولايات المتَّحدة الأَمريكيَّة)، يوم الجُمعَة 3 أبريل 2026م المُوافِق 15 شَوّال 1447هـ، ضِمن مَهامِّه في رِعايَة أَبناء الجاليَة المُسلِمَة.',
+      ar: 'هذا المَقال خُلاصَةُ خُطبَة الجُمعَة بِعُنوان «موقعنا من الإعراب» (Where Do We Stand?) الَّتي أَلقاها د. أحمد أبوسيف في «مَسجد أكاديميَّة الأَئمَّة بأمريكا» (AIA Masjid) بِمَدينَة Sachse، ولاية تكساس (الولايات المتَّحدة الأَمريكيَّة)، يوم الجُمعَة 3 أبريل 2026م المُوافِق 15 شَوّال 1447هـ، ضِمن مَهامِّه في رِعايَة أَبناء الجاليَة المُسلِمَة.',
       en: "This article is a written distillation of the Friday sermon 'Where Do We Stand?' (موقعنا من الإعراب) delivered by Dr. Ahmed Abouseif at the American Imams Academy (AIA) Masjid in Sachse, Texas (USA) on Friday, April 3, 2026 (15 Shawwāl 1447 AH), as part of his pastoral service to the Muslim community.",
     },
     shareImage: '/articles/where-we-stand/share-cover.jpg',
@@ -2321,7 +2354,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     coverImage: '/articles/best-nation-best-religion/charlotte-flyer.jpg',
     coverCaption: {
-      ar: 'هذا المقال خُلاصةُ خُطبة الجمعة التي أُلقيتْ في «مسجد التَّوبة» — مَركز شارلوت الإسلاميِّ (ICC) بولاية كارولينا الشَّماليَّة (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 16 أغسطس 2024م، ضِمن زيارة د. أحمد أبو سيف لرعاية أبناء الجالية المسلمة.',
+      ar: 'هذا المقال خُلاصةُ خُطبة الجمعة التي أُلقيتْ في «مسجد التَّوبة» — مَركز شارلوت الإسلاميِّ (ICC) بولاية كارولينا الشَّماليَّة (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 16 أغسطس 2024م، ضِمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
       en: 'This article is a written distillation of the Friday sermon delivered at Masjid al-Tawbah — the Islamic Center of Charlotte (ICC) in North Carolina (USA) on Friday, August 16, 2024, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
     },
     shareImage: '/articles/best-nation-best-religion/share-cover.jpg',
@@ -2358,7 +2391,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     coverImage: '/articles/servitude-deed-and-word/qassam-flyer.jpg',
     coverCaption: {
-      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في «مسجد القَسَّام» — مَركز الجالية الإسلاميَّة في تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم السبت 11 أكتوبر 2025م، ضِمن زيارة د. أحمد أبو سيف لرعاية أبناء الجالية المسلمة.',
+      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في «مسجد القَسَّام» — مَركز الجالية الإسلاميَّة في تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم السبت 11 أكتوبر 2025م، ضِمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
       en: 'This article is a written distillation of the evening lecture delivered at Masjid al-Qassam — the Islamic Community of Tampa, Florida (USA) on Saturday, October 11, 2025, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
     },
     shareImage: '/articles/servitude-deed-and-word/share-cover.jpg',
@@ -2396,7 +2429,7 @@ export const articlesMeta: ArticleMeta[] = [
     coverImage: '/articles/wisdom-lost-property/tmc-flyer.png',
     shareImage: '/articles/wisdom-lost-property/share-cover.jpg',
     coverCaption: {
-      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في مسجد TMC بمدينة تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 10 أكتوبر 2025م، ضمن زيارة د. أحمد أبو سيف لرعاية أبناء الجالية المسلمة.',
+      ar: 'هذا المقال خُلاصةُ محاضرة المساء التي أُلقيتْ في مسجد TMC بمدينة تامبا، ولاية فلوريدا (الولايات المتَّحدة الأمريكيَّة)، يوم الجمعة 10 أكتوبر 2025م، ضمن زيارة د. أحمد أبوسيف لرعاية أبناء الجالية المسلمة.',
       en: 'This article is a written distillation of the evening lecture delivered at TMC Masjid in Tampa, Florida (USA) on Friday, October 10, 2025, during Dr. Ahmed Abouseif\'s visit to support the Muslim community.',
     },
   },

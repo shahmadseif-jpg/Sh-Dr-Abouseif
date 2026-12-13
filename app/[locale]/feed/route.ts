@@ -29,13 +29,13 @@ export function generateStaticParams() {
 }
 
 const FEED_TITLE: Record<string, string> = {
-  ar: 'د. أحمد أبو سيف — أحدث المحتوى',
+  ar: 'د. أحمد أبوسيف — أحدث المحتوى',
   en: 'Dr. Ahmed Abouseif — Latest',
   es: 'Dr. Ahmed Abouseif — Lo más reciente',
   ur: 'ڈاکٹر احمد ابو سیف — تازہ ترین مواد',
 };
 const FEED_DESC: Record<string, string> = {
-  ar: 'أحدث المقالات والأبحاث والخواطر للدكتور أحمد أبو سيف.',
+  ar: 'أحدث المقالات والأبحاث والخواطر للدكتور أحمد أبوسيف.',
   en: 'Latest articles, research, and reflections by Dr. Ahmed Abouseif.',
   es: 'Últimos artículos, investigaciones y reflexiones del Dr. Ahmed Abouseif.',
   ur: 'ڈاکٹر احمد ابو سیف کے تازہ ترین مضامین، تحقیقات اور خواطر۔',

@@ -1189,7 +1189,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "٩ سبتمبر ٢٠٢٦", en: "September 9, 2026" },
     readingMinutes: 5,
     title: { ar: "زلّة واحدة لا تمحو عمرًا من الخير", en: "One Mistake Does Not Erase a Lifetime of Good" },
-    subtitle: { ar: "خاطرة العشاء [ مقاصد الشريعة ] — د. أحمد أبو سيف", en: "Isha Khatira [ Objectives of Islamic Law ] — Dr. Ahmed AbouSeif" },
+    subtitle: { ar: "خاطرة العشاء [ مقاصد الشريعة ] — د. أحمد أبوسيف", en: "Isha Khatira [ Objectives of Islamic Law ] — Dr. Ahmed AbouSeif" },
     excerpt: { ar: "صحابي ارتكب خطأً جسيمًا فلا يُذكر إلا به، فحماه النبي ﷺ بتذكير الناس بماضيه. دعوة إلى ألّا نمحو خير الناس بزلّة واحدة.", en: "A Companion who made a grave mistake is remembered only for it; the Prophet protected him by recalling his past. A call to stop erasing people's good over one fault." },
   },
   {
@@ -1199,7 +1199,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "٩ سبتمبر ٢٠٢٦", en: "September 9, 2026" },
     readingMinutes: 4,
     title: { ar: "سبِّح اسم ربك الأعلى", en: "Glorify the Name of Your Lord, the Most High" },
-    subtitle: { ar: "خاطرة [ قصار السور: فهم وتطبيق ] — د. أبو سيف", en: "Khatira [ Short Surahs: Understanding and Application ] — Dr. Abouseif" },
+    subtitle: { ar: "خاطرة [ قصار السور: فهم وتطبيق ] — د. أبوسيف", en: "Khatira [ Short Surahs: Understanding and Application ] — Dr. Abouseif" },
     excerpt: { ar: "في تسبيح اسم ربك الأعلى: الخلق المتقن، والتقدير، والهداية (ومنها طريق المتحدث نفسه بعيدًا عن الطب)، وإيثار الآخرة على الدنيا.", en: "On glorifying the Most High: perfect creation, ordaining and guiding (including the speaker's own path away from medicine), and choosing the hereafter over this world." },
   },
   {
@@ -1209,7 +1209,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "٨ سبتمبر ٢٠٢٦", en: "September 8, 2026" },
     readingMinutes: 4,
     title: { ar: "سورة النور وصيانة الأعراض: الكلمة التي تهدم مجتمعًا", en: "Sūrat al-Nūr and the Protection of Honor: The Word That Brings Down a Society" },
-    subtitle: { ar: "خاطرة الفجر — د. أحمد أبو سيف", en: "Fajr khatira — Dr. Ahmed Abouseif" },
+    subtitle: { ar: "خاطرة الفجر — د. أحمد أبوسيف", en: "Fajr khatira — Dr. Ahmed Abouseif" },
     excerpt: { ar: "وقفة مع آية ﴿إِنَّ الَّذِينَ يُحِبُّونَ أَن تَشِيعَ الْفَاحِشَةُ﴾ وبيان أن الكلمة المشهِّرة تهدم المجتمع، ومنهجية السورة في إسكات الشائعات بموقف أبي أيوب.", en: "A pause at the verse \"Indeed, those who like for immorality to spread\" and a clarification that the word that publicizes shame demolishes society, and the surah's method of silencing rumors through the stance of Abu Ayyub." },
   },
   {
@@ -2030,7 +2030,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     readingMinutes: 14,
     title: { ar: "جامع العلوم والحكم ١: النية مصنع الوعي وإدراك المآلات", en: "Jāmiʿ al-ʿUlūm wa'l-Ḥikam 1: Intention as the Factory of Awareness and of Grasping Outcomes" },
     subtitle: { ar: "حديث «إنما الأعمال بالنيات» والنيةُ مصنعُ الوعي وإدراكِ المآلات", en: "The ḥadīth “Actions are but by intentions”, and intention as the factory of awareness and of grasping outcomes" },
-    excerpt: { ar: "أولى خواطر سلسلة «جامع العلوم والحكم» لابن رجب، عن حديث «إنما الأعمال بالنيات». يبيّن د. أحمد أبو سيف أن النية مرحلة التعقّل والوعي الإدراكي (إدراك، رغبة، إرادة، تنفيذ)، وأنها مصنع الوعي وفقه المآلات.", en: "The first khatira of the series \"Jami' al-'Ulum wa al-Hikam\" by Ibn Rajab, on the hadith \"Actions are only by intentions.\" Dr. Ahmed Abou Seif explains that intention is the stage of reasoning and cognitive awareness (perception, desire, will, execution), and that it is the factory of awareness and the jurisprudence of consequences." },
+    excerpt: { ar: "أولى خواطر سلسلة «جامع العلوم والحكم» لابن رجب، عن حديث «إنما الأعمال بالنيات». يبيّن د. أحمد أبوسيف أن النية مرحلة التعقّل والوعي الإدراكي (إدراك، رغبة، إرادة، تنفيذ)، وأنها مصنع الوعي وفقه المآلات.", en: "The first khatira of the series \"Jami' al-'Ulum wa al-Hikam\" by Ibn Rajab, on the hadith \"Actions are only by intentions.\" Dr. Ahmed Abou Seif explains that intention is the stage of reasoning and cognitive awareness (perception, desire, will, execution), and that it is the factory of awareness and the jurisprudence of consequences." },
   },
   {
     slug: "fajr-wa-nafs-wa-ma-sawwaha-tazkiyah",
@@ -2220,7 +2220,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     readingMinutes: 4,
     title: { ar: "الإمامة خدمة للناس من موسى إلى النبي ﷺ", en: "Leadership as Service to the People: From Mūsā to the Prophet ﷺ" },
     subtitle: { ar: "الإمامة خدمةٌ للناس: من موسى عليه السلام إلى النبي ﷺ", en: "Leadership Is Service to the People: From Moses, Peace Be upon Him, to the Prophet ﷺ" },
-    excerpt: { ar: "يتأمل الدكتور أبو سيف مشهدَي موسى مع قومه في سورة البقرة ليبيّن أن جوهر الإمامة خدمة الناس وقضاء حوائجهم لا مجرد حسن الأداء في المحراب. ويستدل بسيرة النبي ﷺ في إنصاته للشاكية وخدمته أهله وثباته في المشاهد الكبرى، ثم يخاطب الأئمة بأنهم يد وأذن وقلب للناس.", en: "Dr. Abou Seif reflects on two scenes of Moses with his people in Surat al-Baqara to show that the essence of the imamate is serving people and meeting their needs, not merely excellence of performance in the mihrab. He draws on the Prophet's (peace and blessings be upon him) listening to the woman who complained, his serving his family, and his steadfastness in great scenes, then tells imams that they are a hand, an ear, and a heart for the people." },
+    excerpt: { ar: "يتأمل الدكتور أبوسيف مشهدَي موسى مع قومه في سورة البقرة ليبيّن أن جوهر الإمامة خدمة الناس وقضاء حوائجهم لا مجرد حسن الأداء في المحراب. ويستدل بسيرة النبي ﷺ في إنصاته للشاكية وخدمته أهله وثباته في المشاهد الكبرى، ثم يخاطب الأئمة بأنهم يد وأذن وقلب للناس.", en: "Dr. Abou Seif reflects on two scenes of Moses with his people in Surat al-Baqara to show that the essence of the imamate is serving people and meeting their needs, not merely excellence of performance in the mihrab. He draws on the Prophet's (peace and blessings be upon him) listening to the woman who complained, his serving his family, and his steadfastness in great scenes, then tells imams that they are a hand, an ear, and a heart for the people." },
   },
   {
     slug: "fajr-spending-lifetimes",
@@ -2230,7 +2230,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     readingMinutes: 3,
     title: { ar: "لكل شيء ثمن، والفاشل من بذله في غير محله", en: "Everything Has a Price, and the Failure Is the One Who Pays It in the Wrong Place" },
     subtitle: { ar: "لكل شيء ثمن، والفاشل من بذل الثمن في غير محلّه", en: "Everything Has a Price, and the Failure Is the One Who Pays the Price in the Wrong Place" },
-    excerpt: { ar: "ينطلق الدكتور أبو سيف من سؤال: فيمَ بذل بنو إسرائيل أعمارهم؟ ويقابل بين حياة الأنبياء المنجِزة وبين من ينشرون الفساد. ثم يقرر أن لكل مطلوب ثمنًا، وأن الجنة سلعة غالية ثمنها العمر، وأن الخسران في بذل العمر في غير محلّه.", en: "Dr. Abou Seif starts from the question: in what did the Children of Israel spend their lifetimes? He contrasts the productive lives of the prophets with those who spread corruption. He then affirms that everything sought has a price, that Paradise is a precious commodity whose price is a lifetime, and that loss lies in spending one's life in the wrong place." },
+    excerpt: { ar: "ينطلق الدكتور أبوسيف من سؤال: فيمَ بذل بنو إسرائيل أعمارهم؟ ويقابل بين حياة الأنبياء المنجِزة وبين من ينشرون الفساد. ثم يقرر أن لكل مطلوب ثمنًا، وأن الجنة سلعة غالية ثمنها العمر، وأن الخسران في بذل العمر في غير محلّه.", en: "Dr. Abou Seif starts from the question: in what did the Children of Israel spend their lifetimes? He contrasts the productive lives of the prophets with those who spread corruption. He then affirms that everything sought has a price, that Paradise is a precious commodity whose price is a lifetime, and that loss lies in spending one's life in the wrong place." },
   },
   {
     slug: "fajr-munafiqun-infaq",
@@ -2240,7 +2240,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     readingMinutes: 2,
     title: { ar: "الإنفاق شعور بالمسؤولية", en: "Spending in Charity Is a Sense of Responsibility" },
     subtitle: { ar: "الإنفاق شعورٌ بالمسؤولية: تأمل في آية من أواخر سورة المنافقون", en: "Spending Is a Sense of Responsibility: A Reflection on a Verse Near the End of Sūrat al-Munāfiqūn" },
-    excerpt: { ar: "يتأمل الدكتور أبو سيف آية من أواخر سورة المنافقون ويوسّع معنى الإنفاق ليشمل كل عطاء من مكالمة وبذل وقت ورعاية أهل. ويبيّن أن الشعور بالمسؤولية تجاه الخلق هو ما يقي صاحبه من ندم لحظة الموت.", en: "Dr. Abou Seif reflects on a verse from the end of Surat al-Munafiqun and widens the meaning of spending to include every form of giving: a phone call, expending time, and caring for family. He shows that a sense of responsibility toward people is what protects its holder from regret at the moment of death." },
+    excerpt: { ar: "يتأمل الدكتور أبوسيف آية من أواخر سورة المنافقون ويوسّع معنى الإنفاق ليشمل كل عطاء من مكالمة وبذل وقت ورعاية أهل. ويبيّن أن الشعور بالمسؤولية تجاه الخلق هو ما يقي صاحبه من ندم لحظة الموت.", en: "Dr. Abou Seif reflects on a verse from the end of Surat al-Munafiqun and widens the meaning of spending to include every form of giving: a phone call, expending time, and caring for family. He shows that a sense of responsibility toward people is what protects its holder from regret at the moment of death." },
   },
   {
     slug: "at-tur-ishfaq-family",
@@ -2309,7 +2309,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "٣١ ديسمبر ٢٠٢٥", en: "December 31, 2025" },
     readingMinutes: 3,
     title: { ar: "مبدأ وضوح الرؤية", en: "The Principle of Clarity of Vision" },
-    subtitle: { ar: "خاطرة الفجر — د. أحمد أبو سيف — 31 ديسمبر 2025", en: "Fajr Khatira — Dr. Ahmed Abouseif — 31 December 2025" },
+    subtitle: { ar: "خاطرة الفجر — د. أحمد أبوسيف — 31 ديسمبر 2025", en: "Fajr Khatira — Dr. Ahmed Abouseif — 31 December 2025" },
     excerpt: { ar: "خاطرة فجر عن مبدأ وضوح الرؤية المستفاد من آية فصلت، وأثره في النية والعلاقات وتربية الأبناء وتنظيم اليوم.", en: "A dawn khatira on the principle of clarity of vision drawn from a verse in Fussilat, and its effect on intention, relationships, raising children, and organizing the day." },
   },
   {
@@ -2319,7 +2319,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "٧ ديسمبر ٢٠٢٥", en: "December 7, 2025" },
     readingMinutes: 9,
     title: { ar: "سورة الحديد: جناحا الإيمان والقوة", en: "Sūrat al-Ḥadīd: The Two Wings of Faith and Strength" },
-    subtitle: { ar: "خاطرة الفجر — سورة الحديد: الإيمان والقوة — د. أحمد أبو سيف — 7 ديسمبر 2025", en: "Fajr Khatira — Sūrat al-Ḥadīd: Faith and Strength — Dr. Ahmed Abouseif — 7 December 2025" },
+    subtitle: { ar: "خاطرة الفجر — سورة الحديد: الإيمان والقوة — د. أحمد أبوسيف — 7 ديسمبر 2025", en: "Fajr Khatira — Sūrat al-Ḥadīd: Faith and Strength — Dr. Ahmed Abouseif — 7 December 2025" },
     excerpt: { ar: "خاطرة فجر عن سورة الحديد: جناحا الإيمان والقوة، وأن الإنفاق ردٌّ لا ابتداء عطاء.", en: "A dawn khatira on Surat al-Hadid: the two wings of faith and strength, and that spending is a response, not the initiation of giving." },
   },
   {
@@ -2389,7 +2389,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "٩ نوفمبر ٢٠٢٥", en: "November 9, 2025" },
     readingMinutes: 7,
     title: { ar: "إن الله اشترى من المؤمنين", en: "Allah Has Purchased from the Believers" },
-    subtitle: { ar: "خاطرة العشاء – د. أحمد أبو سيف – 9 نوفمبر 2025", en: "Isha khatira – Dr. Ahmed Abouseif – 9 November 2025" },
+    subtitle: { ar: "خاطرة العشاء – د. أحمد أبوسيف – 9 نوفمبر 2025", en: "Isha khatira – Dr. Ahmed Abouseif – 9 November 2025" },
     excerpt: { ar: "أثر الشراء الإلهي من المؤمنين وبنود الصفقة في آية التوبة: التوبة والعبادة والسياحة وحفظ الحدود.\nوقفةٌ تدبّرية مع ﴿إن الله اشترى﴾ ومعنى التوبة حتى من الأتقياء.", en: "The effect of Allah's purchase from the believers and the terms of the deal in the verse of al-Tawba: repentance, worship, travel, and keeping the limits.\nA contemplative pause at \"Indeed, Allah has purchased,\" and the meaning of repentance even for the pious." },
   },
   {
@@ -2399,7 +2399,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "١٠ نوفمبر ٢٠٢٥", en: "November 10, 2025" },
     readingMinutes: 5,
     title: { ar: "ليتفقهوا في الدين", en: "That They May Gain Understanding in the Religion" },
-    subtitle: { ar: "خاطرة الفجر – د. أحمد أبو سيف – 10 نوفمبر 2025 – أكاديمية الأئمة", en: "Fajr khatira – Dr. Ahmed Abouseif – 10 November 2025 – American Imams Academy" },
+    subtitle: { ar: "خاطرة الفجر – د. أحمد أبوسيف – 10 نوفمبر 2025 – أكاديمية الأئمة", en: "Fajr khatira – Dr. Ahmed Abouseif – 10 November 2025 – American Imams Academy" },
     excerpt: { ar: "دور طائفة المتفقهين في الدين وخطر الافتراق، وأن مسؤولية الدعوة أعظم مسؤولية.\nوليس البلاغ حكرًا على أحد، ومن لم يستطع فليكن قدوة بسلوكه.", en: "The role of the group who seek understanding in religion and the danger of division, and that the responsibility of da'wa is the greatest responsibility.\nConveying is not the preserve of anyone, and whoever cannot should be an example through his conduct." },
   },
   {
@@ -2469,7 +2469,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "١٥ أكتوبر ٢٠٢٥", en: "October 15, 2025" },
     readingMinutes: 4,
     title: { ar: "التغيير رغبة تنبع من الداخل", en: "Change Is a Desire That Springs from Within" },
-    subtitle: { ar: "خاطرة الفجر — د. أحمد أبو سيف — أكاديمية الأئمة", en: "Fajr Khatira — Dr. Ahmed Abouseif — American Imams Academy" },
+    subtitle: { ar: "خاطرة الفجر — د. أحمد أبوسيف — أكاديمية الأئمة", en: "Fajr Khatira — Dr. Ahmed Abouseif — American Imams Academy" },
     excerpt: { ar: "التغيير الحقيقي يبدأ من رغبة صادقة في داخل النفس، لا من قوة الحجة ولا وضوح الحق. وتأمل في عمر وابن سلول والمدخّن وصحابة الخمر.", en: "True change begins with a sincere desire within the soul, not with the strength of the argument or the clarity of the truth. A reflection on Umar, Ibn Salul, the smoker, and the Companions of the wine." },
   },
   {
@@ -3069,7 +3069,7 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     date: { ar: "٢١ يونيو ٢٠١٩", en: "June 21, 2019" },
     readingMinutes: 13,
     title: { ar: "معالم الهداية في سورة الحجرات", en: "Guideposts of Guidance in Sūrat al-Ḥujurāt" },
-    subtitle: { ar: "خاطرة [ معالم الهداية في سورة الحجرات ] — د. أحمد أبو سيف", en: "A khatira on the guideposts of guidance in Sūrat al-Ḥujurāt, by Dr. Ahmed Abouseif" },
+    subtitle: { ar: "خاطرة [ معالم الهداية في سورة الحجرات ] — د. أحمد أبوسيف", en: "A khatira on the guideposts of guidance in Sūrat al-Ḥujurāt, by Dr. Ahmed Abouseif" },
     excerpt: { ar: "في سورة الحجرات معالم للهداية تخاطب المجتمع لا الأفراد وحدهم، وأولها ألا يُقدَّم شيء على أمر الله ورسوله. يبيّن المتحدث بأمثلة من صلاة الجماعة والصدق والميزان القلبي كيف يستقيم المجتمع.", en: "In Surat al-Ḥujurāt are guideposts of guidance addressing society, not individuals alone, the first being that nothing be put before the command of Allah and His Messenger. The speaker shows, with examples from congregational prayer, truthfulness, and the heart's scale, how society is set upright." },
   },
   {

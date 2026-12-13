@@ -65,7 +65,7 @@ const TXT: Record<Locale, Txt> = {
     basisTitle: 'مرجعية هذا المنهج',
     basisIntro: 'هذه الأصول ليست اجتهادًا عابرًا؛ هي خلاصة أبحاث نشرتها في ضبط الفتوى:',
     ask: 'أرسل سؤالك',
-    siteName: 'د. أحمد أبو سيف',
+    siteName: 'د. أحمد أبوسيف',
   },
   en: {
     privacyTitle: "External services and your information",
