@@ -153,3 +153,6 @@ html[dir="rtl"] .gold-line::before {
   .article-prose .overflow-x-auto { overflow: visible !important; }
   form, [data-reading-tools], [data-qa-fab] { display: none !important; }
 }
+
+/* Section anchors (article contents list) clear the sticky header. */
+.article-prose [id^="sec-"] { scroll-margin-top: 6rem; }

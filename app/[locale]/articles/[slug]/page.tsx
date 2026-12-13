@@ -9,7 +9,7 @@ import { getArticleContent } from '@/lib/articles-server';
 import { SITE_URL, SITE_NAME, SITE_ORG } from '@/lib/site';
 import { availableLocales } from '@/lib/content-availability-server';
 import { absoluteUrl, authorName, jsonLdString, languagePolicy, pageMetadata } from '@/lib/seo';
-import { parseMarkdown, prepareMarkdownBody, renderMarkdown } from '@/lib/markdown';
+import { extractToc, parseMarkdown, prepareMarkdownBody, renderMarkdown } from '@/lib/markdown';
 import ShareButtons from '@/components/ShareButtons';
 import ReadingTools from '@/components/ReadingTools';
 import ArticleComments from '@/components/ArticleComments';
@@ -24,6 +24,28 @@ export const revalidate = false;
 export const dynamicParams = false;
 export function generateStaticParams() {
   return getAllArticles().map(({ slug }) => ({ slug }));
+}
+
+const TOC_LABEL: Record<string, string> = {
+  ar: 'محتويات المقال',
+  en: 'In this article',
+  es: 'En este artículo',
+  ur: 'اس مضمون میں',
+};
+
+const toArabicDigits = (n: number) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
+
+/** Reading time with correct Arabic number agreement and digits that match the date. */
+function readingTimeLabel(minutes: number, locale: string): string {
+  if (locale === 'ar') {
+    if (minutes <= 1) return 'دقيقة قراءة';
+    if (minutes === 2) return 'دقيقتان للقراءة';
+    const n = toArabicDigits(minutes);
+    return minutes <= 10 ? `${n} دقائق قراءة` : `${n} دقيقة قراءة`;
+  }
+  if (locale === 'es') return `${minutes} min de lectura`;
+  if (locale === 'ur') return `${minutes} منٹ مطالعہ`;
+  return `${minutes} min read`;
 }
 
 export async function generateMetadata({
@@ -69,7 +91,15 @@ export default async function ArticlePage({
 
   // Front matter / duplicated title lines are rendered from `meta`, so the
   // shared renderer strips them from the body (lib/markdown.tsx).
-  const doc = parseMarkdown(prepareMarkdownBody(body, 'articles'));
+  const doc = parseMarkdown(prepareMarkdownBody(body, 'articles'), { headingIds: true });
+  // Bodies written with ### sections still get h2 section headings (the h1 is
+  // the article title); styles keep following the source level.
+  const headingLevels = doc.blocks.flatMap((b) => (b.type === 'heading' ? [b.level] : []));
+  const minHeading = headingLevels.length ? Math.min(...headingLevels) : 2;
+  const headingShift = minHeading > 2 ? minHeading - 2 : 0;
+  // A contents list for long articles: only top-level sections, five or more.
+  const toc = extractToc(doc).filter((e) => e.level === minHeading);
+  const showToc = toc.length >= 5;
 
   const t = await getTranslations({ locale, namespace: 'articles_page' });
 
@@ -145,10 +175,12 @@ export default async function ArticlePage({
           </div>
         )}
 
-        {/* Category */}
-        <div className="text-xs uppercase tracking-wider text-gold-500 mb-3">
-          {categoryLabels[lang][meta.category]}
-        </div>
+        {/* Category (hidden when it repeats the series name shown above) */}
+        {categoryLabels[lang][meta.category] !== (meta.series ? localize(meta.series, lang) : undefined) && (
+          <div className="text-xs uppercase tracking-wider text-gold-500 mb-3">
+            {categoryLabels[lang][meta.category]}
+          </div>
+        )}
 
         {/* Title + subtitle */}
         <h1 lang={localizedTextLocale(meta.title, locale)} dir={['ar', 'ur'].includes(localizedTextLocale(meta.title, locale)) ? 'rtl' : 'ltr'} className="text-3xl sm:text-4xl lg:text-5xl font-medium text-navy-700 leading-tight mb-3">
@@ -166,7 +198,7 @@ export default async function ArticlePage({
           <span className="text-gold-300">•</span>
           <span>{localize(meta.date, lang)}</span>
           <span className="text-gold-300">•</span>
-          <span>{meta.readingMinutes} {locale === 'ar' ? 'دقائق قراءة' : locale === 'es' ? 'min de lectura' : locale === 'ur' ? 'منٹ مطالعہ' : 'min read'}</span>
+          <span>{readingTimeLabel(meta.readingMinutes, locale)}</span>
         </div>
 
         {/* Cover image (optional) */}
@@ -198,8 +230,22 @@ export default async function ArticlePage({
           requestedLocale={content.requestedLocale}
           resolvedLocale={content.resolvedLocale}
         />
+        {showToc && (
+          <details lang={content.resolvedLocale} dir={bodyIsRtl ? 'rtl' : 'ltr'} className="mb-10 rounded-lg border border-navy-100 bg-navy-50/40 px-5 py-4">
+            <summary className="cursor-pointer text-sm font-medium text-navy-700">
+              {TOC_LABEL[content.resolvedLocale] ?? TOC_LABEL.en} ({toc.length})
+            </summary>
+            <ol className="mt-3 space-y-2 text-sm text-navy-600 list-decimal ps-5">
+              {toc.map((e) => (
+                <li key={e.id}>
+                  <a href={`#${e.id}`} className="hover:text-gold-500 transition-colors">{e.text}</a>
+                </li>
+              ))}
+            </ol>
+          </details>
+        )}
         <div lang={content.resolvedLocale} dir={bodyIsRtl ? 'rtl' : 'ltr'} className={`article-prose ${bodyIsRtl ? 'article-rtl' : 'article-ltr'}`}>
-          {renderMarkdown(doc, { locale: content.resolvedLocale })}
+          {renderMarkdown(doc, { locale: content.resolvedLocale, headingShift })}
         </div>
 
         {/* Share bar */}

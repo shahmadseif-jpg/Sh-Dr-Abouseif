@@ -357,6 +357,8 @@ export function safeHref(url: string): string | null {
 interface RenderCtx {
   variant: MarkdownVariant;
   defs: Map<string, FootnoteDef>;
+  /** levels to subtract from each heading's tag (not its style) */
+  headingShift?: number;
   /** reference occurrences per footnote id, in document order */
   refs: Map<string, string[]>;
   labels: Labels;
@@ -557,7 +559,10 @@ function renderBlock(block: Block, ctx: RenderCtx, i: number): ReactNode {
       return createElement('hr', { key: `hr-${i}`, className: 'border-t border-gold-200 my-10' });
     case 'heading': {
       const level = block.level;
-      const tag = level === 1 ? 'h2' : `h${Math.min(level, 6)}`;
+      // The visual style follows the source level; the HTML tag can be raised
+      // (headingShift) so a body written with ### still starts its outline at h2.
+      const tagLevel = Math.max(1, level - (ctx.headingShift ?? 0));
+      const tag = tagLevel === 1 ? 'h2' : `h${Math.min(tagLevel, 6)}`;
       const cls = level === 1 ? c.h1 : level === 2 ? c.h2 : level === 3 ? c.h3 : c.h4;
       return createElement(tag, { key: `h-${i}`, id: block.id, className: cls }, inline(block.text, ctx));
     }
@@ -652,10 +657,11 @@ function renderFootnotes(doc: MarkdownDoc, ctx: RenderCtx): ReactNode {
  */
 export function renderMarkdown(
   doc: MarkdownDoc,
-  opts: { variant?: MarkdownVariant; locale: string }
+  opts: { variant?: MarkdownVariant; locale: string; headingShift?: number }
 ): ReactNode {
   const ctx: RenderCtx = {
     variant: opts.variant ?? 'article',
+    headingShift: opts.headingShift,
     defs: new Map(doc.footnotes.map((f) => [f.id, f])),
     refs: new Map(),
     labels: LABELS[opts.locale] ?? LABELS.en,
