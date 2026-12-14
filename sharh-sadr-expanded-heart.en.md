@@ -17,7 +17,7 @@ Think about it. When I want to remind someone of the good things I did for him, 
 
 ### The chest that was made bigger
 
-What does the chest mean here? The making of the chest bigger. Is it outside the body or inside it? It is inside; I mean the heart. God is telling the Prophet ﷺ that He made his heart bigger than the hearts of the rest of the people.
+What does "the chest" mean here, in making the chest bigger? Is it outside the body or inside it? It is inside; I mean the heart. God is telling the Prophet ﷺ that He made his heart bigger than the hearts of the rest of the people.
 
 What is the benefit? When we say God gave him this blessing, it means He gave him the ability to take in, to contain, most things. Let me give a humble example. Say I have a small bottle and a huge amount of water, and I try to pour all of that water into the bottle. What happens? It overflows. The bottle cannot hold that amount. Without a big container, I cannot carry big matters.
 
@@ -25,7 +25,7 @@ When we look at the life of the Prophet ﷺ, we can say with certainty that ever
 
 ### Three kinds of challenge
 
-I have given you one example before. When I look in the Quran, I find God speaking to the Prophet ﷺ directly about three different challenges he was facing. The first was the ignorance of the people, the mentality of disbelief from the beginning of life up to the time of Islam. That is the first challenge, and it was in Mecca. The second came with the hypocrites, who showed up in Medina.
+I have given you one example before. When I look in the Qur'an, I find God speaking to the Prophet ﷺ directly about three different challenges he was facing. The first was the ignorance of the people, the mentality of disbelief from the beginning of life up to the time of Islam. That is the first challenge, and it was in Mecca. The second came with the hypocrites, who showed up in Medina.
 
 And the third? God told the Prophet ﷺ to speak directly to his wives. Imagine the challenge coming from inside the house. They were human beings. They looked at their neighbors and the people around them: I need a bigger house, why are we like this, I need to change my clothes, I need more money. The choice put before them was: if you insist on that, come, and I will give you whatever you need, but then you cannot stay with me. He needed someone to help him with the challenge they were facing together.
 
@@ -33,13 +33,13 @@ So the Prophet ﷺ was facing all of these challenges, and God asked him this qu
 
 ### When nothing is hard, rethink
 
-And if no difficulties come to me at all, that is not a good sign. If everything comes to me in harmony, soft and smooth, that is not a good sign, actually. I need to rethink my position with God. The Prophet ﷺ taught that you are tested according to the level of your faith.[^3] What is the goal? To see whether your faith is strong enough. And we would think: once it is shown that his faith is strong enough, the tests will stop. That is our normal thinking. But what did the Prophet ﷺ say? If his faith is strong, he will have more tests.
+And if no difficulties come to me at all, that is not a good sign. If everything comes to me smoothly, gently and easily, that is actually not a good sign. I need to rethink my position with God. The Prophet ﷺ taught that you are tested according to the level of your faith.[^3] What is the goal? To see whether your faith is strong enough. We might think: once it is shown that his faith is strong enough, the tests will stop. That is our normal thinking. But what did the Prophet ﷺ say? If his faith is strong, he will have more tests.
 
 ### Musa's first request
 
-Now look at Musa, peace be upon him. When God appointed him a prophet and a messenger, what was the first thing he said?[^4] The humble translation of all of it: *O God, expand my heart.* The very thing God gave to our Prophet ﷺ from the beginning. Then: make the matter easy for me, give me the ability to speak to the people.
+Now look at Musa, peace be upon him. When God appointed him a prophet and a messenger, what was the first thing he said?[^4] In a humble translation, all of it comes to this: *O God, expand my heart.* The very thing God gave to our Prophet ﷺ from the beginning. Then: make the matter easy for me, give me the ability to speak to the people.
 
-He spoke about himself first. Make me able. But he made another supplication for the recipients of the message: give them the ability to understand what I am telling them. Then: give me a strong assistant from my family, make me strong through him, like a partner with me. Why? Because we need to reach our goal. And what is the goal? At the end of the day, Musa's goal was only to glorify God. And God answered: We have already given it to you, do not worry about that.
+He spoke about himself first. Make me able. Then he made another supplication for the recipients of the message: give them the ability to understand what I am telling them. Then: give me a strong assistant from my family, make me strong through him, like a partner with me. Why? Because we need to reach our goal. And what is the goal? At the end of the day, Musa's goal was only to glorify God. And God answered: We have already given it to you, do not worry about that.
 
 What I understand from this is that anyone who asks God for the ability to deliver His message, with an expanded heart, will hear the same from Him: you already have it, We gave it to you. Any one of us who asks God the same request that Musa made will receive the same answer, that he already has it. Do not worry. We are not asking God to increase our money or raise our position. We are asking Him for the ability to deliver the message, as Musa did.
 
@@ -56,6 +56,6 @@ Peace be upon you.
 ---
 [^1]: Editor's documentation: The description matches Sūrat al-Sharḥ: ﴿أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ﴾ [al-Sharḥ: 1].
 [^2]: Editor's documentation: The reminder "Did We not find you an orphan" matches Sūrat al-Ḍuḥā: ﴿أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ﴾ [al-Ḍuḥā: 6]. The speaker's classification (spiritual, intellectual, financial) is given as he stated it.
-[^3]: Editor's documentation: The speaker referred to the meaning of the hadith of Saʿd ibn Abī Waqqāṣ, may Allah be pleased with him, reported by al-Tirmidhī (2398), who graded it ḥasan ṣaḥīḥ, and by Ibn Mājah (4023). The wording in the body is a paraphrase, not a verbatim quotation.
-[^4]: Editor's documentation: The speaker's translation corresponds to Musa's supplication in Sūrat Ṭā Hā: ﴿قَالَ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي ۝ وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي﴾ [طه: 25–29]. The speaker did not recite the Arabic, which is given for reference only.
+[^3]: Editor's documentation: The speaker referred to the meaning of the hadith of Saʿd ibn Abī Waqqāṣ, may God be pleased with him, reported by al-Tirmidhī (2398), who graded it ḥasan ṣaḥīḥ, and by Ibn Mājah (4023). The wording in the body is a paraphrase, not a verbatim quotation.
+[^4]: Editor's documentation: The speaker's translation corresponds to Musa's supplication in Sūrat Ṭā Hā: ﴿قَالَ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي ۝ وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي﴾ [Ṭā Hā: 25–29]. The speaker did not recite the Arabic, which is given for reference only.
 [^5]: Editor's documentation: For reference, the surah continues with the removal of the burden and the promise of ease with hardship: ﴿وَوَضَعْنَا عَنكَ وِزْرَكَ﴾ [al-Sharḥ: 2] and ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ [al-Sharḥ: 5].

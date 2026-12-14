@@ -11,15 +11,15 @@ readingMinutes: 3
 
 ### The Striking Opening
 
-We read Sūrat al-Mulk, and we see that the Lord of Might, glory be to Him, the Exalted, opens it with a striking opening, which is: ﴿تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ﴾ (“Blessed is He in whose hand is dominion, and He is over all things competent.”)
+We read Sūrat al-Mulk, and we see that the Lord of Might, glory be to Him, the Exalted, opens it in a striking way: ﴿تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ﴾ (“Blessed is He in whose hand is dominion, and He is over all things competent.”)
 
-And we find this same opening in Sūrat al-Furqān: ﴿تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ عَلَىٰ عَبْدِهِ لِيَكُونَ لِلْعَالَمِينَ نَذِيرًا﴾ (“Blessed is He who sent down the Criterion upon His servant that he may be to the worlds a warner.”)
+We find the same opening in Sūrat al-Furqān: ﴿تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ عَلَىٰ عَبْدِهِ لِيَكُونَ لِلْعَالَمِينَ نَذِيرًا﴾ (“Blessed is He who sent down the Criterion upon His servant that he may be to the worlds a warner.”)
 
 ### Abandoning the Qur'an
 
-And in Sūrat al-Furqān Allah, glory be to Him, the Exalted, said: ﴿وَكَذَٰلِكَ جَعَلْنَا لِكُلِّ نَبِيٍّ عَدُوًّا مِّنَ الْمُجْرِمِينَ وَكَفَىٰ بِرَبِّكَ هَادِيًا وَنَصِيرًا﴾ (“And thus have We made for every prophet an enemy from among the criminals; but sufficient is your Lord as a guide and a helper.”), and the Messenger ﷺ said: ﴿يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَٰذَا الْقُرْآنَ مَهْجُورًا﴾ (“O my Lord, indeed my people have taken this Qur'an as something abandoned.”)
+In Sūrat al-Furqān Allah, glory be to Him, the Exalted, said: ﴿وَكَذَٰلِكَ جَعَلْنَا لِكُلِّ نَبِيٍّ عَدُوًّا مِّنَ الْمُجْرِمِينَ وَكَفَىٰ بِرَبِّكَ هَادِيًا وَنَصِيرًا﴾ (“And thus have We made for every prophet an enemy from among the criminals; but sufficient is your Lord as a guide and a helper.”), and the Messenger ﷺ said: ﴿يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَٰذَا الْقُرْآنَ مَهْجُورًا﴾ (“O my Lord, indeed my people have taken this Qur'an as something abandoned.”)
 
-And in Arabic we say: a human being is the enemy of what he does not know. So if a human being is the enemy of what he does not know, and we have been ignorant of the Noble Qur'an, we have become, by neglecting it, enemies of this Book without realizing it and without intending it. So when we come before Allah, Blessed and Exalted, and stand and are asked about the rules of the Noble Qur'an, its etiquettes, its arrangements, and the rulings and legislation in it, we say: We do not know. Then it is said: So how were you? And what were you doing in the world? You were appointed employees under a great divine banner, the normal operating manual by which you run your lives was sent down to you, and you did not follow it, but ruined the world.
+In Arabic we say: people are enemies of what they do not know. If that is so, and we have been ignorant of the Noble Qur'an, then by neglecting it we have become enemies of this Book without realizing or intending it. When we come before Allah, Blessed and Exalted, and stand and are asked about the principles of the Noble Qur'an, its manners, its order, and the rulings and laws in it, we will say: We do not know. Then it will be said: So what were you like? What were you doing in the world? You were appointed as employees under a great divine banner. The standard operating manual by which to run your lives was sent down to you, yet you did not follow it; instead you ruined the world.
 
 ### Verses He Recited
 
@@ -29,17 +29,17 @@ And from al-Furqān: ﴿وَعِبَادُ الرَّحْمَٰنِ الَّذِ
 
 ### The Culmination of the Descriptions
 
-Then he mentioned His saying, the Exalted: ﴿وَالَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا﴾ (“And those who say, ‘Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.’”), then His saying: ﴿أُولَٰئِكَ يُجْزَوْنَ الْغُرْفَةَ بِمَا صَبَرُوا﴾ (“Those will be awarded the chamber for what they patiently endured.”)
+Then he mentioned the words of the Exalted: ﴿وَالَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا﴾ (“And those who say, ‘Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.’”), then His words: ﴿أُولَٰئِكَ يُجْزَوْنَ الْغُرْفَةَ بِمَا صَبَرُوا﴾ (“Those will be awarded the chamber for what they patiently endured.”)
 
-And he asked: What did they endure patiently? And he said: When reward is ordered upon an act at the close of the descriptions, that indicates that this act is the intended one in itself, and the indication of its importance is certain. So what is the last act they did? ﴿الَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ﴾.
+He asked: What did they endure patiently? And he said: When a reward is tied to an act that comes at the end of a list of descriptions, this shows that the act is the goal in itself, and its importance is beyond doubt. So what is the last thing they did? ﴿الَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ﴾.
 
-So that, in his view, is the goal for which all these preceding descriptions were mentioned,[^4] as though they were an introduction to producing that model fit to lead his children, so that they in turn lead the whole world, so that generations then come forth, succeeding one another upon the same mindset that takes charge of leading the whole world with faith, character, patience, and so on.
+In his view, then, this is the goal for which all the preceding descriptions were mentioned.[^4] They are like a preparation for shaping the kind of person fit to lead his children, so that they in turn lead the whole world, and generations follow one another with the same mindset, taking on the leadership of the whole world with faith, character, patience, and so on.
 
 ### From Sūrat al-Mulk
 
-It is narrated concerning the virtue of Sūrat al-Mulk that whoever reads it before sleeping, it saves him from the punishment of the grave.[^3]
+It is narrated about the virtue of Sūrat al-Mulk that whoever reads it before sleeping will be saved by it from the punishment of the grave.[^3]
 
-Then he said: What benefit returns to the Lord of the worlds, glory be to Him, the Exalted, from that? And the verse says: ﴿مَّا يَفْعَلُ اللَّهُ بِعَذَابِكُمْ إِن شَكَرْتُمْ وَآمَنتُمْ﴾ (“What would Allah do with your punishment if you are grateful and believe?”)[^2].
+Then he said: What benefit does the Lord of the worlds, glory be to Him, the Exalted, gain from that? The verse says: ﴿مَّا يَفْعَلُ اللَّهُ بِعَذَابِكُمْ إِن شَكَرْتُمْ وَآمَنتُمْ﴾ (“What would Allah do with your punishment if you are grateful and believe?”)[^2].
 
 May Allah bless you, may Allah the Exalted be pleased with you, and may Allah reward you with good.
 
