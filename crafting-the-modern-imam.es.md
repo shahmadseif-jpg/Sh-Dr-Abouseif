@@ -1,116 +1,116 @@
 # La fabricación del imam contemporáneo
-## La ciencia, la administración y la contención psicológica
-### El segundo episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder»
+## El conocimiento, la administración y la contención psicológica
+### Segundo episodio de la serie «El imam en Occidente — una escuela para forjar al líder»
 
 ---
 
-*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-### Apertura: tres horas en un día de graduación
+### Introducción: tres horas en un día de graduación
 
-En uno de los salones de la Academia Americana de los Imanes, se sientan diez estudiantes que rinden el examen de graduación. No es un examen de memorización, ni de análisis sintáctico de una aleya. El examen mismo se compone de tres sesiones: en la primera, el estudiante pronuncia un sermón del viernes en lengua inglesa ante un comité, y se discute su argumento. En la segunda, se le presenta un **escenario de gestión de crisis**: una junta de fideicomisarios dividida, un gran donante que amenaza con retirar su apoyo si el imam no cambia una postura en un sermón, y una familia en la mezquita que se expone a una amenaza de divorcio. ¿Cómo gestiona todo esto en un día? En la tercera, el estudiante recibe a un «**consultante imaginado**»: una persona en un colapso psicológico tras la pérdida de su hijo, que pide un dictamen sobre su entierro y llora. ¿Qué hace el imam? ¿Se inclina hacia el dictamen? ¿O hacia la contención? ¿O hacia la derivación a un especialista?
+En una de las aulas de la Academia Americana de Imames, diez estudiantes hacen su examen de graduación. No es un examen de memoria, ni de análisis gramatical de un versículo. El examen consta de tres sesiones. En la primera, el estudiante pronuncia un sermón del viernes en inglés ante un tribunal, que después discute sus argumentos. En la segunda, se le plantea un **caso práctico de gestión de crisis**: una junta directiva dividida, un gran donante que amenaza con retirar su apoyo si el imam no cambia una postura que expresó en un sermón, y una familia de la mezquita amenazada por un divorcio. ¿Cómo gestiona todo eso en un solo día? En la tercera, el estudiante atiende a un «**consultante ficticio**»: una persona que se ha derrumbado tras perder a su hijo, que pregunta cómo debe enterrarlo y llora. ¿Qué hace el imam? ¿Se centra en dar el dictamen (fatwa)? ¿En acoger su dolor? ¿O en derivarlo a un especialista?
 
-Si el comité tradicional hubiera presenciado un examen así hace dos décadas, lo habría reprobado. Y la pregunta habría sido: ¿qué relación tiene esto con la imamía? Y la respuesta explícita hoy —como vimos en el primer episodio— es que la imamía de Occidente no es una imamía de oración solamente, sino una imamía de **sociedad**. Y quien quiera ser imam en este tiempo sin cualificarse para estos tres papeles —la ciencia, la administración y la contención psicológica— entra al campo desarmado, y sale de él quebrado, o no sale.
-
----
-
-### Primero: la ciencia — un fundamento legislado sólido, y una apertura a los casos de las minorías
-
-La ciencia es el primer pilar de la imamía por acuerdo. Dijo el Profeta (la paz sea con él): «**La búsqueda de la ciencia es una obligación para todo musulmán**»[^1], y dijo el imam al-Bujārī en su Ṣaḥīḥ como encabezamiento: «**Capítulo: la ciencia antes del dicho y la obra**»[^2], afirmando que toda encomienda legislada se edifica sobre una ciencia que la precede.
-
-Pero la pregunta que nos enfrenta en Occidente: **¿qué ciencia basta al imam de esta época?**
-
-La ciencia requerida se ordena en dos capas integradas:
-
-**La primera capa — el fundamento legislado clásico**: en la exégesis, el hadiz y sus ciencias, la jurisprudencia según las cuatro escuelas, los fundamentos de la jurisprudencia, las reglas jurídicas, los fines de la legislación, la biografía del Profeta (la paz sea con él), el credo, y la conducta. Y este fundamento debe ser **de cadenas conectadas** con una escuela auténtica como al-Azhar, para que el imam reciba el método de transmisores conocidos, no de lecturas individuales.
-
-**La segunda capa — la jurisprudencia de las minorías y los casos nuevos**: y esta es una especialización relativamente moderna, que brotó de necesidades de campo: el musulmán nuevo, el hogar lícito en países no musulmanes, el trato financiero con los bancos y los préstamos, la jurisprudencia de la familia bajo la sombra de los tribunales civiles americanos, la jurisprudencia de la medicina contemporánea (el trasplante de órganos, la reproducción asistida, la declaración médica), la jurisprudencia de los medios y la comunicación digital. No bastan los libros clásicos solos —el imam se halla ante **cuestiones que no presentaron Abū Ḥanīfa ni al-Šāfiʿī**, y recurre al método de los fines, la preferencia (istiḥsān), el interés no regulado, y la obra con las reglas globales.
-
-En mi experiencia práctica durante mi dirección de la Administración General de la Orientación Religiosa en el Ministerio de Legados Egipcio, y luego con esfuerzos de cualificación en la Asamblea de Juristas de la Legislación en América y las investigaciones presentadas a la Casa del Dictamen, se me hizo patente que **al imam no le aprovecha una ciencia sin especialización americana**, ni le aprovecha una especialización americana sin un fundamento legislado sólido. Por ello se fundó la Academia Americana de los Imanes sobre esta dualidad: **al-Azhar como enraizamiento, y América como campo**.
-
-Y de los rasgos de esta cualificación: la enseñanza de **la jurisprudencia de los casos contemporáneos** para los musulmanes en América de manera metódica, el estudio de **la actualidad del dictamen individual y los dictámenes de las asambleas** como glosas sobre la jurisprudencia clásica, el dominio de **dos lenguas** al menos, la capacidad de **leer el texto legal americano** relacionado con las causas religiosas y familiares, y el seguimiento de las investigaciones de «**el dictamen en la era de la inteligencia artificial**»[^3] porque es el horizonte del dictamen venidero.
+Si un tribunal tradicional hubiera visto un examen así hace veinte años, lo habría desaprobado. Y habría preguntado: ¿qué tiene que ver esto con el imamato? La respuesta clara hoy, como vimos en el primer episodio, es que el imamato en Occidente no consiste solo en dirigir la oración, sino en dirigir una **comunidad**. Quien quiera ser imam en este tiempo sin prepararse para estos tres papeles —el conocimiento, la administración y la contención psicológica— entra en el terreno desarmado, y sale de él roto, o no sale.
 
 ---
 
-### Segundo: la administración — el imam entre la silla y el presupuesto
+### Primero: el conocimiento — una base sólida en la sharía y una apertura a los casos nuevos de las minorías
 
-En el episodio anterior mencioné lo que padece el imam de la mezquita de complicaciones con la junta de fideicomisarios, los grandes financiadores, y los mensajes de medianoche. Aquí presento **el tratamiento**: no le conviene al imam entrar en este campo con las manos vacías.
+Todos coinciden en que el conocimiento es el primer pilar del imamato. El Profeta ﷺ dijo: «**Buscar el conocimiento es una obligación para todo musulmán**»[^1]. Y el imam al-Bujārī puso en su Ṣaḥīḥ este título de capítulo: «**Capítulo: el conocimiento antes de la palabra y de la acción**»[^2], para dejar claro que toda obligación religiosa se apoya en un conocimiento previo.
 
-La administración —en el islam— no es una ciencia foránea que nació en los catálogos de Harvard. Es un oficio legislado auténtico. Dijo el Altísimo: «**Y su asunto es consulta entre ellos**»[^4], pues la consulta es un pilar en la gestión de la comunidad. Y dijo el Profeta (la paz sea con él): «**Todos vosotros sois pastores, y todos vosotros sois responsables de vuestro rebaño**»[^5], fundando el principio de la responsabilidad individual en cada posición. Y los juristas clásicos comprendieron teorías asombrosas en la gestión financiera de los legados, como en el libro **«Las normas sultánicas»** de al-Māwardī, y **«La información de los firmantes»** de Ibn Qayyim al-Ŷawziyya. Y no se le escapa al contemplador que Ibn Jaldūn dedicó en **«La introducción»** capítulos al oficio de la administración y su relación con la construcción[^6].
+Pero la pregunta que se nos plantea en Occidente es esta: **¿qué conocimiento necesita el imam de nuestra época?**
 
-Pero el imam contemporáneo necesita por encima de este fundamento teórico **destrezas operativas** concretamente:
+El conocimiento necesario se organiza en dos niveles que se complementan:
 
-**a) La gobernanza**: la comprensión de la relación entre el imam y la junta de fideicomisarios, los límites de las autoridades, y los mecanismos de la negociación cuando se cruzan. El imam que no conoce **«el pacto de la institución»** (Bylaws) de su mezquita, trabaja sin un mapa.
+**Primer nivel — la base clásica en las ciencias de la sharía**: la exégesis del Corán, el hadiz y sus ciencias, el fiqh (derecho islámico) de las cuatro escuelas, los fundamentos del fiqh (uṣūl al-fiqh), las reglas jurídicas, los fines de la sharía (maqāṣid), la biografía del Profeta ﷺ, el credo y la ética espiritual. Esta base debe tener **cadenas de transmisión ininterrumpidas** (asānīd) con una escuela de solvencia como al-Azhar, para que el imam reciba el método de maestros conocidos y no de lecturas por su cuenta.
 
-**b) La planificación financiera**: un presupuesto anual de la mezquita, los patrones de la donación, los informes financieros, la comprensión de las leyes federales de las asociaciones benéficas (501(c)(3)), la gestión del azaque y las limosnas con una separación institucional.
+**Segundo nivel — el fiqh de las minorías y de los casos nuevos**: es una especialidad relativamente reciente, nacida de necesidades reales sobre el terreno: el nuevo musulmán, la vivienda conforme a la sharía en países no musulmanes, el trato con bancos y préstamos, el derecho de familia bajo los tribunales civiles estadounidenses, la medicina actual (trasplante de órganos, reproducción asistida, declaración médica), y los medios y la comunicación digital. Los libros clásicos por sí solos no bastan. El imam se encuentra ante **cuestiones que ni Abū Ḥanīfa ni al-Šāfiʿī trataron**, y recurre al método de los fines, a la preferencia jurídica (istiḥsān), al interés general no regulado expresamente por los textos (al-maṣlaḥa al-mursala) y a la aplicación de las reglas generales.
 
-**c) La gestión del equipo**: contratación, entrenamiento, delegación, evaluación. La mayoría de las mezquitas se derrumban porque el imam cumple todo él mismo y no funda **un equipo** que lo complemente.
+En mi experiencia práctica, primero como director de la Dirección General de Orientación Religiosa del Ministerio de Awqaf (Asuntos Religiosos) de Egipto, y después en labores de formación con la Asamblea de Juristas Musulmanes de América (AMJA) y en investigaciones presentadas a Dar al-Iftaa (la Casa de la Fatwa), he comprobado que **al imam no le sirve un conocimiento sin especialización en la realidad estadounidense**, ni le sirve esa especialización sin una base sólida en la sharía. Por eso la Academia Americana de Imames se fundó sobre esta doble base: **al-Azhar como raíz y Estados Unidos como terreno de trabajo**.
 
-**d) La gestión de las crisis**: cuando estalla una cuestión en las redes sociales, o un incidente mediático, o un conflicto dentro de la junta de la mezquita, el imam necesita **un plan de tiempo de crisis** no una improvisación. Esto se enseña. Nadie nace con ello.
-
-En la **Academia Americana de los Imanes**, enseñamos estas destrezas como materias independientes, y realizamos simulaciones (Simulations) de crisis reales que enfrentan los imames en el campo. No porque la «administración» sea más importante que la «ciencia» —sino porque la ciencia sin administración se pierde en el cuello de la botella.
+Algunos rasgos de esta formación son: la enseñanza metódica del **fiqh de los casos contemporáneos** de los musulmanes en Estados Unidos; el estudio de **la práctica actual de las fatwas individuales y de las fatwas de los consejos jurídicos**, como comentarios al fiqh clásico; el dominio de **al menos dos idiomas**; la capacidad de **leer textos legales estadounidenses** relacionados con cuestiones religiosas y familiares; y el seguimiento de las investigaciones sobre «**la fatwa en la era de la inteligencia artificial**»[^3], porque ese es el horizonte de la fatwa del futuro.
 
 ---
 
-### Tercero: la contención psicológica — cuando el imam es un refugio para quien no tiene refugio
+### Segundo: la administración — el imam entre el cargo y el presupuesto
 
-Aquí viene la dimensión que ignoran muchos de los imames clásicos, y la descubre el imam de Occidente en su primer día: **la imamía en Occidente tiene la función del consolador, el que escucha, y el que contiene**. Porque el musulmán aquí no halla un capellán, ni un orientador escolar musulmán, ni un especialista psicológico que comprenda su cultura, así que viene a la mezquita con sus heridas.
+En el episodio anterior hablé de las complicaciones que sufre el imam de una mezquita con la junta directiva, con los grandes donantes y con los mensajes a medianoche. Aquí presento **el remedio**: el imam no debe entrar en este terreno con las manos vacías.
 
-Y el imam que recibe estas heridas con una ciencia legislada pura pero sin destrezas psicológicas, puede dañar de donde quiso beneficiar. El consejo correcto en la legislación puede ser duro psicológicamente si se dice fuera de su tiempo. Y el deprimido que pide un dictamen no necesita un dictamen primero, sino que necesita a **quien escuche**.
+En el islam, la administración no es una ciencia extranjera nacida en los catálogos de Harvard. Es un oficio con raíces propias en la sharía. Dios dice: ﴿**وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ**﴾ («**y resuelven sus asuntos consultándose entre ellos**»)[^4]; la consulta es, por tanto, un pilar en la gestión de la comunidad. Y el Profeta ﷺ dijo: «**Todos vosotros sois pastores, y todos sois responsables de vuestro rebaño**»[^5], y con ello estableció el principio de la responsabilidad personal en cada puesto. Los juristas clásicos desarrollaron teorías admirables sobre la gestión financiera de los bienes de fundaciones (awqāf), como en el libro **«Las normas del poder» (al-Aḥkām al-sulṭāniyya)** de al-Māwardī y en **«Iʿlām al-muwaqqiʿīn»** de Ibn Qayyim al-Ŷawziyya. Y quien lo estudie con atención verá que Ibn Jaldūn dedicó en su **«Introducción» (al-Muqaddima)** varios capítulos al oficio de la administración y a su relación con la civilización (al-ʿumrān)[^6].
 
-Por ello, la formación del imam contemporáneo debe incluir tres capas de la contención psicológica:
+Pero, además de esta base teórica, el imam de hoy necesita en concreto **habilidades prácticas**:
 
-**La primera capa — las destrezas de la escucha activa**: la comprensión de la diferencia entre la escucha evaluativa (que juzga al hablante mientras habla) y la escucha contenedora (que concede al hablante un espacio para descargar lo que tiene antes de cualquier orientación).
+**a) La gobernanza**: entender la relación entre el imam y la junta directiva, los límites de las competencias de cada uno y los mecanismos de negociación cuando se cruzan. El imam que no conoce **los estatutos de la institución** (Bylaws) de su mezquita trabaja sin mapa.
 
-**La segunda capa — las herramientas de la evaluación psicológica inicial**: ¿cuándo es el caso que tengo ante mí una mera angustia pasajera? ¿Y cuándo es un síntoma de una depresión clínica, o una ansiedad severa, o incluso una tendencia suicida que exige una derivación urgente? Esto se aprende en cursos cortos de **los responsables de la salud psicológica de los musulmanes** o de programas acreditados. Y no le es lícito al imam encarnar el papel del terapeuta psicológico, pero tampoco le es lícito estar ciego ante lo que tiene delante.
+**b) La planificación financiera**: el presupuesto anual de la mezquita, los patrones de las donaciones, los informes financieros, las leyes federales sobre organizaciones benéficas (501(c)(3)), y la gestión de la zakat y las limosnas con una separación institucional.
 
-**La tercera capa — el cuidado del imam de sí mismo**: y esta es la parte que descuidan todos. El imam que no duerme suficiente, ni posee un círculo de colegas con quienes descargar sus preocupaciones, ni toma unas vacaciones anuales, **se quebrará** por más que se cualifique. La contención psicológica comienza por la contención del propio ser.
+**c) La gestión del equipo**: contratar, formar, delegar y evaluar. La mayoría de las mezquitas se hunden porque el imam lo hace todo él solo y no forma **un equipo** que lo complemente.
 
-Y dediqué en el episodio anterior un párrafo sobre «el precio que paga el imam en silencio». Hoy digo: no basta con que conozcamos el precio, sino que debemos guardarnos de pagarlo mediante **la construcción de una estructura de apoyo institucional** para los imames: redes de colegas, supervisores científicos y psicológicos, consultorías periódicas, rotación de papeles.
+**d) La gestión de crisis**: cuando estalla un asunto en las redes sociales, un incidente en los medios o un conflicto dentro de la junta de la mezquita, el imam necesita **un plan para tiempos de crisis**, no improvisar. Esto se enseña. Nadie nace sabiéndolo.
 
----
-
-### Cuarto: del imam individual a una generación integrada
-
-Todo lo anterior nos devuelve al gran mensaje que portó la Academia Americana de los Imanes desde su fundación: **no es correcto que el imam en Occidente sea un solo hombre que porta una casa sobre sus hombros, sino que debe ser un individuo en un sistema integrado de imames y cualificados**.
-
-Por ello se ensancha nuestra visión de la cualificación para incluir también:
-
-- **Imames auxiliares** que se entrenan con cada imam de campo, para que cada mezquita tenga una sucesión lista en la necesidad.
-- **Mujeres musulmanas cualificadas** en la consultoría familiar y la enseñanza de las mujeres, porque el imam de los hombres no puede llegar a la mitad de la comunidad solo.
-- **Especialistas en relaciones públicas y medios**, para que el imam no sea el único portavoz de la mezquita en cada crisis.
-- **Voluntarios entrenados** en la escucha inicial, que llenen la brecha del imam en los casos de los primeros momentos de la crisis.
-
-Esta no es una edificación expansiva. Esta es **una vuelta al modelo de la Mezquita Profética**: una institución completa que lidera el Profeta (la paz sea con él) y la apoyan Compañeros especializados —Abū Hurayra para el hadiz, Zayd ibn Ṯābit para la escritura, Ubayy ibn Kaʿb para el Corán, ʿAlī para la judicatura, y Muʿāḏ para la jurisprudencia de Yemen. El Profeta (la paz sea con él) no hacía todo él mismo. Y no le conviene al imam de Occidente hacerlo.
+En la **Academia Americana de Imames** enseñamos estas habilidades como asignaturas independientes y hacemos simulaciones (Simulations) de crisis reales a las que se enfrentan los imames sobre el terreno. No porque la «administración» sea más importante que el «conocimiento», sino porque el conocimiento sin administración se pierde en un cuello de botella.
 
 ---
 
-### Conclusión: una escuela, no oficinas
+### Tercero: la contención psicológica — cuando el imam es el refugio de quien no tiene refugio
 
-Pues la diferencia entre una **oficina** que emite certificados, y una **escuela** que fabrica hombres, es la diferencia entre dos opciones civilizatorias: que dejemos la imamía de nuestras mezquitas en Occidente a la casualidad, y la asuma quien resulte disponible, y se derrumbe poco a poco. O que la construyamos con una estructura institucional que reúna entre al-Azhar y los americanos, entre el libro y el presupuesto, entre el dictamen y la contención psicológica.
+Aquí llega la dimensión que muchos imames de formación clásica desconocen, y que el imam en Occidente descubre el primer día: **el imamato en Occidente incluye la función de consolar, de escuchar y de acoger**. El musulmán aquí no encuentra un capellán, ni un orientador escolar musulmán, ni un especialista en salud mental que entienda su cultura, y por eso llega a la mezquita con sus heridas.
 
-Y la elección entre estas dos opciones determina si la generación musulmana venidera en América hallará un imam que la comprenda, la contenga, la lidere, y le fabrique una sociedad —o hallará un rótulo vacío en la puerta de una mezquita. Y la Academia Americana de los Imanes es nuestro intento serio por la primera opción, y por la respuesta práctica a la pregunta que planteamos en el primer episodio: **¿quién portará la carga?** La respuesta: **no un solo individuo. Sino una generación entera**.
+El imam que recibe estas heridas solo con conocimiento religioso, pero sin habilidades psicológicas, puede hacer daño queriendo ayudar. Un consejo correcto según la sharía puede resultar duro para el alma si se dice en el momento equivocado. Y la persona deprimida que pide una fatwa no necesita primero una fatwa, sino a **alguien que la escuche**.
 
----
+Por eso, la formación del imam de hoy debe incluir tres niveles de contención psicológica:
 
-### Las notas
+**Primer nivel — las habilidades de escucha activa**: entender la diferencia entre la escucha que evalúa (la que juzga a quien habla mientras habla) y la escucha que acoge (la que da a quien habla un espacio para desahogarse antes de cualquier orientación).
 
-[^1]: Lo transmitió Ibn Māŷa en sus Sunan (224), y al-Bayhaqī en Las ramas de la fe, de Anas ibn Mālik (Dios esté complacido con él), y lo consideró bueno al-Albānī en Ṣaḥīḥ al-Ŷāmiʿ (3913).
+**Segundo nivel — herramientas para una primera valoración psicológica**: ¿cuándo es lo que tengo delante un simple malestar pasajero? ¿Y cuándo son síntomas de una depresión clínica, de una ansiedad grave o incluso de una tendencia suicida que exige derivar a la persona con urgencia? Esto se aprende en cursos breves impartidos por **profesionales de la salud mental de los musulmanes** o en programas acreditados. Al imam no le está permitido hacer de psicoterapeuta, pero tampoco le está permitido estar ciego ante lo que tiene delante.
 
-[^2]: Al-Bujārī, Ṣaḥīḥ al-Bujārī, el libro de la ciencia, el capítulo décimo — y es de los preciosos encabezamientos de al-Bujārī cuya comprensión se hizo célebre.
+**Tercer nivel — el cuidado del imam de sí mismo**: esta es la parte que todos olvidan. El imam que no duerme lo suficiente, que no tiene un círculo de colegas con quienes compartir sus preocupaciones y que no se toma vacaciones al año, **acabará rompiéndose**, por mucha formación que tenga. La contención psicológica empieza por contenerse a uno mismo.
 
-[^3]: Véase la investigación del autor: «La realidad del dictamen en los Estados Unidos de América bajo la sombra de la inteligencia artificial», presentada a la Casa del Dictamen Egipcia, el décimo congreso internacional (2025).
-
-[^4]: Sura de la Consulta, aleya 38.
-
-[^5]: Acordado; lo transmitieron al-Bujārī (893, 7138) y Muslim (1829), de Ibn ʿUmar (Dios esté complacido con ambos).
-
-[^6]: Ibn Jaldūn, ʿAbd al-Raḥmān ibn Muhammad, *La introducción*, el capítulo que dedicó al oficio de la administración y la escritura y su relación con el Estado y la construcción (el quinto capítulo del primer libro).
+En el episodio anterior dediqué un párrafo a «el precio que el imam paga en silencio». Hoy digo: no basta con conocer ese precio; debemos evitar pagarlo **construyendo una estructura institucional de apoyo** para los imames: redes de colegas, supervisores en lo religioso y en lo psicológico, consultas periódicas y rotación de funciones.
 
 ---
 
-*Lo escribió el imam Dr. Ahmed Muhammad Ali Abouseif — doctor en exégesis y ciencias del Corán por la Universidad de al-Azhar, exdirector de la Administración General de la Orientación Religiosa en el Ministerio de Legados Egipcio, y fundador y presidente de la Academia Americana de los Imanes en Plano-Texas.*
+### Cuarto: del imam en solitario a una generación completa
 
-*El segundo episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder».*
-*El primer episodio: «De la imamía de la oración a la imamía de la sociedad».*
-*El próximo episodio: «¿Por qué necesitan las mezquitas de Occidente una mente institucional?».*
+Todo lo anterior nos devuelve al gran mensaje que la Academia Americana de Imames ha defendido desde su fundación: **el imam en Occidente no puede ser un hombre solo que carga una casa entera sobre sus hombros; debe ser una pieza dentro de un sistema completo de imames y personas formadas**.
+
+Por eso, nuestra visión de la formación se amplía para incluir también:
+
+- **Imames auxiliares** que se formen junto a cada imam en activo, para que cada mezquita tenga un sucesor preparado cuando haga falta.
+- **Mujeres musulmanas formadas** en orientación familiar y en la enseñanza de las mujeres, porque el imam de los hombres no puede llegar solo a la mitad de la comunidad.
+- **Especialistas en relaciones públicas y medios de comunicación**, para que el imam no sea el único portavoz de la mezquita en cada crisis.
+- **Voluntarios formados** en la escucha inicial, que cubran el hueco del imam en los primeros momentos de una crisis.
+
+Esto no es crecer por crecer. Es **volver al modelo de la Mezquita del Profeta**: una institución completa dirigida por el Profeta ﷺ y sostenida por Compañeros especializados: Abū Hurayra para el hadiz, Zayd ibn Ṯābit para la escritura, Ubayy ibn Kaʿb para el Corán, ʿAlī para la judicatura y Muʿāḏ para el fiqh en Yemen. El Profeta ﷺ no lo hacía todo él solo. Y el imam en Occidente tampoco debe hacerlo.
+
+---
+
+### Conclusión: una escuela, no una oficina
+
+La diferencia entre una **oficina** que expide certificados y una **escuela** que forma a personas es la diferencia entre dos opciones de civilización. Una es dejar el imamato de nuestras mezquitas en Occidente al azar, que lo asuma quien esté disponible y que se vaya hundiendo poco a poco. La otra es construirlo con una intención institucional que una al-Azhar con Estados Unidos, el libro con el presupuesto, y la fatwa con la contención psicológica.
+
+Elegir entre estas dos opciones decidirá si la próxima generación musulmana en Estados Unidos encontrará un imam que la entienda, la acoja, la guíe y construya con ella una comunidad, o si encontrará un cartel vacío en la puerta de una mezquita. La Academia Americana de Imames es nuestro intento serio de optar por lo primero, y nuestra respuesta práctica a la pregunta que planteamos en el primer episodio: **¿quién llevará la carga?** La respuesta: **no una sola persona, sino toda una generación**.
+
+---
+
+### Notas
+
+[^1]: Lo transmitió Ibn Māŷa en sus Sunan (224), y al-Bayhaqī en Las ramas de la fe, de Anas ibn Mālik (Dios esté complacido con él), y al-Albānī lo consideró ḥasan (bueno) en Ṣaḥīḥ al-Ŷāmiʿ (3913).
+
+[^2]: Al-Bujārī, Ṣaḥīḥ al-Bujārī, el Libro del Conocimiento, el capítulo décimo — es uno de los valiosos títulos de capítulo de al-Bujārī, cuyo sentido jurídico se hizo célebre.
+
+[^3]: Véase la investigación del autor: «La realidad del dictamen en los Estados Unidos de América bajo la sombra de la inteligencia artificial», presentada a Dar al-Iftaa de Egipto, el décimo congreso internacional (2025).
+
+[^4]: Sura al-Šūrà (La Consulta), versículo 38.
+
+[^5]: Muttafaq ʿalayh (recogido por al-Bujārī y Muslim); lo transmitieron al-Bujārī (893, 7138) y Muslim (1829), de Ibn ʿUmar (Dios esté complacido con ambos).
+
+[^6]: Ibn Jaldūn, ʿAbd al-Raḥmān ibn Muhammad, *La introducción*, el capítulo que dedicó al oficio de la administración y la escritura y a su relación con el Estado y la civilización (al-ʿumrān); capítulo quinto del primer libro.
+
+---
+
+*Lo escribió el imam Dr. Ahmed Mohamed Ali Abouseif, doctor en Exégesis y Ciencias del Corán por la Universidad de al-Azhar, exdirector de la Dirección General de Orientación Religiosa del Ministerio de Awqaf (Asuntos Religiosos) de Egipto, y fundador y presidente de la Academia Americana de Imames en Plano (Texas).*
+
+*Segundo episodio de la serie «El imam en Occidente — una escuela para forjar al líder».*
+*Primer episodio: «De dirigir la oración a dirigir la comunidad».*
+*Próximo episodio: «¿Por qué necesitan las mezquitas de Occidente una mente institucional?».*

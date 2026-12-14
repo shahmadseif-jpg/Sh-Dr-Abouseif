@@ -1,6 +1,6 @@
 ---
 title: "Las conciencias despiertas"
-subtitle: "Una lectura en el movimiento de la fe, desde las escenas del Amigo (Abraham) hasta la conciencia del ser humano contemporáneo"
+subtitle: "Una lectura sobre el movimiento de la fe, desde las escenas del Amigo de Dios (Abraham) hasta la conciencia del ser humano de hoy"
 date: "2026-05-23"
 locale: "es"
 slug: "awakened-consciences"
@@ -9,103 +9,109 @@ episode: 4
 readingMinutes: 12
 ---
 
-*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-### Entrada: ¿una conciencia que despierta o un alma que duerme?
+### Introducción: ¿una conciencia que despierta o un alma que duerme?
 
-Hay una pregunta eterna que precede a toda pregunta: ¿qué es lo que hace que el corazón anhele, la mente se apegue, y el alma no cese de añorar un punto determinado de este planeta? ¿Cuál es el secreto de una tierra desprovista de bullicio, a la que acude la gente de los confines del mundo, se despojan de sus ropas y sus títulos, y se ponen de pie sobre un solo suelo, agitándose en ellos un afán extraño que no lo explica la lógica del turismo ni los cálculos de la ganancia?
+Hay una pregunta eterna que viene antes que cualquier otra: ¿qué hace que el corazón anhele, que la mente se apegue y que el alma no deje de añorar un lugar concreto de este planeta? ¿Cuál es el secreto de una tierra sin bullicio a la que llega gente de todos los rincones del mundo? Allí se despojan de sus ropas y de sus títulos y se ponen de pie sobre un mismo suelo, movidos por un extraño afán que no explican ni la lógica del turismo ni los cálculos de la ganancia.
 
-Es —en mi parecer— el secreto de **la conciencia despierta**; ese indicador oculto que Dios plantó en el ser humano para que fuera su brújula cuando los caminos se asemejan, su árbitro cuando contienden las pasiones, y su alarma cuando enmudecen las lenguas y conspiran los intereses. Y con la cercanía de la temporada de la Peregrinación, donde se lanzan las almas a la amplitud de la Casa Antigua, conviene que reajustemos este indicador, y nos preguntemos: ¿están nuestras conciencias despiertas, o es que el polvo de los días las ha cubierto hasta que ya no laten sino con dificultad?
+A mi juicio, es el secreto de **la conciencia despierta**: ese indicador oculto que Dios plantó en el ser humano para que sea su brújula cuando los caminos se parecen, su juez cuando las pasiones se enfrentan y su alarma cuando las lenguas callan y los intereses se confabulan. Ahora que se acerca la temporada del Hajj (la peregrinación), cuando las almas parten hacia los recintos de la Casa Antigua, conviene que volvamos a ajustar este indicador y nos preguntemos: ¿están despiertas nuestras conciencias, o el polvo de los días las ha cubierto hasta el punto de que apenas laten?
 
-### Primero: un movimiento en un desierto, una vigilia en un corazón
+### Primero: un movimiento en el desierto, un corazón despierto
 
-Contempla aquel movimiento que se dio hace miles de años en un entorno desprovisto de distracciones; una lengua sencilla, una lógica serena, y una concentración total en todo lo que ocurre en la tierra. Allí se mueve Abraham —sobre nuestro Profeta y sobre él sean la oración y la paz— un solo hombre del que brota de su corazón una comunidad entera.
+Contempla aquel movimiento que tuvo lugar hace miles de años en un entorno sin distracciones: un lenguaje sencillo, una lógica serena y una atención total a todo lo que sucede en la tierra. Allí se mueve Abraham (sobre nuestro Profeta y sobre él sean la oración y la paz), un solo hombre de cuyo corazón brota una comunidad entera.
 
-Le viene una orden con la albricia del hijo tras larga espera. Y las albricias en realidad son una prueba; pues entre la gente hay quien es albriciado y codicia más, hay quien se angustia porque lo que se le anunció es menor que su ambición, y hay quien se entrega al Albriciador aunque la albricia sea poca, con su ojo en Quien da, no en lo dado. Y Abraham, en la escena de al-Ḏāriyāt, no comentó la albricia con una letra; mientras que su esposa se asombró: «¡una vieja estéril!».[^1] Esa es la conciencia del Amigo moviéndose en silencio: la merced de mi Señor no se rechaza, ni se niega, ni se precipita, aunque el alma esté ávida de ella.
+Le llega la buena nueva de un hijo tras una larga espera. Y las buenas nuevas son, en realidad, una prueba. Hay quien recibe una buena noticia y quiere más; hay quien se angustia porque lo anunciado se queda por debajo de lo que esperaba; y hay quien se entrega a Quien le da la buena nueva, aunque sea pequeña, con la mirada puesta en Quien da y no en lo que da. Abraham, en la escena de la sura al-Dhāriyāt, no comentó la buena nueva con una sola palabra, mientras que su esposa se asombró: «¡Una vieja estéril!».[^1] Así se mueve en silencio la conciencia del Amigo de Dios: la gracia de mi Señor no se rechaza, no se niega y no se le meten prisas, aunque el alma la desee con ansia.
 
-En otra escena le viene la orden de llevar a su lactante Ismael y a su madre Agar a una tierra vacía: ni agua, ni alimento, ni quien escuche, ni quien socorra. Y si miraras la escena con un ojo material puro, la verías una especie de suicidio deliberado, o un intento de homicidio por abandono. Pero allí había una conciencia que había pactado con Dios comprometerse con Su orden aunque fuera dura para el alma, así que creyó y se entregó; y la entrega no admite «¿cómo?», ni «¿cuándo?», ni «¿hacia qué?», sino que es solo **«he creído»**.
+En otra escena le llega la orden de llevar a su hijo de pecho, Ismael, y a la madre de este, Agar, a una tierra vacía: sin agua, sin comida, sin nadie que escuche y sin nadie que socorra. Si miraras la escena con ojos puramente materiales, la verías como una especie de suicidio deliberado, o como un intento de matar por abandono. Pero allí había una conciencia que se había comprometido con Dios a cumplir Su orden, aunque fuera dura para el alma; así que creyó y se entregó. Y la entrega no admite «¿cómo?», ni «¿cuándo?», ni «¿para qué?»: es solo **«he creído»**.
 
-### Segundo: una mujer en un yermo, y una conciencia en su cúspide
+### Segundo: una mujer en el desierto, una conciencia en su cumbre
 
-Luego se traslada la cámara del corazón a una escena de una mujer que se quedó sola, y he aquí que el título de la entrega es prominente en sus palabras: **«¿A quién nos confías?»** Sin respuesta. **«¿Dios te lo ordenó?»** **«¡Sí, por Dios!»**. **«¡Entonces no nos abandonará!»**.
+Luego, la cámara del corazón pasa a la escena de una mujer que se ha quedado sola, y en sus palabras resalta la entrega a Dios: **«¿A quién nos dejas?»**. No hay respuesta. **«¿Te lo ha ordenado Dios?»**. **«¡Oh Dios, sí!»**. **«¡Entonces no nos abandonará!»**.
 
-Y detengámonos en la esencia de la pregunta: ¿por qué hizo Agar esta pregunta en absoluto? Porque conoció a su esposo como un hombre que no se mueve por sí mismo, ni actúa por capricho, sino que es un ser humano que vive bajo una luz encendida en su interior. Por eso, cuando supo que Dios se lo ordenó, descansó en que el cielo no la abandonaría. ¡Qué conciencia es esta que hace que una mujer mire a su alrededor y no vea nada, luego no vea sino a su Señor, y se entregue con una sola palabra de su esposo!
+Detengámonos en el fondo de la pregunta: ¿por qué preguntó Agar algo así? Porque conocía a su esposo como un hombre que no se movía por iniciativa propia ni actuaba por capricho, sino que vivía bajo una luz encendida en su interior. Por eso, en cuanto supo que Dios se lo había ordenado, se quedó tranquila: el cielo no la abandonaría. ¡Qué conciencia es esta, que hace que una mujer mire a su alrededor y no vea nada, que luego no vea más que a su Señor, y que se entregue por una sola palabra de su esposo!
 
-Luego pasan los años y los meses, y vuelve Abraham y ve a la mujer como la dejó: castidad, recato, custodia de su hijo, solidez en la religión, y fuerza en la personalidad. No se desvió con la ausencia de su esposo, ni la torcieron del camino recto los componentes de la feminidad, ni la convirtió la soledad en una navegante de pantallas que exhiben escenas, ni gozó de los momentos de amor y pasión que se representan en pantallas que se hicieron pequeñas o grandes. Fue **una sierva de Dios**, no una cautiva del cuerpo ni del deseo ni de la tentación. Y con una conciencia despierta, asimiló la lección.
+Pasan los años y los meses, y Abraham vuelve y encuentra a la mujer tal como la dejó: casta, recatada, cuidando de su hijo, firme en la religión y fuerte de carácter. No se desvió durante la ausencia de su esposo; su feminidad no la apartó del buen camino; la soledad no la convirtió en alguien que pasa las horas mirando pantallas llenas de imágenes, ni buscó el disfrute de las escenas de amor y pasión que se representan en pantallas pequeñas o grandes. Fue **una sierva de Dios**, no una esclava del cuerpo, del deseo ni de la tentación. Y, con una conciencia despierta, aprendió la lección.
 
-### Tercero: un muchacho que crece en la vigilancia
+### Tercero: un muchacho que crece consciente de que Dios lo ve
 
-Y si decimos que Abraham es el maestro de la lógica en el mundo, que enseñó al mundo el diálogo y los métodos de la persuasión, y, con todo, no disputó con su Señor en una letra cuando se le ordenó sacrificar a su hijo —pese a que las excusas son muchas, y si hubiera querido se habría demorado un poco con la esperanza de que la orden cambiara—, pues lo más asombroso de la escena es Ismael mismo.
+Podemos decir que Abraham es el maestro de la lógica en el mundo, el que enseñó a la humanidad el diálogo y el arte de convencer; y, aun así, no le discutió a su Señor ni una palabra cuando se le ordenó sacrificar a su hijo, aunque excusas no le faltaban y, si hubiera querido, podría haberse demorado un poco con la esperanza de que la orden cambiara. Pero lo más asombroso de la escena es el propio Ismael.
 
-Un muchacho que creció desde su pequeñez dependiendo de sí mismo, con el permiso de su Señor, en medio de esa gente, lo visita su padre de cuando en cuando, y luego le viene un día con una orden que derrumba las montañas: «En verdad, veo en el sueño que te sacrifico». ¿Cuál es la lógica? Pero Ismael ha sido educado antes que nada en una conciencia que se mueve en su interior, con la que sopesa la orden del cielo, así que no halla en su pecho una vía para «¿por qué?», sino que halla «¡Oh, padre mío! Haz lo que se te ordena». Es una sola ecuación en una sola familia: entrega del padre, entrega de la madre, y entrega del hijo. Y en el corazón de esta triple entrega, **¡vive la comunidad!**
+Es un muchacho que, con el permiso de su Señor, creció desde pequeño valiéndose por sí mismo en medio de aquella gente. Su padre lo visitaba de vez en cuando, y un día llegó con una orden capaz de derrumbar montañas: ﴿إِنِّي أَرَىٰ فِي الْمَنَامِ أَنِّي أَذْبَحُكَ﴾ («En verdad, veo en sueños que te sacrifico»). ¿Qué lógica tiene esto? Pero Ismael había sido educado, antes que nada, en una conciencia que se mueve en su interior y con la que sopesa las órdenes del cielo. Por eso no encuentra en su pecho lugar para un «¿por qué?», sino solo para ﴿يَا أَبَتِ افْعَلْ مَا تُؤْمَرُ﴾ («¡Padre mío, haz lo que se te ordena!»). Es una misma ecuación en una misma familia: entrega del padre, entrega de la madre y entrega del hijo. Y en el corazón de esta triple entrega **¡vive la comunidad!**
 
 ### Cuarto: el testimonio de la Revelación sobre la clarividencia del ser humano
 
-Abres el Códice, y hallas esta verdad dibujada con la máxima firmeza:
+Abres el Corán y encuentras esta verdad expresada con la máxima precisión:
 
-> «Más aún, el ser humano será evidencia contra sí mismo, aunque presente sus excusas.» [al-Qiyāma: 14–15]
+> ﴿بَلِ الْإِنْسَانُ عَلَىٰ نَفْسِهِ بَصِيرَةٌ ۝ وَلَوْ أَلْقَىٰ مَعَاذِيرَهُ﴾ [al-Qiyāma 75:14–15]
+>
+> «Más aún, el ser humano es clarividente (baṣīra) acerca de sí mismo, aunque presente sus excusas».
 
-¿Y en qué sura descendieron estas dos aleyas? ¡En **la sura de la Resurrección** (al-Qiyāma)! ¿Y qué resurrección es esta? ¿Es la resurrección de la otra vida sola, o es un lema enarbolado: que la conciencia no late mientras está dormida, sino que ha de tener un **levantamiento encendido, y una vigilia continua**?
+¿Y en qué sura descendieron estos dos versículos? ¡En **la sura de la Resurrección** (al-Qiyāma)! ¿Y de qué resurrección se trata? ¿Solo de la resurrección de la otra vida, o es también un lema que se alza bien alto: que la conciencia no late mientras duerme, sino que necesita **levantarse encendida y mantenerse siempre despierta**?
 
-Y nota la precisión de la expresión coránica: no dijo «vidente de sí mismo» y bastaría, sino que dijo **«evidencia/clarividente»** (baṣīra); y la clarividencia significa la comprensión completa de todos los detalles del componente que tienes entre las manos. Pues yo conozco mi alma, conozco su movimiento, sus mudanzas, su inclinación, su torcedura y su rectitud, así que la enderezo antes de que la enderece otro contra mí. Y como nuestro Señor supo de nosotros la búsqueda de excusas con cada encomienda, lo siguió con Su dicho: «aunque presente sus excusas»; como si dijera: «¡Te conozco, eres dueño de movimientos y justificaciones!».
+Fíjate en la precisión de la expresión coránica: no dijo «el ser humano ve su propia alma», que habría bastado, sino que dijo **«clarividente»** (baṣīra). Y la clarividencia es la comprensión completa de todos los detalles de lo que tienes entre manos. Yo conozco mi alma: conozco cómo se mueve, cómo cambia, hacia dónde se inclina, cuándo se tuerce y cuándo va recta; así que la enderezo yo antes de que otro la enderece en mi contra. Y como nuestro Señor sabía que buscamos excusas ante cada obligación, añadió: ﴿وَلَوْ أَلْقَىٰ مَعَاذِيرَهُ﴾ («aunque presente sus excusas»), como si dijera: «¡Te conozco: eres experto en maniobras y justificaciones!».
 
-Luego lees en la sura misma:
+Después lees en la misma sura:
 
-> «No muevas con él tu lengua para apresurarlo. En verdad, a Nosotros corresponde reunirlo y recitarlo. Y cuando lo recitemos, sigue su recitación. Luego, a Nosotros corresponde su aclaración.» [al-Qiyāma: 16–19]
+> ﴿لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ ۝ إِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ ۝ فَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ ۝ ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ﴾ [al-Qiyāma 75:16–19]
+>
+> «No muevas con él tu lengua para apresurarlo. En verdad, a Nosotros corresponde reunirlo y recitarlo. Y cuando lo recitemos, sigue su recitación. Luego, a Nosotros corresponde su aclaración».
 
-¿Y qué correspondencia hay entre el hablar de la conciencia y la orden al Profeta (la paz sea con él) de no apresurar la Revelación? Como si nuestro Señor nos enseñara que ese es **el modelo del afán con el que se mueven las conciencias despiertas**: un celo por la rectitud del significado y la solidez de la construcción, y una conciencia que no se contenta con moverse en su poseedor, sino que mueve a otros hacia el bien.
+¿Qué relación hay entre hablar de la conciencia y la orden al Profeta ﷺ de no apresurarse con la Revelación? Es como si nuestro Señor nos enseñara que este es **el modelo del afán que mueve a las conciencias despiertas**: el cuidado de que el sentido sea recto y la forma sólida, y una conciencia que no se conforma con moverse dentro de quien la tiene, sino que mueve también a otros hacia el bien.
 
-Luego viene la dolencia y la torcedura en la aleya siguiente: «¡No! Más aún, amáis lo inmediato y dejáis la otra vida.» [al-Qiyāma: 20–21]. Pues el amor de lo inmediato es lo que hace callar a las conciencias; el brillo del oro, el lustre de la plata, y la excitación del dólar —el ídolo de las masas— hace de lo inmediato tu conciencia, así que le dices a quien llama a la verdad en tu interior: «¡Espera un poco, hablamos de esto luego!». Y así enmudecen las lenguas, y se empuja el deseo hacia más adquisición, justificada o no justificada.
+Luego, en el versículo siguiente, aparecen el mal y la desviación: ﴿كَلَّا بَلْ تُحِبُّونَ الْعَاجِلَةَ ۝ وَتَذَرُونَ الْآخِرَةَ﴾ («¡No! Más aún, amáis lo inmediato y dejáis la otra vida») [al-Qiyāma 75:20–21]. El amor a lo inmediato es lo que hace callar a las conciencias. El brillo del oro, el lustre de la plata y el atractivo del dólar, ese ídolo de las masas, hacen que lo inmediato ocupe el lugar de tu conciencia. Entonces le dices a la voz que te llama a la verdad desde dentro: «¡Espera un poco, ya hablaremos de esto más tarde!». Así enmudecen las lenguas, y el deseo empuja a acumular más y más, con justificación o sin ella.
 
-### Quinto: el alma que se reprocha... o el indicador de alarma
+### Quinto: el alma que se reprocha, o el indicador de alarma
 
-Y en el comienzo de la sura de la Resurrección misma nuestro Señor jura con dos juramentos asociados:
+Y al comienzo de la misma sura de la Resurrección, nuestro Señor hace dos juramentos que van unidos:
 
-> «¡Juro por el Día de la Resurrección! ¡Y juro por el alma que se reprocha!» [al-Qiyāma: 1–2]
+> ﴿لَا أُقْسِمُ بِيَوْمِ الْقِيَامَةِ ۝ وَلَا أُقْسِمُ بِالنَّفْسِ اللَّوَّامَةِ﴾ [al-Qiyāma 75:1–2]
+>
+> «¡Juro por el Día de la Resurrección! ¡Y juro por el alma que se reprocha!».
 
-Y la comparación entre los dos juramentos es elocuente: **¡la gran resurrección del universo, y la pequeña resurrección del alma!** Pues la probabilidad del error en nuestra vida no es remota, pero lo remoto —de veras— es que el error no vaya acompañado de una conciencia que detenga a su poseedor de cuando en cuando y le diga: «¡Despierta! ¡Atiende! Hay un indicador que emite una alarma».
+La relación entre los dos juramentos es elocuente: **¡la gran resurrección del universo y la pequeña resurrección del alma!** Que cometamos errores en la vida no es nada raro. Lo verdaderamente raro es que el error no vaya acompañado de una conciencia que, de vez en cuando, detenga a su dueño y le diga: «¡Despierta! ¡Atención! Hay un indicador que está dando la alarma».
 
-Este indicador es la conciencia. Si la escuchas, te devuelve al camino recto cuando aún no te has alejado. Y si la apagas o le bajas la voz, te lanzas por el camino equivocado kilómetros antes de descubrir que ya no conoces el camino.
+Ese indicador es la conciencia. Si la escuchas, te devuelve al buen camino antes de que te hayas alejado. Si la apagas o le bajas el volumen, recorrerás kilómetros por el camino equivocado antes de descubrir que ya no sabes por dónde vas.
 
-### Sexto: el islam es un sistema para despertar las conciencias
+### Sexto: el islam, un sistema para despertar las conciencias
 
-Quien contempla las adoraciones en esta religión, comprende que el Legislador Sabio edificó el sistema devocional para que obre —en primer lugar— en **despertar la conciencia y preservarla del letargo**:
+Quien reflexiona sobre los actos de adoración de esta religión comprende que el Legislador Sabio construyó el sistema de la adoración para que sirva, ante todo, para **despertar la conciencia y protegerla del letargo**.
 
-Pues las cinco oraciones en el día y la noche no son ritos separados, sino que son cinco «Refresh» con los que el islam te devuelve el rendimiento de tu conciencia en tu consciencia. Pues en la oración vigilas la palabra, el movimiento y la quietud, vigilas tu cuerpo entero en todo, y sabes qué es lo que estropea su validez y qué es lo que la salva. Es **un despertar de la consciencia** cinco veces al día.
+Las cinco oraciones del día y de la noche no son ritos aislados, sino cinco «Refresh» con los que el islam pone de nuevo tu conciencia a funcionar en tu mente. En la oración vigilas cada palabra, cada movimiento y cada pausa; vigilas todo tu cuerpo, y sabes qué invalida la oración y qué la salva. Es **un despertar de la mente** cinco veces al día.
 
-Y en el año te viene **un curso de entrenamiento completo**, en el que Dios te ordena abstenerte de lo **lícito** en el día de Ramadán, para despertar en ti esta conciencia y revivirla otra vez. Y la Peregrinación misma no es un viaje turístico, sino un despojo del alma de sus adornos para que la conciencia capte la voz de su Señor clara sin interferencia.
+Además, cada año recibes **un curso de entrenamiento completo**: Dios te ordena abstenerte de lo **lícito** durante el día en Ramadán, para despertar en ti esta conciencia y devolverle la vida. Y el Hajj no es un viaje turístico, sino una manera de despojar al alma de sus adornos para que la conciencia capte la voz de su Señor, clara y sin interferencias.
 
-Y si se enderezan estas conciencias, se endereza con ellas la vida, se regula la brújula del mundo, y alcanza el siervo de entre nosotros su propósito de erguir su propio ser ante Dios.
+Cuando estas conciencias se enderezan, la vida se endereza con ellas, la brújula del mundo se ajusta, y cada siervo alcanza su meta de mantenerse en pie ante Dios.
 
-### Séptimo: las conciencias en los cuatro papeles
+### Séptimo: la conciencia en cuatro papeles
 
-¿Dónde está la posición de la conciencia en nuestro día contemporáneo? Late en cuatro posiciones de las que no debemos descuidarnos:
+¿Qué lugar ocupa la conciencia en nuestra vida de hoy? Late en cuatro ámbitos que no debemos descuidar:
 
-- **Nuestra conciencia como padres**: no perder a nuestros hijos en un tiempo en que se multiplicaron las ocupaciones, y se violó la infancia de los hijos con pantallas que les roban la inocencia.
-- **Nuestra conciencia como cónyuges**: no perder a nuestras esposas, y que nuestras hermanas las esposas no pierdan a sus hombres, pues la casa musulmana se sostiene sobre una consciencia mutua, no sobre un contrato formal.
-- **Nuestra conciencia como gente de trabajo** —seamos propietarios u obreros—: la fidelidad en el tomar y el dar, la veracidad en la producción, y la excelencia en la realización.
-- **Nuestra conciencia como portadores de un mensaje** en esta tierra sobre el islam: que no se ausente esta comprensión de tu mente, ni se aparte de ella tu afán.
+- **Nuestra conciencia como padres**: no perder a nuestros hijos en una época llena de ocupaciones, en la que su infancia ha sido invadida por pantallas que les roban la inocencia.
+- **Nuestra conciencia como esposos**: que no perdamos a nuestras esposas, y que nuestras hermanas, las esposas, no pierdan a sus maridos, porque el hogar musulmán se sostiene sobre una conciencia compartida, no sobre un contrato formal.
+- **Nuestra conciencia en el trabajo**, seamos propietarios o empleados: honradez al dar y al recibir, sinceridad en lo que producimos y excelencia en lo que hacemos.
+- **Nuestra conciencia como portadores del mensaje del islam** en esta tierra: que esta idea no se borre de tu mente ni tu empeño se aparte de ella.
 
-Pues nosotros no estamos aquí por un bocado que irá a un lugar peor que aquel en que entró, ni por unos bienes que saben cómo darlos y luego tomarlos, ni por un disfrute con el que volverán nuestros cuerpos a lo que hay bajo la tierra. **Estamos aquí por un fin, estamos aquí por un objetivo**. Pues quien perdió su objetivo perdió su identidad, y quien perdió su identidad se perdió en medio del resto de la gente.
+No estamos aquí por un bocado que acabará en un lugar peor que aquel por donde entró, ni por unos bienes que otros saben cómo darnos y luego quitarnos, ni por un disfrute con el que nuestros cuerpos volverán bajo la tierra. **Estamos aquí por un fin, estamos aquí por un objetivo**. Quien pierde su objetivo pierde su identidad, y quien pierde su identidad se pierde entre la multitud.
 
-### Octavo: el trato y la paciencia... no el aislamiento
+### Octavo: convivir con la gente y tener paciencia, no aislarse
 
-Puede que te seduzca tu conciencia despierta hacia el aislamiento; pues la gente de las conciencias se angustia mucho con el trato. Y yo, por Dios, siento como aquel Compañero que vino al Profeta (la paz sea con él) diciendo: «Quise apartarme de la gente y quedarme en mi casa». Y he aquí que el Profeta (la paz sea con él) le da paciencia con lo que lo lleva a más esfuerzo, y le dice lo que significa: **«Que trates con la gente y tengas paciencia con su daño es mejor para ti que no tratarlas y no tener paciencia con su daño»**. Como si (la paz sea con él) le dijera: pide ayuda a Dios, pues el socorro es de Su parte, y tu mensaje en la gente no se completa con una huida de la gente.
+Puede que tu conciencia despierta te tiente a aislarte, porque a las personas de conciencia les resulta muy difícil convivir con los demás. Y yo, por Dios, me siento como aquel Compañero que fue a ver al Profeta ﷺ y le dijo: «Quiero apartarme de la gente y quedarme en mi casa». Pero el Profeta ﷺ lo anima a la paciencia y lo impulsa a un esfuerzo mayor, y le dice, según el sentido: **«Que convivas con la gente y tengas paciencia con el daño que te causan es mejor para ti que no convivir con ella ni tener paciencia con su daño»**. Es como si él ﷺ le dijera: «Pide ayuda a Dios, porque el auxilio viene de Él, y tu misión entre la gente no se cumple huyendo de la gente».
 
-### Noveno: la conciencia viva... una dignidad que no muere
+### Noveno: la conciencia viva, una dignidad que no muere
 
-**Quien murió su conciencia ha muerto con suspensión de ejecución para el resto de su cuerpo, y quien vivió su conciencia ha vivido aunque se detenga del movimiento su cuerpo**. Y quien movilizó el afán de la conciencia en sí mismo, vivió digno en toda su vida; no muere jamás ni se humilla, porque está conectado al cielo, y su tinta es de su Señor, y su provisión de su Creador. No necesita una mano que se extienda a la gente, sino que su mano siempre se eleva hacia lo alto; no recibe en el nivel horizontal, sino que recibe del cielo. Y ese es el mayor don que puede alcanzar un ser humano en la vida.
+**Aquel cuya conciencia ha muerto ya está muerto, aunque la sentencia esté en suspenso para el resto de su cuerpo; y aquel cuya conciencia vive está vivo, aunque su cuerpo ya no pueda moverse**. Quien despierta en sí el afán de la conciencia vive con dignidad toda su vida. No muere nunca ni se humilla, porque está unido al cielo: su auxilio viene de su Señor y su sustento, de su Creador. No necesita tender la mano a la gente; su mano se eleva siempre hacia lo alto. No recibe de los que están a su altura, sino del cielo. Y ese es el mayor don que puede alcanzar un ser humano en la vida.
 
-### Conclusión: educar la conciencia es la necesidad de la época
+### Conclusión: educar la conciencia, una necesidad de nuestro tiempo
 
-Uno de nosotros gasta de su vida desde el primer curso de primaria hasta que obtiene el título de doctorado veinte años o más; paciencia, desvelo, y ordenamiento de prioridades. ¿Cómo es que no nos armamos de paciencia un poco hasta alcanzar el lugar de la dignidad ante Dios?
+Cualquiera de nosotros dedica veinte años o más de su vida, desde primero de primaria hasta obtener el doctorado, con paciencia, noches en vela y prioridades bien ordenadas. ¿Cómo es que no nos armamos de un poco de paciencia para llegar al lugar de la honra ante Dios?
 
-Yo, por Dios, me exhorto a mí mismo antes que a otro: si hay entre nuestras manos una sospecha de un bien, dejarlo por Dios es más glorioso y más honroso. Y si hay entre nuestras manos una seducción que nos aparta de nuestras casas, aferrarse al Señor de los mundos es más adecuado y más elocuente. Y si hay entre nuestras manos un deseo, una desviación en la conducta, o lo que no lo conoce sino Dios, la paciencia es de más dulce sabor al final, y de más esperada recompensa en el encuentro más completo y más elevado.
+Yo, por Dios, me exhorto a mí mismo antes que a nadie. Si tenemos entre manos un dinero de licitud dudosa, dejarlo por Dios es más digno y más noble. Si tenemos ante nosotros una tentación que nos aparta de nuestros hogares, aferrarnos al Señor de los mundos es lo más acertado y lo más elocuente. Y si tenemos un deseo, una desviación en la conducta o algo que solo Dios conoce, la paciencia es más dulce al final y promete una recompensa mayor en el encuentro más pleno y más elevado.
 
-**¡Oh, Dios! Despierta en nuestros pechos nuestras conciencias, revive con su latido nuestros corazones, y hazlas una brújula que nos guíe a Tu complacencia, y una alarma que nos despierte antes de que pase la ocasión, pues Tú eres Oyente, Atendedor.**
+**¡Oh Dios! Despierta nuestras conciencias en nuestros pechos, devuelve la vida a nuestros corazones con su latido, y haz de ellas una brújula que nos guíe hacia Tu complacencia y una alarma que nos despierte antes de que sea demasiado tarde. Tú eres Quien todo lo oye y Quien responde.**
 
 ---
 
-*Artículo extraído del sermón del viernes de fecha 15 de mayo de 2026 en la mezquita de la Academia Americana de los Imanes (AIA Masjid), reescrito y revisado para adecuarse a la lectura escrita.*
+*Artículo extraído de la jutba (sermón) del viernes 15 de mayo de 2026 en la mezquita de la Academia Americana de Imames (AIA Masjid), reescrito y revisado para su lectura.*
 
-[^1]: Nota del editor: La albricia de esta escena se refiere a Isaac (la paz sea con él), y la esposa que se asombró es Sara (Hūd 11:71; al-Ḏāriyāt 51:28–29). En la sura al-Ḥiŷr, Abraham (la paz sea con él) preguntó con asombro por esta albricia: ﴿قَالَ أَبَشَّرْتُمُونِي عَلَىٰ أَن مَّسَّنِيَ الْكِبَرُ فَبِمَ تُبَشِّرُونَ﴾ («Dijo: ¿Me albriciáis cuando ya me ha alcanzado la vejez? ¿De qué, pues, me albriciáis?», 15:54), pregunta de asombro y no de objeción. El lactante al que Abraham recibió la orden de instalar con su madre en el valle es Ismael, con su madre Agar, historia distinta de la albricia de Isaac; se ha modificado la redacción del texto, que hacía de ese lactante el fruto de esta albricia.
+[^1]: Nota del editor: La buena nueva de esta escena se refiere a Isaac (la paz sea con él), y la esposa que se asombró es Sara (Hūd 11:71; al-Dhāriyāt 51:28–29). En la sura al-Ḥijr, Abraham (la paz sea con él) preguntó con asombro por esta buena nueva: ﴿قَالَ أَبَشَّرْتُمُونِي عَلَىٰ أَن مَّسَّنِيَ الْكِبَرُ فَبِمَ تُبَشِّرُونَ﴾ («Dijo: ¿Me anunciáis una buena nueva cuando ya me ha alcanzado la vejez? ¿Qué buena nueva me anunciáis, pues?», 15:54), pregunta de asombro y no de objeción. El lactante al que Abraham recibió la orden de instalar con su madre en el valle es Ismael, con su madre Agar, historia distinta de la buena nueva de Isaac; se ha modificado la redacción del texto, que presentaba a ese lactante como fruto de esta buena nueva.

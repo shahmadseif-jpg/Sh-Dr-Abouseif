@@ -4,23 +4,19 @@ locale: "es"
 slug: "taqwa-in-quran-taking-a-shield-not-mere-fear"
 ---
 
-*La taqwā brota de una raíz cuyo primer sentido es la prenda o la cota que aparta el daño; el Corán traslada esa misma imagen al corazón y hace de la taqwā no una emoción que estremece, sino una protección que uno se pone deliberadamente, en la soledad como a la vista de todos.*
-
-Por el Dr. Ahmed Muhammad Ali Abouseif, presidente de la American Imams Academy (AIA)
-
 En la sura al-Naḥl, el Corán recuerda una bendición sencilla y palpable:
 
 ﴿وَجَعَلَ لَكُمْ سَرَابِيلَ تَقِيكُمُ الْحَرَّ وَسَرَابِيلَ تَقِيكُمْ بَأْسَكُمْ﴾ (16:81)
 
 *«Y os dio vestiduras que os resguardan del calor, y vestiduras que os resguardan en vuestra guerra.»*
 
-Camisas que protegen el cuerpo del ardor del sol; cotas de malla que lo protegen de la estocada de la lanza. El verbo que describe ambas protecciones es uno solo, *taqī*, y procede de la misma raíz que da al léxico moral coránico su palabra más grande: *taqwā*. ¿Qué significa esta elección? ¿Por qué el Corán nombra el grado más alto de cercanía a Dios con la misma palabra con que nombra la camisa que protege del calor y la cota que protege del hierro?
+Camisas que protegen el cuerpo del ardor del sol; cotas de malla que lo protegen de la estocada de la lanza. El verbo que describe ambas protecciones es uno solo, *taqī*, y procede de la misma raíz de la que, pocos versículos después y en la misma sura, saldrá la palabra más grande del léxico moral coránico: *taqwā*. ¿Qué significa esta elección? ¿Por qué el Corán nombra el grado más alto de cercanía a Dios con la misma palabra con que nombra la camisa que protege del calor y la cota que protege del hierro?
 
 ### La raíz y su recuento
 
-La raíz w-q-y aparece en el Noble Corán doscientas cincuenta y ocho veces, en ocho formas.[^1] La primera es el verbo simple *waqā*, «amparar, preservar», una protección directa y tangible, que figura dieciséis veces (como en la aleya con que se abrió este artículo). Con él viene el participio activo *wāqin*, «protector, defensor», que aparece tres veces, siempre en contexto negativo: ﴿مَا لَهُمْ مِنَ اللَّهِ مِنْ وَاقٍ﴾ (13:34, 13:37; 40:21), «no tienen ante Dios protector alguno». Este primer campo, diecinueve apariciones en total, recoge el sentido físico de la raíz: la defensa de un cuerpo frente a un daño exterior.
+La raíz w-q-y aparece en el Noble Corán doscientas cincuenta y ocho veces, en ocho formas.[^1] La primera es el verbo simple *waqā*, «amparar, preservar», una protección directa y tangible, que figura dieciséis veces (como en el versículo con que se abrió este artículo). Con él viene el participio activo *wāqin*, «protector, defensor», que aparece tres veces, siempre en contexto negativo: ﴿مَا لَهُمْ مِنَ اللَّهِ مِنْ وَاقٍ﴾ (13:34, 13:37; 40:21), «no tienen ante Dios protector alguno». Este primer campo, diecinueve apariciones en total, recoge el sentido físico de la raíz: la defensa de un cuerpo frente a un daño exterior.
 
-El segundo campo, eje de este artículo, comprende las formas en que ese mismo sentido se traslada a la protección moral: el verbo derivado *ittaqā* (octava forma, *ifticāl*), que aparece ciento sesenta y seis veces y es con mucho el más frecuente; el participio *muttaqīn*, cuarenta y nueve veces; el nombre verbal *taqwā*, diecisiete; el elativo *atqā*, dos; y el adjetivo *taqī*, que figura, entre otros lugares, en 19:13, 19:18 y 19:63. Este campo moral suma unas doscientas treinta y ocho apariciones y es el testimonio léxico directo de la *taqwā* en su sentido coránico.
+El segundo campo, eje de este artículo, comprende las formas en que ese mismo sentido se traslada a la protección moral: el verbo derivado *ittaqā* (octava forma, *ifticāl*), que aparece ciento sesenta y seis veces y es con mucho el más frecuente; el participio *muttaqīn*, cuarenta y nueve veces; el nombre verbal *taqwā*, diecisiete; el superlativo *atqā* («el más piadoso»), dos; y el adjetivo *taqī*, que figura, entre otros lugares, en 19:13, 19:18 y 19:63. Este campo moral suma unas doscientas treinta y ocho apariciones y es el testimonio léxico directo de la *taqwā* en su sentido coránico.
 
 Queda una aparición fuera de ambos campos: *tuqāh* en las palabras del Altísimo, ﴿إِلَّا أَنْ تَتَّقُوا مِنْهُمْ تُقَاةً﴾ (3:28), «salvo que os guardéis de ellos con cautela». Es un término jurídico que designa el ocultamiento de las propias convicciones bajo coacción (*taqiyya*), materia con capítulo propio en la jurisprudencia y ajena al alcance de este estudio.
 
@@ -44,11 +40,11 @@ Esta fina distinción morfológica resuelve una dificultad conocida. Traducir *t
 
 Se cuenta así que ʿUmar ibn al-Khaṭṭāb, que Dios esté complacido con él, preguntó a Ubayy ibn Kaʿb por el sentido de la *taqwā*, y Ubayy respondió con otra pregunta: «¿Nunca has andado por un sendero sembrado de espinas?». «Sí», dijo ʿUmar. «¿Y qué hiciste?». «Me recogí las ropas y puse todo mi empeño». «Eso —dijo Ubayy— es la *taqwā*».[^3]
 
-En esta imagen transmitida de los Compañeros, la *taqwā* no es la rigidez del miedo, sino la vigilancia del caminante en una senda llena de peligros, que sopesa el suelo bajo cada paso. Ese es exactamente el sentido de «tomar una protección»: un acto deliberado y reiterado, no un arrebato pasajero de emoción.
+En esta imagen que nos llega de los Compañeros, la *taqwā* no es la parálisis del miedo, sino la vigilancia del caminante en una senda llena de peligros, que sopesa el suelo bajo cada paso. Ese es exactamente el sentido de «tomar una protección»: un acto deliberado y reiterado, no un arrebato pasajero de emoción.
 
 ### Un modelo que confirma la metáfora: el ropaje de la taqwā
 
-Afianza esta metáfora central el hecho de que el propio Corán la retome abiertamente en otra sura. En la sura al-Aʿrāf, tras recordar la bendición de la vestimenta que cubre la desnudez y sirve de adorno, Dios concluye:
+Refuerza esta metáfora central el hecho de que el propio Corán la retoma abiertamente en otra sura. En la sura al-Aʿrāf, tras recordar la bendición de la vestimenta que cubre la desnudez y sirve de adorno, Dios concluye:
 
 ﴿وَلِبَاسُ التَّقْوَىٰ ذَٰلِكَ خَيْرٌ﴾ (7:26)
 
@@ -58,7 +54,7 @@ El Corán no se contenta con usar una misma raíz para la protección corporal y
 
 ### Otro modelo: la sede de la taqwā en el ser humano
 
-Si la *taqwā* es un ropaje que se viste, ¿dónde reposa en la persona? El Corán responde en el contexto de los ritos del Ḥajj:
+Si la *taqwā* es un ropaje que se viste, ¿dónde reposa en la persona? El Corán responde al hablar de los ritos del Hajj (la peregrinación):
 
 ﴿ذَٰلِكَ وَمَنْ يُعَظِّمْ شَعَائِرَ اللَّهِ فَإِنَّهَا مِنْ تَقْوَى الْقُلُوبِ﴾ (22:32)
 
@@ -68,13 +64,13 @@ La *taqwā* no es una forma exterior por la que se pueda juzgar el aspecto de un
 
 ### Cuando nadie vigila: la lechera y su hija
 
-Si la sede de la *taqwā* es el corazón y no los miembros, su prueba más verdadera es la soledad, cuando todo observador humano está ausente. Entre los relatos más conocidos que los libros de historia y de literatura han transmitido para retratar este sentido, aunque no conste por una cadena ininterrumpida, está el de ʿUmar ibn al-Khaṭṭāb, que Dios esté complacido con él, quien recorría una noche la ciudad para enterarse de la situación de su gente. Oyó a una mujer mandar a su hija que mezclara agua con la leche para tener más que vender. La muchacha respondió: «¿No sabes que el Emir de los Creyentes ha prohibido el fraude?». «¿Y dónde está ʿUmar ahora?», dijo la madre. «Si ʿUmar no nos ve —respondió la hija—, el Señor de ʿUmar nos ve».
+Si la sede de la *taqwā* es el corazón y no los miembros, su prueba más verdadera es la soledad, cuando todo observador humano está ausente. Los libros de historia y de literatura transmiten un relato muy conocido que retrata este sentido, aunque no consta por una cadena de transmisión ininterrumpida. ʿUmar ibn al-Khaṭṭāb, que Dios esté complacido con él, recorría una noche la ciudad para enterarse de cómo vivía su gente. Oyó a una mujer mandar a su hija que mezclara agua con la leche para tener más que vender. La muchacha respondió: «¿No sabes que el Emir de los Creyentes ha prohibido el fraude?». «¿Y dónde está ʿUmar ahora?», dijo la madre. «Si ʿUmar no nos ve —respondió la hija—, el Señor de ʿUmar nos ve».
 
-Sea cual sea la discrepancia de los sabios sobre la solidez de su cadena, esta respuesta se ha hecho proverbial, porque la esencia de la *taqwā* no es que el hombre sea recto ante los demás, sino que la presencia y la ausencia le sean iguales, pues el verdadero Vigilante nunca se ausenta. Es justo lo que Ibn al-Qayyim, transmitiéndolo de Ṭalq ibn Ḥabīb, fijó como definición comprensiva de la *taqwā*: que obres en obediencia a Dios, sobre una luz de Dios, esperando la recompensa de Dios; y que abandones la desobediencia a Dios, sobre una luz de Dios, temiendo el castigo de Dios.[^ج] La *taqwā*, pues, no depende de la presencia de la gente, sino de una luz de conocimiento de Dios que acompaña al hombre en su soledad como a plena luz.
+Discrepen como discrepen los sabios sobre la solidez de su cadena, esta respuesta se ha hecho proverbial, porque la esencia de la *taqwā* no es que el hombre sea recto ante los demás, sino que la presencia y la ausencia le sean iguales, pues el verdadero Vigilante nunca se ausenta. Es justo lo que Ibn al-Qayyim, transmitiéndolo de Ṭalq ibn Ḥabīb, fijó como definición comprensiva de la *taqwā*: que obres en obediencia a Dios, sobre una luz de Dios, esperando la recompensa de Dios; y que abandones la desobediencia a Dios, sobre una luz de Dios, temiendo el castigo de Dios.[^ج] La *taqwā*, pues, no depende de la presencia de la gente, sino de una luz de conocimiento de Dios que acompaña al hombre en su soledad como a plena luz.
 
 ### Un tercer modelo: la mejor provisión
 
-En el contexto del viaje de la peregrinación, cuando algunos partían hacia el Ḥajj sin provisiones materiales, confiando en los demás, descendió esta aleya:
+En el contexto del viaje de la peregrinación, cuando algunos partían hacia el Hajj sin provisiones materiales, confiando en los demás, descendió este versículo:
 
 ﴿وَتَزَوَّدُوا فَإِنَّ خَيْرَ الزَّادِ التَّقْوَىٰ﴾ (2:197)
 
@@ -84,7 +80,7 @@ La *taqwā* es aquí una provisión que se toma para un viaje, como se toman com
 
 ### Un cuarto modelo: la única medida de excelencia
 
-La metáfora alcanza su efecto social más hondo en una sola aleya que derriba todos los criterios de superioridad que conoció la Jāhiliyya: linaje, riqueza y color.
+La metáfora alcanza su efecto social más hondo en un solo versículo que derriba todos los criterios de superioridad que conoció la Jāhiliyya: linaje, riqueza y color.
 
 ﴿يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ﴾ (49:13)
 
@@ -114,7 +110,7 @@ Tres consejos sucesivos que resumen la *taqwā* práctica: una vigilancia que ni
 
 ### Una lectura a la luz de los fines superiores
 
-Varios sabios han observado que el Corán vincula la *taqwā* con la mayoría de las obligaciones legales en general, y no con un acto de culto en particular. El ayuno fue prescrito «para que alcancéis la *taqwā*» (2:183); en el talión hay vida «para que alcancéis la *taqwā*» (2:179); en el Ḥajj hay veneración de los ritos, «de la *taqwā* de los corazones» (22:32); y el propio Corán fue revelado como «guía para los que se guardan de Dios» (2:2).
+Varios sabios han observado que el Corán vincula la *taqwā* con la mayoría de las obligaciones legales en general, y no con un acto de culto en particular. El ayuno fue prescrito «para que alcancéis la *taqwā*» (2:183); en el talión hay vida «para que alcancéis la *taqwā*» (2:179); en el Hajj hay veneración de los ritos, «de la *taqwā* de los corazones» (22:32); y el propio Corán fue revelado como «guía para los que se guardan de Dios» (2:2).
 
 En esta repetición ven un indicio de que la *taqwā* no es la meta de cada acto de culto por separado, sino la meta abarcadora con que se mide el valor de todo acto de culto. Si un acto de culto no produce una protección verdadera para el corazón, quien lo cumple lo ha hecho sin el espíritu con que fue prescrito. Esto explica también por qué el Corán describe al Libro mismo como «guía para los piadosos»: la *taqwā* no es solo el fruto de la guía, sino condición para acogerla, y quien desde el principio ha tomado su protección crece en guía por medio del Corán.
 
@@ -122,25 +118,25 @@ La lectura se profundiza con lo que dice el ḥāfiẓ Ibn Rajab al-Ḥanbalī e
 
 ### Tres eslabones, no uno
 
-Si se quiere ver la *taqwā* encarnada, y no solo como significado abstracto, el propio Corán traza para los piadosos un retrato compuesto de cualidades convergentes, no de una sola. Al comienzo de la sura al-Baqarah, tras describir el Libro como «guía para los piadosos», se apresura a definirlos:
+Si se quiere ver la *taqwā* encarnada, y no solo como significado abstracto, el propio Corán traza para los piadosos un retrato compuesto de cualidades convergentes, no de una sola. Al comienzo de la sura al-Baqara, tras describir el Libro como «guía para los piadosos», se apresura a definirlos:
 
 ﴿الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ﴾ (2:3)
 
 *«Los que creen en lo oculto, establecen la oración y gastan de lo que les hemos proveído.»*
 
-Las primeras cualidades nombradas son un invisible en el que se cree, una oración que se establece y unos bienes que se gastan: una relación con lo desconocido, una relación con el Creador y una relación con la criatura, las tres juntas, ninguna apartada de las otras. La sura Āl ʿImrān añade después detalle al retrato:
+Las primeras cualidades nombradas son lo oculto en lo que se cree, una oración que se establece y unos bienes que se gastan: una relación con lo desconocido, una relación con el Creador y una relación con la criatura, las tres juntas, ninguna apartada de las otras. Después, la sura Āl ʿImrān añade detalles al retrato:
 
 ﴿الَّذِينَ يُنْفِقُونَ فِي السَّرَّاءِ وَالضَّرَّاءِ وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ﴾ (3:134)
 
 *«Los que gastan en la prosperidad y en la adversidad, los que contienen su ira y perdonan a los hombres.»*
 
-Al retrato añade una generosidad que no cesa cuando cambian las circunstancias, una ira que se contiene y no se desata, y un perdón que se concede en lugar de la venganza. La aleya siguiente remata el cuadro con su cualidad más ardua: quienes, cuando ﴿فَعَلُوا فَاحِشَةً أَوْ ظَلَمُوا أَنْفُسَهُمْ ذَكَرُوا اللَّهَ فَاسْتَغْفَرُوا لِذُنُوبِهِمْ﴾ (3:135), «cometen una indecencia o se perjudican a sí mismos, recuerdan a Dios y piden perdón por sus pecados».
+Al retrato añade una generosidad que no cesa cuando cambian las circunstancias, una ira que se contiene y no se desata, y un perdón que se concede en lugar de la venganza. El versículo siguiente remata el cuadro con su cualidad más ardua: quienes, cuando «فَعَلُوا فَاحِشَةً أَوْ ظَلَمُوا أَنْفُسَهُمْ ذَكَرُوا اللَّهَ فَاسْتَغْفَرُوا لِذُنُوبِهِمْ» (3:135), «cometen una indecencia o se perjudican a sí mismos, recuerdan a Dios y piden perdón por sus pecados».
 
 Los piadosos no están a salvo del tropiezo. Son aquellos que, cuando tropiezan, se apresuran a reparar la protección resquebrajada en lugar de rendirse a su derrumbe. Estas cualidades juntas (creencia, culto, generosidad, contención de la ira, perdón y retorno a Dios) son el rostro práctico de todo lo dicho en este artículo mediante la metáfora de la protección. Así como una cota no se completa con una sola placa, la *taqwā* no se completa con un solo rasgo.
 
 ### La dimensión práctica contemporánea
 
-Muchos confunden la *taqwā* con la severidad o el retiro, e imaginan al creyente piadoso como alguien cargado de prohibiciones y encogido ante la vida. Pero la metáfora central aquí descubierta propone otra imagen. La *taqwā* no es un muro tras el cual uno se encierra, sino una camisa que uno se pone para moverse con más libertad, no con menos. Así como las vestiduras contra el calor y el combate no impedían trabajar al hombre, sino que le permitían hacerlo en condiciones que de otro modo se lo habrían impedido, la *taqwā* capacita a quien la lleva para afrontar con firmeza, y no encogido, las tentaciones y los peligros de la vida.
+Muchos confunden la *taqwā* con la severidad o el retiro, e imaginan al creyente piadoso como alguien cargado de prohibiciones y encogido ante la vida. Pero la metáfora central que hemos descubierto propone otra imagen. La *taqwā* no es un muro tras el cual uno se encierra, sino una camisa que uno se pone para moverse con más libertad, no con menos. Así como las vestiduras contra el calor y el combate no impedían trabajar al hombre, sino que le permitían hacerlo en condiciones que de otro modo se lo habrían impedido, la *taqwā* capacita a quien la lleva para afrontar con firmeza, y no encogido, las tentaciones y los peligros de la vida.
 
 Y quien toma la *taqwā* como una protección verdadera, y no como una consigna repetida, halla lo que el Corán ha prometido:
 
@@ -160,7 +156,7 @@ Y Dios sabe más; Él es quien concede el éxito, y no hay señor sino Él.
 
 [^1]: El recuento de las apariciones de la raíz w-q-y en sus ocho formas está documentado en el diccionario coránico electrónico corpus.quran.com.
 [^2]: Ibn Fāris, *Muʿjam Maqāyīs al-Lugha*, entrada «w-q-y».
-[^3]: Relato muy conocido de Ubayy ibn Kaʿb explicando la *taqwā* a ʿUmar ibn al-Khaṭṭāb, que Dios esté complacido con ambos, citado por varios exégetas al comentar el comienzo de la sura al-Baqarah, entre ellos Ibn Kathīr en su *Tafsīr*.
+[^3]: Relato muy conocido de Ubayy ibn Kaʿb explicando la *taqwā* a ʿUmar ibn al-Khaṭṭāb, que Dios esté complacido con ambos, citado por varios exégetas al comentar el comienzo de la sura al-Baqara, entre ellos Ibn Kathīr en su *Tafsīr*.
 [^4]: Lo transmitió Muslim en su *Ṣaḥīḥ*, n.º 2564, de Abū Hurayra, que Dios esté complacido con él.
 [^5]: Lo transmitió al-Tirmidhī, quien dijo: hadiz ḥasan ṣaḥīḥ, de Abū Dharr y Muʿādh ibn Jabal, que Dios esté complacido con ambos.
 [^أ]: Ibn Fāris, *Muʿjam Maqāyīs al-Lugha*, entrada «j-w-f».

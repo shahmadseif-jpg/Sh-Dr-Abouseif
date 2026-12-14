@@ -1,149 +1,149 @@
 # El imam entre el dictamen individual y la voz de la comunidad
 ## Cuando el dictamen pierde su brújula en la era de los algoritmos
-### El cuarto y último episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder»
+### Cuarto y último episodio de la serie «El Imam en Occidente — Una Escuela para Forjar al Líder»
 
 ---
 
-*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-### Apertura: cuatro dictámenes para una sola pregunta
+### Introducción: cuatro dictámenes (fatwas) para una sola pregunta
 
-En una de las noches de Ramadán, un hermano musulmán del estado de Ohio envía una pregunta breve a cuatro grupos distintos de WhatsApp: «¿Es lícito tomar un préstamo hipotecario con interés fijo para comprar mi primera casa?»
+Una noche de Ramadán, un hermano musulmán del estado de Ohio envía una pregunta breve a cuatro grupos de WhatsApp distintos: «¿Es lícito pedir una hipoteca con interés fijo para comprar mi primera casa?».
 
-En la mañana, despierta a cuatro respuestas contradictorias:
+Por la mañana se despierta con cuatro respuestas contradictorias:
 
-- **El primero** (un shayj en YouTube de un país árabe): «Prohibido tajantemente, pues la usura es usura, y el préstamo hipotecario es como cualquier otro préstamo».
-- **El segundo** (el imam de una mezquita local): «Lícito por necesidad, pues alquilas toda tu vida y financias a otro, y desaprovechar la propiedad es un perjuicio».
-- **El tercero** (un predicador célebre en Instagram): «Haz lo que tranquilice tu corazón, pues el asunto está entre los dictámenes».
-- **El cuarto** (un modelo de inteligencia artificial célebre): «Tras revisar las diversas opiniones, algunos sabios prefieren…» —una respuesta que no dictamina ni guía.
+- **La primera** (de un Shaykh de YouTube de un país árabe): «Prohibido sin ninguna duda. La usura es usura, y una hipoteca es un préstamo como cualquier otro».
+- **La segunda** (del imam de una mezquita local): «Lícito por necesidad. Te pasas la vida pagando alquiler y financiando a otro, y quedarte sin vivienda propia es un perjuicio».
+- **La tercera** (de un predicador famoso de Instagram): «Haz lo que tranquilice tu corazón; hay dictámenes para todo».
+- **La cuarta** (de un conocido modelo de inteligencia artificial): «Tras revisar las distintas opiniones, algunos sabios prefieren…». Es una respuesta que ni dictamina ni orienta.
 
-¿Cuál de estas cuatro respuestas toma? ¿Con qué apoyo carga con el peso de la decisión? ¿Y por qué —en 2026— el musulmán en Occidente consulta 4 fuentes competidoras y no halla una sola respuesta en la que se tranquilice?
+¿Con cuál de las cuatro se queda? ¿En qué se apoya para cargar con el peso de la decisión? ¿Y por qué en 2026 el musulmán de Occidente consulta cuatro fuentes que compiten entre sí y no encuentra una sola respuesta que le dé tranquilidad?
 
-Esta escena, oh lector de esta serie, **no es la cuestión de un consultante desconcertado**. Esta es la crisis del dictamen en Occidente en la era de los algoritmos. Y este cuarto episodio de nuestra serie la aborda no para diagnosticarla solamente, sino para plantear los pilares de la alternativa.
-
----
-
-### En este episodio — cuatro ejes
-
-1) **El dictamen en su balanza clásica**: ¿cuáles son sus condiciones históricas, y quién es el verdadero muftí?
-2) **El derrumbe del sentido en Occidente**: ¿cómo se transformó el dictamen de un sistema firme a un caos digital?
-3) **La voz de la comunidad**: ¿por qué necesitan los musulmanes en Occidente asambleas jurídicas, no individuos que dictaminan?
-4) **La inteligencia artificial y el dictamen**: los límites de la herramienta, y su posición respecto del muftí humano.
+Esta escena, querido lector de esta serie, **no es el problema de una persona confundida**. Es la crisis del dictamen religioso en Occidente en la era de los algoritmos. Este cuarto episodio de nuestra serie la aborda no solo para diagnosticarla, sino para proponer los pilares de una alternativa.
 
 ---
 
-### Primero: el dictamen en su balanza clásica
+### En este episodio: cuatro ejes
 
-En un libro eterno que Ibn Qayyim al-Ŷawziyya llamó **«La información de los firmantes en nombre del Señor de los mundos»**[^1] —y en su denominación hay un milagro retórico por sí solo: el muftí firma en nombre de Dios, por lo que su firma es un testimonio, y su testimonio es una confianza, y su confianza, si se corrompe, hace caer a la gente en un ilícito que creen lícito, o un lícito que creen ilícito. Por ello Ibn al-Qayyim dedicó en el libro capítulos a **las condiciones del muftí** que resumimos aquí en tres:
-
-**La primera condición — la ciencia fundacional**: la memorización de los textos jurídicos, la comprensión de los fundamentos de la jurisprudencia, el dominio del método de la deducción del texto, el conocimiento de los lugares del consenso y la diferencia entre las cuatro escuelas. No dictamina quien no conoce lo que acordaron los imames y lo que difirieron.
-
-**La segunda condición — la ciencia de la realidad (la jurisprudencia de la verificación)**: no basta la memorización del texto; el muftí debe comprender **la cuestión del consultante con todas sus circunstancias**. Y Ibn al-Qayyim afirmó en «La información de los firmantes» una regla preciosa: «**El cambio del dictamen y su diferencia según el cambio de los tiempos, los lugares, los estados, las intenciones y las costumbres**»[^5], y en la regla jurídica: **«El juicio sobre una cosa es una rama de su concepción»**. Quien no comprendió el sistema del préstamo hipotecario americano con sus detalles reales, no puede dictaminar sobre él —por más que memorice el texto.
-
-**La tercera condición — la piedad y el escrúpulo**: el muftí evoca en cada pregunta la solemnidad de firmar en nombre de Dios. No se precipita, ni se fuerza, ni dictamina para ganar un público, ni para complacer a un financiador, ni para una aparición mediática. Y se transmite del imam Mālik (Dios se apiade de él) su dicho: «**No respondí en una cuestión hasta que consulté a quien es más jurista que yo**», y su palabra más célebre: «**El dictamen debe ser más severo sobre el muftí que el látigo sobre su espalda**»[^6].
-
-Estas tres condiciones —la ciencia, la verificación, el escrúpulo— son la balanza del dictamen clásico. Y toda alteración en una de ellas crea lo que se llama entre los juristas «**el hablar sobre Dios sin ciencia**».
+1) **El dictamen según su criterio clásico**: ¿cuáles han sido históricamente sus condiciones y quién es el verdadero muftí (el sabio que emite dictámenes)?
+2) **El derrumbe de la autoridad en Occidente**: ¿cómo pasó el dictamen de ser un sistema sólido a ser un caos digital?
+3) **La voz de la comunidad**: ¿por qué necesitan los musulmanes de Occidente consejos de jurisprudencia y no individuos que dictaminan por su cuenta?
+4) **La inteligencia artificial y el dictamen**: los límites de la herramienta y su lugar frente al muftí humano.
 
 ---
 
-### Segundo: el derrumbe del sentido en Occidente
+### Primero: el dictamen según su criterio clásico
 
-¿Qué es lo que cambió en Occidente que hizo que este sistema se derrumbe? Cambiaron cuatro asuntos:
+Ibn Qayyim al-Ŷawziyya escribió un libro imperecedero al que tituló **«Iʿlām al-muwaqqiʿīn ʿan Rabb al-ʿĀlamīn»** («Aviso a quienes firman en nombre del Señor de los mundos»).[^1] El título por sí solo es una obra maestra de expresión: el muftí firma en nombre de Dios. Su firma es, por tanto, un testimonio; su testimonio es un depósito de confianza; y si esa confianza se corrompe, hace caer a la gente en lo prohibido creyendo que es lícito, o le prohíbe lo lícito creyendo que está prohibido. Por eso Ibn al-Qayyim dedicó en el libro varios capítulos a **las condiciones del muftí**, que aquí resumimos en tres:
 
-**El primer asunto — la abundancia de muftíes sin cualificación**: cualquier persona con un teléfono inteligente puede fundar un canal en YouTube, llamarse a sí mismo «shayj», recibir las preguntas, y responderlas. Ningún examen que se aprueba, ninguna licencia que se concede, ninguna responsabilidad que sigue si yerra. Y en mi experiencia de campo, vi en Texas más de una vez dictámenes que emitieron «shayjs» que no estudiaron la jurisprudencia en su vida, que los recibieron musulmanes nuevos como si fueran una revelación bajada.
+**Primera condición: el saber de base.** Memorizar los textos de referencia de la jurisprudencia, entender los fundamentos del derecho islámico (*uṣūl al-fiqh*), dominar el método para deducir normas a partir del texto y conocer los puntos de consenso y de desacuerdo entre las cuatro escuelas. No debe dictaminar quien no sabe en qué coincidieron los imames y en qué discreparon.
 
-**El segundo asunto — la separación del dictamen del contexto**: el muftí lejano de América dictamina conforme a un contexto que no conoce. Le pregunta el hermano sobre «el trabajo en un restaurante que vende carne de cerdo», y dictamina su prohibición por analogía con la venta del vino, sin saber que el empleado no cocina ni sirve —sino que es un cajero en la máquina de pago, cuyo trabajo se ramifica de una transacción que no se menciona en los libros de jurisprudencia. El dictamen **fuera del contexto**, aunque esté dentro del texto, contradice la regla dorada: «**El juicio sobre una cosa es una rama de su concepción**».
+**Segunda condición: el conocimiento de la realidad (la comprobación de los hechos).** No basta con memorizar el texto: el muftí debe entender **la situación concreta de quien pregunta, con todas sus circunstancias**. Ibn al-Qayyim afirmó en *Iʿlām al-muwaqqiʿīn* una regla valiosa: «**El dictamen cambia y varía según cambian los tiempos, los lugares, las situaciones, las intenciones y las costumbres**».[^5] Y la regla jurídica dice: **«Juzgar una cosa depende de entenderla bien»**. Quien no ha entendido el sistema hipotecario estadounidense con todos sus detalles reales no puede dictaminar sobre él, por mucho que haya memorizado los textos.
 
-**El tercer asunto — la economía de la atención**: las plataformas digitales recompensan el contenido excitante, no el contenido equilibrado. El dictamen que dice «lícito, pero…» no se difunde, y el dictamen que dice «¡prohibido tajantemente!» reúne millones. Así surge una competencia implícita por **el rigorismo** como una especie de «mercadotecnia intelectual», o por **la indulgencia** como una especie de «popularidad». En ambos casos, desaparece **el dictamen equilibrado y verificado**, porque —simplemente— no reúne seguidores. **Y el algoritmo no distingue entre el sabio y el influyente.**
+**Tercera condición: el temor de Dios y el escrúpulo.** En cada pregunta, el muftí tiene presente la gravedad de firmar en nombre de Dios. No se precipita, no se complica innecesariamente y no dictamina para ganar público, para agradar a quien lo financia ni para salir en los medios. Del imam Mālik (Dios tenga misericordia de él) se transmite que dijo: «**No respondí a ninguna cuestión sin consultar antes a alguien que sabía más jurisprudencia que yo**». Y sus palabras más célebres son: «**El dictamen debería pesarle más al muftí que el látigo sobre su espalda**».[^6]
 
-**El cuarto asunto — el musulmán nuevo y la segunda generación desconcertada**: en cada mezquita en América, hallo musulmanes nuevos, e hijos de una segunda generación, que reciben sus preguntas diarias a través de TikTok, Reddit y los grupos de Discord. El dictamen para ellos no es una referencia, sino **una opción en una lista**. Y cada persona elige lo que concuerda con su pasión o aquello con lo que se aquieta su conciencia, de modo que el dictamen ya no toma su lugar como un juicio legislado, sino como una opinión en un mercado de opiniones. **Y la segunda generación no vive una crisis de información, sino una crisis de referencia.** Y esta es una transformación estructural que merece la pausa.
-
----
-
-### Tercero: ¿por qué necesitan los musulmanes en Occidente la voz de la comunidad?
-
-La respuesta teórica es simple, y el Corán la mencionó hace catorce siglos: «**Y su asunto es consulta entre ellos**»[^2], y «**Preguntad a la gente del recuerdo si no sabéis**»[^3]. **La gente del recuerdo** es un plural, no un singular. Y el gran dictamen en las cuestiones generales colectivas —la luna nueva de Ramadán, la fiesta de la ruptura del ayuno, el trato con los bancos, la participación política, los casos técnicos nuevos— estos no son un asunto individual.
-
-Prácticamente, la voz de la comunidad se manifiesta en Occidente en **tres niveles** que deben aunarse:
-
-**El primer nivel — las asambleas jurídicas mundiales y regionales**: la Academia de la Jurisprudencia Islámica en Yeda, el Consejo Europeo de la Investigación y el Dictamen, la Asamblea de Juristas de la Legislación en América (AMJA), el Consejo de Juristas de Norteamérica. Estas entidades reúnen a decenas de sabios de trasfondos escolares diversos, que discuten el caso, y emiten una decisión colectiva. El juicio de estas asambleas no es legalmente vinculante en Occidente, pero es **vinculante legislativamente para el musulmán piadoso**, porque está más cerca del argumento que el dictamen del individuo.
-
-**El segundo nivel — los comités de dictamen locales**: en cada gran ciudad debe haber un comité de dictamen compuesto de 3–5 de los sabios cualificados, que se reúnen mensualmente, y examinan las grandes preguntas que importan a la comunidad local. No toda pregunta merece una asamblea mundial, pero puede merecer un comité local. Esto es a lo que llamo en cada ciudad en que haya un número suficiente de musulmanes.
-
-**El tercer nivel — la disciplina del imam individual**: incluso el imam individual cualificado debe conocer **los límites de sí mismo**. Dictamina en lo que sabe, se detiene en lo que ignora, y deriva lo que sale de su especialidad a quien es más sabio. Y esta es una virtud científica que casi se pierde: que el imam diga a su consultante «**no sé, indagaré**» en lugar de improvisar una respuesta sin fundamento. Y dijo el imam Mālik —y es transmitido de los predecesores antes de él—: **«No sé es la mitad de la ciencia»**[^7] —y esta regla precisamente es lo que le falta al dictamen de Occidente hoy.
+Estas tres condiciones —saber, comprobación y escrúpulo— son el criterio del dictamen clásico. Cualquier fallo en una de ellas produce lo que los juristas llaman «**hablar sobre Dios sin conocimiento**».
 
 ---
 
-### Cuarto: la inteligencia artificial y el dictamen — los límites de la herramienta
+### Segundo: el derrumbe de la autoridad en Occidente
 
-De feliz coincidencia —y el asombroso destino de Dios— es que este episodio se escribe en un tiempo que presenció el surgimiento de los modelos lingüísticos de inteligencia artificial (ChatGPT, Claude, Gemini, DeepSeek…) como herramientas que el musulmán en Occidente toma para consultar. Y en mi investigación presentada a la Casa del Dictamen Egipcia en el décimo congreso internacional bajo el título: **«La realidad del dictamen en los Estados Unidos de América bajo la sombra de la inteligencia artificial»**[^4], dediqué esta cuestión al análisis, y resumo aquí tres conclusiones fundamentales:
+¿Qué ha cambiado en Occidente para que este sistema se derrumbe? Han cambiado cuatro cosas:
 
-**Primero — la inteligencia artificial es una herramienta, no un muftí**. El modelo lingüístico genera una respuesta basada en **probabilidades estadísticas** de lo que vio en su entrenamiento. No conoce la realidad que vive el consultante, ni evoca la piedad del muftí, ni teme la cuenta de Dios. Reúne los dichos, **pero no carga con la responsabilidad de firmar en nombre de Dios**. Y los juristas —cualquiera que sea su nivel— no pueden ceder esta responsabilidad a un modelo probabilístico.
+**Primera: la abundancia de muftíes sin preparación.** Cualquier persona con un teléfono inteligente puede abrir un canal de YouTube, llamarse a sí misma «Shaykh», recibir preguntas y responderlas. No hay examen que aprobar, ni licencia que obtener, ni responsabilidad que asumir si se equivoca. En mi experiencia sobre el terreno he visto en Texas más de una vez dictámenes emitidos por «shaykhs» que nunca en su vida estudiaron jurisprudencia, y que algunos musulmanes nuevos recibieron como si fueran revelación caída del cielo.
 
-**Segundo — esto no significa el rechazo de la herramienta totalmente**. La inteligencia artificial puede ser **un auxiliar eficaz para el muftí humano**: extrae los textos, traduce los términos, reúne las opiniones de los exegetas, descubre cuestiones que el muftí pudo haber descuidado. Pero **no sustituye** al muftí en la decisión final.
+**Segunda: el dictamen separado de su contexto.** El muftí que vive lejos de Estados Unidos dictamina según un contexto que no conoce. Un hermano le pregunta por «trabajar en un restaurante que vende carne de cerdo», y él lo declara prohibido por analogía con la venta de vino, sin saber que el empleado no cocina ni sirve, sino que es cajero en la caja registradora, y que su trabajo depende de una transacción que los libros de jurisprudencia no mencionan. El dictamen **fuera de contexto**, aunque se ajuste al texto, contradice la regla de oro: «**Juzgar una cosa depende de entenderla bien**».
 
-**Tercero — el futuro del dictamen será «híbrido»**. El imam cualificado en el siglo XXI usará las herramientas digitales como usaron sus antepasados el cálamo y el tintero, luego añadirá a ellas **el vivir en la realidad, la psicología, el escrúpulo, y la autoridad legislada**. Este imam no lo fabrican los algoritmos, sino que lo fabrica **una escuela que reúne al-Azhar y América**, como planteamos en los episodios de esta serie completa.
+**Tercera: la economía de la atención.** Las plataformas digitales premian el contenido llamativo, no el equilibrado. El dictamen que dice «es lícito, pero…» no se difunde, mientras que el que dice «¡prohibido sin ninguna duda!» llega a millones. Así nace una competencia tácita por **el rigorismo**, como una especie de «marketing intelectual», o por **la permisividad**, como una forma de buscar «popularidad». En ambos casos desaparece **el dictamen equilibrado y bien comprobado**, porque, sencillamente, no atrae seguidores. **Y el algoritmo no distingue entre el sabio y el influencer.**
 
----
-
-### Conclusión: el imam que conoce sus límites fabrica para la comunidad su brújula
-
-En el primer episodio dijimos: el imam en Occidente no es un individuo sino el líder de una sociedad.
-En el segundo episodio dijimos: no lo fabrica una ciencia sola, sino ciencia + administración + contención psicológica.
-En el tercer episodio dijimos: no basta su fabricación; la institución debe portar con él la carga.
-En este cuarto episodio cerramos con la regla rectora: **el imam que conoce los límites de su dictamen individual, y se integra en la voz de la comunidad científica, es el único que beneficia a la comunidad**.
-
-Porque el imam endiosado —que se ve a sí mismo una referencia única, no deriva una pregunta jamás, ni se detiene ante una cuestión— este imam, por más que se eleve su ciencia, **es un peligro para la comunidad** antes de ser un líder de ella. Y el imam humilde —que conoce qué conoce, y qué no conoce, y deriva, y consulta, y se detiene— este imam, por más que se humille su ciencia, **es mejor para su comunidad** que aquel.
-
-Y los musulmanes en Occidente merecen hallar **una sola brújula** cuando preguntan por un préstamo hipotecario, o la luna nueva de Ramadán, o el juicio de las relaciones sociales. Esta brújula no viene de un «shayj de YouTube» por más que se engalane, ni de un modelo de inteligencia artificial por más que se ingenie, sino de **entidades científicas colectivas** en torno a las cuales se reúnen imames que conocen su lugar en el sistema.
-
-Y aquí se cierra nuestra serie con lo que comenzó: el imam en Occidente no es una función, ni un individuo, ni siquiera un mero modelo de entrenamiento. El imam en Occidente es **una posición en un sistema que se extiende de la mezquita a la asamblea, del individuo a la comunidad, y del momento del dictamen al legado de la civilización**.
-
-Y este sistema —si lo dominamos— es lo que hace de los musulmanes en Occidente una comunidad que lega, no un grupo que consume.
+**Cuarta: el musulmán nuevo y la segunda generación desorientada.** En cada mezquita de Estados Unidos encuentro musulmanes nuevos e hijos de la segunda generación que resuelven sus preguntas diarias a través de TikTok, Reddit y grupos de Discord. Para ellos el dictamen no es una referencia, sino **una opción más de una lista**. Cada cual elige lo que coincide con sus deseos o lo que le deja la conciencia tranquila. Así, el dictamen deja de ocupar su lugar como norma de la sharía y pasa a ser una opinión más en un mercado de opiniones. **La segunda generación no vive una crisis de información, sino una crisis de referencia.** Y este es un cambio estructural que merece que nos detengamos en él.
 
 ---
 
-### Un paso práctico tras leer este episodio
+### Tercero: ¿por qué necesitan los musulmanes de Occidente la voz de la comunidad?
 
-En la próxima semana, cada vez que se te presente una cuestión y quieras dictaminar en ella —para ti o para otro— detente ante **tres preguntas** antes de responder:
+La respuesta teórica es sencilla, y el Corán la dio hace catorce siglos: ﴿**وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ**﴾ «**Y resuelven sus asuntos consultándose entre ellos**»[^2], y ﴿**فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ**﴾ «**Preguntad a la gente del conocimiento si no sabéis**»[^3]. **«La gente del conocimiento»** está en plural, no en singular. Y los grandes dictámenes sobre cuestiones generales que afectan a toda la comunidad —la luna nueva de Ramadán, la fiesta del fin del ayuno, el trato con los bancos, la participación política, las nuevas cuestiones tecnológicas— no son asunto de una sola persona.
 
-1) **¿Cuál es el contexto de esta pregunta exactamente?** ¿Comprendo las circunstancias del consultante, su país, sus leyes y las circunstancias de su vida?
-2) **¿Es esta una cuestión individual o colectiva?** ¿Basta en ella el dictamen del imam local, o merece una asamblea jurídica?
-3) **¿Tengo una ciencia suficiente, o es «no sé» la respuesta más provechosa?**
+En la práctica, la voz de la comunidad se expresa en Occidente en **tres niveles** que deben trabajar juntos:
 
-Estas tres preguntas —si te acostumbras a ellas— transforman tu relación con el dictamen de **una autoridad a la que se aspira** a **una confianza por la que se rinde cuentas**. Y esta es la síntesis de estos cuatro episodios juntos.
+**Primer nivel: los consejos de jurisprudencia mundiales y regionales.** La Academia Internacional de Jurisprudencia Islámica de Yeda, el Consejo Europeo de Fatwa e Investigación, la Asamblea de Juristas de la Sharía en América (AMJA) y el Consejo de Jurisprudencia de Norteamérica. Estas entidades reúnen a decenas de sabios de formaciones diversas, que debaten cada caso nuevo y emiten una decisión colectiva. Las decisiones de estos consejos no son legalmente vinculantes en Occidente, pero sí son **vinculantes según la sharía para el musulmán que teme a Dios**, porque están más cerca de la prueba que el dictamen de un individuo.
+
+**Segundo nivel: los comités locales de dictamen.** En cada gran ciudad debería haber un comité de dictamen formado por entre tres y cinco sabios cualificados, que se reúna cada mes para estudiar las grandes preguntas que preocupan a la comunidad local. No toda pregunta merece un consejo mundial, pero puede merecer un comité local. Esto es lo que propongo en toda ciudad donde haya un número suficiente de musulmanes.
+
+**Tercer nivel: la disciplina del imam individual.** Incluso el imam cualificado debe conocer **sus propios límites**. Dictamina sobre lo que sabe, se abstiene en lo que no sabe y remite a alguien más sabio lo que queda fuera de su especialidad. Es una virtud del saber que casi se ha perdido: que el imam diga a quien le pregunta «**no lo sé, lo consultaré**», en lugar de improvisar una respuesta sin fundamento. El imam Mālik dijo —y se transmite también de los primeros musulmanes antes de él—: **«“No lo sé” es la mitad del saber»**.[^7] Y justamente esta regla es la que hoy le falta al dictamen en Occidente.
 
 ---
 
-### La serie «El imam en Occidente — una escuela para la fabricación del líder»
+### Cuarto: la inteligencia artificial y el dictamen. Los límites de la herramienta
 
-| El episodio | El título |
+Por una feliz coincidencia —y por el admirable designio de Dios—, este episodio se escribe en una época que ha visto surgir los modelos de lenguaje de inteligencia artificial (ChatGPT, Claude, Gemini, DeepSeek…) como herramientas a las que el musulmán de Occidente recurre para pedir un dictamen. En mi investigación presentada a Dar al-Iftāʾ de Egipto en su décimo congreso internacional, titulada **«La realidad del dictamen en los Estados Unidos de América en la era de la inteligencia artificial»**,[^4] dediqué un análisis específico a esta cuestión. Resumo aquí tres conclusiones fundamentales:
+
+**Primera: la inteligencia artificial es una herramienta, no un muftí.** El modelo de lenguaje genera una respuesta basada en **probabilidades estadísticas** a partir de lo que vio durante su entrenamiento. No conoce la realidad que vive quien pregunta, no tiene el temor de Dios del muftí y no teme rendir cuentas ante Dios. Reúne opiniones, **pero no asume la responsabilidad de firmar en nombre de Dios**. Y los juristas, sea cual sea su nivel, no pueden ceder esa responsabilidad a un modelo probabilístico.
+
+**Segunda: esto no significa rechazar la herramienta por completo.** La inteligencia artificial puede ser **una ayuda eficaz para el muftí humano**: localiza textos, traduce términos, reúne las opiniones de los exégetas y señala cuestiones que el muftí quizá haya pasado por alto. Pero **no lo sustituye** en la decisión final.
+
+**Tercera: el futuro del dictamen será «híbrido».** El imam cualificado del siglo XXI usará las herramientas digitales como sus antepasados usaron el cálamo y el tintero. Después añadirá **la vivencia directa de la realidad, la psicología, el escrúpulo y la autoridad legítima según la sharía**. A este imam no lo forman los algoritmos, sino **una escuela que une al-Azhar y Estados Unidos**, como hemos propuesto a lo largo de toda esta serie.
+
+---
+
+### Conclusión: el imam que conoce sus límites da a la comunidad su brújula
+
+En el primer episodio dijimos: el imam en Occidente no es un individuo, sino el líder de una comunidad.
+En el segundo dijimos: no lo forma solo el saber, sino saber + gestión + acompañamiento psicológico.
+En el tercero dijimos: no basta con formarlo; la institución tiene que compartir la carga con él.
+En este cuarto episodio cerramos con la regla que lo rige todo: **solo beneficia a la comunidad el imam que conoce los límites de su dictamen individual y se integra en la voz colectiva de los sabios**.
+
+Porque el imam que se cree infalible —el que se ve a sí mismo como única referencia, nunca remite una pregunta a otro y nunca se abstiene ante una cuestión— es, por grande que sea su saber, **un peligro para la comunidad** antes que un líder para ella. En cambio, el imam humilde —el que sabe lo que sabe y lo que no sabe, remite, consulta y se abstiene cuando debe— es, por modesto que sea su saber, **mejor para su comunidad** que el otro.
+
+Los musulmanes de Occidente merecen encontrar **una sola brújula** cuando preguntan por una hipoteca, por la luna nueva de Ramadán o por el juicio de la sharía sobre las relaciones sociales. Esa brújula no vendrá de un «Shaykh de YouTube», por mucho que se adorne, ni de un modelo de inteligencia artificial, por muy ingenioso que sea, sino de **instituciones colectivas de sabios**, en torno a las cuales se reúnan imames que conocen su lugar en el sistema.
+
+Y aquí termina nuestra serie con la idea con la que empezó: el imam en Occidente no es un puesto de trabajo, ni un individuo, ni siquiera un simple modelo de formación. El imam en Occidente es **una posición dentro de un sistema que va de la mezquita al consejo de jurisprudencia, del individuo a la comunidad, y del momento del dictamen al legado de la civilización**.
+
+Y este sistema, si llegamos a dominarlo, es lo que hará de los musulmanes de Occidente una comunidad que deja un legado, y no un grupo que solo consume.
+
+---
+
+### Un paso práctico después de leer este episodio
+
+Durante la próxima semana, cada vez que se te presente una cuestión y quieras dar un dictamen sobre ella —para ti o para otra persona—, detente ante **tres preguntas** antes de responder:
+
+1) **¿Cuál es exactamente el contexto de esta pregunta?** ¿Entiendo la situación de quien pregunta, su país, sus leyes y las circunstancias de su vida?
+2) **¿Es una cuestión individual o colectiva?** ¿Basta con el dictamen del imam local, o merece un consejo de jurisprudencia?
+3) **¿Tengo suficiente conocimiento, o la respuesta más útil es «no lo sé»?**
+
+Si te acostumbras a estas tres preguntas, tu relación con el dictamen pasará de ser **un poder al que se aspira** a ser **una responsabilidad de la que se rinden cuentas**. Ese es el resumen de estos cuatro episodios.
+
+---
+
+### La serie «El Imam en Occidente — Una Escuela para Forjar al Líder»
+
+| Episodio | Título |
 |---------|---------|
-| El primero | De la imamía de la oración a la imamía de la sociedad |
-| El segundo | La fabricación del imam contemporáneo: la ciencia, la administración y la contención psicológica |
-| El tercero | ¿Por qué necesitan las mezquitas de Occidente una mente institucional? |
-| **El cuarto (este episodio)** | **El imam entre el dictamen individual y la voz de la comunidad** |
+| Primero | De la imamía de la oración a la imamía de la comunidad |
+| Segundo | La fabricación del imam contemporáneo: la ciencia, la administración y la contención psicológica |
+| Tercero | ¿Por qué necesitan las mezquitas de Occidente una mente institucional? |
+| **Cuarto (este episodio)** | **El imam entre el dictamen individual y la voz de la comunidad** |
 
 ---
 
-### Las notas
+### Notas
 
-[^1]: Ibn Qayyim al-Ŷawziyya, Šams al-Dīn Abū ʿAbd Allāh Muhammad ibn Abī Bakr, *La información de los firmantes en nombre del Señor de los mundos*, edición de Muhammad ʿAbd al-Salām Ibrāhīm, Dār al-Kutub al-ʿIlmiyya. El libro —en cuatro tomos— es la mayor referencia en la jurisprudencia del dictamen, su responsabilidad y las condiciones del muftí a través del patrimonio islámico.
+[^1]: Ibn Qayyim al-Ŷawziyya, Shams al-Dīn Abū ʿAbd Allāh Muḥammad ibn Abī Bakr, *Iʿlām al-muwaqqiʿīn ʿan Rabb al-ʿĀlamīn* («Aviso a quienes firman en nombre del Señor de los mundos»), edición de Muḥammad ʿAbd al-Salām Ibrāhīm, Dār al-Kutub al-ʿIlmiyya. La obra, en cuatro volúmenes, es la principal referencia de la tradición islámica sobre la jurisprudencia del dictamen, su responsabilidad y las condiciones del muftí.
 
-[^2]: Sura de la Consulta, aleya 38.
+[^2]: Sura al-Shūrā (la Consulta), versículo 38.
 
-[^3]: Sura de las Abejas, aleya 43.
+[^3]: Sura al-Naḥl (las Abejas), versículo 43.
 
-[^4]: Abouseif, Ahmed Muhammad Ali, *La realidad del dictamen en los Estados Unidos de América bajo la sombra de la inteligencia artificial*, investigación presentada en el décimo congreso internacional de la Casa del Dictamen Egipcia, 2025.
+[^4]: Abouseif, Ahmed Mohamed Ali, *La realidad del dictamen en los Estados Unidos de América en la era de la inteligencia artificial* (*Wāqiʿ al-fatwā fī al-Wilāyāt al-Muttaḥida al-Amrīkiyya fī ẓill al-dhakāʾ al-iṣṭināʿī*), investigación presentada en el décimo congreso internacional de Dar al-Iftāʾ de Egipto, 2025.
 
-[^5]: Ibn Qayyim al-Ŷawziyya, *La información de los firmantes en nombre del Señor de los mundos*, el capítulo que dedicó a «el cambio del dictamen y su diferencia según el cambio de los tiempos, los lugares, los estados, las intenciones y las costumbres», que es de los más preciosos capítulos del libro y de los más citados en la jurisprudencia del dictamen contemporánea.
+[^5]: Ibn Qayyim al-Ŷawziyya, *Iʿlām al-muwaqqiʿīn ʿan Rabb al-ʿĀlamīn*, el capítulo que dedicó a «el cambio y la variación del dictamen según cambian los tiempos, los lugares, las situaciones, las intenciones y las costumbres». Es uno de los capítulos más valiosos del libro y uno de los más citados en la jurisprudencia contemporánea del dictamen.
 
-[^6]: Transmitido del imam Mālik en los libros de las eticidades legisladas. Véase: el cadí ʿIyāḍ, *El ordenamiento de las percepciones y el acercamiento de los caminos para el conocimiento de las eminencias de la escuela de Mālik*, e Ibn ʿAbd al-Barr, *El compendio de la exposición de la ciencia y su mérito*.
+[^6]: Transmitido del imam Mālik en los libros de ética islámica (*al-ādāb al-sharʿiyya*). Véanse: el cadí ʿIyāḍ, *Tartīb al-madārik wa-taqrīb al-masālik li-maʿrifat aʿlām madhhab Mālik*, e Ibn ʿAbd al-Barr, *Ŷāmiʿ bayān al-ʿilm wa-faḍlih*.
 
-[^7]: Transmitido del imam Mālik y de los predecesores antes de él. Véase: al-Jaṭīb al-Bagdādī, *El jurista y el aprendiz de jurisprudencia* (2/163), e Ibn ʿAbd al-Barr, *El compendio de la exposición de la ciencia y su mérito*.
+[^7]: Transmitido del imam Mālik y de los primeros musulmanes antes de él. Véanse: al-Jaṭīb al-Baghdādī, *al-Faqīh wa-l-mutafaqqih* (2/163), e Ibn ʿAbd al-Barr, *Ŷāmiʿ bayān al-ʿilm wa-faḍlih*.
 
 ---
 
-*Lo escribió el imam Dr. Ahmed Muhammad Ali Abouseif — doctor en exégesis y ciencias del Corán por la Universidad de al-Azhar, exdirector de la Administración General de la Orientación Religiosa en el Ministerio de Legados Egipcio, y fundador y presidente de la Academia Americana de los Imames en Plano-Texas.*
+*Escrito por el imam Dr. Ahmed Mohamed Abouseif, doctor en Exégesis y Ciencias del Corán por la Universidad de al-Azhar, ex director general de Orientación Religiosa del Ministerio de Awqaf (Bienes Religiosos) de Egipto, y fundador y presidente de la Academia Americana de Imames (American Imams Academy) en Plano (Texas).*
 
-*El cuarto y último episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder».*
+*Cuarto y último episodio de la serie «El Imam en Occidente — Una Escuela para Forjar al Líder».*
