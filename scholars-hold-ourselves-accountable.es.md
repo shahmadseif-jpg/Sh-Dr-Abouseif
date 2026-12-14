@@ -1,0 +1,51 @@
+---
+title: "Reflexión [ Compañeros shaykhs… ¿pedimos cuentas a todos menos a nosotros mismos? ]"
+subtitle: "Una reflexión sobre la responsabilidad de la gente de conocimiento y las causas de los errores de quienes se adscriben a él"
+date: "2021-08-17"
+locale: "es"
+slug: "scholars-hold-ourselves-accountable"
+readingMinutes: 6
+---
+> Ocasión: Transcripción de una reflexión pronunciada el 17 de agosto de 2021   
+> Fuente: Transcripción de una reflexión en vídeo del Dr. Ahmed Mohamed Abouseif, [Ver el vídeo original en YouTube](https://www.youtube.com/watch?v=oLyjJ7onir0)
+
+Oh, Dios, te pedimos que nos cubras siempre, que nos des salud completa y misericordias una tras otra, por misericordia y generosidad Tuyas, oh, Señor de los mundos.
+
+Hoy tuve una conversación con uno de mis shaykhs (que Dios lo guarde y le alargue la vida), en la que tocamos la cuestión de la conducta de la gente de conocimiento: ¿qué conductas salen de ellos? ¿Cómo actuamos cuando oímos hablar de un error cometido por uno de ellos? ¿Y cuáles son las causas que han llevado a que se cometan tantos errores entre quienes se adscriben al conocimiento y hablan a la gente de virtud y de bien?
+
+### Pedimos cuentas a los ricos; ¿quién nos pide cuentas a nosotros?
+
+Le dije: «Si me lo permites, Shaykh: nosotros siempre hablamos con los que tienen dinero y les decimos que Dios (exaltado sea) les pedirá cuentas de cada céntimo, o piastra, o milésimo, o dánaq, sea cual sea la moneda, lo más pequeño que haya en el mundo; que les pedirá cuentas de todo su dinero y de todo lo que hay en él; así que cuidado con el derroche, cuidado con los excesos y cuidado con gastar el dinero donde no corresponde. ¿Y se le ocurre a alguno de nosotros comparar el dinero que tiene la gente con los versículos, los hadices y los conocimientos que tenemos nosotros? Si nuestro Señor te va a preguntar por cuántos miles de dólares tienes, de dónde los ganaste y en qué los gastaste, ¿no es más lógico todavía que me pida cuentas a mí de cuántos conocimientos adquirí, cuántos versículos memoricé, cuántos hadices aprendí, dónde los puse y cómo los usé?».
+
+Si nos sentamos en una reunión y yo me pongo de parte de uno y no del otro, y me impongo a fuerza de textos y versículos, y tú te rindes ante mí aunque se te esté quitando tu derecho, ¿cómo quedaré yo ante el Señor de los mundos (glorificado sea)? Y si engaño a alguien para sacar de él un beneficio, dinero o algo material, y me impongo a él con los textos del Corán, la Sunna del Profeta, los actos de los compañeros y la guía de los predecesores (salaf), ¿dónde quedo yo ante esos conocimientos, que he moldeado para llegar a un fin? Te he prohibido gastar tu dinero en un soborno para conseguir lo que no te corresponde; ¿no debería, con más razón, prohibirme a mí mismo poner los versículos donde no corresponden para conseguir un beneficio material?
+
+### Cuatro dones divinos
+
+El Profeta ﷺ dijo que los pies del siervo no se moverán el Día de la Resurrección hasta que se le pregunte por cuatro cosas: por su vida, en qué la consumió; por su conocimiento, qué hizo con él; por su dinero, de dónde lo ganó y en qué lo gastó; y por su cuerpo, en qué lo desgastó.[^1] Son cuatro dones divinos que Dios ha dado a este ser humano, y su Señor le preguntará por cada uno de ellos en concreto.
+
+¿Y qué hay del primero, su vida, en qué la consumió? Consumir la vida: ¿qué objetivo te fijaste desde el principio? ¿Qué quieres llegar a ser al final? ¿Ingeniero, médico o shaykh? Y luego, por su conocimiento; porque, con la ignorancia, la vida no tiene peso ni existencia: la vida del ignorante no cuenta, como si nunca hubiera venido al mundo. La vida solo cuenta para quien tiene conocimiento, con el que después conseguirá el dinero; el dinero acaba llegando de todos modos.
+
+### El conocimiento no se cuenta
+
+Fíjate en la diferencia entre las dos expresiones: por su conocimiento, «qué hizo con él», y no dijo más. En cambio, del dinero: «de dónde lo ganó y en qué lo gastó», con detalle. ¿Sabes por qué? Porque el dinero se cuenta: ¿cuánto has traído hoy? ¿Cuánto ganaste? ¿O hemos perdido hoy? Es un número, y al final del día pones los ingresos y los gastos y te sale una cifra. El conocimiento, en cambio, no se cuenta; no puedes contarlo. Puede que vayamos andando juntos, tú al lado del sabio, los dos callados sin decir nada, y aprendas la calma y el sosiego. O puede que nos sentemos a hablar de un tema y aprendas de lo que cuento lecciones que yo quizá no pretendía, porque los pensamientos que te vienen a la mente pueden ir más allá de las palabras que digo: cuento una historia y a ti te viene una escena de hace cincuenta años, recuerdas, comparas y dices: «Sin duda el Shaykh quiere decir tal cosa», aunque yo no quisiera decir eso.
+
+Por eso, cuando el Profeta ﷺ habló del conocimiento, no dijo «de dónde lo adquirió y en qué lo gastó», sino «qué hizo con él». Ya hablamos antes de la diferencia entre hacer (fiʿl), obrar (ʿamal) y fabricar (sunʿ), y dijimos que el «hacer» puede ser espontáneo, algo que sale de ti de forma natural, como cuando bebes agua o respiras. Es como si el conocimiento fuera vida, y no una simple tarea que se ejecuta: quien lo tiene lo vive con su sabiduría, su delicadeza, su perdón, su firmeza, su fuerza, su buen proceder y su agilidad mental; y ese es el verdadero logro en el mundo de la vida. Por eso, cuando se describió al Profeta ﷺ, no se le describió como un sabio, sino que se dijo: era un Corán que camina; un Corán que se mueve.
+
+### La gente fuera de su lugar
+
+Uno de los males que existen, y por el que se han multiplicado las malas obras de algunas personas de conocimiento, es que se ha puesto a la gente fuera de su lugar. Imagina a un farmacéutico o un químico que mezcla esto con aquello y te saca un medicamento. Luego recita dos versículos bien recitados, y le dicen: «Ponte delante en el mihrab (al-qibla); tienes una voz muy bonita; sé el imam. Tenemos un trabajo fácil y bien pagado que nos saca un poco del apuro y nos ayuda a ir tirando hasta que encontremos otro trabajo». Pero no encuentra otro trabajo, y se queda, día tras día. Entra alguien a la oración del magrib (la puesta del sol), por ejemplo, y encuentra a uno de pie en el mihrab: «Poneos rectos, que Dios tenga misericordia de vosotros». «¿Quién es este?». «El imam». Dice el takbir y rezan detrás de él; luego dice el saludo final y se acaba la oración. No saben si tiene un diploma de agricultura, si es ingeniero o si es de medicina. Y si el imam farmacéutico, médico o ingeniero se vuelve hacia ellos y les dice: «Temed a Dios y buscad el sustento con mesura», dicen: «Ma sha Allah, a sus órdenes, imam; lo que usted mande». Y nuestro amigo sigue adelante con ello, y acaba no siendo el «imam de los dos santuarios» (Imam al-Haramayn), sino el imam de todas las cosas prohibidas (al-hurumat) que hay en el mundo (lo dice en broma).
+
+Así se mete en el asunto quien no tiene nada que ver con él, sin ser especialista. En medicina, por ejemplo, hay diferencia entre el médico general y el especialista: el médico general te da una receta general y luego te remite al especialista, aunque entienda del tema, porque no quiere cargar con la responsabilidad. Entre nosotros, en cambio, cualquiera que sube al púlpito y dice dos palabras emite fatwas y juzga a la gente, pone las cosas en su lugar o fuera de él, lo mezcla todo, y da igual: no es especialista ni sabe nada.
+
+### No se nos educó para ser predicadores
+
+Otra de las cosas que han contribuido a que aparezcan muchos problemas entre algunos predicadores (duʿat) o personas vinculadas a la predicación (daʿwa) es que no se nos educó desde el principio para ser predicadores; el tema de la predicación llegó al final. Hablemos de mi generación, por ejemplo: entramos en la crisis cuando estábamos en secundaria. «¿Qué quieres ser?». «Quiero ser médico, o ingeniero». Había muy pocos que dijeran: «Quiero ser shaykh». Y quien se educaba para ser shaykh tenía como objetivo, desde el principio, ser imam. Le dices: «¿Cuánto gana un imam si trabaja?». Y te dice: «No importa; yo quiero ser imam». ¿Y cuántos salieron así? Nosotros, cuando nos educaron, nos educaron para ser como el común de la gente; no nos educaron para ser predicadores. La predicación llegó tarde, y después nos dimos cuenta del valor y la importancia de este trabajo y de la recompensa de quienes lo hacen; la visión empezó a aclararse y las cosas a ir por sus cauces, si Dios quiere, cauces naturales, como Dios (bendito y exaltado sea) quiere.
+
+Pero piensa en cuando vas a plantar algo y te dicen: «Esta planta necesita arena de tal tipo». Y nos ponemos a buscar esa arena, porque este árbol solo crece en esa arena o en ese barro. Y si lo plantamos fuera de su suelo, unos crecen sanos y otros salen inservibles, porque no es su suelo. Del mismo modo, necesitamos preparar el suelo del que salga un predicador capaz de cargar con la responsabilidad, que aguante el calor del sol, que aguante las ráfagas del viento y que aguante las consecuencias de esta predicación por todos sus lados.
+
+### Con qué terminó la reflexión
+
+Oh, Dios, te pedimos estar a la altura de lo que esperas de nosotros, ya que pusiste en nosotros Tu mensaje. Y te pedimos, Señor nuestro, que nos salves de todo mal que nos rodee, que nos perdones todo tropiezo y que sigas cubriéndonos mientras vivamos. Oh, Dios, guárdanos en la verdad y con la verdad, y haznos dignos de llevar la responsabilidad de esta predicación. Oh, Dios, te pedimos que lo que has depositado en nuestros corazones y en nuestras mentes sea testigo a nuestro favor ante Ti el Día de la Resurrección, y no testigo en contra nuestra. Oh, Dios, nos refugiamos en Ti de ser motivo de sospecha; haz que ayudemos a los rectos de entre Tus siervos mientras vivamos, y sácanos de este mundo a salvo, por misericordia y complacencia Tuyas, oh, Señor de los mundos. Y que Dios bendiga y dé paz a nuestro Profeta Muhammad, a su familia y a sus compañeros, con abundante paz.
+
+---
+[^1]: Verificación del editor: el hadiz lo transmitieron at-Tirmidhi y otros, del hadiz de Abu Barza al-Aslami (Dios esté complacido con él). El orador lo citó según su sentido, por eso no se ha puesto entre comillas.
