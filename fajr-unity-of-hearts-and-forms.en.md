@@ -17,17 +17,17 @@ Then he recalls Allah's prohibition of division: ﴿وَلَا تَكُونُو�
 
 ### The Schools of Law and Bad Classification
 
-He refers to the schools of law: the Ḥanafīs, Shāfiʿīs, Mālikīs and Ḥanbalīs, and that they are schools, then he recounts, in the tone of one who objects, how people are put out of the religion with one stroke: these are Ashʿarīs, unbelievers, and these are Wahhābīs, and these are Muʿtazilites, “get out”, and so the whole religion goes outside.
+He mentions the schools of law, the Ḥanafīs, Shāfiʿīs, Mālikīs and Ḥanbalīs, and notes that they are simply schools. Then, in a tone of protest, he describes how people are thrown out of the religion at one stroke: these are Ashʿarīs, unbelievers; these are Wahhābīs; these are Muʿtazilites; “get out!” And so the whole religion ends up outside.
 
 ### So Fear Me
 
-Then he pauses at His saying, Exalted is He: ﴿وَأَنَا رَبُّكُمْ فَاتَّقُونِ﴾ (“and I am your Lord, so fear Me”)[^5], and he explains that taqwā has its place in the heart, and that worship includes the heart and the body.
+Then he pauses at His saying, Exalted is He: ﴿وَأَنَا رَبُّكُمْ فَاتَّقُونِ﴾ (“and I am your Lord, so fear Me”)[^5], and he explains that taqwā (God-consciousness) has its seat in the heart, and that worship involves both the heart and the body.
 
-Then he says: It is as though the Lord of the worlds, glory be to Him, wanted to keep our unity for us, hearts and forms. Our Lord wanted us to be one Ummah, hearts and forms, and although none but its Lord looks into the heart, our Lord wanted us to be united inwardly and outwardly, so no disintegration, no scattering, and no fanatical sectarianism.
+Then he says: It is as though the Lord of the worlds, glory be to Him, wanted to preserve our unity, in hearts and in outward forms. Our Lord wanted us to be one Ummah in hearts and in forms. Although no one but its Lord sees into the heart, our Lord wanted us united inwardly and outwardly: no breaking apart, no scattering, and no fanatical sectarianism.
 
 ### The Supplication
 
-I ask Allah, Blessed and Exalted, to keep for us the harmony of hearts, to preserve for us the conscience of faith, and to keep us firm upon a unity with which we meet Him on the Day of Resurrection ﴿إِخْوَانًا عَلَىٰ سُرُرٍ مُّتَقَابِلِينَ﴾ (“as brothers, on couches facing one another”)[^6]. I ask Him not to scatter our gathering, not to divide our word, not to disperse our resolve, and not to fragment our determination. I ask Allah, the Most High, the Almighty, to keep for us understanding minds, united hearts and neighboring bodies, and to keep for us the intention of leaving this world safe so that we may be before Him with pure oneness devoted to Him, Mighty and Majestic, and with sincere deeds and sincere intentions. O Allah, amen, O Lord of the worlds.
+I ask Allah, Blessed and Exalted, to keep our hearts in harmony, to preserve the living sense of faith within us, and to keep us firm upon a unity with which we meet Him on the Day of Resurrection ﴿إِخْوَانًا عَلَىٰ سُرُرٍ مُّتَقَابِلِينَ﴾ (“as brothers, on couches facing one another”)[^6]. I ask Him not to break up our gathering, divide our word, scatter our resolve or splinter our determination. I ask Allah, the Most High, the Almighty, to keep our minds understanding, our hearts bound together and our bodies side by side, and to keep alive in us the intention of leaving this world safely, so that we may stand before Him with pure tawḥīd (belief in His oneness) devoted to Him, Mighty and Majestic, and with true deeds and sincere intentions. O Allah, amen, O Lord of the worlds.
 
 ---
 [^1]: Editor's documentation: Sūrat Āl ʿImrān, verse 103.

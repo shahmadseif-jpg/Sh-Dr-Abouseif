@@ -9,9 +9,9 @@ readingMinutes: 2
 > Occasion: Transcription of a Fajr khatira delivered on 19 August 2026   
 > Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=9tuPVpgD4Jk)
 
-We open with a supplication: that Allah protect us from all evil, immediate and delayed; keep our hearts and consciences sound; preserve for us the health of our eyes and our insight; make us firm with the firm word in the life of this world and in the hereafter and on the day the witnesses arise; not leave us to ourselves or to any of His creation for the blink of an eye or less; make what has been written for us of the Qur'an in this world the immediate glad tidings for us; and accept our striving and make us among the accepted before Him.
+We open with a supplication: that Allah protect us from all evil, immediate and delayed; keep our hearts and consciences sound; preserve for us the health of our eyes and our insight; make us firm with the firm word in the life of this world, in the hereafter, and on the day the witnesses stand; not leave us to ourselves or to any of His creation for the blink of an eye or less; make the share of the Qur'an written for us in this world our immediate glad tidings; and accept our striving and make us among those accepted before Him.
 
-Then Dr. Ahmed said that, within the frame of the Qur'anic formation of the human being, he was pausing at the words of Allah, glory be to Him, the Exalted:
+Then Dr. Ahmed said that, as part of the theme of how the Qur'an shapes the human being, he would pause at the words of Allah, glory be to Him, the Exalted:
 
 ﴿مَنْ كَانَ يُرِيدُ الْعَاجِلَةَ عَجَّلْنَا لَهُ فِيهَا مَا نَشَاءُ لِمَنْ نُرِيدُ ثُمَّ جَعَلْنَا لَهُ جَهَنَّمَ يَصْلَاهَا مَذْمُومًا مَدْحُورًا﴾ (Whoever desires the immediate, We hasten for him in it whatever We will for whom We intend; then We have made for him Hell, which he will enter, condemned and rejected)[^1]
 
@@ -19,13 +19,13 @@ and after it:
 
 ﴿وَمَنْ أَرَادَ الْآخِرَةَ وَسَعَىٰ لَهَا سَعْيَهَا وَهُوَ مُؤْمِنٌ فَأُولَٰئِكَ كَانَ سَعْيُهُمْ مَشْكُورًا﴾ (And whoever desires the hereafter and strives for it as it deserves, while he is a believer, it is those whose striving is appreciated)[^2]
 
-He commented on the first by saying: «من كان يريد العاجلة» ("whoever desires the immediate"), that is, haste: take, move on, go. Whoever desires the immediate takes it and goes. As for those who desired the hereafter and strove for it as it deserves while believers, their striving is appreciated.
+He commented on the first verse: «من كان يريد العاجلة» ("whoever desires the immediate") means haste: take it, move on, go. Whoever desires the immediate takes it and goes. As for those who desired the hereafter and strove for it as it deserves while believers, their striving is appreciated.
 
 Then he mentioned the words of Allah, glory be to Him: ﴿كُلًّا نُمِدُّ هَٰؤُلَاءِ وَهَٰؤُلَاءِ مِنْ عَطَاءِ رَبِّكَ﴾ (To each We extend, to these and to those, from the bounty of your Lord),[^3] and then referred to a ḥadīth of the Prophet ﷺ.
 
 He concluded by saying: O Allah, amen, O Lord of the worlds.
 
 ---
-[^1]: Editor's documentation: al-Isrāʾ: 18. The speaker completed the verse in this khatira
+[^1]: Editor's documentation: al-Isrāʾ: 18. The speaker completed the verse in this khatira.
 [^2]: Editor's documentation: al-Isrāʾ: 19.
 [^3]: Editor's documentation: al-Isrāʾ: 20.

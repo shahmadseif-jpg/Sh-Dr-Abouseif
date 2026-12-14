@@ -6,20 +6,20 @@ locale: "en"
 slug: "home-is-not-yours-comfort-zone"
 readingMinutes: 5
 ---
-> Occasion: transcript of an Isha reflection delivered on August 5, 2026.
+> Occasion: transcript of an Isha reflection delivered by Dr. Ahmed Mohamed Abouseif on August 5, 2026.  
 > Source: transcript of a recorded reflection by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=8ER0ufcj2MU)
 
 Last time we began talking about the comfort zone. Do you remember? Today we move to the place that is supposed to be the greatest comfort zone of all: home. It is a big subject, and we will come back to it more than once. Earlier we spoke about the family, and we have all met young people who describe home as the worst place there is.
 
 ### Why young people do not feel the weight of the home
 
-Often they do not carry any sense of responsibility, of fatherhood or motherhood, or of what it takes to run a house. Home is a guaranteed place to them. They do not think about consequences. If they leave a light on, they simply walk past it. They do not think about what is going on around them, because they feel they own the place by default. They never paid for it.
+Often they have no sense of responsibility, no sense of what fatherhood or motherhood means, or of what it takes to run a house. Home is a guaranteed place to them. They do not think about consequences. If they leave a light on, they simply walk past it. They do not think about what is going on around them, because they feel the place is theirs by default. After all, they never paid for it.
 
 But if we do not understand their mentality, we pile accusations on them: you did not do this, you made that mistake. I only want to share an experience here.
 
-How many of us have tried handing a child of fifteen or sixteen the responsibility for the home's expenses for one month? Say a fixed sum, whatever you can spare: it is in your hand, do what you like with it. I will take care of the main matters, the bills. I want the electricity to stay on. But for food, I did this myself once. In the first months we lost everything. We ate well up to the tenth of the month, and then the money was gone. I insisted on keeping to the same arrangement and did not add a cent until the end of the month. Everyone at home suffered, and they came to blame the one in charge. It did not matter whether it was my daughter or my son. I had told that child: this is your responsibility this month, take care of us, here is the money. Even if you lose it, we lose it together.
+How many of us have tried giving a son or daughter of fifteen or sixteen responsibility for the household expenses for one month? Say a fixed sum, whatever you can spare: here it is, do what you like with it. I will take care of the main things, meaning the bills. I want the electricity to stay on. But for food, I did this myself once. In the first months we lost everything. We ate well up to the tenth of the month, and then the money was gone. I insisted on keeping to the same arrangement and did not add a cent until the end of the month. Everyone at home suffered, and they ended up blaming the one in charge. It did not matter whether it was my daughter or my son. I had told that child: this is your responsibility this month, take care of us, here is the money. Even if you lose it, we lose it together.
 
-After a few months, alhamdulillah, I saw good results. I no longer found a single light left on, because that child knew he or she would be questioned: the electricity bill came this month with this amount, why? And they had to answer. Giving our children responsibility makes them feel that this is their home.
+After a few months, alhamdulillah, I saw good results. I no longer found a single light left on, because that son or daughter knew they would be asked: the electricity bill came this month with this amount, why? And they had to answer. Giving our children responsibility makes them feel that this is their home.
 
 ### "It is not your home"
 
@@ -37,8 +37,8 @@ The only thing I ask of myself and of everyone here is this: before saying somet
 
 ### Expectations, and duties before rights
 
-One of the main problems everywhere is a small word: expectation. What do you expect from the other side? Nobody thinks about what the other side expects from him. I expect my wife to cook, to prepare, to teach, to give a ride, and she does all of that. When she falls short in one of these things, I come asking why she did not do it. But I never ask myself why I did not do my part. Her expectation of me is to give and to provide whatever I have, and when I fall short she attacks me. Neither of us asks himself: what are my duties before my rights? Do you agree? Am I right in this? Small points, small issues, small words cause big problems, and sometimes they destroy homes.
+One of the main problems everywhere is a small word: expectation. What do you expect from the other side? Nobody thinks about what the other side expects from him. I expect my wife to cook, to prepare, to teach, to drive the children around, and she does all of that. When she falls short in one of these things, I come asking why she did not do it. But I never ask myself why I did not do my part. What she expects of me is to give and provide everything I have, and when I fall short she attacks me. Neither of us asks himself: what are my duties before my rights? Do you agree? Am I right in this? Small points, small issues, small words cause big problems, and sometimes they destroy homes.
 
 ### The question to take home
 
-Instead of being a comfort zone, a place of release where we say, "Alhamdulillah, I am back home," some of us say, "Oh my god, five minutes and I will be at home already." Which feeling do we need to have? How can we rebuild the relationship between us and the others at home? Think about that.
+Instead of being a comfort zone, a place of release where we say, "Alhamdulillah, I am back home," some of us say, "Oh God, five more minutes and I will be home." Which feeling do we need to have? How can we rebuild the relationship between us and the others at home? Think about that.

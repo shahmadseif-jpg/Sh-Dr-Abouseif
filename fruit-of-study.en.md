@@ -1,38 +1,38 @@
 ---
-title: "The Fruit of Studying the Qur'an upon the Basis of Objectives"
+title: "The Fruit of Studying the Qur'an by Its Objectives"
 locale: "en"
 slug: "fruit-of-study"
 ---
 
 *By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
-After the grounding, the history, the objectives, the figures, and the controls, it is fitting to ask the question of the beneficiary: what do I gain from reading the Qur'an upon the basis of its objectives? Knowledge that yields no action is deficient, and a method is measured only by its fruits. The fruits of objective-based study are many; we summarize the most prominent.
+We have covered the foundations, the history, the objectives, the leading scholars and the guidelines. Now it is fitting to ask the question anyone who wants to benefit would ask: what do I gain from reading the Qur'an by its objectives? Knowledge that does not bear fruit in action is lacking, and a method is judged by its fruits. The fruits of studying the Qur'an by its objectives are many; here is a summary of the most important.
 
 ## First: The Presence of the Heart in Recitation
 
-When the Muslim reads the verse searching for its objective, recitation is transformed from a swift passing over the letters into a living dialogue with the meaning; he asks himself at every verse: what does God want from me here? This question banishes heedlessness and brings humility, so the Qur'an becomes a discourse addressed to him, not a text recited about others. This is the reflection (tadabbur) for whose abandonment God reproached: "Then do they not reflect upon the Qur'an, or are there locks upon their hearts?" [Muḥammad: 24]. The search for the objective is one of the keys to these locks.
+When a Muslim reads a verse looking for its objective, recitation stops being a quick pass over the letters and becomes a living conversation with the meaning. At every verse he asks himself: what does God want from me here? This question drives away heedlessness and brings humility (khushūʿ). The Qur'an then becomes words addressed to him personally, not a text merely recited. This is the reflection (tadabbur) that God rebuked people for neglecting: ﴿أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا﴾ "Do they not reflect upon the Qur'an, or are there locks upon their hearts?" [Muḥammad 47:24]. Searching for the objective is one of the keys to these locks.
 
-## Second: Grasping Reality and Sound Application
+## Second: Understanding Reality and Applying the Text Well
 
-Knowledge of the objectives of the Qur'an grants its possessor the ability to apply the verses to newly arising events for which no specific text has come; whoever understands that the objective of a verse is the preservation of property, the safeguarding of honor, or the protection of the weak can put this objective to work in the novel cases and renewed questions of his age. Objectives are a bridge between the fixed, finite text and the changing, infinite reality; by them the Qur'an remains valid for every time and place, not a prisoner of a historical moment.
+Knowing the objectives of the Qur'an gives a person the ability to apply its verses to new situations that no specific text addresses. If you understand that the objective of a verse is to preserve property, protect honor or shield the weak, you can put that objective to work in the new cases and questions of your own time. The objectives are a bridge between the text, which is fixed and limited, and reality, which keeps changing without limit. Through them the Qur'an stays valid for every time and place, and is not a prisoner of one moment in history.
 
-## Third: Fortification Against Both Rigidity and Distortion
+## Third: Protection from Both Rigidity and Distortion
 
-Objective-based understanding is a double protection against two dangers that threaten the Ummah from two sides. It guards against the rigidity that stops at the apparent letter and so empties religion of its spirit and turns it into customs without effect; and it guards at the same time against the distortion that twists the necks of the texts in the name of progress and enlightenment. It joins reverence for the text and stopping at its limits with understanding its goal and spirit — neither the excess of the rigid nor the negligence of the unruly.
+Understanding the Qur'an by its objectives protects the Ummah from two dangers that threaten it from opposite sides. It guards against rigidity: stopping at the literal surface of the words, which empties religion of its spirit and turns it into habits without effect. At the same time, it guards against distortion: twisting the texts out of their meaning in the name of progress and enlightenment. It combines reverence for the text and respect for its limits with an understanding of its purpose and spirit. It avoids the excess of the hardliner and the laxity of the one who throws off all restraint.
 
-## Fourth: Unity of Conception and Linking the Particulars
+## Fourth: A Unified Picture and Connected Details
 
-Whoever studies the Qur'an by its objectives sees the verses as a single coherent edifice serving comprehensive goals, not scattered islands or dispersed rulings. A universal conception of the religion is ordered in his mind, in which every verse illuminates an aspect of the grand picture, so his certainty grows and his understanding coheres, and he is safe from the contradiction into which one who takes the verses scattered without a connector falls.
+Whoever studies the Qur'an by its objectives sees its verses as one solid, coherent building that serves overarching goals, not as scattered islands or loose rulings. A complete picture of the religion takes shape in his mind, and every verse lights up one part of that larger picture. His certainty grows stronger and his understanding holds together. He is also kept safe from the contradictions that trap anyone who takes the verses one by one, with nothing to connect them.
 
-## Fifth: Investing the Verse in Life
+## Fifth: Putting the Verse to Work in Life
 
-Reflect, for example, on the verses of inheritance; whoever stops at the figures and shares sees them as a dry calculation memorized for an exam, while whoever penetrates to their objectives — justice, the joining of kinship, the preservation of property within the family, and the protection of the weak such as the orphan and the female from loss — sees them as a profound wisdom that builds the family, safeguards its rights, and prevents dispute. And so in every chapter: from the narratives of the prophets to the parables of the Qur'an, the objective-based reader moves from memorizing the verse to benefiting from it and applying it to his reality.
+Take the verses on inheritance as an example. If you stop at the figures and shares, you see them as dry arithmetic to memorize for an exam. If you look deeper, to their objectives — justice, keeping family ties, keeping wealth within the family, and protecting the weak, such as orphans and women, from being left with nothing — you see profound wisdom that builds the family, protects its rights and prevents disputes. The same is true in every area, from the stories of the prophets to the parables of the Qur'an: a reader who looks for the objectives moves from memorizing a verse to benefiting from it and applying it to his own life.
 
-## Sixth: Revering the Qur'an and Deepening Love for It
+## Sixth: Revering the Qur'an and Loving It More Deeply
 
-A comprehensive fruit crowns all that preceded: whoever sees the wisdoms of the Qur'an and its profound goals grows in reverence for the speech of God, love for it, and trust in it; for it becomes unveiled to him that behind every command and prohibition is a mercy and an interest, that this Book commanded nothing except for the good of the human being, and forbade nothing except to repel a harm from him. So he reads it with a loving, reverent heart, not merely with a receiving intellect.
+One fruit gathers up and crowns all the others. Whoever sees the wisdom of the Qur'an and its far-reaching goals grows in reverence for the speech of God, in love for it and in trust in it. It becomes clear to him that behind every command and every prohibition there is mercy and benefit. This Book commanded nothing except for the good of the human being, and it forbade nothing except to keep harm away from him. So he reads it with a heart full of love and reverence, not merely with a mind that takes in information.
 
-This is followed by the eighth article: "A Behavioral Application: The Objectives of the Qur'an in Building the Conduct of the Individual."
+Next comes the eighth article: "A Behavioral Application: The Objectives of the Qur'an in Building the Conduct of the Individual."
 
-| A takeaway for life: Before you fold the muṣḥaf after your daily portion, stop at a verse and ask a single question: "What will I change in my day based on the objective of this verse?" If you leave every sitting of recitation with one small change, these changes accumulate until you build a life governed by the Qur'an, not merely adorned by its recitation. |
+| A takeaway for life: Before you close the muṣḥaf (your copy of the Qur'an) after your daily portion, stop at one verse and ask a single question: "What will I change in my day because of the objective of this verse?" If you come away from every session of recitation with one small change, these changes add up until you build a life governed by the Qur'an, not merely decorated by reciting it. |
 |---|
