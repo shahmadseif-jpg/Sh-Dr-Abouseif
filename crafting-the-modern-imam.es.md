@@ -109,7 +109,7 @@ Elegir entre estas dos opciones decidirá si la próxima generación musulmana e
 
 ---
 
-*Lo escribió el imam Dr. Ahmed Mohamed Ali Abouseif, doctor en Exégesis y Ciencias del Corán por la Universidad de al-Azhar, exdirector de la Dirección General de Orientación Religiosa del Ministerio de Awqaf (Asuntos Religiosos) de Egipto, y fundador y presidente de la Academia Americana de Imames en Plano (Texas).*
+*Lo escribió el imam Dr. Ahmed Mohamed Abouseif, doctor en Exégesis y Ciencias del Corán por la Universidad de al-Azhar, exdirector de la Dirección General de Orientación Religiosa del Ministerio de Awqaf (Asuntos Religiosos) de Egipto, y fundador y presidente de la Academia Americana de Imames en Plano (Texas).*
 
 *Segundo episodio de la serie «El imam en Occidente — una escuela para forjar al líder».*
 *Primer episodio: «De dirigir la oración a dirigir la comunidad».*
