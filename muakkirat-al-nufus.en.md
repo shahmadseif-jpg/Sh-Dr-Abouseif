@@ -130,7 +130,7 @@ Not every silence is coldness. Not every forgetting is neglect. Not every disagr
 
 ### 5. Expecting People to Repay Every Kindness
 
-One hidden thing that clouds the soul is when a person does good to others and then stays attached to what he expects from them in return.
+One hidden source of cloudiness is when a person does good to others and then stays attached to what he expects from them in return.
 
 If he does not get the thanks he expected, his joy in giving turns bitter. He may even regret a good deed he did, not because the deed was bad, but because the person he helped did not give him what he hoped for.
 
@@ -147,9 +147,9 @@ No one's ingratitude can take from you the value of a kindness you did for the s
 
 ### 6. Leaving Every Door of the Soul Open to Whatever Comes
 
-A person no longer needs to leave his house to receive news of the world, scenes of its conflicts, and its places of unrest, more than earlier generations received in weeks and months.
+A person no longer needs to leave his house to take in more news of the world, more scenes of its conflicts and its trouble spots, than earlier generations took in over weeks and months.
 
-In a single hour, the soul now takes in pictures of tragedies, all kinds of disputes, scenes of luxury, idle talk, and quarrels that have nothing to do with any of his own responsibilities.
+In a single hour, the soul now takes in pictures of tragedies, all kinds of disputes, scenes of luxury, idle talk, and quarrels that have nothing to do with anything he is responsible for.
 
 Then he gets up from his seat carrying worries, agitation, and comparisons he was not carrying when he sat down.
 
@@ -194,7 +194,7 @@ This does not mean that every distress or emotional disturbance comes from a sin
 
 A passing word can stir in a person far more anger than the word deserves. A small incident can bring him so much pain that those who saw it are surprised.
 
-Perhaps the reason, at times, is that what came into the soul did not create all that turmoil. It only stirred up what had already built up inside it.
+Sometimes the reason may be that what came into the soul did not create all that turmoil. It only stirred up what had already built up inside it.
 
 When a small pebble falls into water full of sediment, it stirs up more mud than its own size. Some situations in life are like that: they do not create the cloudiness we see after them; they only reveal what had settled deep in the soul.
 

@@ -116,7 +116,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 27,
     title: {
       ar: 'المراودة في القرآن',
-      en: 'Murāwadah in the Qurʾan: Drawing a Person Away from Himself',
+      en: 'Murāwadah in the Qur\'an',
       es: 'La murāwadah en el Corán: apartar a una persona de sí misma',
       ur: 'قرآن میں مراودت: انسان کو اس کی اپنی ذات سے کھینچ نکالنے کی کوشش',
     },
@@ -128,7 +128,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'المراودة، ذلك اللفظ الذي ارتبط في الأذهان بمشهدٍ واحد، والقرآن يستعمله في بنيةٍ لغوية دقيقة تكشف حقيقته…',
-      en: 'A Qurʾanic study of murāwadah, tracing its occurrences, its linguistic root and the structure of «drawing him away from himself» through the story of Yusuf.',
+      en: 'Murāwadah is a word tied in people\'s minds to a single scene, yet the Qur\'an uses it in a precise linguistic structure that reveals what it really is…',
       es: 'La murāwadah: una palabra que en la mente de muchos quedó ligada a una sola escena, pero que el Corán emplea en una estructura lingüística precisa que revela su verdadero sentido…',
       ur: 'مراودت، وہ لفظ جو ذہنوں میں ایک ہی منظر سے جڑ گیا ہے، جبکہ قرآن اسے ایک باریک لغوی ساخت میں استعمال کرتا ہے جو اس کی حقیقت کھول دیتی ہے…',
     },
@@ -190,7 +190,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 29,
     title: {
       ar: 'النفس الأمّارة بالسوء في القرآن',
-      en: 'The Self That Commands Evil in the Qurʾan',
+      en: 'The Self That Commands Evil in the Qur\'an',
       es: 'El nafs que ordena el mal en el Corán',
       ur: 'قرآن میں نفسِ امّارہ بالسوء',
     },
@@ -202,7 +202,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'النفس الأمّارة، وصفٌ ورد في القرآن مرةً واحدة ثم صار عنواناً لأحد أبواب التزكية…',
-      en: 'A Qurʾanic study of the commanding self (al-nafs al-ammārah), the single verse in which it appears and its place among the stations of the self.',
+      en: 'The self that commands evil (al-nafs al-ammārah): a description that occurs only once in the Qur\'an, yet became the title of one of the chapters of spiritual purification (tazkiyah)…',
       es: 'El alma que ordena el mal (al-nafs al-ammārah): una descripción que aparece una sola vez en el Corán y que luego dio nombre a uno de los capítulos de la purificación del alma (tazkiya)…',
       ur: 'نفسِ امّارہ: ایک ایسا وصف جو قرآن میں ایک ہی بار آیا، پھر تزکیہ کے ابواب میں سے ایک باب کا عنوان بن گیا…',
     },
@@ -227,19 +227,19 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 30,
     title: {
       ar: 'التمكين في القرآن',
-      en: 'Tamkīn in the Qurʾan: Empowerment After Trial',
+      en: 'Tamkīn in the Qur\'an',
       es: 'El tamkīn en el Corán',
       ur: 'قرآن میں تمکین',
     },
     subtitle: {
       ar: 'قدرةٌ تأتي بعد الابتلاء وتُسأل عن الأمانة',
-      en: 'Power That Comes After Trial and Is Held to Account',
+      en: 'Power That Comes After Trial and Is Answered for as a Trust',
       es: 'Un poder que llega tras la prueba y del que se pide cuenta como depósito de confianza',
       ur: 'ایسی قدرت جو آزمائش کے بعد آتی ہے اور جس سے امانت کے بارے میں پوچھا جاتا ہے',
     },
     excerpt: {
       ar: 'التمكين، لفظٌ يُنسب إلى الله أولاً ثم يُقاس به أمر الدول والأفراد، وقصة يوسف أجلى نماذجه…',
-      en: 'A Qurʾanic study of tamkīn (empowerment): its occurrences, its conditions and its Yusufian model.',
+      en: 'Tamkīn (empowerment) is a term attributed first to God and then used as the measure for the affairs of states and individuals, and the story of Yūsuf is its clearest model…',
       es: 'El tamkīn (afianzamiento): un término que se atribuye primero a Dios y con el que luego se mide la situación de los Estados y de las personas; y la historia de Yūsuf es su ejemplo más claro…',
       ur: 'تمکین ایک ایسا لفظ ہے جو پہلے اللہ کی طرف منسوب ہوتا ہے، پھر اسی سے ریاستوں اور افراد کے معاملے کو پرکھا جاتا ہے، اور قصۂ یوسف اس کا سب سے واضح نمونہ ہے…',
     },
@@ -264,7 +264,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 31,
     title: {
       ar: 'التأويل في القرآن',
-      en: 'Taʾwīl in the Qurʾan: What Things Return To',
+      en: 'Taʾwīl in the Qur\'an',
       es: 'El taʾwīl en el Corán',
       ur: 'قرآن میں تاویل',
     },
@@ -276,7 +276,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'التأويل، مصطلحٌ ثماني مرّاته السبع عشرة في سورة يوسف، ومعناه القرآني غير معناه عند المتأخرين…',
-      en: 'A Qurʾanic study of taʾwīl across its seventeen occurrences, eight of them in Surat Yusuf, and its difference from the later technical sense.',
+      en: 'Taʾwīl: a term that occurs seventeen times in the Qur\'an, eight of them in Sūrat Yūsuf, and whose Qur\'anic meaning is not the meaning it came to have among later scholars…',
       es: 'El taʾwīl: un término que aparece diecisiete veces en el Corán, ocho de ellas en la sura de Yūsuf, y cuyo sentido coránico no es el que le dieron los autores posteriores…',
       ur: 'تاویل ایک ایسی اصطلاح ہے جو قرآن میں سترہ بار آئی ہے، جن میں سے آٹھ بار سورۂ یوسف میں، اور اس کا قرآنی معنی متاخرین کے ہاں اس کے معنی سے مختلف ہے…',
     },
@@ -338,19 +338,19 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 33,
     title: {
       ar: 'الرجاء في القرآن',
-      en: 'Rajāʾ in the Qurʾan: The Ease of God and the Negation of Despair',
+      en: 'Hope in the Qur\'an',
       es: 'La esperanza (rajāʾ) en el Corán',
       ur: 'قرآن میں رجاء',
     },
     subtitle: {
       ar: 'روحُ الله ونفيُ اليأس',
-      en: 'The Ease of God and the Negation of Despair',
+      en: 'The Rawḥ (Relief) of God and the Negation of Despair',
       es: 'el alivio de Dios y la negación de la desesperanza',
       ur: 'رَوحِ الٰہی اور یاس کی نفی',
     },
     excerpt: {
       ar: 'الرجاء، ومفهومه في سورة يوسف يظهر بنقيضه اللفظي وبعبارة «روح الله»، ولا يفارق العمل والخوف…',
-      en: 'A Qurʾanic study of hope (rajāʾ) as read through Yaʿqub’s counsel, «do not despair of the ease of God», and its pairing with action and fear.',
+      en: 'Hope (rajāʾ): in Sūrat Yūsuf the concept shows itself through its opposite in wording (despair) and through the phrase «روح الله» (rawḥ Allāh, the relief that comes from God), and it is never separate from action and fear…',
       es: 'La esperanza (rajāʾ): su concepto aparece en la sura Yūsuf por su opuesto léxico y por la expresión «el alivio (rawḥ) de Dios», y no se separa de la acción ni del temor…',
       ur: 'رجاء (امید): سورۂ یوسف میں اس کا مفہوم اپنی لفظی ضد (یاس) اور «رَوحِ اللہ» کی تعبیر سے سامنے آتا ہے، اور یہ عمل اور خوف سے جدا نہیں ہوتی…',
     },
@@ -375,19 +375,19 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 34,
     title: {
       ar: 'اللطف الإلهي في القرآن',
-      en: 'Divine Luṭf in the Qurʾan: Gentle, Hidden Planning',
+      en: 'Divine Subtlety (Luṭf) in the Qur\'an',
       es: 'El luṭf divino en el Corán: una planificación sutil y oculta',
       ur: 'قرآن میں لطفِ الٰہی: ایک مخفی تدبیر جو اپنی منزل کو پہنچتی ہے',
     },
     subtitle: {
       ar: 'تدبيرٌ خفيّ يبلغ غايته',
-      en: 'Gentle, Hidden Planning That Reaches Its End',
+      en: 'A Hidden Plan That Reaches Its Goal',
       es: 'una planificación sutil y oculta que alcanza su fin',
       ur: 'ایک مخفی تدبیر جو اپنی منزل کو پہنچتی ہے',
     },
     excerpt: {
       ar: 'اللطف، اسمٌ حسنى ختم به يوسف قصّته، ومعناه دقة العلم ورفق التدبير…',
-      en: 'A Qurʾanic study of the divine name al-Laṭīf and Yusuf’s closing words, «my Lord is subtle in what He wills».',
+      en: 'Al-Laṭīf (the Subtle) is one of the Beautiful Names, and the one with which Yūsuf closed his story. It means precise knowledge and the gentle arranging of affairs…',
       es: 'El luṭf (la sutileza divina): un Nombre hermoso de Dios con el que Yūsuf cerró su historia, y que significa la precisión del conocimiento y la suavidad del designio…',
       ur: 'اللطیف، ایک اسمِ حسنیٰ جس پر یوسفؑ نے اپنا قصہ ختم کیا، اور اس کا مطلب ہے علم کی باریکی اور تدبیر کی نرمی…',
     },
@@ -486,7 +486,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 26,
     title: {
       ar: 'اليقين في القرآن',
-      en: 'Yaqīn in the Qurʾan: From Knowledge to Sight to Truth',
+      en: 'Certainty (Yaqīn) in the Qur\'an',
       es: 'El yaqīn en el Corán',
       ur: 'قرآن میں یقین',
     },
@@ -498,7 +498,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'اليقين، ذلك اللفظ الذي يحسبه كثيرون حالةً واحدةً لا تتجزّأ، والقرآن يصفه درجاتٍ متتالية…',
-      en: 'A Qurʾanic study tracing yaqīn (certainty) from its linguistic root to its threefold epistemic structure and its bearing on the steadiness of the heart.',
+      en: 'Yaqīn (certainty): a word that many take to be one indivisible state, while the Qur\'an describes it as successive degrees…',
       es: 'El yaqīn (la certeza): una palabra que muchos toman por un estado único e indivisible, mientras que el Corán la describe como grados sucesivos…',
       ur: 'یقین ایک ایسا لفظ ہے جسے بہت سے لوگ ایک ایسی کیفیت سمجھتے ہیں جس کے حصے نہیں ہوتے، جبکہ قرآن اسے پے در پے درجوں کی صورت میں بیان کرتا ہے…',
     },
@@ -529,7 +529,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'ليس الدين بطاقةَ هويّةٍ نُبرزها عند الجدل، ولا شعارًا نرفعه في مواسم الحماسة؛ بل عهدٌ بين العبد وربّه، ومنهجٌ يوجّه حياته، ورسالةٌ يتحمّل مسؤولية تمثيلها. قراءةٌ في أمانة الدين بين شرف الانتماء وتكليف الحفظ والبلاغ، من تضحيات الأنبياء والصحابة إلى مسؤولية المسلم والداعية والمؤسسة في زمن الكلمة التي لا تموت.',
-      en: 'Faith is not an identity card we produce in an argument, nor a slogan we raise in moments of fervor. It is a covenant between a servant and his Lord, a way of life, and a message he bears the responsibility of representing. A reflection on the trust of faith—from the sacrifices of the prophets and Companions to the responsibility of the Muslim, the caller, and the institution in an age when words do not die.',
+      en: 'Faith is not an identity card we produce in an argument, nor a slogan we raise in moments of fervor. It is a covenant between a servant and his Lord, a way of life that directs him, and a message he bears the responsibility of representing. A reflection on the trust of faith, between the honor of belonging and the charge of safeguarding and conveying it: from the sacrifices of the prophets and Companions to the responsibility of the Muslim, the caller, and the institution in an age when words do not die.',
       es: 'La fe no es una tarjeta de identidad que exhibimos en una disputa, ni una consigna que alzamos en momentos de entusiasmo. Es un pacto entre el siervo y su Señor, un camino de vida y un mensaje cuya representación asume como responsabilidad. Una reflexión sobre la encomienda de la fe, desde los sacrificios de los profetas y los Compañeros hasta la responsabilidad del musulmán, el predicador y la institución en el tiempo de la palabra que no muere.',
       ur: 'دین کوئی شناختی کارڈ نہیں جسے ہم بحث کے وقت دکھا دیں، نہ کوئی نعرہ جسے جوش کے موسم میں بلند کریں؛ بلکہ بندے اور اس کے رب کے درمیان عہد، زندگی کا منہج، اور ایسا پیغام ہے جس کی نمائندگی کی ذمہ داری انسان اٹھاتا ہے۔ نسبت کے شرف اور حفاظت و ابلاغ کی ذمہ داری کے درمیان دین کی امانت پر ایک نظر: انبیاء و صحابہ کی قربانیوں سے لے کر، اس زمانے میں جس میں لفظ مرتا نہیں، مسلمان، داعی اور ادارے کی ذمہ داری تک۔',
     },
@@ -792,7 +792,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 6,
     title: {
       ar: 'الصدق في القرآن',
-      en: 'Ṣidq in the Qurʾan',
+      en: 'Ṣidq in the Qur\'an',
       es: 'El ṣidq en el Corán',
       ur: 'قرآن کریم میں صِدق',
     },
@@ -804,7 +804,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'في غزوة الأحزاب، حين أطبق التحالف المشرك على المدينة من كل جهة حتى زاغت الأبصار وبلغت القلوب الحناجر، وقال المنافقون وأصحاب القلوب المريضة: ﴿مَا وَعَدَنَا اللَّهُ وَرَسُولُهُ إِلَّا غُرُورًا﴾، كان في…',
-      en: 'In the Battle of the Confederates (al-Aḥzāb), when the idolatrous alliance closed in upon Madīnah from every side until the eyes swerved and the hearts reached the throats, and the hypocrites and…',
+      en: 'In the Battle of the Confederates (al-Aḥzāb), when the idolatrous alliance closed in on Madīnah from every side until eyes grew wild and hearts reached the throats, and the hypocrites and…',
       es: 'En la batalla de los Coligados (al-Aḥzāb), cuando la alianza idólatra cercó Medina por todos lados hasta que las miradas se desviaron y los corazones llegaron a las gargantas, y los hipócritas y…',
       ur: 'غزوۂ احزاب میں جب مشرکین کا اتحاد مدینہ منورہ کو ہر طرف سے گھیر چکا تھا، یہاں تک کہ آنکھیں پتھرا گئیں اور دل حلق تک آ پہنچے، اور منافقین اور جن کے دلوں میں بیماری تھی انہوں نے کہا: "اللہ اور اس کے…',
     },
@@ -866,7 +866,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 8,
     title: {
       ar: 'الصبر في القرآن',
-      en: 'Ṣabr in the Qurʾan',
+      en: 'Ṣabr in the Qur\'an',
       es: 'El ṣabr en el Corán',
       ur: 'قرآن کریم میں صبر',
     },
@@ -903,7 +903,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 9,
     title: {
       ar: 'الشكر في القرآن',
-      en: 'Shukr in the Qurʾan',
+      en: 'Shukr in the Qur\'an',
       es: 'El shukr en el Corán',
       ur: 'قرآن کریم میں شکر',
     },
@@ -977,7 +977,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 11,
     title: {
       ar: 'الرضا في القرآن',
-      en: 'Riḍā in the Qurʾan',
+      en: 'Riḍā in the Qur\'an',
       es: 'El riḍā en el Corán',
       ur: 'قرآن میں رضا',
     },
@@ -989,7 +989,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'يصف القرآن لحظة عبور النفس إلى ربّها بمشهدٍ من أرقّ مشاهد القرآن: ﴿يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً﴾ (٨٩:٢٧-٢٨). نداءٌ لا يقول للنفس "عودي"…',
-      en: 'The Qurʾan describes the moment of the soul\'s passing over to its Lord in one of the most tender scenes of the Qurʾan: "O tranquil soul, return to your Lord, well-pleased and well-pleasing (rāḍiyatan…',
+      en: 'The Qur\'an describes the moment the soul crosses over to its Lord in one of its most tender scenes: ﴿يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً﴾ — "O tranquil soul, return to your Lord, well-pleased and well-pleasing" (89:27-28). A call that does not say to the soul merely "come back"…',
       es: 'El Corán describe el paso del alma hacia su Señor con una de sus escenas más tiernas: «¡Oh alma sosegada, vuelve a tu Señor, complacida con Él y objeto de Su complacencia (rāḍiyatan marḍiyyah)!» (89:27-28). Una llamada que no dice al alma simplemente «regresa»…',
       ur: 'قرآن کریم نفس کے اپنے رب کی طرف گزر جانے کے لمحے کو اپنے نہایت لطیف مناظر میں سے ایک میں بیان کرتا ہے: ﴿يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً﴾ (89:27-28)۔ یہ ایسی پکار ہے جو نفس سے صرف «عُودِي» (لوٹ آ) نہیں کہتی…',
     },
@@ -1014,7 +1014,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 12,
     title: {
       ar: 'السكينة في القرآن',
-      en: 'Sakīnah in the Qurʾan',
+      en: 'Sakīnah in the Qur\'an',
       es: 'La sakīna en el Corán',
       ur: 'قرآن کریم میں سکینہ',
     },
@@ -1051,7 +1051,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 13,
     title: {
       ar: 'الخشوع في القرآن',
-      en: 'Khushūʿ in the Qurʾan',
+      en: 'Khushūʿ in the Qur\'an',
       es: 'El jushūʿ en el Corán',
       ur: 'قرآن کریم میں خشوع',
     },
@@ -1063,7 +1063,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'يرسم القرآن مشهدًا افتراضيًّا مذهلًا لا نظير له في تصوير عظمة الوحي: ﴿لَوْ أَنْزَلْنَا هَٰذَا الْقُرْآنَ عَلَىٰ جَبَلٍ لَرَأَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ اللَّهِ﴾ (٥٩:٢١). جبلٌ راسخ،…',
-      en: 'The Qurʾan draws an astonishing hypothetical scene without parallel in depicting the greatness of revelation: "Had We sent down this Qurʾan upon a mountain, you would have seen it humbled (khāshiʿan)…',
+      en: 'The Qur\'an paints an astonishing imagined scene, unmatched as a picture of the greatness of revelation: ﴿لَوْ أَنْزَلْنَا هَٰذَا الْقُرْآنَ عَلَىٰ جَبَلٍ لَرَأَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ اللَّهِ﴾ (59:21), “Had We sent down this Qur\'an upon a mountain, you would have seen it humbled and split asunder from fear of God.” A firmly rooted mountain…',
       es: 'El Corán dibuja una escena hipotética asombrosa sin parangón en la representación de la grandeza de la revelación: «Si hubiéramos hecho descender este Corán sobre una montaña, la habrías visto…',
       ur: 'قرآن کریم وحی کی عظمت کو بیان کرنے میں ایک حیرت انگیز فرضی منظر پیش کرتا ہے جس کی کوئی نظیر نہیں: ﴿لَوْ أَنْزَلْنَا هَذَا الْقُرْآنَ عَلَى جَبَلٍ لَرَأَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ…',
     },
@@ -1199,7 +1199,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 17,
     title: {
       ar: 'الرحمة في القرآن',
-      en: 'Raḥmah in the Qurʾan',
+      en: 'Raḥmah in the Qur\'an',
       es: 'La raḥma en el Corán',
       ur: 'قرآن میں رحمت',
     },
@@ -1310,7 +1310,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 20,
     title: {
       ar: 'القسط والعدل في القرآن',
-      en: 'Qisṭ and ʿAdl in the Qurʾan',
+      en: 'Qisṭ and ʿAdl in the Qur\'an',
       es: 'El qisṭ y el ʿadl en el Corán',
       ur: 'قِسط اور عدل قرآن کریم میں',
     },
@@ -1347,19 +1347,19 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 21,
     title: {
       ar: 'الشورى في القرآن',
-      en: 'Shūrā in the Qurʾan',
+      en: 'Shūrā in the Qur\'an',
       es: 'La shūrā en el Corán',
       ur: 'قرآن کریم میں شوریٰ',
     },
     subtitle: {
       ar: 'استخراجُ الرأي لا استئذان',
-      en: 'Extracting the Opinion, Not a Formality',
+      en: 'Extracting the Opinion, Not Asking Leave',
       es: 'extraer la opinión, no pedir venia',
       ur: 'رائے حاصل کرنا، محض اجازت لینا نہیں',
     },
     excerpt: {
       ar: 'بعد محنة أُحُد، حين تسبّب خطأٌ من بعض المسلمين في نكسةٍ مؤلمة، لم يُوجِّه القرآن النبيّ ﷺ إلى تشديد القبضة أو الاستغناء عمّن أخطأ، بل إلى ما يبدو للوهلة الأولى مفاجئًا: ﴿فَاعْفُ عَنْهُمْ…',
-      en: 'After the trial of Uḥud, when an error by some of the Muslims caused a painful setback, the Qurʾan did not direct the Prophet ﷺ to tighten his grip or dispense with those who erred, but to what seems…',
+      en: 'After the trial of Uḥud, when an error by some of the Muslims caused a painful setback, the Qur\'an did not direct the Prophet ﷺ to tighten his grip or dispense with those who erred, but to what seems…',
       es: 'Tras la prueba de Uḥud, cuando un error de algunos de los musulmanes causó un revés doloroso, el Corán no dirigió al Profeta ﷺ a apretar su puño o prescindir de quienes erraron, sino a lo que parece…',
       ur: 'غزوۂ احد کی آزمائش کے بعد، جب بعض مسلمانوں کی ایک غلطی نے دردناک پسپائی کو جنم دیا، تو قرآن نے نبی ﷺ کو نہ گرفت سخت کرنے کی ہدایت دی اور نہ خطا کرنے والوں سے بے نیاز ہو جانے کی، بلکہ ایسی بات کی طرف متوجہ کیا جو پہلی نظر میں چونکا دیتی ہے: ﴿فَاعْفُ عَنْهُمْ…',
     },
@@ -1487,7 +1487,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'في كل أسبوع، ومع اقتراب ليلة الجمعة، يجلس آلاف الخطباء إلى مكاتبهم، يقلّبون الكتب، ويتصفحون المواقع، ويسألون إخوانهم، وسؤالٌ واحد يشغلهم جميعًا: «عن أي شيء أخطب هذه الجمعة؟». سؤالٌ يبدو في ظاهره…',
-      en: 'Every week, as the eve of Friday draws near, thousands of preachers sit at their desks, leafing through books, browsing websites, and asking their brethren — all preoccupied by a single question:…',
+      en: 'Every week, as the eve of Friday draws near, thousands of preachers sit at their desks, leafing through books, browsing websites and asking their colleagues, all preoccupied with a single question:…',
       es: 'Cada semana, al acercarse la víspera del viernes, miles de predicadores se sientan a sus escritorios, hojean libros, recorren sitios web y preguntan a sus hermanos, y una sola pregunta los ocupa a…',
       ur: 'ہر ہفتے، جمعے کی شام قریب آتے ہی، ہزاروں خطباء اپنی میزوں پر بیٹھتے ہیں، کتابیں پلٹتے ہیں، ویب سائٹس کھنگالتے ہیں، اور اپنے بھائیوں سے پوچھتے ہیں — سب ایک ہی سوال میں مشغول: "اس جمعے میں کس موضوع پر…',
     },
@@ -1515,13 +1515,13 @@ export const articlesMeta: ArticleMeta[] = [
     },
     subtitle: {
       ar: 'بين مَن يبحث عن عنوانٍ لجمعته، ومَن يحمل مشروعًا لصناعة إنسان',
-      en: 'Between the One Who Searches for a Friday Topic and the One Who Carries a Project for Building the Human',
+      en: 'Between the Preacher Who Hunts for a Friday Topic and the One Who Carries a Project to Shape People',
       es: "Entre quien busca un tema para el viernes y quien lleva un proyecto para construir al ser humano",
       ur: 'جمعے کا موضوع ڈھونڈنے والے اور انسان کی تعمیر کا منصوبہ رکھنے والے کے درمیان',
     },
     excerpt: {
       ar: 'الفرق شاسع بين خطيبٍ يبحث كل أسبوع عن «عنوان» يملأ به دقائق الخطبة، وخطيبٍ يحمل «مشروعًا» تكون كل خطبةٍ لبنةً في بنائه. الأول يسأل: ماذا أقول؟ والثاني يسأل: ماذا أصنع؟ هذه الحلقة الثالثة من «قَضايا الإمام» تكشف أزمة المنبر في فهم وظيفته، وترسم ثلاث درجات لمشروع صناعة الإنسان (الجزئية، الهوية، السلوك)، وتستأنس بالنموذج النبوي، ثم تقدِّم خمس خطوات عملية لتحويل المنبر من منصة إلقاءٍ إلى ورشة بناء.',
-      en: 'The gap is vast between a preacher who searches each week for a "topic" to fill the sermon\'s minutes, and a preacher who carries a "project" — one in which every sermon is a brick in a building. The first asks: What do I say? The second asks: What do I build? This third episode of "Issues of the Imam" exposes the pulpit\'s crisis of purpose, maps three degrees of the project for building the human (the trait, the identity, the conduct), draws on the Prophetic model, and offers five practical steps for turning the pulpit from a platform of delivery into a workshop of building.',
+      en: 'There is a vast gap between a preacher who looks each week for a "topic" to fill the minutes of the sermon and a preacher who carries a "project", in which every sermon is a brick in a building. The first asks: What do I say? The second asks: What do I build? This third episode of "Issues of the Imam" exposes a crisis in how the pulpit understands its purpose, sets out three degrees of the project to shape people (one trait, identity, behavior), draws on the Prophet\'s model, and offers five practical steps to turn the pulpit from a stage for speeches into a workshop for building.',
       es: "La distancia es enorme entre el predicador que busca cada semana un «tema» con el que llenar los minutos del sermón y el predicador que lleva consigo un «proyecto» en el que cada sermón es un ladrillo de su construcción. El primero pregunta: ¿qué digo? El segundo pregunta: ¿qué construyo? Esta tercera entrega de «Cuestiones del imam» expone la crisis del púlpito en la comprensión de su función, traza tres grados del proyecto de formación del ser humano (el rasgo concreto, la identidad, la conducta), se apoya en el modelo profético y ofrece cinco pasos prácticos para convertir el púlpito de una tribuna de discursos en un taller de construcción.",
       ur: 'اس خطیب میں، جو ہر ہفتے کوئی «موضوع» ڈھونڈتا ہے جس سے خطبے کے منٹ بھر دے، اور اس خطیب میں، جو ایک «منصوبہ» رکھتا ہے جس کی عمارت میں ہر خطبہ ایک اینٹ ہو، بہت بڑا فرق ہے۔ پہلا پوچھتا ہے: کیا کہوں؟ اور دوسرا پوچھتا ہے: کیا بناؤں؟ «امام کے مسائل» کی یہ تیسری قسط منبر کے اپنے کام کو سمجھنے میں بحران کو کھولتی ہے، انسان سازی کے منصوبے کے تین درجے (ایک جز، شناخت، رویّہ) بیان کرتی ہے، نبوی نمونے سے رہنمائی لیتی ہے، اور پھر منبر کو تقریر کے پلیٹ فارم سے تعمیر کی ورکشاپ میں بدلنے کے پانچ عملی قدم پیش کرتی ہے۔',
     },
@@ -1576,7 +1576,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'سورتان تُقبِلان على العبد يوم القيامة كغمامتين تُظلّانه: البقرةُ وآلُ عمران، «الزهراوان». الحلقةُ الافتتاحيّةُ لسلسلة «النداءات الإيمانية» تكشف نَسَبَهما في المعنى — البقرةُ بناءٌ («افعلوا»)، وآلُ عمران حراسةٌ («لا تفعلوا») — عبر قراءةِ نداءات «يا أيها الذين آمنوا» الثمانيةَ عشرَ في ضوء علم المناسبات.',
-      en: 'Two suras come to the servant on the Day of Resurrection like two clouds that shade him — al-Baqara and Āl ʿImrān, "the two radiant ones." This opening episode of the series "The Calls to the Believers" unveils their kinship in meaning — al-Baqara a building ("do"), Āl ʿImrān a guarding ("do not") — by reading the eighteen calls of "O you who have believed" in the light of the science of Qurʾanic coherence.',
+      en: 'Two suras come to the servant on the Day of Resurrection like two clouds that shade him: al-Baqara and Āl ʿImrān, "the two radiant ones." This opening episode of the series "The Calls to the Believers" uncovers their kinship in meaning (al-Baqara a building, "do"; Āl ʿImrān a guarding, "do not") by reading the eighteen calls of "O you who have believed" in the light of the science of coherence between verses and suras (ʿilm al-munāsabāt).',
       es: 'Dos suras se presentan ante el siervo el Día de la Resurrección como dos nubes que lo cobijan — al-Baqara y Āl ʿImrān, «las dos radiantes». Este episodio inaugural de la serie «Los llamados a los creyentes» revela su parentesco en el significado — al-Baqara una edificación («haced»), Āl ʿImrān una custodia («no hagáis») — leyendo los dieciocho llamados de «¡Oh, vosotros que habéis creído!» a la luz de la ciencia de las correspondencias coránicas.',
       ur: 'دو سورتیں قیامت کے دن بندے کی طرف دو بادلوں کی طرح آئیں گی جو اس پر سایہ کریں گی: البقرہ اور آلِ عمران، «الزہراوان» (دو روشن سورتیں)۔ سلسلہ «ایمانی ندائیں» کی یہ افتتاحی قسط «يا أيها الذين آمنوا» (اے ایمان والو) کی اٹھارہ نداؤں کو علمِ مناسبات (آیات کے باہمی ربط کا علم) کی روشنی میں پڑھ کر ان دونوں سورتوں کا معنوی رشتہ واضح کرتی ہے: البقرہ تعمیر ہے («کرو») اور آلِ عمران پہرا («نہ کرو»)۔',
     },
@@ -1616,19 +1616,19 @@ export const articlesMeta: ArticleMeta[] = [
     readingMinutes: 7,
     title: {
       ar: 'عَتبةُ السِّلْم: قراءةٌ في مِحْور سورة البقرة',
-      en: 'The Threshold of Peace: A Reading in the Axis of Sūrat al-Baqara',
+      en: 'The Threshold of Peace: A Reading of the Axis of Sūrat al-Baqara',
       es: 'El umbral de la paz: una lectura del eje de la sura al-Baqara',
       ur: 'سلامتی کی دہلیز: سورۂ بقرہ کے محور پر ایک مطالعہ',
     },
     subtitle: {
       ar: 'كيف تدور أطولُ سُوَر القرآن على آيةٍ واحدة: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾',
-      en: 'How the longest sūra of the Qurʾan turns upon a single verse: ﴿Enter into peace wholly﴾',
+      en: 'How the longest sura of the Qur\'an turns upon a single verse: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ ("Enter into peace wholly")',
       es: 'Cómo la sura más larga del Corán gira en torno a un solo versículo: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ («Entrad en la paz por completo»)',
       ur: "قرآن کی سب سے طویل سورت کیسے ایک ہی آیت کے گرد گھومتی ہے: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾",
     },
     excerpt: {
       ar: 'في أطولِ سُوَر القرآن يقف نداءٌ جامع: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾؛ فما قبله تأسيسٌ وبناءُ أركان، وما بعده توجيهٌ وتربيةٌ وصيانة. قراءةٌ مقاصديّةٌ بنيويّةٌ تكشف سورةَ البقرة بناءً واحداً مُحكَماً يدور على «الدخول في الدِّين كلِّه» لا في أبعاضه.',
-      en: "At the heart of the Qurʾan's longest sura stands a gathering call: ﴿Enter into peace wholly﴾. What precedes it founds and builds the pillars; what follows guides, nurtures, and safeguards. A purpose-oriented, structural reading unveils Sūrat al-Baqara as one masterfully woven edifice turning upon entry into the whole of the religion, not its fragments.",
+      en: 'In the longest sura of the Qur\'an stands an all-embracing call: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ ("Enter into peace wholly"). What comes before it lays the foundation and builds the pillars; what comes after it guides, nurtures and protects. A reading based on the Qur\'an\'s aims (maqāṣid) and structure, showing Sūrat al-Baqara as one tightly built structure that turns on "entering the religion as a whole," not in parts.',
       es: 'En la sura más larga del Corán se alza una llamada que todo lo reúne: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ («Entrad en la paz por completo»). Lo que la precede es cimentación y construcción de los pilares; lo que la sigue es orientación, educación y preservación. Una lectura estructural y orientada a las finalidades (maqāsid) que revela la sura al-Baqara como una sola edificación bien trabada, que gira en torno a «la entrada en la religión entera», no en partes de ella.',
       ur: 'قرآن کی سب سے طویل سورت میں ایک جامع پکار کھڑی ہے: ﴿ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾؛ اس سے پہلے بنیاد رکھی گئی اور ستون اٹھائے گئے، اور اس کے بعد رہنمائی، تربیت اور حفاظت ہے۔ یہ ایک مقاصدی اور ساختی مطالعہ ہے جو سورۂ بقرہ کو ایک ہی مضبوط عمارت کے طور پر دکھاتا ہے، جو دین کے کچھ حصوں میں نہیں بلکہ «پورے دین میں داخل ہونے» کے گرد گھومتی ہے۔',
     },
@@ -1644,8 +1644,8 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 1,
     title: { ar: 'المصلحون لا يكفّون عن المحاولة', en: 'Reformers Never Cease to Try', es: 'Los reformadores no cesan de intentarlo',
       ur: 'مصلحین کبھی کوشش نہیں چھوڑتے', },
-    subtitle: { ar: 'فقه الثبات وطول النفس في مسيرة الإصلاح', en: 'The Jurisprudence of Steadfastness and Perseverance on the Path of Reform', es: 'La jurisprudencia de la constancia y la perseverancia en el camino de la reforma', ur: "اصلاح کے سفر میں ثابت قدمی اور طویل صبر کی فقہ" },
-    excerpt: { ar: 'ليس الإصلاح صرخةً عابرة، ولا خطبةً مؤثرة، بل هو غرسٌ طويل، ومحاولةٌ تتبعها محاولة، حتى يأذن الله. فالمصلح كُلِّف بالبلاغ لا بصناعة الهداية؛ يزرع ولا يملك الحصاد، ويبقى على الثغر لا لأنّ الناس أنصفوه، بل لأنّ الله أقامه فيه — قبسٌ من نور النبوّة في فقه الثبات.', en: "Reform is no passing cry, no stirring sermon, but a long planting — an attempt followed by an attempt until God permits the fruit. The reformer is charged with conveyance, not with manufacturing guidance; he sows without owning the harvest, and holds his post not because people were fair to him, but because God stationed him there.", es: 'La reforma no es un grito pasajero ni un sermón conmovedor, sino una siembra larga: un intento tras otro, hasta que Dios lo permita. Al reformador le corresponde transmitir el mensaje, no crear la guía; siembra sin poseer la cosecha y permanece en su puesto no porque la gente fuera justa con él, sino porque Dios lo estableció allí. Un destello de la luz de la profecía sobre cómo mantenerse firme.', ur: 'اصلاح نہ کوئی وقتی نعرہ ہے، نہ کوئی دل کو چھو لینے والا خطبہ، بلکہ ایک لمبی کاشت ہے: ایک کوشش کے بعد دوسری کوشش، یہاں تک کہ اللہ اجازت دے۔ مصلح کے ذمے پیغام پہنچانا ہے، ہدایت پیدا کرنا نہیں؛ وہ بوتا ہے مگر فصل کا مالک نہیں، اور اپنی سرحد پر اس لیے نہیں ڈٹا رہتا کہ لوگوں نے اس کے ساتھ انصاف کیا، بلکہ اس لیے کہ اللہ نے اسے وہاں کھڑا کیا ہے — ثابت قدمی کی فقہ میں نورِ نبوت کی ایک جھلک۔' },
+    subtitle: { ar: 'فقه الثبات وطول النفس في مسيرة الإصلاح', en: 'The Fiqh of Steadfastness and Long Perseverance on the Path of Reform', es: 'La jurisprudencia de la constancia y la perseverancia en el camino de la reforma', ur: "اصلاح کے سفر میں ثابت قدمی اور طویل صبر کی فقہ" },
+    excerpt: { ar: 'ليس الإصلاح صرخةً عابرة، ولا خطبةً مؤثرة، بل هو غرسٌ طويل، ومحاولةٌ تتبعها محاولة، حتى يأذن الله. فالمصلح كُلِّف بالبلاغ لا بصناعة الهداية؛ يزرع ولا يملك الحصاد، ويبقى على الثغر لا لأنّ الناس أنصفوه، بل لأنّ الله أقامه فيه — قبسٌ من نور النبوّة في فقه الثبات.', en: 'Reform is no passing cry, no stirring sermon, but a long planting — an attempt followed by an attempt until God permits. The reformer is charged with conveyance, not with manufacturing guidance; he sows without owning the harvest, and holds his post not because people were fair to him, but because God stationed him there. A glimmer of the light of prophethood on the fiqh of steadfastness.', es: 'La reforma no es un grito pasajero ni un sermón conmovedor, sino una siembra larga: un intento tras otro, hasta que Dios lo permita. Al reformador le corresponde transmitir el mensaje, no crear la guía; siembra sin poseer la cosecha y permanece en su puesto no porque la gente fuera justa con él, sino porque Dios lo estableció allí. Un destello de la luz de la profecía sobre cómo mantenerse firme.', ur: 'اصلاح نہ کوئی وقتی نعرہ ہے، نہ کوئی دل کو چھو لینے والا خطبہ، بلکہ ایک لمبی کاشت ہے: ایک کوشش کے بعد دوسری کوشش، یہاں تک کہ اللہ اجازت دے۔ مصلح کے ذمے پیغام پہنچانا ہے، ہدایت پیدا کرنا نہیں؛ وہ بوتا ہے مگر فصل کا مالک نہیں، اور اپنی سرحد پر اس لیے نہیں ڈٹا رہتا کہ لوگوں نے اس کے ساتھ انصاف کیا، بلکہ اس لیے کہ اللہ نے اسے وہاں کھڑا کیا ہے — ثابت قدمی کی فقہ میں نورِ نبوت کی ایک جھلک۔' },
     coverImage: '/articles/reformers-never-cease/cover.jpg',
   },
   // ===== مقال: معرفة النفوس قبل التعريف بالنصوص (التفسير المقاصدي) =====
@@ -1663,13 +1663,13 @@ export const articlesMeta: ArticleMeta[] = [
     },
     subtitle: {
       ar: "خريطةٌ للنفوس قبل المعترك: كيف عرّف الوحيُ النبيَّ ﷺ بأنماط الناس ليُحسِن تبليغَهم",
-      en: "How revelation gave the Prophet ﷺ a map of human souls before the encounter, making the discernment of temperaments the foundation of every caller's success",
+      en: 'A map of souls before the encounter: how revelation acquainted the Prophet ﷺ with the types of people so that he could convey the message to them well',
       es: 'Un mapa de las almas antes de la contienda: cómo la Revelación dio a conocer al Profeta ﷺ los tipos de personas para que les transmitiera bien el mensaje',
       ur: "معرکے سے پہلے نفوس کا نقشہ: وحی نے نبی ﷺ کو لوگوں کے مزاجوں سے کیسے آگاہ کیا تاکہ آپ ان تک بہترین انداز میں پیغام پہنچائیں",
     },
     excerpt: {
       ar: "في مستهلّ العهد المدنيّ، عرّف اللهُ نبيَّه ﷺ بأصناف الناس الذين سيخالطهم — مؤمنين وكافرين ومنافقين — فكان أوّلَ ما تلقّاه خريطةٌ للنفوس لا للأرض. مقالٌ مقاصديٌّ يقرّر أنّ فقه الطبائع ليس فضيلةً بل واجبٌ يتوقّف عليه نجاحُ التبليغ، مؤصِّلًا له بآية ﴿وما أرسلنا من رسول إلا بلسان قومه﴾ وشواهدِ السيرة، وكاشفًا أنّ للقرآن في تصنيف النفوس أصلًا سابقًا وأعمقَ ممّا انتهى إليه علمُ النفس الحديث: تصنيفٌ يستهدف الشفاء لا حبسَ الناس في أنماطهم.",
-      en: "Before the Prophet ﷺ entered Medina to build a nation, revelation acquainted him with the types of people he would meet — believers, disbelievers, and hypocrites — a map of souls rather than soil. This study shows that the discernment of human temperaments is no mere virtue but an obligation upon which the success of conveyance itself depends, drawing on the Qurʾan, the Prophetic biography, and a striking comparison with modern psychology — a classification that seeks healing rather than confining people to their types.",
+      en: 'At the start of the Medinan era, God acquainted His Prophet ﷺ with the kinds of people he would live among (believers, disbelievers and hypocrites), so the first thing he received was a map of souls, not of land. This article, written in light of the higher objectives of the Sharia (maqāṣid), argues that understanding human temperaments is not merely a virtue but an obligation on which the success of conveying the message depends. It grounds this in the verse ﴿وما أرسلنا من رسول إلا بلسان قومه﴾ (“We sent no messenger except in the language of his people”) and in episodes from the Prophet\'s life, and shows that the Qur\'an\'s classification of souls came before what modern psychology has reached, and goes deeper: a classification that aims at healing, not at locking people into their types.',
       es: 'En los albores del período medinense, Dios dio a conocer a Su Profeta ﷺ los tipos de personas con quienes iba a tratar —creyentes, incrédulos e hipócritas—, de modo que lo primero que recibió fue un mapa de las almas, no de la tierra. Desde la perspectiva de los objetivos superiores de la sharía (maqāṣid), el artículo afirma que conocer los temperamentos no es una virtud opcional, sino un deber del que depende el éxito de la transmisión; lo fundamenta en el versículo ﴿وَمَا أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِ﴾ «Y no enviamos a ningún mensajero sino en la lengua de su pueblo» y en testimonios de la Sīra, y muestra que el Corán tiene, en la clasificación de las almas, un fundamento anterior y más hondo que aquello a lo que llegó la psicología moderna: una clasificación que busca la curación, no encerrar a las personas en sus tipos.',
       ur: 'مدنی عہد کے بالکل آغاز میں اللہ نے اپنے نبی ﷺ کو ان لوگوں کی اقسام سے آگاہ کیا جن کے ساتھ آپ کو رہنا تھا — مومن، کافر اور منافق — چنانچہ آپ کو سب سے پہلے جو چیز ملی وہ روحوں کا نقشہ تھا، زمین کا نہیں۔ یہ ایک مقاصدی مضمون ہے جو بتاتا ہے کہ مزاجوں کی پہچان محض فضیلت نہیں بلکہ ایک فریضہ ہے جس پر پیغام پہنچانے کی کامیابی کا دار و مدار ہے۔ وہ اس کی بنیاد آیت ﴿وما أرسلنا من رسول إلا بلسان قومه﴾ اور سیرت کے واقعات پر رکھتا ہے، اور دکھاتا ہے کہ نفوس کی درجہ بندی میں قرآن کی ایک اصل ہے جو جدید نفسیات کے نتائج سے پہلے کی بھی ہے اور زیادہ گہری بھی: ایسی درجہ بندی جس کا مقصد شفا ہے، لوگوں کو ان کی اقسام میں قید کرنا نہیں۔',
     },
@@ -1690,13 +1690,13 @@ export const articlesMeta: ArticleMeta[] = [
     },
     subtitle: {
       ar: "دراسةٌ قرآنيّةٌ في ماهيّة التقوى ومواطنِها ووظائفِها وميزانِها",
-      en: "A Qurʾanic study of taqwā — its true nature, its proper places, its functions, and its scale as the measure of human worth",
+      en: 'A Qur\'anic study of the nature of taqwā, its proper places, its functions, and its scale',
       es: 'Un estudio coránico sobre la esencia de la taqwā, sus ámbitos, sus funciones y su balanza',
       ur: "تقویٰ کی حقیقت، اس کے مواقع، اس کے وظائف اور اس کی میزان پر ایک قرآنی مطالعہ",
     },
     excerpt: {
       ar: "ما من كلمةٍ أكثرُ دورانًا على الألسنة من «التقوى»، ولا أقلُّ منها تحديدًا في الأذهان. دراسةٌ قرآنيّةٌ تُحرّرها من الضبابيّة، فتقرّر أنّ لها ماهيّةً مضبوطة (طاعةٌ وذِكرٌ وشكر)، ومواطنَ تخصُّصٍ تنطق عندها — كلُّ نقطة انفلاتٍ يغيب فيها الرقيب: المال، والطلاق، والشهادة، والقوّة — ووظائفَ في نظم الآي، ومعيارًا تُوزَن به الكرامة. فالتقوى أخلاقُ القادر وطاقةُ البناء، لا خشوعَ العاجز ولا رعبًا يُقعِد الهِمم.",
-      en: "\"Taqwā\" is the most repeated word on the Muslim tongue and the least defined in the mind. This study argues that the Qurʾan never left it hazy: it gave taqwā a precise nature (obedience, remembrance, gratitude), summoned it precisely at life's \"points of unrestraint\" where no outer overseer remains — wealth, divorce, testimony, power — and made it the sole measure of human dignity: the ethic of the powerful and an energy of building, not the meekness of the helpless nor a dread that paralyzes resolve.",
+      en: 'No word is more often on people\'s tongues than "taqwā," and none is less clearly defined in their minds. This Qur\'anic study frees it from vagueness, establishing that it has a precise nature (obedience, remembrance and gratitude); particular places where it speaks, namely every point of unrestraint where no overseer is present: wealth, divorce, testimony and power; functions within the ordering of the verses; and a measure by which dignity is weighed. Taqwā is thus the ethic of the one who has power and an energy for building, not the meekness of the powerless nor a terror that cripples resolve.',
       es: 'Ninguna palabra está más en boca de todos que «taqwā», y ninguna está peor definida en las mentes. Un estudio coránico que la libera de la nebulosidad y establece que tiene una esencia precisa (obediencia, recuerdo y gratitud), ámbitos propios en los que resuena (todo punto de descontrol en el que falta el vigilante: el dinero, el divorcio, el testimonio y el poder), funciones en la construcción de los versículos y un criterio con el que se mide la dignidad. La taqwā es la ética del capaz y la energía que construye, no la humildad del incapaz ni un pavor que hunde las aspiraciones.',
       ur: 'کوئی لفظ زبانوں پر «تقویٰ» سے زیادہ نہیں آتا، اور ذہنوں میں کوئی لفظ اس سے کم واضح نہیں۔ یہ قرآنی مطالعہ اسے دھندلے پن سے آزاد کرتا ہے اور بتاتا ہے کہ اس کی ایک متعین حقیقت ہے (اطاعت، ذکر اور شکر)؛ اس کے خاص مواقع ہیں جہاں قرآن اسے یاد دلاتا ہے — ہر وہ لمحہ جب انسان بے قابو ہو سکتا ہے اور کوئی نگران موجود نہیں ہوتا: مال، طلاق، گواہی اور طاقت؛ آیات کی ترتیب میں اس کے وظائف ہیں؛ اور وہ ایسا پیمانہ ہے جس سے عزت تولی جاتی ہے۔ تقویٰ طاقت رکھنے والے کا اخلاق اور تعمیر کی توانائی ہے، نہ بے بس کا جھکاؤ اور نہ ہمتوں کو بٹھا دینے والا خوف۔',
     },
@@ -1725,7 +1725,7 @@ export const articlesMeta: ArticleMeta[] = [
     title: { ar: "تأمُّلٌ في الإخلاصِ الخالص", en: "A Reflection on Pure Sincerity", es: "Una reflexión sobre la sinceridad pura",
       ur: 'خالص اخلاص پر ایک تأمّل', },
     subtitle: { ar: "العطاءُ لوجه الله وحده والتحرُّرُ من رِقِّ المِنَّة", en: "Giving for God's countenance alone, and freedom from the bondage of obligation", es: "Dar solo por el rostro de Dios, y la liberación de la servidumbre del favor", ur: 'صرف اللہ کی رضا کے لیے عطا، اور احسان مندی (منّت) کی غلامی سے آزادی' },
-    excerpt: { ar: "في خواتيم سورة الليل، يرسم القرآنُ صورةً للنفس وقد بلغت أنقى ما تبلغه في بذلها: تُعطي ولا تنتظر، وتُحسِن ولا تَمُنّ. ثلاثُ آياتٍ تختزل فلسفةَ العطاء كلَّها — نفيُ المعاوضة، فإخلاصُ القصد، فالبشارةُ بالرضا — قراءةٌ تربويّةٌ تُحرّر القلبَ من رِقِّ المِنّة وذُلِّ انتظار العِوض.", en: "In the closing verses of Sūrat al-Layl, the Qurʾan paints the soul at its purest in giving: it gives and expects nothing, does good and never reminds of it. Three brief verses distill the whole philosophy of giving — the negation of exchange, the purity of intent, then the glad tidings of satisfaction — an educative reading that frees the heart from the bondage of obligation.", es: 'En los versículos finales de la sura al-Layl, el Corán retrata al alma en lo más puro de su entrega: da y no espera nada, hace el bien y no lo echa en cara. Tres versículos condensan toda la filosofía del dar —la negación de la contrapartida, luego la pureza de la intención y, por último, la buena nueva de la satisfacción—: una lectura educativa que libera el corazón de la servidumbre del favor reclamado y de la humillación de esperar el pago.',
+    excerpt: { ar: "في خواتيم سورة الليل، يرسم القرآنُ صورةً للنفس وقد بلغت أنقى ما تبلغه في بذلها: تُعطي ولا تنتظر، وتُحسِن ولا تَمُنّ. ثلاثُ آياتٍ تختزل فلسفةَ العطاء كلَّها — نفيُ المعاوضة، فإخلاصُ القصد، فالبشارةُ بالرضا — قراءةٌ تربويّةٌ تُحرّر القلبَ من رِقِّ المِنّة وذُلِّ انتظار العِوض.", en: 'In the closing verses of Sūrat al-Layl, the Qur\'an paints the soul at its purest in giving: it gives and expects nothing back, does good and never reminds anyone of it. Three verses sum up the whole philosophy of giving: no exchange, then pure intention, then the good news of satisfaction. An educational reading that frees the heart from the bondage of obligation and the humiliation of waiting for something in return.', es: 'En los versículos finales de la sura al-Layl, el Corán retrata al alma en lo más puro de su entrega: da y no espera nada, hace el bien y no lo echa en cara. Tres versículos condensan toda la filosofía del dar —la negación de la contrapartida, luego la pureza de la intención y, por último, la buena nueva de la satisfacción—: una lectura educativa que libera el corazón de la servidumbre del favor reclamado y de la humillación de esperar el pago.',
       ur: 'سورۂ لیل کی آخری آیات میں قرآن کریم نفس کی وہ تصویر کھینچتا ہے جب وہ خرچ کرنے میں اپنی خالص ترین حالت کو پہنچ جاتا ہے: دیتا ہے اور بدلے کا انتظار نہیں کرتا، بھلائی کرتا ہے اور احسان نہیں جتاتا۔ تین آیات عطا کا پورا فلسفہ سمیٹ دیتی ہیں — معاوضے کی نفی، پھر نیت کا خلوص، پھر رضا کی بشارت — ایک تربیتی قراءت جو دل کو احسان مندی (منّت) کی غلامی اور بدلے کے انتظار کی ذلّت سے آزاد کرتی ہے۔', },
   },
   // ===== تأمّل قرآنيّ (الاستجابة) =====
@@ -1737,8 +1737,8 @@ export const articlesMeta: ArticleMeta[] = [
     readingMinutes: 8,
     title: { ar: "الاستجابة حياة", en: "Response Is Life", es: "La respuesta es vida",
       ur: 'اجابت زندگی ہے', },
-    subtitle: { ar: "قراءةٌ تأصيليّةٌ تربويّةٌ في نداء ﴿اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ لِمَا يُحْيِيكُمْ﴾", en: "A foundational, educative reading of the call: 'Respond to God and to the Messenger when He calls you to that which gives you life'", es: "Una lectura fundacional y educativa del llamado: «Responded a Dios y al Mensajero cuando os llama a aquello que os da vida»", ur: "﴿اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ لِمَا يُحْيِيكُمْ﴾ کی ندا کا ایک تأصیلی و تربیتی مطالعہ" },
-    excerpt: { ar: "ما من نداءٍ في كتاب الله بـ«يا أيها الذين آمنوا» إلا وهو بابُ شرفٍ ومنزلةُ تكليف. وفي ﴿استجيبوا لله وللرسول إذا دعاكم لما يحييكم﴾ يجتمع الأمرُ بالاستجابة، وبيانُ غايتها العظمى — الحياة — والتحذيرُ من التسويف ﴿واعلموا أن الله يحول بين المرء وقلبه﴾؛ مسارعةٌ كمسارعة الجيل الأول، تَحيا بها أركانُ الإنسان الثلاثة.", en: "Every call in God's Book opening with 'O you who have believed' is a door of honor and a station of duty. In 'Respond to God and to the Messenger when He calls you to that which gives you life' the command to respond meets its greatest aim — life — and a warning against delay: 'And know that God comes between a person and his heart.' A swiftness like the first generation's, by which heart, mind, and body all come alive.", es: "Todo llamado en el Libro de Dios que comienza con «¡Oh, vosotros que habéis creído!» es una puerta de honor y una estación de deber. En «Responded a Dios y al Mensajero cuando os llama a aquello que os da vida» se reúnen el mandato de responder, su fin supremo —la vida— y la advertencia contra el aplazamiento: «Y sabed que Dios se interpone entre la persona y su corazón»; una prontitud como la de la primera generación, por la que cobran vida el corazón, la mente y el cuerpo.",
+    subtitle: { ar: "قراءةٌ تأصيليّةٌ تربويّةٌ في نداء ﴿اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ لِمَا يُحْيِيكُمْ﴾", en: 'A foundational, educative reading of the call ﴿اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ لِمَا يُحْيِيكُمْ﴾ ("Respond to God and to the Messenger when he calls you to that which gives you life")', es: "Una lectura fundacional y educativa del llamado: «Responded a Dios y al Mensajero cuando os llama a aquello que os da vida»", ur: "﴿اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ لِمَا يُحْيِيكُمْ﴾ کی ندا کا ایک تأصیلی و تربیتی مطالعہ" },
+    excerpt: { ar: "ما من نداءٍ في كتاب الله بـ«يا أيها الذين آمنوا» إلا وهو بابُ شرفٍ ومنزلةُ تكليف. وفي ﴿استجيبوا لله وللرسول إذا دعاكم لما يحييكم﴾ يجتمع الأمرُ بالاستجابة، وبيانُ غايتها العظمى — الحياة — والتحذيرُ من التسويف ﴿واعلموا أن الله يحول بين المرء وقلبه﴾؛ مسارعةٌ كمسارعة الجيل الأول، تَحيا بها أركانُ الإنسان الثلاثة.", en: 'Every call in the Book of God that opens with «يا أيها الذين آمنوا» ("O you who have believed") is a door of honor and a station of duty. In ﴿استجيبوا لله وللرسول إذا دعاكم لما يحييكم﴾ ("Respond to God and to the Messenger when he calls you to that which gives you life"), the command to respond comes together with its highest aim — life — and a warning against putting things off: ﴿واعلموا أن الله يحول بين المرء وقلبه﴾ ("And know that God comes between a person and his heart") — a swiftness like that of the first generation, which brings the three pillars of the human being to life.', es: "Todo llamado en el Libro de Dios que comienza con «¡Oh, vosotros que habéis creído!» es una puerta de honor y una estación de deber. En «Responded a Dios y al Mensajero cuando os llama a aquello que os da vida» se reúnen el mandato de responder, su fin supremo —la vida— y la advertencia contra el aplazamiento: «Y sabed que Dios se interpone entre la persona y su corazón»; una prontitud como la de la primera generación, por la que cobran vida el corazón, la mente y el cuerpo.",
       ur: 'اللہ کی کتاب میں «يا أيها الذين آمنوا» سے شروع ہونے والی ہر پکار شرف کا ایک دروازہ اور شرعی ذمہ داری کا ایک مقام ہے۔ ﴿استجيبوا لله وللرسول إذا دعاكم لما يحييكم﴾ میں تین باتیں یکجا ہیں: اجابت کا حکم، اس کا سب سے بڑا مقصد یعنی زندگی، اور ٹال مٹول سے تنبیہ: ﴿واعلموا أن الله يحول بين المرء وقلبه﴾۔ یہ پہلی نسل جیسی تیزی کی دعوت ہے، جس سے انسان کے تینوں ارکان (دل، عقل اور جسم) زندہ ہو جاتے ہیں۔', },
   },
   // ===== سلسلة «التفسير المقاصدي» =====
@@ -1790,7 +1790,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 3,
     title: { ar: "نشأة التفسير المقاصدي وتطوّره عبر القرون", en: "The Origin and Development of Objective-Based Tafsīr Across the Centuries", es: "El origen del tafsīr orientado a los fines y su desarrollo a través de los siglos",
       ur: 'تفسیرِ مقاصدی کا آغاز اور ارتقاء صدیوں کے سفر میں', },
-    excerpt: { ar: "لم يولد التفسير المقاصدي مصطلحاً ناجزاً في يومٍ واحد، بل نَمَت بذورُه مع نزول الوحي، ثم تدرّج حتى صار اتجاهاً ممنهجاً. وفهمُ هذا التطوّر يعصِمنا من وهمين: وهمِ أنه بدعةٌ محدثة، ووهمِ أنه كان علماً مكتمل المعالم منذ البداية.", en: "Objective-based tafsīr was not born finished in a day; its seeds grew with revelation, matured with uṣūl al-fiqh, crystallized in the Qur'anic sciences, and became methodical in the modern era — an authentic extension of the tradition.", es: 'El tafsīr orientado a los fines no nació como un término acabado en un solo día: sus semillas crecieron con el descenso de la revelación y luego avanzó por etapas hasta convertirse en una corriente metódica. Comprender este desarrollo nos libra de dos ilusiones: creer que es una innovación recién introducida, y creer que fue una ciencia de rasgos completos desde el principio.', ur: 'تفسیرِ مقاصدی ایک مکمل اصطلاح کے طور پر ایک دن میں پیدا نہیں ہوئی؛ بلکہ اس کے بیج نزولِ وحی کے ساتھ اُگے، پھر مرحلہ وار آگے بڑھے یہاں تک کہ یہ ایک منظّم علمی رجحان بن گئی۔ اس ارتقاء کو سمجھنا ہمیں دو وہموں سے بچاتا ہے: یہ وہم کہ یہ نئی ایجاد کردہ بدعت ہے، اور یہ وہم کہ یہ شروع ہی سے مکمل خدوخال والا علم تھا۔' },
+    excerpt: { ar: "لم يولد التفسير المقاصدي مصطلحاً ناجزاً في يومٍ واحد، بل نَمَت بذورُه مع نزول الوحي، ثم تدرّج حتى صار اتجاهاً ممنهجاً. وفهمُ هذا التطوّر يعصِمنا من وهمين: وهمِ أنه بدعةٌ محدثة، ووهمِ أنه كان علماً مكتمل المعالم منذ البداية.", en: 'Objective-based tafsīr was not born as a finished term in a single day. Its seeds grew as revelation came down, and it then developed in stages until it became a methodical school of thought. Understanding this development protects us from two mistaken ideas: that it is a newly invented innovation (bidʿah), and that it was a fully formed science from the very beginning.', es: 'El tafsīr orientado a los fines no nació como un término acabado en un solo día: sus semillas crecieron con el descenso de la revelación y luego avanzó por etapas hasta convertirse en una corriente metódica. Comprender este desarrollo nos libra de dos ilusiones: creer que es una innovación recién introducida, y creer que fue una ciencia de rasgos completos desde el principio.', ur: 'تفسیرِ مقاصدی ایک مکمل اصطلاح کے طور پر ایک دن میں پیدا نہیں ہوئی؛ بلکہ اس کے بیج نزولِ وحی کے ساتھ اُگے، پھر مرحلہ وار آگے بڑھے یہاں تک کہ یہ ایک منظّم علمی رجحان بن گئی۔ اس ارتقاء کو سمجھنا ہمیں دو وہموں سے بچاتا ہے: یہ وہم کہ یہ نئی ایجاد کردہ بدعت ہے، اور یہ وہم کہ یہ شروع ہی سے مکمل خدوخال والا علم تھا۔' },
   },
   {
     slug: 'grand-objectives-and-purpose',
@@ -1814,7 +1814,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 5,
     title: { ar: "أعلام التفسير المقاصدي ورجالاته", en: "The Figures and Scholars of Objective-Based Tafsīr", es: "Las figuras y los sabios del tafsīr orientado a los fines",
       ur: 'مقاصدی تفسیر کی شخصیات اور علماء', },
-    excerpt: { ar: "صاحب «الموافقات»، والمؤصِّل الأكبر لنظرية المقاصد. لم يكتب تفسيراً مقاصديّاً مستقلّاً، لكنّه وضع الأساس النظريّ الذي قام عليه هذا الاتجاه كلُّه؛ إذ رتّب المقاصد إلى ضروريّاتٍ وحاجيّاتٍ وتحسينيّات، وقرّر أنّ الشريعة وُضِعت لمصالح العباد في ا", en: "An edifice that generations cooperated to raise: al-Shāṭibī grounded it, Ibn ʿĀshūr moved it into tafsīr, the Manār school and ʿAllāl al-Fāsī revived it, and the moderns theorized it. A survey of its principal figures.", es: 'Autor de al-Muwāfaqāt y el principal teórico de los fines de la sharía. No escribió un tafsīr propio orientado a los fines, pero puso la base teórica sobre la que se apoya toda esta corriente: ordenó los fines en lo indispensable, lo necesario y lo que perfecciona, y estableció que la sharía se instituyó para el bien de los siervos de Dios…', ur: '«الموافقات» کے مصنف، اور نظریۂ مقاصد کی سب سے بڑی بنیاد رکھنے والے۔ انہوں نے کوئی مستقل مقاصدی تفسیر نہیں لکھی، لیکن وہ نظری بنیاد رکھی جس پر یہ پورا رجحان قائم ہوا؛ انہوں نے مقاصد کو ضروریات، حاجیات اور تحسینیات میں مرتب کیا، اور یہ طے کیا کہ شریعت بندوں کے دنیوی اور اخروی مصالح کے لیے وضع کی گئی…' },
+    excerpt: { ar: "صاحب «الموافقات»، والمؤصِّل الأكبر لنظرية المقاصد. لم يكتب تفسيراً مقاصديّاً مستقلّاً، لكنّه وضع الأساس النظريّ الذي قام عليه هذا الاتجاه كلُّه؛ إذ رتّب المقاصد إلى ضروريّاتٍ وحاجيّاتٍ وتحسينيّات، وقرّر أنّ الشريعة وُضِعت لمصالح العباد في ا", en: 'The author of al-Muwāfaqāt, and the greatest systematizer of the theory of the objectives of the Sharia (maqāṣid). He did not write an objective-based tafsīr of his own, but he laid the theoretical foundation on which this whole current rests: he arranged the objectives into necessities, needs and embellishments, and established that the Sharia was laid down for the benefit of God\'s servants in this life and the next…', es: 'Autor de al-Muwāfaqāt y el principal teórico de los fines de la sharía. No escribió un tafsīr propio orientado a los fines, pero puso la base teórica sobre la que se apoya toda esta corriente: ordenó los fines en lo indispensable, lo necesario y lo que perfecciona, y estableció que la sharía se instituyó para el bien de los siervos de Dios…', ur: '«الموافقات» کے مصنف، اور نظریۂ مقاصد کی سب سے بڑی بنیاد رکھنے والے۔ انہوں نے کوئی مستقل مقاصدی تفسیر نہیں لکھی، لیکن وہ نظری بنیاد رکھی جس پر یہ پورا رجحان قائم ہوا؛ انہوں نے مقاصد کو ضروریات، حاجیات اور تحسینیات میں مرتب کیا، اور یہ طے کیا کہ شریعت بندوں کے دنیوی اور اخروی مصالح کے لیے وضع کی گئی…' },
   },
   {
     slug: 'principles-and-controls',
@@ -1826,7 +1826,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 6,
     title: { ar: "أصول التفسير المقاصدي وضوابطه: بين الانفتاح والانضباط", en: "The Principles and Controls of Objective-Based Tafsīr: Between Openness and Discipline", es: "Los principios y los controles del tafsīr orientado a los fines: entre la apertura y la disciplina",
       ur: 'مقاصدی تفسیر کے اصول اور ضوابط: کشادگی اور انضباط کے درمیان', },
-    excerpt: { ar: "التفسير المقاصدي بابٌ من الخير عظيم، لكنّه — كأيّ منهجٍ — يُساء استعماله إذا فُكَّ من ضوابطه. فقد يتذرّع متذرّعٌ بـ«المقصد» ليُعطّل حكماً صريحاً، أو يُحمِّل الآية ما لا تحتمل. ولذلك كان وضع الضوابط صمّام الأمان الذي يحفظ المنهج من الانزلاق ", en: "A great door of good, but misused if unfastened from its controls. Five controls: regard for the word, recognized objectives, conformity of particular to universal, not opposing the definitive, and distinguishing objective from means.", es: 'El tafsīr orientado a los fines es una gran puerta de bien, pero —como cualquier método— se usa mal si se desata de sus controles. Alguien puede escudarse en «el fin» para suspender un dictamen explícito, o cargar sobre un versículo lo que no puede soportar. Por eso los controles son la válvula de seguridad que impide que el método se deslice hacia la interpretación desviada.', ur: 'مقاصدی تفسیر خیر کا ایک بڑا دروازہ ہے، مگر ہر منہج کی طرح اگر اسے اس کے ضوابط سے آزاد کر دیا جائے تو اس کا غلط استعمال ہوتا ہے۔ کوئی «مقصد» کو بہانہ بنا کر کسی صریح حکم کو معطل کر سکتا ہے، یا آیت پر وہ معنی لاد سکتا ہے جس کی وہ متحمل نہیں۔ اسی لیے ضوابط کا تعین وہ حفاظتی والو ہے جو منہج کو گمراہ کن تاویل کی طرف پھسلنے سے بچاتا ہے۔' },
+    excerpt: { ar: "التفسير المقاصدي بابٌ من الخير عظيم، لكنّه — كأيّ منهجٍ — يُساء استعماله إذا فُكَّ من ضوابطه. فقد يتذرّع متذرّعٌ بـ«المقصد» ليُعطّل حكماً صريحاً، أو يُحمِّل الآية ما لا تحتمل. ولذلك كان وضع الضوابط صمّام الأمان الذي يحفظ المنهج من الانزلاق ", en: 'Objective-based tafsīr is a great door of good. But like any method, it is misused once it is cut loose from its controls. Someone may use "the objective" as an excuse to set aside an explicit ruling, or to load a verse with a meaning it cannot bear. That is why setting controls is the safety valve that keeps the method from sliding into deviant interpretation.', es: 'El tafsīr orientado a los fines es una gran puerta de bien, pero —como cualquier método— se usa mal si se desata de sus controles. Alguien puede escudarse en «el fin» para suspender un dictamen explícito, o cargar sobre un versículo lo que no puede soportar. Por eso los controles son la válvula de seguridad que impide que el método se deslice hacia la interpretación desviada.', ur: 'مقاصدی تفسیر خیر کا ایک بڑا دروازہ ہے، مگر ہر منہج کی طرح اگر اسے اس کے ضوابط سے آزاد کر دیا جائے تو اس کا غلط استعمال ہوتا ہے۔ کوئی «مقصد» کو بہانہ بنا کر کسی صریح حکم کو معطل کر سکتا ہے، یا آیت پر وہ معنی لاد سکتا ہے جس کی وہ متحمل نہیں۔ اسی لیے ضوابط کا تعین وہ حفاظتی والو ہے جو منہج کو گمراہ کن تاویل کی طرف پھسلنے سے بچاتا ہے۔' },
   },
   {
     slug: 'fruit-of-study',
@@ -1862,7 +1862,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 9,
     title: { ar: "تطبيقٌ اجتماعيّ: مقاصد القرآن في إصلاح العلاقات والمجتمع", en: "A Social Application: The Objectives of the Qur'an in Reforming Relationships and Society", es: "Una aplicación social: los fines del Corán en la reforma de las relaciones y la sociedad",
       ur: 'سماجی اطلاق: رشتوں اور معاشرے کی اصلاح میں قرآن کریم کے مقاصد', },
-    excerpt: { ar: "تجمع الآية مقاصد الاجتماع في ثلاثٍ متدرّجة: العدلُ الذي يَضبط الحقوق فلا يُظلَم أحد، وهو الحدّ الأدنى الذي به قِوام المجتمع؛ ثم الإحسانُ الذي يتجاوز الحقّ المجرّد إلى الفضل والعطاء فيُذيب البغضاء ويَصنع المودّة؛ ثم صلةُ الأرحام التي تَبني ا", en: "How does the Qur'an reform relationships and society? The objectives of justice, consultation, reconciliation, and safeguarding society from suspicion, spying, and backbiting — applied to the digital age.", es: 'El versículo reúne los fines de la vida en sociedad en tres grados: la justicia, que regula los derechos para que nadie sea oprimido y es el mínimo sobre el que se sostiene la sociedad; después, la benevolencia, que va más allá del simple derecho hacia la generosidad y el dar, disuelve el odio y crea afecto; y por último, el trato con los parientes, que construye la unión familiar.', ur: 'یہ آیت معاشرتی مقاصد کو تین درجوں میں جمع کرتی ہے: عدل جو حقوق کو منضبط کرتا ہے تاکہ کسی پر ظلم نہ ہو، اور یہی وہ کم از کم حد ہے جس پر معاشرہ قائم رہتا ہے؛ پھر احسان جو محض حق سے آگے بڑھ کر فضل و عطا تک جاتا ہے، کینہ مٹاتا اور محبت پیدا کرتا ہے؛ پھر صلۂ رحمی جو خاندانی…' },
+    excerpt: { ar: "تجمع الآية مقاصد الاجتماع في ثلاثٍ متدرّجة: العدلُ الذي يَضبط الحقوق فلا يُظلَم أحد، وهو الحدّ الأدنى الذي به قِوام المجتمع؛ ثم الإحسانُ الذي يتجاوز الحقّ المجرّد إلى الفضل والعطاء فيُذيب البغضاء ويَصنع المودّة؛ ثم صلةُ الأرحام التي تَبني ا", en: 'The verse gathers the objectives of social life in three ascending degrees: justice, which regulates rights so that no one is wronged and is the minimum on which society stands; then excellence in conduct (iḥsān), which goes beyond bare rights to generosity and giving, dissolving hatred and creating affection; then keeping ties with relatives, which builds the bond of the family.', es: 'El versículo reúne los fines de la vida en sociedad en tres grados: la justicia, que regula los derechos para que nadie sea oprimido y es el mínimo sobre el que se sostiene la sociedad; después, la benevolencia, que va más allá del simple derecho hacia la generosidad y el dar, disuelve el odio y crea afecto; y por último, el trato con los parientes, que construye la unión familiar.', ur: 'یہ آیت معاشرتی مقاصد کو تین درجوں میں جمع کرتی ہے: عدل جو حقوق کو منضبط کرتا ہے تاکہ کسی پر ظلم نہ ہو، اور یہی وہ کم از کم حد ہے جس پر معاشرہ قائم رہتا ہے؛ پھر احسان جو محض حق سے آگے بڑھ کر فضل و عطا تک جاتا ہے، کینہ مٹاتا اور محبت پیدا کرتا ہے؛ پھر صلۂ رحمی جو خاندانی…' },
   },
   {
     slug: 'psychological-application',
@@ -1874,7 +1874,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 10,
     title: { ar: "تطبيقٌ نفسيّ: مقاصد القرآن في طمأنينة النفس وعلاجها", en: "A Psychological Application: The Objectives of the Qur'an in the Tranquility and Healing of the Soul", es: "Una aplicación psicológica: los fines del Corán en la serenidad del alma y su sanación",
       ur: 'نفسیاتی اطلاق: نفس کے اطمینان اور اس کے علاج میں قرآن کریم کے مقاصد', },
-    excerpt: { ar: "نختم سلسلتنا بأعمق ميادين الإنسان وأخفاها: نفسِه وقلبِه. فالقرآن كما يُصلح السلوك ويَبني المجتمع، يُداوي النفس ويَمنحها الطمأنينة؛ وقد وَصَفه الله بأنه شفاءٌ فقال: ﴿وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ﴾ [", en: "We conclude the series with the soul and the heart: the objectives of tranquility, serenity in hardship, hope, ease after hardship, and patience — the Qur'an as a healing for what is in the chests.", es: 'Concluimos nuestra serie con el más hondo y oculto de los campos del ser humano: su alma y su corazón. El Corán, así como rectifica la conducta y construye la sociedad, sana el alma y le da serenidad; Dios lo describió como sanación: «Y hacemos descender del Corán aquello que es sanación y misericordia para los creyentes» [al-Isrāʾ 17:82].', ur: 'ہم اپنے سلسلے کا اختتام انسان کے سب سے گہرے اور سب سے پوشیدہ میدان پر کرتے ہیں: اس کا نفس اور اس کا دل۔ قرآن کریم جس طرح رویّے کی اصلاح کرتا اور معاشرہ تعمیر کرتا ہے، اسی طرح نفس کا علاج بھی کرتا اور اسے اطمینان بخشتا ہے؛ اللہ تعالیٰ نے اسے شفا قرار دیا اور فرمایا: ﴿وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ﴾ [الإسراء: 82]۔' },
+    excerpt: { ar: "نختم سلسلتنا بأعمق ميادين الإنسان وأخفاها: نفسِه وقلبِه. فالقرآن كما يُصلح السلوك ويَبني المجتمع، يُداوي النفس ويَمنحها الطمأنينة؛ وقد وَصَفه الله بأنه شفاءٌ فقال: ﴿وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ﴾ [", en: 'We close our series with the deepest and most hidden part of the human being: the soul and the heart. Just as the Qur\'an reforms conduct and builds society, it heals the soul and gives it tranquility. God described it as a healing: ﴿وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ﴾ ("And We send down of the Qur\'an that which is a healing and a mercy for the believers") [al-Isrāʾ 17:82].', es: 'Concluimos nuestra serie con el más hondo y oculto de los campos del ser humano: su alma y su corazón. El Corán, así como rectifica la conducta y construye la sociedad, sana el alma y le da serenidad; Dios lo describió como sanación: «Y hacemos descender del Corán aquello que es sanación y misericordia para los creyentes» [al-Isrāʾ 17:82].', ur: 'ہم اپنے سلسلے کا اختتام انسان کے سب سے گہرے اور سب سے پوشیدہ میدان پر کرتے ہیں: اس کا نفس اور اس کا دل۔ قرآن کریم جس طرح رویّے کی اصلاح کرتا اور معاشرہ تعمیر کرتا ہے، اسی طرح نفس کا علاج بھی کرتا اور اسے اطمینان بخشتا ہے؛ اللہ تعالیٰ نے اسے شفا قرار دیا اور فرمایا: ﴿وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ﴾ [الإسراء: 82]۔' },
   },
   {
     slug: 'kaaba-or-qibla',
@@ -1999,7 +1999,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'آيةٌ من كلمتين في سورة الحجِّ تَفتحُ رؤيةً كاملةً لمسيرةِ الإنسانِ إلى الله. هذه الحلقةُ الثامنةُ من «حِكَمٌ وبصائر» تَقرأُ ﴿ثُمَّ لْيَقْضُوا تَفَثَهُمْ﴾ في موضعِها من تكاليفِ السُّورة (تَطهيرٌ، فوَفاءٌ، فقُرب)، وتُبيِّنُ لماذا سُمِّيت السُّورةُ بالحجِّ وهي سورةُ رِحلةٍ لا سورةُ مَناسك، ثُمّ تَكشِفُ أنّ أخطرَ التَّفَثِ ما لا يَراه أحد: غُبارُ الحَسَدِ والكِبرِ والقَسوةِ على الرُّوح. خاتمتُها سُؤالٌ يَبقى: ليس المُهمُّ هل وَصَلتَ إلى البَيت، بل بأيِّ قلبٍ تَلقى ربَّ البَيت.',
-      en: "A two-word verse in Sūrat al-Ḥajj opens a complete vision of the human journey to God. This eighth episode of 'Wisdoms & Insights' reads ﴾Then let them complete their cleansing﴿ in its place among the sūra's obligations (purification, then fulfillment, then nearness), shows why the sūra is named after the Hajj though it is a sūra of a journey rather than of rites, then reveals that the most dangerous tafath is the one no one sees: the dust of envy, arrogance, and hardness upon the soul. It closes with a question that lingers — what matters is not whether you reached the House, but with what heart you meet the Lord of the House.",
+      en: 'A two-word verse in Sūrat al-Ḥajj opens a complete vision of the human journey to God. This eighth episode of “Wisdoms & Insights” reads ﴿ثُمَّ لْيَقْضُوا تَفَثَهُمْ﴾ (“Then let them complete their cleansing”) in its place among the sūra\'s obligations (purification, then fulfillment, then nearness), shows why the sūra is named after the Hajj though it is a sūra of a journey rather than of rites, then reveals that the most dangerous tafath is the one no one sees: the dust of envy, arrogance, and hardness upon the soul. It closes with a question that lingers: what matters is not whether you reached the House, but with what heart you meet the Lord of the House.',
       es: 'Un versículo de dos palabras en la sura al-Ḥajj abre una visión completa del camino del ser humano hacia Dios. Este octavo episodio de «Sabidurías y Perspectivas» lee ﴿ثُمَّ لْيَقْضُوا تَفَثَهُمْ﴾ «Y que luego eliminen su suciedad» en su lugar entre los mandatos de la sura (purificación, luego cumplimiento, luego cercanía), explica por qué la sura lleva el nombre del Hajj siendo una sura de viaje y no de ritos, y muestra que la suciedad (tafaṯ) más peligrosa es la que nadie ve: el polvo de la envidia, la soberbia y la dureza sobre el alma. Termina con una pregunta que queda: lo importante no es si llegaste a la Casa, sino con qué corazón te encuentras con el Señor de la Casa.',
       ur: 'سورۂ حج کی دو لفظوں کی ایک آیت اللہ کی طرف انسان کے سفر کا مکمل نقشہ کھول دیتی ہے۔ «حکمتیں اور بصیرتیں» کی یہ آٹھویں قسط ﴿ثُمَّ لْيَقْضُوا تَفَثَهُمْ﴾ کو سورہ کی ذمہ داریوں (پہلے پاکیزگی، پھر وفا، پھر قربت) کے درمیان اس کے مقام پر پڑھتی ہے، بتاتی ہے کہ سورہ کا نام حج کیوں رکھا گیا حالانکہ یہ مناسک کی نہیں بلکہ سفر کی سورہ ہے، پھر یہ دکھاتی ہے کہ سب سے خطرناک تفث (میل کچیل) وہ ہے جسے کوئی نہیں دیکھتا: روح پر حسد، تکبر اور سنگ دلی کی گرد۔ اس کا اختتام ایک ایسے سوال پر ہوتا ہے جو ذہن میں باقی رہتا ہے: اہم یہ نہیں کہ آپ بیت اللہ تک پہنچے یا نہیں، بلکہ یہ کہ آپ کس دل کے ساتھ اس گھر کے رب سے ملتے ہیں۔',
     },
@@ -2063,7 +2063,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'تأمُّلٌ في غاية الشيطان من ابن آدم — ﴿لأغوينَّهم﴾ — والمداخل التي يتسلَّل منها إلى النَّفس: الطمعُ المختلفُ توزيعُه بين الناس، والبخلُ في المال والفكرة والمشاعر، والمقارناتُ التي تتَّخذ مقياسَ الهوى فتُهلِك. خلاصةُ خطبة جمعة في «مركز مِيسكويت الإسلامي» (Mesquite Islamic Center) بولاية تكساس، أُلقيت في 12 أكتوبر 2018م، مع وصايا تطبيقية لحفظ المؤمن من مداخل الشيطان وصحبة السوء.',
-      en: "A reflection on Satan's goal with the children of Adam — ﴿I will surely lead them astray﴾ — and the entry points by which he infiltrates the soul: greed (whose distribution varies between people), miserliness (with wealth, ideas, and feelings), and comparisons that take desire as their measure and so destroy. A distillation of a Friday sermon at the Mesquite Islamic Center (M.I.C.), Texas, delivered on October 12, 2018, with practical counsels to safeguard the believer from Satan's entry points and from bad company.",
+      en: 'A reflection on Satan\'s goal with the children of Adam, ﴿لأغوينَّهم﴾ (“I will surely lead them astray”), and the entry points through which he slips into the soul: greed, which is spread unevenly among people; miserliness with money, ideas and feelings; and comparisons that take desire as their measure and so destroy. A summary of a Friday sermon at the Mesquite Islamic Center, Texas, delivered on October 12, 2018, with practical advice to protect the believer from Satan\'s entry points and from bad company.',
       es: 'Una reflexión sobre el fin que persigue Satán con los hijos de Adán —﴿لأغوينَّهم﴾ («ciertamente los extraviaré»)— y las vías de entrada por las que se infiltra en el alma: la avidez, cuya distribución varía entre las personas; la avaricia con el dinero, las ideas y los sentimientos; y las comparaciones que toman el capricho por medida y así llevan a la perdición. Resumen de un sermón del viernes en el Centro Islámico de Mesquite (Mesquite Islamic Center), Texas, pronunciado el 12 de octubre de 2018, con consejos prácticos para proteger al creyente de las vías de entrada de Satán y de la mala compañía.',
       ur: 'ابنِ آدم کے بارے میں شیطان کے ہدف — ﴿لأغوينَّهم﴾ (میں ضرور انہیں گمراہ کروں گا) — اور ان راستوں پر ایک غور و فکر جن سے وہ نفس میں چپکے سے داخل ہوتا ہے: لالچ، جو لوگوں میں مختلف چیزوں پر بٹا ہوا ہے؛ مال، خیال اور جذبات میں بخل؛ اور وہ موازنے جو خواہش کو پیمانہ بنا کر ہلاک کر دیتے ہیں۔ ٹیکساس کے «میسکیٹ اسلامک سینٹر» (Mesquite Islamic Center) میں 12 اکتوبر 2018ء کو دیے گئے جمعے کے خطبے کا خلاصہ، ساتھ ہی مومن کو شیطان کے راستوں اور بری صحبت سے بچانے کی عملی نصیحتیں۔',
     },
@@ -2095,7 +2095,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'بنتُ المُسلِم في زمنِ المتربِّصين: كيف يَحْمِيها أبوها بالكلمةِ الحانيةِ قبل أن يَسبِقَه إليها مَن يَكِيدُ بقلبِها الغَضّ؟ هذه الحلقة الأولى من سلسلة «الأسرة والتربية» تُؤَصِّل لِما نُسَمِّيه ـ مع التحفُّظ على اللَّفظ ـ «غَزَلَ الأبِ المُباح»: تَبدأ بِتَحريرِ المُصطَلَح، ثُمَّ تَستَخرِج من هَدْي النبوّة مع فاطمةَ رضي الله عنها أَربَعَ تَعبيراتٍ مُتَتاليةٍ للحُبِّ المُعلَن، وتَستَشهِد بشهاداتِ علماء النَّفس المُسلِمين والمُعاصِرين، وتَرسُم سَبعةَ مَيادينَ تَطبيقيَّةٍ، ثُمَّ تَضَع سَبعةَ ضَوابطَ شَرعيَّةٍ تَحفَظ هذا الغَزَلَ المُباحَ في دائرةِ الأُبوَّةِ الراشدة.',
-      en: "The Muslim daughter in an age of predators: how does her father shield her with tender words before someone with ill intent reaches her tender heart first? This first episode of the 'Family & Parenting' series roots what we are calling — with reservation about the term — 'a father's permissible tender affection': it begins by clarifying the term, then extracts from Prophetic guidance with Fātimah (may Allah be pleased with her) four consecutive expressions of openly declared love, draws on the testimonies of Muslim and contemporary psychologists, charts seven fields of practical application, and lays down seven Sharia guidelines that keep this permissible paternal affection within the dignity of mature fatherhood.",
+      en: 'The Muslim daughter in an age of predators: how can her father protect her with tender words before someone with ill intent reaches her tender heart first? This first episode of the \'Family & Parenting\' series lays the groundwork for what we call, with reservations about the term, \'a father\'s permissible flirtation\'. It begins by clarifying the term, then draws from Prophetic guidance with Fātimah (may Allah be pleased with her) four consecutive expressions of openly declared love, cites the testimony of Muslim and contemporary psychologists, sets out seven areas of practical application, and lays down seven Sharia guidelines that keep this permissible paternal affection within the bounds of mature fatherhood.',
       es: 'La hija del musulmán en tiempos de acechadores: ¿cómo la protege su padre con la palabra cariñosa antes de que se le adelante quien trama contra su tierno corazón? Este primer episodio de la serie «Familia y Educación» fundamenta lo que llamamos —con reservas sobre la palabra— «la ternura permitida del padre» (gazal): empieza precisando el término; luego extrae de la guía profética con Fátima (Dios esté complacido con ella) cuatro expresiones seguidas de amor declarado; se apoya en los testimonios de psicólogos musulmanes y contemporáneos; describe siete ámbitos de aplicación práctica; y, por último, fija siete normas de la sharía que mantienen esta ternura permitida dentro de la paternidad recta.',
       ur: 'شکاریوں کے دور میں مسلمان بیٹی: اس سے پہلے کہ کوئی بدنیت شخص اس کے نازک دل تک پہنچے، اس کا باپ نرم الفاظ سے اس کی حفاظت کیسے کرے؟ «خاندان اور پرورش» سلسلے کی یہ پہلی قسط اس چیز کی شرعی بنیاد قائم کرتی ہے جسے ہم —لفظ کے بارے میں تحفظ کے ساتھ— «باپ کا جائز غزل» کہتے ہیں: یہ اصطلاح کی وضاحت سے شروع ہوتی ہے، پھر فاطمہ رضی اللہ عنہا کے ساتھ نبوی طرزِ عمل سے کھلی محبت کے چار پے در پے اظہار نکالتی ہے، مسلمان اور عصری ماہرینِ نفسیات کی گواہیاں پیش کرتی ہے، سات عملی میدان بیان کرتی ہے، اور پھر سات شرعی ضوابط مقرر کرتی ہے جو اس جائز غزل کو پختہ اور سمجھ دار ابوت کے دائرے میں رکھتے ہیں۔',
     },
@@ -2115,7 +2115,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 6,
     title: {
       ar: 'موقعنا من الإعراب',
-      en: 'Where We Stand in the Sentence of History',
+      en: 'Where We Stand in the Parse',
       es: 'Nuestra posición en el análisis sintáctico',
       ur: 'اعراب میں ہمارا مقام',
     },
@@ -2127,7 +2127,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'كلُّ كلمةٍ في الجملة العربيَّة لها موقعٌ من الإعراب: فإذا اختلَّ الموقعُ انكسرَ المعنى. وكذلك المؤمنُ في الحوادث: له موقعٌ ينبغي أن يَعرفه. هذه الحلقةُ الخامسةُ من «حِكَمٌ وبصائر» تَقرأ سورةَ الرُّوم بوصفها مَدرسةً في «موقع البَصيرة» حين تَدور الرَّحى بين قُوًى ليس بينك وبينها إلَّا التاريخ، تُشَخِّص فِتنةَ الشَّماتةِ بمسلمٍ يَختلف عنك مذهبُه، تَرسم موقعَ المسلمِ في الغربِ بين السفارةِ والنَّقد، وتُؤَصِّل لخطابٍ يَتعامل مع الأنماط لا مع الأعيان.',
-      en: "Every word in an Arabic sentence has a grammatical station: if the station fails, meaning collapses. So too with the believer in events — he has a station he ought to know. This fifth episode of 'Wisdoms & Insights' reads Sūrat al-Rūm as a school in the 'station of insight' when the mill turns between powers that share with us only history, diagnoses the trial of schadenfreude toward a Muslim of a different school, charts the position of the Muslim in the West between embassy and critique, and grounds a discourse that engages patterns, not personalities.",
+      en: 'Every word in an Arabic sentence has a position in the parse (iʿrāb): if the position is lost, the meaning breaks. So it is with the believer and events: he has a position he ought to know. This fifth episode of \'Wisdoms & Insights\' reads Sūrat al-Rūm as a school in \'the position of insight\' when the mill turns between powers with whom you share nothing but history. It diagnoses the trial of gloating over a Muslim whose school differs from yours, maps the position of the Muslim in the West between ambassador and critic, and lays the groundwork for a discourse that deals with patterns, not personalities.',
       es: 'Cada palabra de la oración árabe tiene una posición en el análisis sintáctico (iʿrāb): si la posición se altera, el sentido se quiebra. Así también el creyente ante los acontecimientos: tiene una posición que debe conocer. Este quinto episodio de «Sabidurías y Perspectivas» lee la sura al-Rūm como una escuela de la «posición de la clarividencia» cuando gira la rueda entre potencias con las que no te une más que la historia; diagnostica la prueba del regodeo por el mal de un musulmán de otra escuela; traza la posición del musulmán en Occidente, entre la embajada y la crítica, y fundamenta un discurso que trata con los patrones, no con los individuos.',
       ur: 'عربی جملے کے ہر لفظ کا اعراب میں ایک مقام ہوتا ہے: اگر مقام بگڑ جائے تو معنی ٹوٹ جاتا ہے۔ اسی طرح واقعات میں مومن کا بھی ایک مقام ہے جسے اسے جاننا چاہیے۔ «حکمتیں اور بصیرتیں» کی یہ پانچویں قسط سورۂ روم کو «بصیرت کے مقام» کی درس گاہ کے طور پر پڑھتی ہے جب چکی ایسی طاقتوں کے درمیان گھومتی ہے جن کے اور آپ کے درمیان تاریخ کے سوا کوئی رشتہ نہیں؛ اس فتنے کی نشاندہی کرتی ہے کہ کسی ایسے مسلمان کی مصیبت پر خوشی منائی جائے (شماتت) جس کا مسلک آپ سے مختلف ہو؛ مغرب میں مسلمان کا مقام سفارت اور تنقید کے درمیان متعین کرتی ہے؛ اور ایسے خطاب کی بنیاد رکھتی ہے جو افراد سے نہیں بلکہ نمونوں سے معاملہ کرے۔',
     },
@@ -2321,19 +2321,19 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 5,
     title: {
       ar: 'الاستمرارية بين دلالة النصوص وتجاوب النفوس',
-      en: 'Steadfastness Between the Indications of the Sacred Texts and the Response of the Human Soul',
+      en: 'Continuity Between the Indications of the Sacred Texts and the Response of Souls',
       es: 'La continuidad, entre lo que indican los textos y la respuesta de las almas',
       ur: 'نصوص کی دلالت اور نفوس کے ردِّعمل کے درمیان استمرار',
     },
     subtitle: {
       ar: 'كلمة في اللقاء الشهري بمسجد الأكاديمية الأمريكية للأئمة (AIA) — تكساس',
-      en: 'A Reflection from the Monthly Gathering at the American Imams Academy Masjid (AIA) — Texas',
+      en: 'A Talk at the Monthly Gathering at the American Imams Academy Masjid (AIA) — Texas',
       es: 'Charla en el encuentro mensual de la Mezquita de la Academia Americana de Imames (AIA) — Texas',
       ur: 'امریکن امامز اکیڈمی کی مسجد (AIA) — ٹیکساس کی ماہانہ نشست میں ایک خطاب',
     },
     excerpt: {
       ar: 'ما بعد رمضان ليس فراغًا، بل امتدادًا. تتضافر النصوص الشرعية على أهمية الاستمرارية، وتتفاوت النفوس في التجاوب معها. هذه الحلقة الرابعة من سلسلة ـحِكَمٌ وبصائرـ تفكّك تضافر النصوص على الاستمرارية، وترسم عشرة أنماط سلوكية للناس بعد مواسم الطاعة، وتقدّم ثماني خطوات عملية لتحويل الفتور إلى استمرارية.',
-      en: 'What comes after Ramadan is not emptiness, but extension. The sacred texts converge on the meaning of continuity, while souls differ in how they respond. This fourth episode of the Wisdoms & Insights series unpacks the convergence of the texts on continuity, maps ten behavioral patterns of people after seasons of worship, and offers eight practical steps for turning post-season listlessness into sustained steadfastness.',
+      en: 'What comes after Ramadan is not emptiness, but extension. The sacred texts converge on the importance of continuity, while souls differ in how they respond to them. This fourth episode of the Wisdoms & Insights series unpacks how the texts converge on continuity, maps ten behavioral patterns of people after seasons of worship, and offers eight practical steps for turning listlessness into continuity.',
       es: 'Lo que viene después de Ramadán no es un vacío, sino una prolongación. Los textos de la sharía coinciden en la importancia de la continuidad, y las almas responden a ellos de formas distintas. Este cuarto episodio de la serie «Sabidurías y Perspectivas» muestra cómo coinciden los textos en el sentido de la continuidad, describe diez tipos de personas después de las temporadas de obediencia y ofrece ocho pasos prácticos para convertir la desgana en continuidad.',
       ur: 'رمضان کے بعد کا وقت خلا نہیں، بلکہ امتداد ہے۔ شرعی نصوص استمرار کی اہمیت پر ہم آواز ہیں، اور نفوس ان کا جواب دینے میں ایک دوسرے سے مختلف ہیں۔ سلسلۂ «حکمتیں اور بصیرتیں» کی یہ چوتھی قسط استمرار پر نصوص کی ہم آوازی کو کھولتی ہے، موسمِ عبادت کے بعد لوگوں کے دس رویّوں کا نقشہ کھینچتی ہے، اور سستی کو استمرار میں بدلنے کے آٹھ عملی قدم پیش کرتی ہے۔',
     },
@@ -2398,7 +2398,7 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 2,
     title: {
       ar: 'عبوديَّتنا بين المقام والمقال',
-      en: 'Our Servitude — Between Deed and Word',
+      en: 'Our Servitude: Between Station and Speech',
       es: 'Nuestra servidumbre entre el estado y el dicho',
       ur: 'ہماری عبودیت: مقام اور مقال کے درمیان',
     },
@@ -2410,7 +2410,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'كان البلاغيُّون يَزِنون الفصاحة بـ«لكلِّ مقامٍ مقال»؛ لكنَّ في الدِّين معضلةً أَعمق: أن يَجد لكلِّ مقالٍ يَنطق به مقامًا يُصدِّقه في صدره وحياته. هذه الحلقة الثانية من سلسلة «حكم وبصائر» تَستخرج من الميزان القرآنيِّ ﴿لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ﴾ ثلاثَ درجاتٍ للعبوديَّة، وثلاثَ نماذجَ من واقع جالياتنا في الغرب، وثلاثَ آفاتٍ تَفصم المقامَ عن المقال، وخَريطةً عمليَّةً من خَمس خُطُواتٍ لردم الفجوة بين ما نَقول وما نَكون.',
-      en: 'The classical rhetoricians measured eloquence by "For every situation, a fitting speech." But in religion there is a deeper question: that the believer find for every word he utters a station within him that confirms it. This second episode of the "Wisdoms & Insights" series extracts from the decisive Qur\'anic scale ("Why do you say what you do not do?") three degrees of servitude, three examples from our communities in the West, three afflictions that tear station from speech, and a practical five-step map for bridging the gap between what we say and what we are.',
+      en: 'The classical rhetoricians measured eloquence by the rule "For every situation, a fitting speech." But in religion there is a deeper dilemma: that the believer find, for every word he utters, a station that confirms it in his heart and in his life. This second episode of the "Wisdoms & Insights" series draws from the Qur\'anic scale ﴿لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ﴾ ("Why do you say what you do not do?") three degrees of servitude, three examples from the reality of our communities in the West, three afflictions that tear station from speech, and a practical five-step map for bridging the gap between what we say and what we are.',
       es: 'Los retóricos medían la elocuencia con la regla «para cada situación (maqām), un discurso (maqāl)»; pero en la religión hay un dilema más hondo: hallar para cada palabra que se pronuncia un estado que la confirme en el pecho y en la vida. Este segundo episodio de la serie «Sabidurías y Perspectivas» extrae de la balanza coránica ﴿لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ﴾ («¿Por qué decís lo que no hacéis?») tres grados de la servidumbre, tres ejemplos de la realidad de nuestras comunidades en Occidente, tres dolencias que separan el estado del discurso y un mapa práctico de cinco pasos para cerrar la brecha entre lo que decimos y lo que somos.',
       ur: 'عرب بلاغت کے ماہرین فصاحت کو «لکلّ مقامٍ مقال» (ہر موقع کے لیے مناسب بات) سے تولتے تھے؛ لیکن دین میں اس سے گہرا مسئلہ ہے: یہ کہ مومن اپنی زبان سے نکلنے والی ہر بات (مقال) کے لیے اپنے سینے اور اپنی زندگی میں ایک ایسا مقام پائے جو اس کی تصدیق کرے۔ سلسلہ «حکمتیں اور بصیرتیں» کی یہ دوسری قسط قرآنی میزان ﴿لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ﴾ سے عبودیت کے تین درجے، مغرب میں ہماری کمیونٹیوں کی حقیقت سے تین مثالیں، مقام کو مقال سے جدا کرنے والی تین آفتیں، اور ہم جو کہتے ہیں اور جو ہیں اس کے درمیان خلا کو پاٹنے کے لیے پانچ قدموں کا ایک عملی نقشہ پیش کرتی ہے۔',
     },
@@ -2488,7 +2488,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'مِن أَهَمِّ اللَّقَطاتِ الحَضاريَّةِ الَّتي يَستَوقِفُنا فيها القُرآنُ الكَريم، لَقطَةُ التَّهجيرِ القَسريِّ لِلمُصلِحين. هذه الحَلَقَة السَّادِسَة مِن سِلسلَة «القُرآن والحَضارَة» تَستَخرِج مِن خَمسَةِ نَماذِجَ قُرآنيَّة (شُعَيب، لُوط، مُحَمَّد ﷺ، فِرعَون، الإسراء) سَبعَ قَوانينَ ثابِتَة في فَلسَفَة الإِخراج، وَتُشَخِّص البُنيَة النَّفسيَّة لِلسُّلطَة المُتَجَبِّرَة، وَمُؤَشِّرات انفِلاتِ قَبضَتِها، وَثَلاثَ قَوانينَ لِلنَّجاة. تَأصيلٌ يَنقُل المُسلِم في الغُربَة مِن مَوقِع التَّفاعُل العاطِفي إلى مَوقِع التَّأَمُّل الفِقهي.',
-      en: 'Among the most significant civilizational scenes at which the Qur\'an pauses us is the scene of the forced displacement of reformers. This sixth episode of the "Qur\'an and Civilization" series extracts from five Qur\'anic models (Shu\'ayb, Lot, Muhammad ﷺ, Pharaoh, al-Isrāʾ) seven fixed laws in the philosophy of expulsion, diagnoses the psychological architecture of tyrannical power, the signs of its grip slipping, and three laws of deliverance. A foundational reading that moves the Muslim in exile from the position of emotional reaction to the position of jurisprudential reflection.',
+      en: 'One of the most important scenes of civilization at which the Qur\'an makes us stop is the forced displacement of reformers. This sixth episode of the "Qur\'an and Civilization" series draws seven fixed laws of expulsion from five Qur\'anic models (Shu\'ayb, Lot, Muhammad ﷺ, Pharaoh, al-Isrāʾ), diagnoses the psychological structure of tyrannical power and the signs that its grip is slipping, and sets out three laws of deliverance. A grounding that moves the Muslim living far from home from emotional reaction to reflection grounded in fiqh (Islamic jurisprudence).',
       es: 'Entre las escenas civilizatorias más importantes ante las que nos detiene el Noble Corán está la del desplazamiento forzado de los reformadores. Este sexto episodio de la serie «El Corán y la Civilización» extrae de cinco modelos coránicos (Šuʿayb, Lot, Muhammad ﷺ, el Faraón y al-Isrāʾ) siete leyes constantes de la filosofía de la expulsión, diagnostica la estructura psicológica del poder tiránico y las señales de que pierde el control, y propone tres leyes de salvación. Una fundamentación que lleva al musulmán en la diáspora de la reacción emocional a la reflexión basada en la comprensión de la religión (fiqh).',
       ur: 'قرآن کریم جن اہم ترین تہذیبی مناظر پر ہمیں ٹھہر کر سوچنے کی دعوت دیتا ہے، ان میں سے ایک مصلحین کی جبری بے دخلی کا منظر ہے۔ «قرآن اور تہذیب» سلسلے کی یہ چھٹی قسط پانچ قرآنی نمونوں (شعیب، لوط، محمد ﷺ، فرعون، الاسراء) سے بے دخلی کے فلسفے کے سات مستقل قوانین اخذ کرتی ہے، جابر اقتدار کی نفسیاتی ساخت اور اس کی گرفت ڈھیلی پڑنے کی علامات کی تشخیص کرتی ہے، اور نجات کے تین قوانین پیش کرتی ہے۔ یہ ایک بنیادی مطالعہ ہے جو پردیس میں رہنے والے مسلمان کو جذباتی ردِعمل کے مقام سے فقہی غور و فکر کے مقام تک لے جاتا ہے۔',
     },
@@ -2616,7 +2616,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'الكَواكِب الإِحدى عَشرَة سَجَدَت لِيوسُف في رُؤياه قَبل أَن تَنحَني له إخوَتُه في مَجلِسه. مَنحَنى الصُّعود يُولَد في البَصيرَة قَبل أَن يَتَجَلَّى في الحَدَث. الحَلَقَة الثَّانيَة مِن سِلسلة «القُرآن والحَضارَة» تَستَخرِج مِن سورَة يوسُف أَربَعَة أَركان لِلصُّعود (العَفاف، العِلم، الاستِنباط، الهِمَّة)، تُشَخِّص ثَلاث أَزَمات لِلجاليَة المُسلِمَة في الغَرب، وَتَطرَح نَموذَج «الزَّرع في أَرض المَهجَر» الَّذي بَين يوسُف وموسى أَربَعَةُ قُرون.',
-      en: "The eleven stars bowed to Yūsuf in his dream long before his brothers bowed before his throne. The curve of ascent is born in vision before it manifests in event. Episode Two of the 'Qur'an and Civilization' series extracts from Sūrat Yūsuf four pillars of ascent (chastity, knowledge, foresight, ambition), diagnoses three crises of the Muslim community in the West, and proposes the model of 'sowing in the land of diaspora' — the four centuries that lay between Yūsuf and Mūsā.",
+      en: 'The eleven stars bowed to Yūsuf in his dream before his brothers bowed to him in his court. The curve of ascent is born in vision before it shows itself in events. Episode Two of the series "The Qur\'an and Civilization" draws from Sūrat Yūsuf four pillars of ascent (chastity, knowledge, deduction, and resolve), diagnoses three crises of the Muslim community in the West, and proposes the model of "sowing in the land of emigration", with the four centuries that lay between Yūsuf and Mūsā.',
       es: 'Los once astros se prosternaron ante José en su visión antes de que sus hermanos se inclinaran ante él en su corte: la curva del ascenso nace en la clarividencia antes de hacerse visible en los hechos. El segundo episodio de la serie «El Corán y la civilización» extrae de la sura de José cuatro pilares del ascenso (la castidad, el conocimiento, la deducción y el empeño), diagnostica tres crisis de la comunidad musulmana en Occidente y propone el modelo de «sembrar en la tierra de la emigración», con los cuatro siglos que separan a José de Moisés.',
       ur: 'گیارہ ستاروں نے یوسف کو ان کے خواب میں سجدہ کیا، اس سے پہلے کہ ان کے بھائی ان کی مجلس میں ان کے آگے جھکتے۔ عروج کا منحنی واقعے میں ظاہر ہونے سے پہلے بصیرت میں جنم لیتا ہے۔ «قرآن اور تہذیب» سلسلے کی یہ دوسری قسط سورۂ یوسف سے عروج کے چار ستون (عفت، علم، استنباط اور ہمت) اخذ کرتی ہے، مغرب میں مسلم کمیونٹی کے تین بحرانوں کی تشخیص کرتی ہے، اور «ہجرت کی سرزمین میں بیج بونے» کا وہ نمونہ پیش کرتی ہے جس میں یوسف اور موسیٰ کے درمیان چار صدیوں کا فاصلہ ہے۔',
     },
@@ -2876,7 +2876,7 @@ export const articlesMeta: ArticleMeta[] = [
     },
     excerpt: {
       ar: 'سورة الكهف ليست مجرد سورة تُتلى يوم الجمعة طلبًا للبركة، بل هي بناء متكامل لأركان الحضارة الإنسانية: المورد البشري، المال الرشيد، العلم المتجدد، والقيادة العادلة. قراءة جديدة في معجم الكهف وأنبياء الحضارة.',
-      en: 'Sūrat al-Kahf is not merely a chapter recited on Fridays in pursuit of blessing — it is a complete blueprint for the pillars of human civilization: the righteous human, rightly stewarded wealth, continuous knowledge, and just leadership. A fresh reading in the Kahf lexicon and the Qur\'anic prophets of civilization.',
+      en: 'Sūrat al-Kahf is not merely a sūrah recited on Fridays in pursuit of blessing; it is a complete structure of the pillars of human civilization: the human resource, rightly managed wealth, renewing knowledge, and just leadership. A fresh reading of the vocabulary of al-Kahf and of the prophets of civilization.',
       es: 'La sura al-Kahf (la Caverna) no es solo una sura que se recita el viernes en busca de bendición, sino una construcción completa de los pilares de la civilización humana: el recurso humano, el dinero bien administrado, el conocimiento que se renueva y el liderazgo justo. Una nueva lectura del vocabulario de al-Kahf y de los profetas de la civilización.',
       ur: 'سورۂ کہف محض ایک سورہ نہیں جو برکت کے لیے جمعے کے دن تلاوت کی جاتی ہے، بلکہ یہ انسانی تمدّن کے ستونوں کی ایک مکمل عمارت ہے: انسانی وسیلہ، سمجھ داری سے برتی گئی دولت، تازہ ہوتا رہنے والا علم، اور عادل قیادت۔ سورۂ کہف کی لغت اور تمدّن کے انبیاء پر ایک نئی قراءت۔',
     },
@@ -2901,19 +2901,19 @@ export const articlesMeta: ArticleMeta[] = [
     episode: 35,
     title: {
       ar: 'الشرك في القرآن',
-      en: 'Shirk in the Qurʾan: Making a Partner in What Belongs to God Alone',
+      en: 'Shirk in the Qur\'an',
       es: 'El shirk en el Corán',
       ur: 'قرآن میں شرک',
     },
     subtitle: {
       ar: 'أن تجعل لله شريكًا فيما هو له وحده',
-      en: 'A study of the root sh-r-k as the Qur\'an uses it: a partnership between people may be valid, but the like of it with God never is',
+      en: 'Setting Up a Partner in What Belongs to God Alone',
       es: 'Poner a Dios un copartícipe en lo que es solo Suyo',
       ur: 'جو تنہا اللہ کا ہے اس میں کسی کو اس کا شریک ٹھہرانا',
     },
     excerpt: {
       ar: 'جذر «ش ر ك» يتكرر في القرآن مئةً وثمانيًا وستين مرة، وللشرك فيه معنى مفرد: أن يُجعل لله شريكٌ فيما هو له وحده. قراءة في دلالة اللفظ القرآنية، وفيما يُجعل فيه الشريك، وكيف يقف التوحيد في مقابله.',
-      en: 'The root sh-r-k occurs 168 times in the Qurʾan, and shirk has a distinct meaning there: setting up a partner in what belongs to God alone. A reading of the Qurʾanic usage, of what the partner is given a share in, and of where tawḥīd stands against it.',
+      en: 'The root sh-r-k occurs 168 times in the Qur\'an, and there shirk has one distinct meaning: setting up a partner in what belongs to God alone. A reading of how the Qur\'an uses the word, of what a partner is given a share in, and of how tawḥīd (affirming God\'s oneness) stands against it.',
       es: 'La raíz sh-r-k aparece en el Corán ciento sesenta y ocho veces, y el shirk tiene en él un sentido único: atribuir a Dios un copartícipe en lo que es solo Suyo. Una lectura del sentido coránico de la palabra, de aquello en lo que se pone al copartícipe y de cómo el tawḥīd (la unicidad de Dios) se alza frente a él.',
       ur: 'مادّہ «ش ر ک» قرآن میں ایک سو اڑسٹھ مرتبہ آیا ہے، اور قرآن میں شرک کا ایک ہی معنی ہے: یہ کہ جو چیز تنہا اللہ کی ہے اس میں کسی کو اس کا شریک ٹھہرایا جائے۔ یہ مضمون لفظ کی قرآنی دلالت کا، ان امور کا جن میں شریک ٹھہرایا جاتا ہے، اور اس بات کا مطالعہ ہے کہ توحید اس کے مقابل کیسے کھڑی ہے۔',
     },

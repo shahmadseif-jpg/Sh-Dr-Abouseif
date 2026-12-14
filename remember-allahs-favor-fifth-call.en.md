@@ -1,16 +1,16 @@
 ---
-title: "Calls to Faith in the Qur’an: Remembering What Allah Spared Us"
+title: "Calls to Faith in the Qur'an: Remembering What Allah Spared Us"
 subtitle: "The fifth call in Sūrat al-Māʾidah: remember what Allah has kept away from you"
 date: "2026-09-22"
 locale: "en"
 slug: "remember-allahs-favor-fifth-call"
 readingMinutes: 7
 ---
-> Occasion: an Isha lecture delivered at AIA on September 22, 2026.
+> Occasion: an Isha lecture delivered by Dr. Ahmed Mohamed Abouseif at the American Imams Academy (AIA) on September 22, 2026.
 > Source: transcription of a recorded lecture by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=0TJioNyW0Fw)
 > Editor's note: This text summarizes what could be established from the lecture and is not a verbatim transcript; no explanation that was not in the lecture has been added.
 
-Tonight, the lecturer said, we are going to speak about the fifth call that Allah addresses to the believers. Five times in almost two pages of the Qur'an: when you hear a call repeated five times in two pages, it means there is a serious matter there.
+Tonight, the lecturer said, we are going to speak about the fifth call that Allah addresses to the believers. Five times in almost two pages of the Qur'an. When you hear a call repeated five times in two pages, it means something serious is at stake.
 
 The first call came with the command to fulfill your promises, your agreement with Allah. The second said not to break the words you gave to Allah, and not to attack what Allah has made the rules for. The third came as a kind of example of fulfilling the covenant between you and Allah. As for the fourth… then comes the fifth.[^1]
 
@@ -28,17 +28,17 @@ Think of the difference between the man who received half a million and then met
 
 ### The occasion of the verse
 
-The lecturer then turned to the reason for the revelation of this verse. Most of the scholars say that the Prophet ﷺ went one time to a group in Madinah to deal with them about something that had happened there. He sat with his back to a wall. Someone got up on the roof with a big rock, to drop it on the head of the Prophet ﷺ, and he was already preparing it. Then Allah informed the Prophet ﷺ, and the Prophet ﷺ suddenly stood up and left. Then it was said: "What happened? What is wrong with you?" And Allah revealed the Qur'an to tell him what was happening: what was the scenario, what was the case.[^3]
+The lecturer then turned to the reason for the revelation of this verse. Most of the scholars say that the Prophet ﷺ went one time to a group in Madinah to deal with them about something that had happened there. He sat with his back to a wall. Someone got up on the roof with a big rock, to drop it on the head of the Prophet ﷺ, and he was already preparing it. Then Allah informed the Prophet ﷺ, and the Prophet ﷺ suddenly stood up and left. Then someone asked: "What happened? What is wrong?" And Allah revealed the Qur'an to tell him what was happening: what the scene was, what the situation was.[^3]
 
 The case was that someone would have been killed, and Allah protected him from that killing. Whatever sum the Prophet ﷺ was due to receive from those people, the lecturer said, it was not equal to his life.
 
 ### What we wanted and did not get
 
-Can we understand all of our own cases like that? I would love to have that thing, that brand, that number, that larger lifestyle. We are thirsty for all of these things, and when I do not have them I feel bad because I did not get them. But Allah is telling me to be patient. Whatever you hope for or try to get, we will keep it saved for you in Paradise, even if, as the sense seems to be, He does not give it to you in this life. At the same time, we are saving you from a lot of problems.
+Can we understand all our own situations in that way? I would love to have that thing, that brand, that number, that larger lifestyle. We are thirsty for all of these things, and when I do not have them I feel bad because I did not get them. But Allah is telling me to be patient. Whatever you hope for or try to get, we will keep it saved for you in Paradise, even if, as the sense seems to be, He does not give it to you in this life. At the same time, we are saving you from a lot of problems.
 
 ### The stories Allah told
 
-Allah told us many stories in the Qur'an. One of them is the story of Mūsā ʿalayhi al-salām and the one he accompanied. In one of the cases, they made a hole in a vessel, and Mūsā was surprised. What is wrong with you, man? Are you crazy? What are you doing? It looked like something with a bad outcome. But what was the reason behind it? Nobody knew until the explanation came from Allah. In another case there was a child who was killed, and Mūsā was shocked again: what are you doing? And Allah told them the benefit of taking that child from the very beginning. And in a further case they did something for which they would receive no reward. At the end of the day, Allah gave the reason for each of these.[^4]
+Allah told us many stories in the Qur'an. One of them is the story of Mūsā (peace be upon him) and the man he accompanied. In one of the cases, they made a hole in a vessel, and Mūsā was surprised. What is wrong with you, man? Are you crazy? What are you doing? It looked like something with a bad outcome. But what was the reason behind it? Nobody knew until the explanation came from Allah. In another case there was a child who was killed, and Mūsā was shocked again: what are you doing? And Allah told them the benefit of taking that child from the very beginning. And in a further case they did something for which they would receive no reward. At the end of the day, Allah gave the reason for each of these.[^4]
 
 What is the main lesson? Allah knows better. You will never have the same knowledge or the same information that Allah has. Whatever you have in your life is the best thing for you, in this moment, in this place, with these people. If we consider what we receive as coming from people, then at that time we suffer and feel bad. But as long as we see that it is coming toward us from Allah, we will be satisfied with it.
 
@@ -50,6 +50,6 @@ He ended with a prayer: I ask Allah to protect our faith.
 
 ---
 [^1]: Editor's documentation: the lecturer did not name the verses of the first four calls. In Sūrat al-Māʾidah, the calls "O you who believe" fall in verses 1, 2, 6, 8 and 11; this is the editor's count and the lecturer's own description of the first calls is kept as he gave it.
-[^2]: Editor's documentation: the lecturer did not quote the verse; he only translated it ("remember the blessings of Allah upon you") and called it the fifth call. It is identified as al-Māʾidah 11 from the occasion he describes: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ﴾ [al-Māʾidah: 11] ("O you who believe, remember the favor of Allah upon you"). The verse continues: ﴿إِذْ هَمَّ قَوْمٌ أَن يَبْسُطُوا إِلَيْكُمْ أَيْدِيَهُمْ فَكَفَّ أَيْدِيَهُمْ عَنكُمْ﴾.
+[^2]: Editor's documentation: the lecturer did not quote the verse; he only translated it ("remember the blessings of Allah upon you") and called it the fifth call. It is identified as al-Māʾidah 11 from the occasion he describes: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ﴾ [al-Māʾidah 5:11] ("O you who believe, remember the favor of Allah upon you"). The verse continues: ﴿إِذْ هَمَّ قَوْمٌ أَن يَبْسُطُوا إِلَيْكُمْ أَيْدِيَهُمْ فَكَفَّ أَيْدِيَهُمْ عَنكُمْ﴾ ("when a people intended to stretch out their hands against you, but He held back their hands from you").
 [^3]: Editor's documentation: the group is not named here. Classical reports of this incident are often connected with Banū al-Naḍīr; the lecturer did not say so. The account of the stone on the roof is the lecturer's retelling of what he said most scholars report.
-[^4]: Editor's documentation: this is the story in Sūrat al-Kahf [al-Kahf: 71–82]. The lecturer did not name the sūrah or al-Khiḍr.
+[^4]: Editor's documentation: this is the story in Sūrat al-Kahf [al-Kahf 18:71–82]. The lecturer did not name the sūrah or al-Khiḍr.
