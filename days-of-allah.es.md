@@ -1,6 +1,6 @@
 ---
 title: "«Y recuérdales los Días de Dios»"
-subtitle: "Seis lecciones de la pandemia de coronavirus — una lectura en las leyes de Dios cuando la rueda gira sobre la humanidad"
+subtitle: "Seis lecciones de la pandemia de coronavirus — una lectura de las leyes de Dios cuando la rueda gira sobre la humanidad"
 date: "2026-05-24"
 locale: "es"
 slug: "days-of-allah"
@@ -9,118 +9,135 @@ episode: 7
 readingMinutes: 15
 ---
 
-*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-### Entrada: «Y recuérdales los Días de Dios»
+### Introducción: «Y recuérdales los Días de Dios»
 
-Hay una frase coránica precisa, con la que Dios informó a Moisés (la paz sea con él) que recordara a su pueblo lo que fue del asunto del Faraón, su rigor y su violencia, y lo que fueron las etapas de su sometimiento ante él. Vino en la sura de Abraham en la lengua de aquel a quien Dios habló:
+Hay en el Corán una frase precisa con la que Dios ordenó a Moisés (la paz sea con él) que recordara a su pueblo lo que había pasado con el Faraón, con su crueldad y su violencia, y las etapas en que habían vivido sometidos bajo su poder. Aparece en la sura de Abraham, en boca de Moisés, aquel a quien Dios habló:
 
-> «Y recuérdales los Días de Dios.» [Ibrāhīm: 5]
+> ﴿وذَكِّرهم بأيّامِ الله﴾
+> «Y recuérdales los Días de Dios.» [Ibrāhīm 14:5]
 
-¿Y qué son «los Días de Dios»? No son los días temporales que marchan en el cómputo del firmamento, sino que son **los días en que se descubre la mano de Dios** sobre la humanidad —días de prueba, días de victoria, días de cribado, y días de manifestación—. Son los días que se distinguen del resto de los días; porque Dios descubre en ellos leyes magnas que nos vela la costumbre en los demás días.
+¿Qué son «los Días de Dios»? No son los días del calendario que pasan con el giro de los astros. Son **los días en que se hace visible la mano de Dios** sobre la humanidad: días de prueba, días de victoria, días de purificación y días de manifestación. Son días distintos de los demás, porque en ellos Dios deja ver grandes leyes que la costumbre nos oculta el resto del tiempo.
 
-Y la pregunta que el Corán nos plantea: ¿hubo entre nuestras manos, durante el periodo pasado, algo que se distinguiera del resto de los días? Sí —la pandemia del coronavirus (COVID-19)—. Pasó por nosotros una crisis de veras, como si el mundo hubiera cambiado en su forma, su género y su cantidad, y quedaron sus huellas en todos nuestros rostros; nadie se atreve hoy a besar a quien no conoce, ni a estrechar la mano de quien encuentra por primera vez. La huella sigue en las almas antes que en los rostros.
+Y el Corán nos plantea una pregunta: ¿hemos vivido en este último tiempo algo distinto del resto de los días? Sí: la pandemia de coronavirus (COVID-19). Pasamos por una verdadera crisis. Fue como si el mundo hubiera cambiado de forma, de naturaleza y de tamaño, y sus huellas quedaron en todos nuestros rostros. Hoy nadie se atreve a besar a quien no conoce ni a dar la mano a quien ve por primera vez. La huella sigue en las almas, más aún que en los rostros.
 
-¿Qué aprendimos, pues? ¿Y de qué lecciones tomamos lección? ¿O siguen las mentes en negligencia respecto del Hacedor de la vida, glorificado sea? Esta es una lectura en seis lecciones que descubrió la pandemia, que merecen de nosotros la pausa y la contemplación.
+¿Qué aprendimos, entonces? ¿De qué lecciones sacamos provecho? ¿O siguen las mentes distraídas del Hacedor de la vida, glorificado sea? Esta es una lectura de seis lecciones que la pandemia dejó al descubierto y que merecen que nos detengamos a reflexionar.
 
-### La primera lección: y Dios es vencedor en Su asunto
+---
 
-Lo primero que despunta en estos «días» es una ley cósmica firme:
+### Primera lección: Dios prevalece en lo que decide
 
-> «Y Dios es vencedor en Su asunto, pero la mayoría de la gente no lo sabe.» [Yūsuf: 21]
+Lo primero que se ve en estos «días» es una ley firme del universo:
 
-No hay en el dominio de Dios sino lo que Él quiere, glorificado sea. Y quien creyó que la industria humana es capaz por sí misma, ha dudado del poder de Dios. Y quien creyó que Dios es incapaz de preservar a la gente de un rigor o un mal, ha dudado de Su misericordia. Y de Su misericordia con nosotros es que nos muestre esta pequeña instantánea de Su poder, cuando apareció la corrupción en la tierra y el mar por lo que ganaron las manos de la gente.
+> ﴿واللهُ غالبٌ على أمرِه ولكنَّ أكثرَ الناسِ لا يَعلمون﴾
+> «Y Dios prevalece en lo que decide, pero la mayoría de la gente no lo sabe.» [Yūsuf 12:21]
 
-Nota cómo fue el efecto del virus sobre algunos sin otros. Cómo entró en algunos cuerpos y obró en ellos un tiempo, y atravesó otros como si fuera una brisa de aire que no se sintió. Cómo hizo en los cuerpos de otros lo que dejó con ello la vida entera. Él es **Hacedor de lo que quiere**, vencedor en Su asunto, no Lo incapacita nada en la tierra ni en el cielo. «En verdad, Él abarca lo que hacen», «y tras ellos abarca».
+En el reino de Dios no ocurre nada que Él no quiera, glorificado sea. Quien cree que la obra humana tiene poder por sí misma duda del poder de Dios. Y quien cree que Dios no puede proteger a la gente de una desgracia o de un mal duda de Su misericordia. Parte de Su misericordia con nosotros es que nos haya mostrado esta pequeña muestra de Su poder, cuando la corrupción apareció en la tierra y en el mar por lo que hicieron las manos de la gente.
 
-Esta es la primera lección: que reajustemos nuestra balanza al mirarnos a nosotros mismos y al universo, de modo que no nos engañemos con lo que se nos dio de ciencia y técnica, ni desesperemos del poder de Dios cuando se nos estreche la tierra.
+Fíjate en cómo el virus afectó a unos y no a otros. Entró en algunos cuerpos y actuó en ellos durante un tiempo; pasó por otros como una brisa que ni se nota; y en otros hizo tanto daño que les costó la vida. Él **hace lo que quiere**, prevalece en lo que decide, y nada en la tierra ni en el cielo escapa a Su poder. ﴿إنّ الله بما يَعملونَ مُحيط﴾ («Dios abarca lo que hacen»); ﴿والله من ورائهم مُحيط﴾ («y Dios los rodea por detrás»).
 
-### La segunda lección: «Y no conoce los ejércitos de tu Señor sino Él»
+Esta es la primera lección: corregir la manera en que nos vemos a nosotros mismos y al universo. Que no nos engañe la ciencia y la técnica que se nos han dado, y que no perdamos la esperanza en el poder de Dios cuando la tierra se nos haga estrecha.
 
-Y de lo más sublime que descubre esta prueba es que Dios tiene ejércitos que no ven los humanos:
+---
 
-> «Y no conoce los ejércitos de tu Señor sino Él.» [al-Muddaṯṯir: 31]
+### Segunda lección: «Nadie conoce los ejércitos de tu Señor sino Él»
 
-Y nota: esta aleya descendió en la sura de al-Muddaṯṯir, en **los momentos más severos en que el Profeta (la paz sea con él) necesitaba el apoyo**, el día en que Quraysh estaba en su gloria, su poderío y su soberanía, su voz de extremo efecto en todos los confines de la tierra a su alrededor. Y, sin embargo, el Señor de los mundos hizo descender este recordatorio sobre Su profeta: no temas, pues Dios tiene ejércitos que no conoce Quraysh ni otros.
+Una de las cosas más grandes que revela esta prueba es que Dios tiene ejércitos que los seres humanos no ven:
 
-Y el Corán expone después los hitos del universo: «¡No! ¡Por la luna! ¡Y por la noche cuando se retira! ¡Y por la mañana cuando resplandece! En verdad, es una de las mayores. Una advertencia para los humanos». ¿Por qué este despliegue de las lunas, los cielos y los astros? Porque Quien estableció el sol en su morada, la luna en su lugar, y las estrellas en sus anclajes —es capaz de establecer Su llamado en la forma que quiere.
+> ﴿وما يَعلمُ جُنودَ ربِّكَ إلا هو﴾
+> «Nadie conoce los ejércitos de tu Señor sino Él.» [al-Muddaṯṯir 74:31]
 
-Y en tiempos del coronavirus, salió sobre la humanidad un pequeño soldado que no se ve a simple vista, y detuvo las ciudades, las economías y los aeropuertos. **¿Quién sabía que en el dominio de Dios había un soldado de este tamaño y de este efecto?** Y quizá en el aire que respiramos ahora, y del aliento que inhalamos, haya otros ejércitos que descubriremos mañana o no descubriremos. «Y de Dios son los ejércitos de los cielos y la tierra».
+Observa que este versículo descendió en la sura al-Muddaṯṯir, en **los momentos más duros, cuando el Profeta ﷺ más necesitaba apoyo**. Quraysh estaba entonces en la cima de su prestigio, su fuerza y su poder, y su voz pesaba en todas las tierras de su alrededor. Aun así, el Señor de los mundos hizo descender este recordatorio sobre Su profeta: no temas, porque Dios tiene ejércitos que ni Quraysh ni nadie conoce.
 
-Y esta lección preserva al creyente de la soberbia, y le abre la puerta de la indigencia ante Dios, y de que no se sienta seguro de Su ardid ni desespere de Su misericordia.
+Después, el Corán presenta las señales del universo: ﴿كَلّا والقَمَرِ، واللَّيلِ إذ أَدبَر، والصُّبحِ إذا أَسفَر، إنّها لإحدى الكُبَر، نَذيراً للبَشَر﴾ («¡No! ¡Por la luna, por la noche cuando se retira y por la mañana cuando resplandece! Es, sin duda, una de las cosas más grandes, una advertencia para los seres humanos»). ¿Por qué este repaso de las lunas, los cielos y los astros? Porque Quien puso el sol en su lugar, la luna en el suyo y las estrellas en sus puestos tiene poder para hacer triunfar Su llamada de la forma que quiera.
 
-### La tercera lección: las cinco etapas anímicas
+En tiempos del coronavirus apareció ante la humanidad un pequeño soldado, invisible a simple vista, que paralizó ciudades, economías y aeropuertos. **¿Quién sabía que en el reino de Dios había un soldado de ese tamaño y con ese efecto?** Quizá en el aire que respiramos ahora, en cada aliento que tomamos, haya otros ejércitos que descubriremos mañana, o que nunca descubriremos. ﴿ولله جُنودُ السَّماواتِ والأرض﴾ («A Dios pertenecen los ejércitos de los cielos y de la tierra»).
 
-Y de lo más sutil que descubre esta prueba es que nos desnuda ante nosotros mismos —nos muestra la mudanza del alma humana a través de cinco etapas sucesivas, que creó la estrechez de la pandemia:
+Esta lección protege al creyente de la soberbia y le abre la puerta para sentir su necesidad de Dios. Le enseña a no sentirse a salvo del plan de Dios y a no perder la esperanza en Su misericordia.
 
-**(1) La negación:** «¡No es posible, es imposible!» —rechazaron las mentes creer que el mundo entero fuera susceptible de ser detenido.
+---
 
-**(2) La desmesura y la frivolidad:** gente que tomó el asunto a la ligera, se reunieron en las congregaciones, y luego fueron afectados de ellos muchos.
+### Tercera lección: las cinco etapas del alma
 
-**(3) El pánico:** cuando se sucedieron las noticias y las muertes, pasaron las almas de la frivolidad al pavor aterrible.
+Una de las cosas más finas que revela esta prueba es que nos deja al desnudo ante nosotros mismos. Nos muestra cómo cambia el alma humana a lo largo de cinco etapas seguidas, provocadas por la angustia de la pandemia:
 
-**(4) La precaución:** comenzó la gente a comprometerse con las medidas, y a evitar las aglomeraciones.
+**(1) La negación:** «¡No puede ser, es imposible!». Las mentes se negaron a creer que el mundo entero pudiera detenerse.
 
-**(5) La expectación y luego la esperanza:** tras la aparición de los tratamientos y las vacunas, volvió la esperanza a los corazones, y ojalá Dios traiga la apertura o un asunto de Su parte.
+**(2) La imprudencia y la ligereza:** hubo quienes se tomaron el asunto a la ligera y se reunieron en grandes encuentros; después, muchos de ellos se contagiaron.
 
-Estas etapas no son propias del coronavirus, sino que son **el patrón del alma humana en toda gran prueba**. Quien las contempla toma conciencia de sí mismo antes de que lo sorprenda la próxima crisis, y se abrevia un camino lleno de turbación. Y glorificado sea Quien trae la dolencia y le trae el remedio, y Quien prueba con la enfermedad y prueba con la salud. «Glorificado sea el Creador, el Omnisciente».
+**(3) El pánico:** cuando las noticias y las muertes se sucedieron, las almas pasaron de la ligereza a un terror espantoso.
 
-### La cuarta lección: el aislamiento y la reunión en la casa
+**(4) La precaución:** la gente empezó a cumplir las medidas y a evitar las aglomeraciones.
 
-Y de lo más hondo que descubrió el confinamiento sobre nosotros mismos, dos estados opuestos en la reunión humana:
+**(5) La espera y luego la esperanza:** cuando aparecieron los tratamientos y las vacunas, la esperanza volvió a los corazones. Ojalá Dios traiga la apertura, o alguna otra cosa de Su parte.
 
-**El primer estado: el aislamiento.**
-Vimos a la gente apartarse del mundo. Se detuvieron las calles del movimiento. Los periodistas filmaron las mayores ciudades del mundo desiertas y desoladas, como si un solo mes pudiera devolver las ciudades del siglo XXI a la escena de las aldeas abandonadas. Cada uno en su casa, recibiendo materiales que compró por internet, sin abrir la puerta al exterior sino para recoger un paquete que el conductor deja y huye.
+Estas etapas no son propias del coronavirus: son **el patrón del alma humana en toda gran prueba**. Quien reflexiona sobre ellas se conoce a sí mismo antes de que lo sorprenda la próxima crisis, y se ahorra un camino lleno de agitación. Glorificado sea Quien trae la enfermedad y trae también su remedio, Quien prueba con la enfermedad y prueba con la salud. Glorificado sea el Creador, el Omnisciente.
 
-Y en esto hay un aviso a los altos edificios de los que se enorgullecen sus dueños: pueden vaciarse de sus habitantes en **menos de un segundo** por un poder del Poderoso. Para que vean los siervos su verdadero tamaño en el universo, aun cuando se engañen con lo que tienen de ciencia, técnica y medios.
+---
 
-**El segundo estado: la reunión en la casa.**
-Y aquí hubo una escena distinta. Mucha gente comenzó a descubrir sus casas de nuevo. Algunos se conocieron unos a otros como si no se hubieran encontrado antes:
+### Cuarta lección: el aislamiento y la convivencia en casa
 
-> «¡Esta es hija de gente buena, por Dios!»
-> «¡Alabado sea Dios que mi Señor me agració con esta esposa, resultó buena!»
-> «¡Descubrí que tengo cuatro hijos, no cinco ni tres!»
+Una de las cosas más profundas que el confinamiento reveló sobre nosotros son dos situaciones opuestas en la convivencia humana.
 
-Como si el coronavirus, en la misericordia oculta de Dios, hubiera devuelto a muchos padres a sus hijos, devuelto a los esposos a sus esposas, y devuelto a muchas casas a sí mismas tras haber sido meros dormitorios y aparcamientos de autos.
+**Primera situación: el aislamiento.**
+Vimos a la gente apartarse del mundo. Las calles dejaron de moverse. Los periodistas filmaron las mayores ciudades del mundo vacías y desoladas, como si un solo mes bastara para devolver las ciudades del siglo XXI a la imagen de las aldeas abandonadas. Cada uno estaba en su casa, recibiendo lo que compraba por internet, y solo abría la puerta para recoger un paquete que el repartidor dejaba antes de salir corriendo.
 
-**Pero la tragedia** es que otras casas no soportaron esta reunión prolongada, y se derrumbaron. Y lo más asombroso: que algunas casas se quebraron no por la abundancia de los problemas, ¡sino por su ausencia! Comenzaron los habitantes a buscar problemas que crearse, para no exponerse a la serenidad. ¡Como si algunas almas no soportaran el descanso si se prolonga!
+En esto hay un aviso para los grandes edificios de los que presumen sus dueños: pueden quedarse vacíos en **menos de un segundo** por el poder del Todopoderoso. Así los siervos ven su verdadero tamaño en el universo, por mucho que los engañe la ciencia, la técnica y los medios de comunicación que tienen.
 
-Aquí descubrió la prueba que el acercamiento no es un mero lugar compartido, sino un sistema de **entendimiento, correspondencia, cesión y compasión**, que necesita de una lengua con la que comprendas la mentalidad del otro, y con la que captes lo que él espera de lo que pronuncias, no lo que tú pretendes con tu pronunciamiento. El esposo es de Marte y la esposa de Venus, como dicen algunos escritores de psicología —pero los corazones unidos se entrecruzan.
+**Segunda situación: la convivencia en casa.**
+Aquí la escena fue distinta. Mucha gente empezó a descubrir su casa de nuevo. Algunos se conocieron como si nunca se hubieran visto:
 
-### La quinta lección: ¿por qué no nos unimos sino en las crisis?
+> «¡Pues es hija de buena familia, por Dios!»
+> «¡Alabado sea Dios, que me dio esta esposa; ha resultado ser buena!»
+> «¡He descubierto que tengo cuatro hijos, ni cinco ni tres!»
 
-Una pregunta dolorosa se plantea tras la pandemia: ¿por qué no nos unimos sino cuando gira la rueda?
+Es como si el coronavirus, por la misericordia oculta de Dios, hubiera devuelto a muchos padres a sus hijos, a los maridos a sus esposas, y a muchas casas a sí mismas, cuando antes no eran más que dormitorios y garajes.
 
-En los tiempos de las crisis —y la gente enferma en sus casas— estaba cada corazón sobre cada corazón. Cada uno cuidaba a los otros, y todos olvidaban sus pequeñas diferencias. Y cuando Dios nos sanó, y nos pusimos en pie, y volvimos a las calles, volvimos de inmediato a **la división**.
+**Pero lo triste** es que otras casas no soportaron una convivencia tan larga y se vinieron abajo. Y lo más sorprendente es que algunos hogares se rompieron no por tener demasiados problemas, ¡sino por no tener ninguno! Sus habitantes se pusieron a buscar problemas que crear, para no tener que enfrentarse a la calma. ¡Como si algunas almas no soportaran el descanso cuando se alarga!
 
-Y esto no es en las casas solas, sino a nivel de **la labor islámica** misma. En los tiempos en que edificábamos la mezquita y la apuntalábamos, todos estaban en una sola mesa, cada uno se sentaba para cumplir su papel y portar su parte. Y cuando se completó la construcción, y nos sentimos seguros, estallaron las diferencias, y se alzaron las voces en lo que es mucho menor que eso.
+Aquí la prueba dejó ver que la cercanía no es solo compartir un lugar. Es un conjunto de **entendimiento, respuesta mutua, cesión y compasión**. Necesita un lenguaje con el que entiendas la manera de pensar del otro y captes lo que él espera oír de lo que dices, no solo lo que tú quieres decir. «El hombre es de Marte y la mujer de Venus», como dicen algunos autores de psicología; pero los corazones unidos se encuentran.
 
-¿Qué hay en estos cerebros? ¿Por qué la merced atrae la división, y la desgracia atrae la unión? Esta es una ley anímica que debemos deducir y subsanar —que nos entrenemos en la unidad en **la prosperidad**, no en la adversidad, pues eso es más indicativo de una construcción sincera que la unidad que dicta la necesidad.
+---
 
-### La sexta lección: la seguridad que fabricó el confinamiento
+### Quinta lección: ¿por qué solo nos unimos en las crisis?
 
-Y de lo más asombroso que descubrió el confinamiento es que **los policías no tenían trabajo sino el servicio**. No hubo crimen en las calles, ni robos, ni saqueos, ni sucesos de homicidio.[^1] Porque Dios encerró a la gente dentro de sus casas.
+Tras la pandemia surge una pregunta dolorosa: ¿por qué solo nos unimos cuando gira la rueda de la desgracia?
 
-Una pregunta sencilla pero penetrante: ¿por qué no aprendemos a sentir esta seguridad en **nuestras almas, nuestros corazones, nuestras mentes y nuestros espíritus**, sin que Dios nos encierre en nuestras casas?
+En los momentos de crisis, con la gente enferma en sus casas, cada corazón estaba pendiente de los demás. Todos se cuidaban unos a otros y olvidaban sus pequeñas diferencias. Pero cuando Dios nos devolvió la salud, nos pusimos en pie y volvimos a las calles, volvimos enseguida a **la división**.
 
-La seguridad no es un sistema externo que impone un confinamiento, sino que es **una serenidad interior** que Dios concede a quien confió en Él y Lo obedeció. Y el Profeta (la paz sea con él) nos enseñaba que al creyente lo acompaña la seguridad en su corazón antes de que se apodere de sus calles. «En verdad, en eso hay un recordatorio para quien tiene un corazón o presta oído estando presente».
+Y esto no pasa solo en las casas, sino también en **la labor islámica** misma. Cuando estábamos construyendo la mezquita y sacándola adelante, todos se sentaban a la misma mesa, y cada uno cumplía su papel y cargaba con su parte. Pero en cuanto se terminó la obra y nos sentimos seguros, estallaron las diferencias y se alzaron las voces por asuntos mucho menores.
 
-### Conclusión: el regreso a la guía del Profeta (la paz sea con él)
+¿Qué hay en nuestras cabezas? ¿Por qué la abundancia trae la división y la desgracia trae la unión? Es una ley del alma que debemos entender y corregir. Debemos aprender a estar unidos en **los tiempos buenos**, y no solo en los difíciles, porque eso demuestra un edificio sincero mucho más que la unidad que impone la necesidad.
 
-Y el cierre de estas lecciones es que la pandemia no vino sino para recordarnos lo que nos enseñó nuestro Profeta (la paz sea con él) hace quince siglos, y he aquí que lo descubrimos hoy como si fuera una ciencia nueva:
+---
 
-- Que uno de nosotros ponga su mano sobre su boca cuando bosteza
-- Que no expulse el estornudo en los rostros de los otros
-- Que no vague su mano por la fuente común, sino que coma de lo que tiene delante
-- Que no escupa en los recursos de provecho de la creación
-- Que no deje ninguna clase de daño en los caminos de la gente
+### Sexta lección: la seguridad que trajo el confinamiento
 
-¿Acaso nos han emitido los boletines de salud preventiva algo más de lo que nos dejó Muhammad (la paz sea con él)? Por Dios que no lo creo. **La pandemia fue un recordatorio, no una enseñanza nueva**. Y el creyente es quien capta el recordatorio, y no espera la repetición.
+Una de las cosas más asombrosas que reveló el confinamiento es que **los policías no tenían otro trabajo que prestar servicio**. No había delitos en las calles, ni robos, ni saqueos, ni homicidios.[^1] Porque Dios había encerrado a la gente en sus casas.
 
-**Resumen del dicho:** un acercamiento a la religión, un acercamiento a la salud de los corazones y los cuerpos. Y más entrega a Dios, pues en ella hay más sosiego de las almas y estabilidad de los corazones y las mentes.
+Una pregunta sencilla pero profunda: ¿por qué no aprendemos a sentir esa seguridad en **nuestras almas, nuestros corazones, nuestras mentes y nuestros espíritus**, sin que Dios tenga que encerrarnos en casa?
 
-¡Oh, Dios! Te pedimos la salud mientras nos hagas vivir, Te pedimos el buen final, Te pedimos el velo en el mundo y la otra vida, y el perdón y la salud en nuestra religión, nuestro mundo y nuestra otra vida. Dispón para nosotros, de nuestro asunto, una buena dirección, bendícenos lo que nos has provisto, y presérvanos del castigo del Fuego.
+La seguridad no es un sistema externo que impone un confinamiento. Es **una serenidad interior** que Dios concede a quien confía en Él y Le obedece. El Profeta ﷺ nos enseñaba que el creyente lleva la seguridad en el corazón antes de que llegue a sus calles. ﴿إنّ في ذلك لذِكرى لمَن كان له قَلبٌ أو أَلقى السَّمعَ وهو شَهيد﴾ («En eso hay, sin duda, un recordatorio para quien tiene corazón, o presta oído con plena atención»).
 
-> Este artículo está adaptado de un sermón del viernes que pronunció el shayj Dr. Ahmed Mohamed Abouseif un año después del comienzo de la pandemia de coronavirus, que recuerda los «Días de Dios» que pasan sobre la humanidad y descubren Sus leyes magnas, y extrae de ella seis lecciones para el corazón reflexivo.
+---
+
+### Conclusión: el regreso a la guía del Profeta ﷺ
+
+Para terminar estas lecciones: la pandemia no vino sino a recordarnos lo que nuestro Profeta ﷺ nos enseñó hace quince siglos, y que hoy descubrimos como si fuera una ciencia nueva:
+
+- Que te tapes la boca con la mano al bostezar.
+- Que no estornudes en la cara de los demás.
+- Que no pasees la mano por toda la fuente común, sino que comas de lo que tienes delante.
+- Que no escupas en los lugares de los que se sirve la gente.
+- Que no dejes ninguna clase de daño en los caminos de la gente.
+
+¿Nos han dado los boletines de salud preventiva algo más de lo que nos dejó Muhammad ﷺ? Por Dios, no lo creo. **La pandemia fue un recordatorio, no una enseñanza nueva**. Y el creyente es quien recoge el recordatorio sin esperar a que se repita.
+
+**En resumen:** acercarnos a la religión es acercarnos a la salud del corazón y del cuerpo. Y volvernos más hacia Dios nos da más sosiego en el alma y más estabilidad en el corazón y en la mente.
+
+¡Oh, Dios! Te pedimos la salud mientras nos des vida; Te pedimos un buen final; Te pedimos que nos cubras con Tu velo en este mundo y en la otra vida, y el perdón y la salud en nuestra religión, en este mundo y en la otra vida. Dispón para nosotros el buen camino en nuestros asuntos, bendice lo que nos has dado y protégenos del castigo del Fuego.
+
+> Este artículo es una adaptación de un sermón del viernes que el Shaykh Dr. Ahmed Mohamed Abouseif pronunció un año después del comienzo de la pandemia de coronavirus. Recuerda los «Días de Dios» que pasan sobre la humanidad y dejan ver Sus grandes leyes, y extrae de ellos seis lecciones para el corazón que reflexiona.
 
 [^1]: Nota del editor: Esto describe la calma aparente de las calles durante el confinamiento, no un dato estadístico general; la delincuencia no cesó en ese periodo, y las estadísticas de criminalidad del FBI de 2020 informaron de que los homicidios en los Estados Unidos aumentaron en torno a un 29,4 % respecto del año anterior. Ello no significa que el confinamiento mismo causara ese aumento.

@@ -4,13 +4,9 @@ locale: "es"
 slug: "tawbah-in-quran-two-turnings-not-one"
 ---
 
-*La tawba es un retorno, no solo una pena, y en el Corán es el encuentro de dos retornos: el siervo vuelve a su Señor, pero Dios se ha vuelto ya hacia el siervo, de modo que Su gracia es lo que pone el corazón en marcha.*
+Un hombre se hallaba en un yermo desolado, sin compañía ni agua, y perdió su montura, en la que llevaba todo su sustento y su bebida. La buscó hasta que la búsqueda lo rindió, y desesperó de encontrarla del todo. Entonces fue hasta un árbol y se tendió a su sombra, esperando la muerte. Y mientras estaba así, de pronto vio su montura ante él, con su comida y su bebida encima, tal como las había dejado. Tomó el cabestro, y su alegría fue tan grande que, de tanta dicha, se le trabó la lengua y dijo: «اللَّهُمَّ أَنْتَ عَبْدِي وَأَنَا رَبُّكَ»,[^1] «¡Oh Dios, Tú eres mi siervo y yo soy Tu Señor!».
 
-Por el Dr. Ahmed Muhammad Ali Abouseif, presidente de la American Imams Academy (AIA)
-
-Un hombre se hallaba en un yermo desolado, sin compañía ni agua, y perdió su montura, en la que llevaba todo su sustento y su bebida. La buscó hasta que la búsqueda lo rindió, y desesperó de encontrarla del todo. Entonces fue hasta un árbol y se tendió a su sombra, esperando la muerte. Y mientras estaba así, he aquí que su montura se hallaba ante él, con su comida y su bebida encima, tal como las había dejado. Tomó el cabestro, y su alegría llegó a un grado insoportable, tanto que su lengua se trabó en la violencia de su dicha y dijo: «اللَّهُمَّ أَنْتَ عَبْدِي وَأَنَا رَبُّكَ»,[^1] «¡Oh Dios, Tú eres mi siervo y yo soy Tu Señor!».
-
-Así describe el Mensajero de Dios ﷺ una alegría que no admite descripción, y a continuación dice: «لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ حِينَ يَتُوبُ إِلَيْهِ، مِنْ أَحَدِكُمْ كَانَ عَلَى رَاحِلَتِهِ...»,[^1] «Dios se alegra más del arrepentimiento de Su siervo cuando se vuelve a Él que uno de vosotros que iba sobre su montura…». Esta escena tan viva, transmitida por Anas ibn Mālik, es la puerta más fina de acceso a un concepto coránico que suele pensarse en una sola dirección, pero que en verdad es un movimiento de dos partes.
+Así describe el Mensajero de Dios ﷺ una alegría que no admite descripción, y a continuación dice: «لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ حِينَ يَتُوبُ إِلَيْهِ، مِنْ أَحَدِكُمْ كَانَ عَلَى رَاحِلَتِهِ...»,[^1] «Dios se alegra más del arrepentimiento de Su siervo cuando se vuelve a Él que uno de vosotros que iba sobre su montura…». Esta escena tan viva, transmitida por Anas ibn Mālik, es la entrada más delicada a un concepto coránico que suele pensarse en una sola dirección, pero que en verdad es un movimiento de dos partes.
 
 ### El fundamento lingüístico: un retorno, no un mero remordimiento
 
@@ -34,31 +30,31 @@ Adán, el primero de quien procedió la desobediencia y el primero de quien proc
 
 *«Entonces Adán recibió de su Señor unas palabras, y Él se volvió hacia él. Ciertamente, Él es el que siempre acoge el retorno (al-Tawwāb), el Misericordioso.»*
 
-Nótese que la aleya no dice «y Adán se arrepintió», sino «y Él se volvió hacia él»: el que se volvió, en la forma aparente del verbo, es Dios. En el Corán, por tanto, la tawba no es un solo movimiento en una dirección, sino dos retornos que se encuentran: el del siervo y el de Dios hacia Su siervo.
+Fíjate en que el versículo no dice «y Adán se arrepintió», sino «y Él se volvió hacia él»: el sujeto visible del verbo es Dios. En el Corán, por tanto, la tawba no es un solo movimiento en una dirección, sino dos retornos que se encuentran: el del siervo y el de Dios hacia Su siervo.
 
 Por eso «al-Tawwāb» es uno de los nombres de Dios que con más frecuencia aparecen en relación con esta raíz, once veces. Es una forma intensiva que indica repetición: Dios no se vuelve hacia Su siervo una vez y luego se aparta; cada vez que el siervo regresa, Dios regresa hacia él, por muchas veces que se repitan los pecados.
 
 ### La precedencia de la gracia: cuando Dios se mueve primero
 
-Más asombroso aún: en un lugar concreto, el Corán desvela entre los dos retornos un orden, temporal y lógico, que el lector no espera. Se encuentra en el relato de los tres que quedaron rezagados en la expedición de Tabūk, entre ellos Kaʿb ibn Mālik, cuando la tierra, con toda su anchura, se les estrechó, y también se les estrecharon sus propias almas. De que Dios se volviera hacia ellos y hacia el Profeta ﷺ dice:
+Más asombroso aún: en un lugar concreto, el Corán desvela entre los dos retornos un orden, temporal y lógico, que el lector no espera. Se encuentra en el relato de los tres que quedaron rezagados en la expedición de Tabūk, entre ellos Kaʿb ibn Mālik, cuando la tierra, con toda su anchura, se les estrechó, y también se les estrecharon sus propias almas. Sobre cómo Dios se volvió hacia ellos y hacia el Profeta ﷺ, dice:
 
-﴿لَقَدْ تَابَ اللَّهُ عَلَى النَّبِيِّ وَالْمُهَاجِرِينَ وَالْأَنصَارِ الَّذِينَ اتَّبَعُوهُ فِي سَاعَةِ الْعُسْرَةِ...﴾ (9:117) ﴿...ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوا إِنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ﴾ (9:118)
+﴿لَّقَد تَّابَ اللَّهُ عَلَى النَّبِيِّ وَالْمُهَاجِرِينَ وَالْأَنصَارِ الَّذِينَ اتَّبَعُوهُ فِي سَاعَةِ الْعُسْرَةِ...ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوا إِنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ﴾ (9:117-118)
 
 *«Dios se ha vuelto con misericordia hacia el Profeta y los Emigrados y los Auxiliares que lo siguieron en la hora de la penuria… Luego se volvió hacia ellos para que ellos se volvieran. Ciertamente, Dios es el que acoge el retorno, el Misericordioso.»*
 
-Considérese la partícula *li-* en *li-yatūbū*, «para que se volvieran». Es el *lām* de finalidad y consecuencia, y significa que el volverse de Dios hacia ellos fue la causa que condujo a su propio volverse, y no al revés. La aleya no dice: «Ellos se volvieron, y Dios se volvió hacia ellos», sino: «Dios se volvió hacia ellos, para que ellos se volvieran».
+Fíjate en la partícula *li-* en *li-yatūbū*, «para que se volvieran». Es la *l* de finalidad y consecuencia (*lām al-taʿlīl*), y significa que el volverse de Dios hacia ellos fue la causa que condujo a su propio volverse, y no al revés. El versículo no dice: «Ellos se volvieron, y Dios se volvió hacia ellos», sino: «Dios se volvió hacia ellos, para que ellos se volvieran».
 
-Esto trastoca una noción corriente, la de que el siervo comienza con el remordimiento y el retorno, y Dios le responde después. La aleya presenta la gracia de Dios como anterior: es Él quien despierta en el corazón de Su siervo ese primer movimiento hacia el retorno, como don de Su favor que guía y no como algo que el siervo haya merecido. Y es precisamente lo que expresa el hecho lingüístico: un solo verbo sirve a ambas direcciones, pero una de ellas, la gracia de Dios, es la que pone en marcha a la otra.
+Esto trastoca una noción corriente, la de que el siervo comienza con el remordimiento y el retorno, y Dios le responde después. El versículo presenta la gracia de Dios como anterior: es Él quien despierta en el corazón de Su siervo ese primer movimiento hacia el retorno, como don de Su favor que guía y no como algo que el siervo haya merecido. Es precisamente lo que expresa el dato lingüístico: un solo verbo sirve a ambas direcciones, pero una de ellas, la gracia de Dios, es la que pone en marcha a la otra.
 
-### El límite temporal: un arrepentimiento cuya puerta se cierra con el tiempo
+### El límite temporal: un arrepentimiento con una puerta que se cierra
 
-Con toda la amplitud de esta gracia, el Corán no ha dejado la puerta abierta sin límite: le ha trazado un término claro en el tiempo.
+Pese a toda la amplitud de esta gracia, el Corán no ha dejado la puerta abierta sin límite: le ha trazado un término claro en el tiempo.
 
 ﴿إِنَّمَا التَّوْبَةُ عَلَى اللَّهِ لِلَّذِينَ يَعْمَلُونَ السُّوءَ بِجَهَالَةٍ ثُمَّ يَتُوبُونَ مِن قَرِيبٍ فَأُولَٰئِكَ يَتُوبُ اللَّهُ عَلَيْهِمْ...وَلَيْسَتِ التَّوْبَةُ لِلَّذِينَ يَعْمَلُونَ السَّيِّئَاتِ حَتَّىٰ إِذَا حَضَرَ أَحَدَهُمُ الْمَوْتُ قَالَ إِنِّي تُبْتُ الْآنَ﴾ (4:17-18)
 
 *«La aceptación del arrepentimiento por parte de Dios es solo para quienes obran el mal por ignorancia y luego se arrepienten pronto; a esos Dios se vuelve… Pero el arrepentimiento no es para quienes siguen obrando males hasta que, cuando la muerte se presenta a uno de ellos, dice: “Ahora me arrepiento”.»*
 
-Las palabras *min qarīb*, «pronto», no significan necesariamente que el intervalo entre el pecado y el arrepentimiento deba ser breve, ni en horas ni en días. La mayoría de los comentaristas las entendieron como cualquier momento anterior a ver la muerte cara a cara y a que descienda el ángel de la muerte, por largo que sea el plazo. Pero la aleya sí cierra la puerta de modo definitivo en dos instantes: ante la visión de la muerte, y en la persistencia en la incredulidad hasta morir. La tawba es, pues, un retorno disponible mientras dure la vida, y no una oportunidad eterna e incondicional.
+Las palabras *min qarīb*, «pronto», no significan necesariamente que el intervalo entre el pecado y el arrepentimiento deba ser breve, ni en horas ni en días. La mayoría de los comentaristas las entendieron como cualquier momento anterior a ver la muerte cara a cara y a que descienda el ángel de la muerte, por largo que sea el plazo. Pero el versículo sí cierra la puerta de modo definitivo en dos instantes: ante la visión de la muerte, y en la persistencia en la incredulidad hasta morir. La tawba es, pues, un retorno disponible mientras dure la vida, y no una oportunidad eterna e incondicional.
 
 ### De las malas obras a las buenas: un efecto que no se detiene en el borrado
 
@@ -74,7 +70,7 @@ Es un arrepentimiento semejante al buen consejo (*naṣīḥa*) por su veracidad
 
 *«Salvo quien se arrepienta, crea y obre con rectitud: a esos Dios les cambiará sus malas obras en buenas. Y Dios es Indulgente, Misericordioso.»*
 
-El perdón borra, pero la transformación convierte el lugar mismo de la mala obra en una buena obra en el registro del siervo. Es uno de los sentidos más asombrosos de la tawba en el Corán, pues hace del pasado del que el siervo se avergüenza un fundamento para su esperanza y no para su desesperación, una vez que su arrepentimiento es sincero.
+El perdón borra, pero la transformación convierte el lugar mismo de la mala obra en una buena obra en el registro del siervo. Es uno de los sentidos más asombrosos de la tawba en el Corán, pues hace del pasado del que el siervo se avergüenza un fundamento para su esperanza y no para su desesperación, siempre que su arrepentimiento sea sincero.
 
 ### El testimonio profético
 
@@ -94,7 +90,7 @@ Ibn al-Qayyim (que Dios tenga misericordia de él), en su libro *Madārij al-Sā
 
 El imam al-Ghazālī, en *Iḥyāʾ ʿUlūm al-Dīn*, vincula el arrepentimiento con lo que llama «conocimiento», «estado» y «obra». El conocimiento del daño del pecado produce el «estado», que es dolor y remordimiento; y el estado, a su vez, impulsa a la «obra», que consiste en abandonar el pecado, resolverse y reparar.
 
-Ibn Rajab al-Ḥanbalī, en *Jāmiʿ al-ʿUlūm wa-l-Ḥikam*, pone de relieve el aspecto integrador de sus fines superiores cuando dice que el arrepentimiento reúne tres pilares, ninguno de los cuales es válido sin los otros: cesar en el pecado de inmediato, lamentar lo pasado y resolver no volver a él en el futuro. Si el pecado afecta al derecho de otra persona, se añade un cuarto pilar: restituir el derecho o pedir a su dueño que lo absuelva.
+Ibn Rajab al-Ḥanbalī, en *Jāmiʿ al-ʿUlūm wa-l-Ḥikam*, destaca la visión de conjunto de sus fines cuando dice que el arrepentimiento reúne tres pilares, ninguno de los cuales es válido sin los otros: cesar en el pecado de inmediato, lamentar lo pasado y resolver no volver a él en el futuro. Si el pecado afecta al derecho de otra persona, se añade un cuarto pilar: restituir el derecho o pedir a su dueño que lo absuelva.
 
 ### Aplicación contemporánea
 
@@ -102,13 +98,13 @@ Muchos de los que hoy cargan con un sentimiento de culpa son buenos para el remo
 
 La lección coránica es aquí doble. Por un lado, el siervo no debe esperar a sentirse plenamente digno antes de regresar, porque la gracia de Dios, como en la historia de Kaʿb ibn Mālik y sus dos compañeros, es lo que primero mueve el corazón hacia el retorno. Que se apresure, pues, en cuanto halle en sí ese impulso, porque viene de Dios y no de él. Por otro lado, no debe dilatarlo confiando en la inmensidad de la misericordia, pues la puerta tiene un límite en el tiempo que nadie conoce.
 
-En el campo de la educación y la daʿwa, este concepto ofrece una alternativa a la cultura del «perfección o nada», que lleva a la desesperación a quienes yerran y los empuja a persistir en el error por desesperanza de ser aceptados. Cuando a una persona se le ofrece elegir entre ser «infalible» o «un pecador que se arrepiente», encuentra en este hadiz profético un respiro que la devuelve al camino en lugar de apartarla de él.
+En el campo de la educación y la daʿwa, este concepto ofrece una alternativa a la cultura de «la perfección o nada», que hace desesperar a quienes yerran y los empuja a persistir en el error porque ya no esperan ser aceptados. Cuando a una persona se le da a elegir entre ser «infalible» o «alguien que yerra y se arrepiente», encuentra en este hadiz profético un respiro que la devuelve al camino en lugar de apartarla de él.
 
 ### Conclusión
 
 Desde el viaje de un hombre que perdió su montura en un yermo desolado, pasando por Adán, que recibe unas palabras en el primer arrepentimiento que conoció la humanidad, hasta Kaʿb ibn Mālik y sus dos compañeros en la tierra que se estrechó pese a su anchura, el Corán traza una sola imagen. El arrepentimiento no es un movimiento que el siervo inicia solo, en una única dirección hacia su Señor, sino dos retornos que se encuentran, y la precedencia de uno de ellos es una gracia de Dios que ningún mérito alcanza.
 
-Y quien sabe que su regreso a su Señor no es sino respuesta a un regreso que lo precedió, de su Señor hacia él, encuentra fácil volver y no se retrae por miedo a que se le imputen faltas; pues los mejores de los que yerran, como dijo el Mensajero de Dios ﷺ, son los que se arrepienten. Y el éxito viene de Dios, y Dios sabe más.
+Y quien sabe que su regreso a su Señor no es sino respuesta a un regreso que lo precedió, de su Señor hacia él, encuentra fácil volver, y no se resiste a ello por orgullo, temiendo que lo tachen de imperfecto; pues los mejores de los que yerran, como dijo el Mensajero de Dios ﷺ, son los que se arrepienten. Y el éxito viene de Dios, y Dios sabe más.
 
 ---
 

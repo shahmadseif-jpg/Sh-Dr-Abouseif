@@ -1,113 +1,113 @@
 # El Corán y el fundamento civilizatorio
-## Cuando la Revelación fabrica al ser humano... nace la civilización
+## Cuando la Revelación forma al ser humano... nace la civilización
 
 ---
 
-*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
 ### Una luz que precede a los pasos
 
-En las primeras horas del alba, antes de que clamen los caminos con el movimiento de los transeúntes, y antes de que despierten los mercados con su bullicio habitual, se dirigen los pasos en quietud hacia las casas de Dios. Rostros que agotó el afán de ayer, pero que aún buscan la luz antes de comenzar un nuevo día. Se alinean los orantes tras el imam en filas apretadas, como si la humanidad reordenara su mente y su corazón cada mañana sobre la guía del cielo.
+En las primeras horas del alba, antes de que las calles se llenen con el ir y venir de la gente y antes de que los mercados despierten con su bullicio de siempre, los pasos se dirigen en silencio hacia las casas de Dios. Son rostros cansados por el esfuerzo del día anterior, pero que todavía buscan la luz antes de empezar una nueva jornada. Los orantes se alinean detrás del imam en filas apretadas, como si la humanidad volviera a ordenar cada mañana su mente y su corazón según la guía del cielo.
 
-El imam recita aleyas del Libro de Dios, y se deslizan las palabras en las almas, despiertan en el ser humano el sentido de su existencia, devuelven al corazón su equilibrio, a la mente su iluminación, y al alma su serenidad. Y el Corán aquí no prepara al ser humano solo para la oración; sino que lo prepara **para la vida entera**.
+El imam recita versículos del Libro de Dios, y las palabras penetran en las almas: despiertan en el ser humano el sentido de su existencia y devuelven al corazón su equilibrio, a la mente su claridad y al alma su serenidad. Aquí el Corán no prepara al ser humano solo para la oración, sino **para la vida entera**.
 
-Luego se marcha la gente después de eso a su mundo; este a su tienda, aquel a su fábrica, y otro a su universidad o su oficina —pero todos portan consigo algo de aquella luz que escucharon al alba, una luz que moldea la conciencia, refina la conducta, y hace del trabajo una adoración, de la ganancia una confianza, y del afán en la tierra un acatamiento de la orden de Dios. Así el Corán nunca fue un libro de aislamiento de la vida; sino que fue un libro de construcción de la vida misma. No quiso para el ser humano que huyera del mundo, sino que quiso para él que lo poblara **con el espíritu del cielo**.
+Después, cada uno vuelve a sus asuntos: este a su tienda, aquel a su fábrica, otro a su universidad o a su oficina. Pero todos llevan consigo algo de aquella luz que escucharon al alba, una luz que da forma a la conciencia, pule la conducta y convierte el trabajo en adoración, la ganancia en un depósito de confianza y el esfuerzo en la tierra en obediencia a la orden de Dios. Así, el Corán nunca fue un libro para aislarse de la vida, sino un libro para construir la vida misma. No quiso que el ser humano huyera del mundo, sino que lo poblara y lo hiciera prosperar **con el espíritu del cielo**.
 
 ### Una mesa que reúne los corazones antes que los cuerpos
 
-Y en las casas se manifiesta otra de las imágenes de la civilización coránica: una mesa quizá sencilla, pero que reúne los corazones antes que los cuerpos, en torno a la cual se congregan los hijos con calidez, en la que se entremezclan las palabras con las sonrisas, el reproche con el amor, y la recompensa con la orientación. Un padre con el que Dios preservó el lazo de la familia, una madre que tejió con los hilos de la misericordia y el afecto la serenidad de la casa, y unos niños que observan los pequeños detalles, aguardan la sonrisa, y aprenden del movimiento antes que de la expresión.
+En los hogares aparece otra imagen de la civilización coránica: una mesa, quizá sencilla, pero que reúne los corazones antes que los cuerpos. Alrededor de ella se juntan los hijos con calidez, y en ella se mezclan las palabras con las sonrisas, el reproche con el cariño, y el elogio con el consejo. Hay un padre por medio del cual Dios mantuvo unida a la familia, una madre que tejió la serenidad del hogar con hilos de misericordia y afecto, y unos niños que se fijan en los pequeños detalles, esperan una sonrisa y aprenden de los gestos antes que de las palabras.
 
-Y quizá el techo que los reúne sea humilde a ojos de la gente, pero es de inmenso valor por lo que contuvo de calidez, por lo que preservó de humanidad, y por lo que fabricó de significados que no se compran con dinero. Pues la civilización no está en la altura de la edificación sola; sino en **la permanencia del ser humano como ser humano** en medio de toda esta construcción.
+Quizá el techo que los cobija parezca humilde a los ojos de la gente, pero tiene un valor inmenso por la calidez que guarda, por la humanidad que preserva y por los valores que crea, que no se compran con dinero. La civilización no está solo en la altura de los edificios, sino en que **el ser humano siga siendo humano** en medio de todo ese progreso material.
 
 ---
 
-### El Corán es una visión civilizatoria completa
+### El Corán ofrece una visión civilizatoria completa
 
-La visión del Corán de la civilización vino abarcando al ser humano en su espíritu, su mente, su familia y su sociedad, percatándose de que la humanidad está expuesta al olvido, y de que el ser humano puede descuidar su mensaje en medio del tumulto de la materia. Por ello vino la recomendación profética de leer la sura de la Caverna cada viernes; dijo el Profeta (la paz sea con él): «**Quien lea la sura de la Caverna en el día del viernes, se le iluminará de la luz lo que hay entre él y el otro viernes**»[^1].
+La visión que el Corán tiene de la civilización abarca al ser humano en su espíritu, su mente, su familia y su sociedad. Es consciente de que la humanidad tiende al olvido y de que el ser humano puede descuidar su misión en medio del tumulto de lo material. Por eso el Profeta ﷺ recomendó leer la sura de la Caverna cada viernes. Dijo ﷺ: «**Quien lea la sura de la Caverna en el día del viernes, se le iluminará de la luz lo que hay entre él y el otro viernes**»[^1].
 
-Como si el Mensajero de Dios (la paz sea con él) no quisiera que el concepto de la civilización se ausentara de la consciencia de la comunidad más de siete días. Y los grandes exegetas —como Ibn Kaṯīr y al-Qurṭubī— leyeron esta sura como una exposición de **las cuatro tentaciones**: la tentación de la religión, la tentación del dinero, la tentación de la ciencia, y la tentación del poder. Y lo que planteamos aquí —en esta lectura contemporánea— es la cara positiva opuesta a estas tentaciones; es decir, **los cuatro pilares de la civilización** que, si se erigen, repelen aquellas tentaciones y las reemplazan por una construcción firme. Pues la sura —en su tejido— se ordena en cuatro historias como si fueran cuatro columnas sobre las que se sostiene el edificio de toda comunidad.
+Es como si el Mensajero de Dios ﷺ no quisiera que la idea de civilización desapareciera de la conciencia de la comunidad durante más de siete días. Los grandes exegetas, como Ibn Kaṯīr y al-Qurṭubī, leyeron esta sura como una exposición de **las cuatro pruebas** (fitan): la prueba de la religión, la del dinero, la del conocimiento y la del poder. Lo que proponemos aquí, en esta lectura contemporánea, es la cara positiva de esas pruebas, es decir, **los cuatro pilares de la civilización**: si se levantan, alejan aquellas pruebas y las sustituyen por una construcción firme. La sura, en su estructura, se organiza en cuatro relatos, como si fueran cuatro columnas sobre las que se sostiene el edificio de toda comunidad.
 
 ---
 
 ### Los cuatro pilares en la sura de la Caverna
 
-#### 1. **El ser humano virtuoso** — los jóvenes de la Caverna
+#### 1. **El ser humano virtuoso**: los jóvenes de la Caverna
 
-En la historia de los jóvenes vemos **el recurso humano** sobre el que se sostienen las naciones: jóvenes que portan la fe, el valor y la disposición al sacrificio, aquellos sin cuyos hombros no puede sostenerse ninguna civilización verdadera. Dijo el Altísimo: «**En verdad, eran unos jóvenes que creyeron en su Señor, y les aumentamos en guía**»[^2]. Y la presentación del Corán de su historia al comienzo de la sura es una indicación elocuente de que toda construcción civilizatoria que no parta del ser humano creyente armado con una guía aumentada es una construcción sin fundamento.
+En el relato de los jóvenes vemos **el recurso humano** sobre el que se sostienen las naciones: jóvenes que llevan consigo la fe, el valor y la disposición al sacrificio, y sin cuyos hombros no puede levantarse ninguna civilización verdadera. Dijo el Altísimo: ﴿**إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى**﴾ («En verdad, eran unos jóvenes que creyeron en su Señor, y les aumentamos en guía»)[^2]. Que el Corán ponga su historia al comienzo de la sura indica con elocuencia que toda construcción civilizatoria que no parta del ser humano creyente, armado con una guía cada vez mayor, carece de fundamento.
 
-#### 2. **El dinero recto** — el dueño de los dos jardines
+#### 2. **El dinero bien administrado**: el dueño de los dos jardines
 
-Y en la historia del dueño de los dos jardines se manifiesta la cuestión del dinero, la economía y los recursos materiales, y cómo puede la merced ser una puerta de construcción o una puerta de perdición. El Corán presenta dos modelos contradictorios: a uno Dios lo agració con dos jardines, y la merced lo ensoberbeció y se atrevió a la negación; y el otro es un compañero creyente que lo detiene para recordarle el agradecimiento y la atribución del favor a su dueño: «**¿Y por qué, cuando entraste en tu jardín, no dijiste: lo que Dios quiera, no hay fuerza sino en Dios?...**»[^3]. Y entre un **magnificador de la merced** que construye con ella, y un **menospreciador de ella** por cuya causa se derrumban civilizaciones, se separa el destino de las naciones.
+En el relato del dueño de los dos jardines aparece la cuestión del dinero, la economía y los recursos materiales, y cómo un don de Dios puede ser una puerta hacia la prosperidad o hacia la ruina. El Corán presenta dos modelos opuestos. A uno, Dios le concedió dos jardines; la riqueza lo volvió arrogante y se atrevió a negar. El otro es un compañero creyente que lo detiene para recordarle que debe dar gracias y atribuir el favor a quien se lo concedió: ﴿**وَلَوْلَا إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ...**﴾ («¿Y por qué, cuando entraste en tu jardín, no dijiste: “Lo que Dios quiera; no hay fuerza sino en Dios”?...»)[^3]. Entre **quien valora el don** y construye con él, y **quien lo menosprecia** y por cuya causa se derrumban civilizaciones, se separan los destinos de las naciones.
 
-#### 3. **La ciencia renovada** — Moisés y al-Jaḍir
+#### 3. **El conocimiento que se renueva**: Moisés y al-Jaḍir
 
-Luego viene la historia de Moisés y al-Jaḍir para afirmar que la civilización no se construye sino con una mente que aprende continuamente, y que el ser humano, por más que alcance de ciencia y posición, seguirá necesitado de más conocimiento. Y Moisés (la paz sea con él) —que es aquel a quien Dios habló— marchó en un largo viaje de aprendizaje, pidiendo el discipulado ante el siervo virtuoso: «**¿Puedo seguirte para que me enseñes de la rectitud que se te ha enseñado?**»[^4]. Y el sentido civilizatorio es que el sistema del islam impone a sus seguidores **la sostenibilidad del aprendizaje** por más que se eleven los grados y se multipliquen los títulos; para que permanezca **la tinta del cálamo extendida a través de las generaciones**.
+Luego viene el relato de Moisés y al-Jaḍir, que confirma que la civilización solo se construye con una mente que aprende de forma continua, y que el ser humano, por mucho conocimiento y posición que alcance, siempre necesitará saber más. Moisés (la paz sea con él), a quien Dios habló directamente, emprendió un largo viaje de aprendizaje y pidió ser discípulo del siervo virtuoso: ﴿**هَلْ أَتَّبِعُكَ عَلَى أَن تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْدًا**﴾ («¿Puedo seguirte para que me enseñes de la rectitud que se te ha enseñado?»)[^4]. La lección para la civilización es que el islam exige a sus seguidores **aprender toda la vida**, por mucho que suban de grado y se multipliquen sus títulos, para que **la tinta del cálamo siga corriendo de generación en generación**.
 
-#### 4. **El liderazgo justo** — Ḏū l-Qarnayn
+#### 4. **El liderazgo justo**: Ḏū l-Qarnayn
 
-Luego aparece Ḏū l-Qarnayn como modelo del liderazgo recto; la fuerza regulada por los valores, la autoridad que preserva la justicia, y el liderazgo que ve en la protección del ser humano y el establecimiento de la verdad su fin supremo —no la hegemonía ni el dominio imperial: «**En verdad, le dimos un poder en la tierra y le dimos de toda cosa un medio**»[^5]. Y sus historias bajan en tres: con los injustos en el poniente del sol, con un pueblo en su naciente, y con los oprimidos en la confrontación con Gog y Magog. Y en cada lugar Ḏū l-Qarnayn distingue entre el malhechor y el bienhechor, y usa la fuerza y el dinero en **su lugar civilizatorio correcto**.
+Después aparece Ḏū l-Qarnayn como modelo de liderazgo recto: una fuerza sujeta a valores, una autoridad que preserva la justicia y un liderazgo cuyo fin supremo es proteger al ser humano y establecer la verdad, no la hegemonía ni el dominio imperial: ﴿**إِنَّا مَكَّنَّا لَهُ فِي الْأَرْضِ وَآتَيْنَاهُ مِن كُلِّ شَيْءٍ سَبَبًا**﴾ («En verdad, le dimos poder en la tierra y le dimos de toda cosa un medio»)[^5]. Sus historias se presentan en tres episodios: con los injustos en el poniente del sol, con un pueblo en el levante y con los oprimidos frente a Gog y Magog. En cada lugar, Ḏū l-Qarnayn distingue entre quien obra mal y quien obra bien, y emplea la fuerza y el dinero en **el lugar que les corresponde en la construcción de la civilización**.
 
 ---
 
 ### El resultado del sistema
 
-Como si los pilares de la civilización en la sura de la Caverna se resumieran en **cuatro inseparables**:
+Es como si los pilares de la civilización en la sura de la Caverna se resumieran en **cuatro elementos inseparables**:
 
-- **El ser humano virtuoso** que porta el mensaje
-- **El dinero recto** que construye y no se desmesura
-- **La ciencia continua** que se renueva y no se congela
-- **El liderazgo justo** que preserva y no se ensoberbece
+- **El ser humano virtuoso**, que lleva el mensaje
+- **El dinero bien administrado**, que construye y no se desborda
+- **El conocimiento continuo**, que se renueva y no se estanca
+- **El liderazgo justo**, que protege y no se impone con soberbia
 
-Y cualquier alteración en uno de estos pilares se refleja como una alteración en la entidad de la comunidad entera; pues no hay valor para una juventud creyente sin un liderazgo justo, ni valor para un liderazgo recto sin una ciencia renovada, ni provecho para una ciencia en la mano de un opulento que menosprecia la merced. Por ello la quiso el Profeta (la paz sea con él) **una brújula semanal** en cada viernes; para que no se ausente ni por un día de más.
-
----
-
-### La extensión del sistema en el Corán: los profetas de la civilización
-
-Luego se extiende la construcción civilizatoria en el Corán entero sobre este patrón armonioso, y se manifiestan otros modelos de **los profetas de la civilización** en sus especialidades.
-
-Pues vemos a **José (la paz sea con él)** mirando al futuro con el ojo de la planificación y la sabiduría, transformando los años de la prosperidad en una reserva que preserva a la comunidad del hambre, y presentándose como un líder económico: «**Dijo: ponme sobre los tesoros de la tierra; en verdad, soy un guardián conocedor**»[^6]. Y la civilización que adopta la lógica de José es la que sabe cómo atisbar el futuro antes de que llegue.
-
-Y vemos a **Abraham (la paz sea con él)** tratando con la vida con la lógica del mensaje, construyendo al ser humano antes de la edificación, plantando el monoteísmo antes de la construcción, y argumentando con la razón y el universo: «**Dijo: ¿habéis visto lo que adorabais, vosotros y vuestros antepasados más antiguos?**»[^7]. Y una civilización sin la activación de la razón, y sin el enraizamiento de la pregunta, es una civilización que pierde su capacidad de renovación.
-
-Y vemos a **David (la paz sea con él)** como modelo del gobernante que preserva la ley y establece la justicia, pues no se endereza un Estado sin una balanza de verdad que lo gobierne: «**¡Oh, David! En verdad, te hemos hecho vicerregente en la tierra; juzga, pues, entre la gente con la verdad**»[^8]. Y una civilización sin una constitución ordenadora que la gobierne con justicia es una civilización que se hunde al caos de los intereses encontrados.
+Cualquier fallo en uno de estos pilares se refleja como un fallo en la comunidad entera. De nada sirve una juventud creyente sin un liderazgo justo, ni un liderazgo recto sin un conocimiento que se renueve, ni un conocimiento en manos de un opulento que menosprecia los dones de Dios. Por eso el Profeta ﷺ quiso que la sura fuera **una brújula semanal**, cada viernes, para que esta visión no se perdiera ni un solo día más.
 
 ---
 
-### En contraste: injustos que quiebran las espaldas de las civilizaciones
+### El sistema se extiende por todo el Corán: los profetas de la civilización
 
-Y el Corán nos narra las noticias de los injustos que derribaron las civilizaciones con su injusticia, su soberbia y su falsedad: **el Faraón** que se desmesuró y pretendió la divinidad, **Qārūn** que puso su ciencia y su riqueza al servicio de su arrogancia, y dijo: «Solo se me ha dado por una ciencia que tengo», así que Dios hizo que la tierra se lo tragara a él y a su casa, y **Hāmān** que empleó su ingeniería para reforzar el trono del tirano. Y todos estos encarnan **el opuesto de los pilares de la civilización**: un liderazgo opresor, una riqueza corruptora, y una ciencia en la mano de un soberbio. Para que el Corán afirme que la caída de las naciones no comienza por la debilidad del dinero ni la escasez del armamento, **sino que comienza cuando se corrompe el ser humano desde dentro**.
+Esta construcción civilizatoria se extiende luego por todo el Corán siguiendo el mismo patrón armonioso, y aparecen otros modelos de **profetas de la civilización**, cada uno en su ámbito.
 
----
+Vemos a **José (la paz sea con él)** mirando al futuro con planificación y sabiduría: convierte los años de abundancia en una reserva que protege a la comunidad del hambre y se presenta como un líder económico: ﴿**قَالَ اجْعَلْنِي عَلَىٰ خَزَائِنِ الْأَرْضِ إِنِّي حَفِيظٌ عَلِيمٌ**﴾ («Dijo: “Ponme al frente de los almacenes de la tierra; en verdad, soy un guardián conocedor”»)[^6]. La civilización que adopta la lógica de José es la que sabe anticipar el futuro antes de que llegue.
 
-### Conclusión: la civilización es la fabricación de un ser humano
+Vemos a **Abraham (la paz sea con él)** afrontando la vida con la lógica de su misión: construye al ser humano antes que los edificios, siembra el monoteísmo antes que la prosperidad material y argumenta con la razón y con el universo: ﴿**قَالَ أَفَرَأَيْتُم مَّا كُنتُمْ تَعْبُدُونَ • أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ**﴾ («Dijo: “¿Habéis considerado lo que adorabais, vosotros y vuestros antepasados más antiguos?”»)[^7]. Una civilización que no pone en marcha la razón ni cultiva el hábito de preguntar pierde su capacidad de renovarse.
 
-La civilización en la perspectiva coránica no es un mero progreso material, ni una abundancia en la producción o una elevación en la edificación; sino que es **la buena fabricación del ser humano**: el ser humano que conoce a su Señor, es excelente con su familia, perfecciona su trabajo, preserva la justicia, y puebla la tierra con el espíritu de la moral y el significado. Y cuando se ausenta este ser humano, permanecen las torres erguidas, pero la civilización ya ha caído de hecho.
-
-Y quizá lo más grande que distingue al Corán es que no separó entre la adoración y la vida, sino que hizo de **la oración una luz para el movimiento**, de **la ciencia un camino para la construcción**, y de **los valores un espíritu que preserva todo eso del derrumbe**.
-
-De aquí comienza el fundamento civilizatorio en el Corán: no de los salones de la política solos, ni de las teorías de la economía abstractas, sino de aquel ser humano que se puso de pie al alba ante Dios, **y luego bajó después de eso para poblar la tierra con la luz de la Revelación**.
+Vemos a **David (la paz sea con él)** como modelo del gobernante que protege la ley y establece la justicia, porque ningún Estado se mantiene recto sin una balanza de verdad que lo gobierne: ﴿**يَا دَاوُودُ إِنَّا جَعَلْنَاكَ خَلِيفَةً فِي الْأَرْضِ فَاحْكُم بَيْنَ النَّاسِ بِالْحَقِّ**﴾ («¡Oh, David! En verdad, te hemos hecho sucesor (jalifa) en la tierra; juzga, pues, entre la gente con la verdad»)[^8]. Una civilización sin una constitución que la ordene y la gobierne con justicia acaba cayendo en el caos de los intereses enfrentados.
 
 ---
 
-### Las notas
+### En contraste: injustos que quiebran la espalda de las civilizaciones
 
-[^1]: Lo transmitió al-Ḥākim en al-Mustadrak (3392) de Abū Saʿīd al-Judrī (Dios esté complacido con él), y al-Bayhaqī en las Grandes Sunan (5996), y lo declaró correcto el shayj al-Albānī en Ṣaḥīḥ al-Ŷāmiʿ con el número (6470).
-
-[^2]: Sura de la Caverna, aleya 13.
-
-[^3]: Sura de la Caverna, aleya 39.
-
-[^4]: Sura de la Caverna, aleya 66.
-
-[^5]: Sura de la Caverna, aleya 84.
-
-[^6]: Sura de José, aleya 55.
-
-[^7]: Sura de los Poetas, aleyas 75–76.
-
-[^8]: Sura de Ṣād, aleya 26.
+El Corán también nos cuenta la historia de los injustos que destruyeron civilizaciones con su injusticia, su soberbia y sus mentiras: **el Faraón**, que se excedió en su tiranía y pretendió ser dios; **Qārūn**, que puso su conocimiento y su riqueza al servicio de su arrogancia y dijo: ﴿إِنَّمَا أُوتِيتُهُ عَلَىٰ عِلْمٍ عِندِي﴾ («Solo se me ha dado por un conocimiento que tengo»), por lo que Dios hizo que la tierra se lo tragara a él y a su casa; y **Hāmān**, que puso su ingeniería al servicio del trono del tirano. Todos ellos encarnan **lo contrario de los pilares de la civilización**: un liderazgo opresor, una riqueza que corrompe y un conocimiento en manos de un soberbio. Así el Corán deja claro que la caída de las naciones no empieza por la falta de dinero ni por la escasez de armas, **sino cuando el ser humano se corrompe por dentro**.
 
 ---
 
-*Lo escribió el imam Dr. Ahmed Muhammad Ali Abouseif — doctor en exégesis y ciencias del Corán por la Universidad de al-Azhar, fundador y presidente de la Academia Americana de los Imanes en Texas.*
+### Conclusión: la civilización consiste en formar al ser humano
+
+Desde la perspectiva del Corán, la civilización no es un simple progreso material, ni abundancia de producción, ni edificios cada vez más altos. Es **formar bien al ser humano**: un ser humano que conoce a su Señor, trata bien a su familia, hace su trabajo con excelencia, preserva la justicia y hace prosperar la tierra con el espíritu de la ética y del sentido. Cuando falta ese ser humano, las torres siguen en pie, pero la civilización ya ha caído de hecho.
+
+Quizá lo que más distingue al Corán es que no separó la adoración de la vida. Al contrario, hizo de **la oración una luz para la acción**, del **conocimiento un camino para la prosperidad** y de **los valores un espíritu que protege todo ello del derrumbe**.
+
+Aquí comienza el fundamento civilizatorio en el Corán: no solo en los salones de la política ni en las teorías abstractas de la economía, sino en aquel ser humano que se puso de pie al alba ante Dios **y luego salió a hacer prosperar la tierra con la luz de la Revelación**.
+
+---
+
+### Notas
+
+[^1]: Lo transmitió al-Ḥākim en al-Mustadrak (3392) de Abū Saʿīd al-Judrī (Dios esté complacido con él), y al-Bayhaqī en al-Sunan al-kubrà (5996), y lo declaró auténtico el Shaykh al-Albānī en Ṣaḥīḥ al-Ŷāmiʿ con el número (6470).
+
+[^2]: Sura de la Caverna, versículo 13.
+
+[^3]: Sura de la Caverna, versículo 39.
+
+[^4]: Sura de la Caverna, versículo 66.
+
+[^5]: Sura de la Caverna, versículo 84.
+
+[^6]: Sura de José, versículo 55.
+
+[^7]: Sura de los Poetas, versículos 75–76.
+
+[^8]: Sura de Ṣād, versículo 26.
+
+---
+
+*Lo escribió el imam Dr. Ahmed Mohamed Abouseif, doctor en exégesis (tafsir) y ciencias del Corán por la Universidad de al-Azhar, fundador y presidente de la Academia Americana de Imames (American Imams Academy) en Texas.*

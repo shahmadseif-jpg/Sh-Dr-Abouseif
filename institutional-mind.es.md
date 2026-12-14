@@ -1,145 +1,145 @@
 # ¿Por qué necesitan las mezquitas de Occidente una mente institucional?
-## De un árbol sin raíces a un edificio bajo cuya sombra se cobijan las generaciones
-### El tercer episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder»
+## De un árbol sin raíces a un edificio a cuya sombra se cobijan las generaciones
+### Tercer episodio de la serie «El imam en Occidente — una escuela para forjar al líder»
 
 ---
 
-*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-### Apertura: una mezquita sin memoria
+### Introducción: una mezquita sin memoria
 
-En uno de los suburbios de Detroit, se sienta la junta directiva de una mezquita de tamaño mediano en su reunión mensual. Sobre la mesa hay cinco expedientes, ninguno de los cuales espera:
+En un barrio de las afueras de Detroit, la junta directiva de una mezquita de tamaño mediano celebra su reunión mensual. Sobre la mesa hay cinco asuntos, y ninguno puede esperar:
 
-- Un presupuesto cuyas partidas no comprende la mayoría de los presentes.
-- Una disputa sobre la identidad del próximo imam tras la partida del anterior.
-- Un gran financiador que pide una «intervención» en los programas educativos.
-- Un contrato vencido con la empresa de refrigeración.
-- Papeles fiscales que necesitan presentarse antes de una semana.
+- Un presupuesto cuyas partidas la mayoría de los presentes no entiende.
+- Una disputa sobre quién será el próximo imam tras la marcha del anterior.
+- Un gran donante que pide «intervenir» en los programas educativos.
+- Un contrato vencido con la empresa de climatización.
+- Unos papeles fiscales que hay que presentar antes de que acabe la semana.
 
-El imam está presente, pero trabaja a destajo. El padre fundador de la mezquita hace veinte años murió el pasado Ramadán. Dejó tras de sí un archivo de expedientes en una habitación cuya llave nadie posee.
+El imam está, pero trabaja a destajo, encargo a encargo. El padre fundador de la mezquita, que la creó hace veinte años, murió el Ramadán pasado. Dejó un archivo de expedientes en una habitación de la que nadie tiene la llave.
 
-Luego estalla la cuestión: **¿dónde están los registros antiguos de los legados (awqāf) de la mezquita?** ¿Adquirió la mezquita esta parcela de tierra por compra o por donación? ¿Y cuáles son las condiciones? ¿Es lícito venderla para construir un salón nuevo? Todos miran al vacío.
+Y entonces estalla el problema: **¿dónde están los antiguos registros de las fundaciones piadosas (*awqāf*) de la mezquita?** ¿La mezquita adquirió este terreno por compra o por donación? ¿Con qué condiciones? ¿Es lícito venderlo para construir un salón nuevo? Todos se quedan mirando al vacío.
 
-Esta es una mezquita sin **memoria institucional**. Una mezquita que opera con lo que preservan individuos sueltos en sus cabezas, y no con lo que preserva la institución en sus documentos. Y cuando muere uno de estos individuos, se pierde una parte de la historia de la mezquita y su futuro a la vez. Esta no es una historia imaginada; esta es una escena repetida —con detalles variables— en muchas de las mezquitas de Occidente hoy.
+Esta es una mezquita sin **memoria institucional**: una mezquita que funciona con lo que unas pocas personas guardan en la cabeza, y no con lo que la institución guarda en sus documentos. Cada vez que muere una de esas personas, se pierde con ella una parte de la historia de la mezquita y de su futuro. No es una historia inventada: es una escena que se repite —con detalles distintos— en muchas mezquitas de Occidente hoy.
 
-Y la pregunta que plantea este episodio: **¿cómo opera una mezquita en Occidente con una mente institucional, en lugar de operar con la intuición, la casualidad y la bendición de los individuos?**
+La pregunta que plantea este episodio es esta: **¿cómo puede una mezquita en Occidente funcionar con una mente institucional, en lugar de hacerlo a base de intuición, casualidad y la buena voluntad de algunas personas?**
 
 ---
 
-### En este episodio — cuatro ejes
+### En este episodio, cuatro ejes
 
-1) **¿Qué es la «mente institucional»?** La capacidad de la institución de permanecer y desarrollarse independientemente de los individuos.
-2) **Cinco dolencias que carcomen las mezquitas de Occidente**: el individualismo, la política interna, la no planificación, el caos financiero, la tensión entre la junta y el imam.
-3) **Cinco pilares de tratamiento**: la visión, la gobernanza, la planificación estratégica, la cualificación continua, la transparencia.
-4) **¿Por qué merece este esfuerzo?** Porque la mezquita sin mente institucional = un árbol sin raíces.
+1) **¿Qué es la «mente institucional»?** La capacidad de una institución para perdurar y desarrollarse con independencia de las personas.
+2) **Cinco males que carcomen a las mezquitas de Occidente**: el personalismo, la política interna, la falta de planificación, el caos financiero y la tensión entre la junta y el imam.
+3) **Cinco pilares para curarlos**: la visión, la gobernanza, la planificación estratégica, la formación continua y la transparencia.
+4) **¿Por qué merece la pena este esfuerzo?** Porque una mezquita sin mente institucional = un árbol sin raíces.
 
 ---
 
 ### Primero: ¿qué es la «mente institucional»?
 
-La mente institucional —en su definición simple— es **la capacidad de la institución de permanecer y desarrollarse independientemente de los individuos que se turnan en ella**. Es lo que hace que la mezquita opere la mañana del lunes tras la partida de su imam el domingo, lo que hace que el presupuesto sea comprensible para un sucesor que no asistió a la reunión de fundación, y lo que hace que los legados estén preservados tras la generación de los fundadores.
+En su definición más sencilla, la mente institucional es **la capacidad de una institución para perdurar y desarrollarse con independencia de las personas que pasan por ella**. Es lo que hace que la mezquita funcione el lunes por la mañana aunque su imam se haya ido el domingo; lo que hace que el presupuesto lo entienda un sucesor que no estuvo en la reunión fundacional; y lo que hace que las fundaciones piadosas sigan protegidas cuando ya no está la generación de los fundadores.
 
-Este concepto no es una invención occidental. El islam se le adelantó en tres lugares:
+Este concepto no es un invento occidental. El islam se adelantó a él en tres ámbitos:
 
-**Primero — el modelo de la Mezquita Profética**. El Profeta (la paz sea con él) cumplía muchas de las funciones del liderazgo, pero delegó a los Compañeros especializados los papeles del almuédano (Bilāl), el maestro (Muṣʿab ibn ʿUmayr), el juez (ʿAlī), el escriba (Zayd ibn Ṯābit), y el muftí (Muʿāḏ en Yemen). Estos no son personajes dispersos; son **una estructura institucional temprana** fundada en la especialización y la delegación de la competencia.
+**Primero: el modelo de la Mezquita del Profeta.** El Profeta ﷺ desempeñaba muchas funciones de liderazgo, pero encomendó a Compañeros especializados las tareas de almuédano (Bilāl), maestro (Muṣʿab ibn ʿUmayr), juez (ʿAlī), escriba (Zayd ibn Thābit) y muftí (Muʿādh, en Yemen). No son figuras sueltas: son **una estructura institucional temprana**, basada en la especialización y en la delegación de competencias.
 
-**Segundo — la jurisprudencia de los legados (awqāf)**. Se desarrolló a lo largo de 14 siglos hasta volverse una ciencia independiente, con condiciones de registro, documentación, herencia y supervisión. En el libro **al-Mugnī** de Ibn Qudāma, hay capítulos completos sobre «el administrador (nāẓir)» (el gestor institucional del legado), sus condiciones y sus competencias[^1]. Y el administrador no era libre en la disposición, sino restringido por la condición del donante y rendía cuentas ante el juez de la legislación. Este es **un modelo de gobernanza** en su más pleno sentido.
+**Segundo: el derecho de las fundaciones piadosas (*fiqh al-awqāf*).** Se desarrolló a lo largo de catorce siglos hasta convertirse en una disciplina propia, con normas de registro, documentación, transmisión y supervisión. En *al-Mughnī* de Ibn Qudāma hay capítulos enteros sobre el «administrador» (*nāẓir*, el gestor institucional de la fundación), sus requisitos y sus competencias[^1]. El administrador no podía hacer lo que quisiera: estaba sujeto a las condiciones del fundador y rendía cuentas ante el juez de la sharía. Es **un modelo de gobernanza** en el sentido pleno de la palabra.
 
-**Tercero — la mezquita-universidad de al-Azhar**. Se fundó el año 359 H, y sigue en pie tras mil sesenta años. Pasaron por ella los selyúcidas, los mamelucos, los otomanos, el colonialismo británico, la revolución del 23 de julio y las mudanzas del siglo actual, **y permaneció**. ¿Por qué? Porque la institución era mayor que el mayor shayj que la dirigió. Tiene legados documentados, libros heredados, planes de estudio encadenados, y cadenas científicas a través de las generaciones. Esta es la mente institucional islámica en su forma más madura.
+**Tercero: la mezquita de al-Azhar.** Se fundó en el año 359 de la hégira y sigue en pie más de mil sesenta años después. Pasaron por ella los selyúcidas, los mamelucos, los otomanos, el colonialismo británico, la revolución del 23 de julio y los cambios del siglo actual, **y siguió en pie**. ¿Por qué? Porque la institución era más grande que el mayor de los shaykhs que la dirigieron. Tenía fundaciones documentadas, libros heredados, planes de estudio transmitidos en cadena y cadenas de transmisión del saber a lo largo de las generaciones. Es la mente institucional islámica en su forma más madura.
 
 ---
 
-### Segundo: las enfermedades de la administración en muchas de las mezquitas de Occidente
+### Segundo: los males de la gestión en muchas mezquitas de Occidente
 
-De mi experiencia extendida en la dirección de la Administración General de la Orientación Religiosa en el Ministerio de Legados Egipcio, y luego en la dirección de los centros islámicos en Toledo, Mesquite y Plano, puedo resumir las enfermedades administrativas comunes en muchas de las mezquitas de Occidente en **cinco dolencias**:
+Por mi larga experiencia al frente de la Dirección General de Orientación Religiosa del Ministerio de Awqāf (Asuntos Religiosos) de Egipto, y después dirigiendo centros islámicos en Toledo, Mesquite y Plano, puedo resumir los males de gestión más comunes en muchas mezquitas de Occidente en **cinco dolencias**:
 
-**La primera dolencia — el individualismo administrativo**. La mezquita se apoya en una sola persona (un imam o un fundador), y si enferma o se marcha, se descubre todo el vacío. Esto no es una mezquita; esto es **una oficina de servicios dependiente de un individuo**.
+**Primera dolencia: el personalismo en la gestión.** La mezquita depende de una sola persona (un imam o un fundador); si enferma o se va, queda al descubierto todo el vacío. Eso no es una mezquita: es **una oficina de servicios que depende de un individuo**.
 
-**La segunda dolencia — la política interna**. Las juntas directivas se dividen en alas según las pertenencias (nacionales, confesionales, familiares, orientaciones partidistas del país de origen), y se transforman las reuniones de la junta en batallas electorales. Y la primera víctima de esta política: el imam de repetida destitución y nombramiento.
+**Segunda dolencia: la política interna.** Las juntas directivas se dividen en facciones según sus afinidades (nacionales, de escuela jurídica, familiares o de partidos políticos del país de origen), y las reuniones de la junta se convierten en batallas electorales. La primera víctima de esta política es el imam, al que se destituye y se nombra una y otra vez.
 
-**La tercera dolencia — la no planificación estratégica**. Muchas de las mezquitas operan con la lógica de **«la reacción»**: este financiador pide un programa, y lo hacemos; este suceso ocurrió, y le respondemos; esta es una propuesta en la reunión, y votamos sobre ella. Ningún plan quinquenal. Ningún objetivo concreto. Ninguna medición de impacto. **El resultado**: diez años pasan sin acumulación.
+**Tercera dolencia: la falta de planificación estratégica.** Muchas mezquitas funcionan con la lógica de **la «reacción»**: un donante pide un programa, y lo hacemos; ocurre un incidente, y respondemos; alguien hace una propuesta en la reunión, y la votamos. No hay plan quinquenal. No hay objetivos concretos. No se mide el impacto. **El resultado**: pasan diez años sin que se acumule nada.
 
-**La cuarta dolencia — el caos financiero**. Cuentas mezcladas entre el azaque, las limosnas y los fondos de la administración, donaciones «en efectivo» sin recibos, informes anuales que no se publican, gastos sin documentación. Luego viene un momento en que un contador pide un expediente antiguo y no lo halla. Esto no es una confianza legislada —esto es una negligencia intencionada.
+**Cuarta dolencia: el caos financiero.** Cuentas en las que se mezclan el zakat, las limosnas y los fondos de gestión; donaciones «en efectivo» sin recibo; informes anuales que no se publican; gastos sin justificar. Y llega el momento en que un contable pide un expediente antiguo y no lo encuentra. Eso no es cumplir con la responsabilidad que impone la sharía (*amāna*): es negligencia deliberada.
 
-**La quinta dolencia — la tensión entre la junta directiva y el imam**. La junta directiva se ve a sí misma «la dueña de la mezquita» en virtud de su fundación, y el imam se ve a sí mismo el líder científico en virtud de su especialización, así que surge una relación de límites confusos: ¿quién escribe el sermón? ¿Quién determina los planes de estudio? ¿Quién zanja las disputas de la comunidad? ¿Quién negocia con las escuelas y los medios? La ausencia de un pacto escrito que determine las competencias transforma la relación en un conflicto personal.
+**Quinta dolencia: la tensión entre la junta directiva y el imam.** La junta se considera «dueña de la mezquita» porque la fundó, y el imam se considera su líder en el saber religioso por su especialidad. Así nace una relación de límites borrosos: ¿quién escribe el sermón? ¿Quién decide los programas de estudio? ¿Quién resuelve las disputas de la comunidad? ¿Quién negocia con las escuelas y con los medios? Sin un reglamento escrito que defina las competencias, la relación se convierte en un conflicto personal.
 
-Estas dolencias están **entrelazadas**: el individualismo crea la política, la política impide la planificación, la no planificación abre la puerta del caos financiero, y el caos atiza la tensión entre la junta y el imam. **No se trata ninguna de ellas aisladamente del resto.**
+Estas dolencias están **entrelazadas**: el personalismo engendra la política interna, la política impide planificar, la falta de planificación abre la puerta al caos financiero y el caos aviva la tensión entre la junta y el imam. **Ninguna puede tratarse aislada de las demás.**
 
 ---
 
 ### Tercero: los pilares de la mente institucional
 
-El tratamiento exige la construcción de **cinco pilares**, que los aprende quien se prepara en la Academia Americana de los Imanes como parte del plan de la cualificación de liderazgo:
+El remedio exige construir **cinco pilares**, que aprenden quienes se forman en la Academia Americana de Imames como parte de su programa de formación en liderazgo:
 
-**El primer pilar — la visión y la misión escrita (Vision & Mission)**: ¿a qué apunta esta mezquita durante cinco años? ¿Y a qué comunidad sirve? ¿Y qué valores observa? Sin un documento escrito, se hace imposible la racionalización en la disputa. La visión no es un lema para el sitio web; es **la brújula de toda decisión**.
+**Primer pilar: una visión y una misión por escrito (*Vision & Mission*).** ¿Qué quiere lograr esta mezquita en los próximos cinco años? ¿A qué comunidad sirve? ¿Con qué valores se compromete? Sin un documento escrito, es imposible orientar las decisiones cuando hay desacuerdo. La visión no es un eslogan para la página web: es **la brújula de cada decisión**.
 
-**El segundo pilar — la gobernanza y el pacto (Bylaws & Governance)**: un documento detallado que determina: ¿quién elige la junta y cómo? ¿Cuáles son sus competencias? ¿Cuál es el límite de la competencia del imam? ¿Quién firma el dinero y quién le rinde cuentas? ¿Cómo se resuelve el conflicto? Este pacto es **la constitución de la mezquita**, y toda disputa se resuelve volviendo a él, no con un voto emotivo.
+**Segundo pilar: la gobernanza y el reglamento (*Bylaws & Governance*).** Un documento detallado que establezca: ¿quién elige a la junta y cómo? ¿Qué competencias tiene? ¿Hasta dónde llegan las competencias del imam? ¿Quién autoriza los pagos y quién lo controla? ¿Cómo se resuelven los conflictos? Este reglamento es **la constitución de la mezquita**, y todo desacuerdo se resuelve acudiendo a él, no con votaciones en caliente.
 
-**El tercer pilar — la planificación estratégica plurianual**: un plan quinquenal al menos, con objetivos anuales mensurables. ¿Cuántos estudiantes en la escuela del Corán? ¿Cuántos programas de entrenamiento al año? ¿Cuál es el volumen de los voluntarios? ¿Cuál es el presupuesto de mantenimiento? Se revisa cada 6 meses, y se modifica según las novedades, pero no desaparece.
+**Tercer pilar: una planificación estratégica a varios años.** Un plan quinquenal como mínimo, con objetivos anuales medibles. ¿Cuántos alumnos en la escuela coránica? ¿Cuántos programas de formación al año? ¿Cuántos voluntarios? ¿Qué presupuesto de mantenimiento? Se revisa cada seis meses y se ajusta según las circunstancias, pero no desaparece.
 
-**El cuarto pilar — la cualificación continua de los liderazgos**: no solo el imam, sino también los miembros de la junta directiva. Un entrenamiento regular en: la gobernanza, la gestión de los voluntarios, la gestión de las crisis, la jurisprudencia de los legados. Cuando se sienta un miembro nuevo en la junta sin entrenamiento, la mezquita entra en un ciclo de ensayo y error de nuevo. La Academia Americana de los Imanes ofrece programas de cualificación para los liderazgos de mezquita para rellenar esta brecha.
+**Cuarto pilar: la formación continua de los responsables.** No solo del imam, sino también de los miembros de la junta directiva. Formación periódica en gobernanza, gestión de voluntarios, gestión de crisis y derecho de las fundaciones piadosas. Cuando un miembro nuevo entra en la junta sin formación, la mezquita vuelve a empezar un ciclo de ensayo y error. La Academia Americana de Imames ofrece programas de formación para los responsables de mezquitas con el fin de cubrir esta carencia.
 
-**El quinto pilar — la transparencia y la rendición de cuentas**: informes anuales publicados, asambleas generales anuales para la comunidad, canales de comunicación claros, un mecanismo de queja documentado. Y cuanto más aumenta la apertura, más disminuyen la duda y la conjetura. La transparencia no es un **lujo**; es **una condición de la confianza legislada** que estableció el Corán con Su dicho: «**Y cuando juzguéis entre la gente, que juzguéis con justicia**»[^2], y el hadiz del Profeta (la paz sea con él): «**Todos vosotros sois pastores, y todos vosotros sois responsables de vuestro rebaño**»[^3].
+**Quinto pilar: la transparencia y la rendición de cuentas.** Informes anuales publicados, asambleas generales anuales abiertas a la comunidad, canales de comunicación claros y un procedimiento documentado de quejas. Cuanta más apertura, menos sospechas y conjeturas. La transparencia no es **un lujo**: es **una condición de la responsabilidad (*amāna*) que impone la sharía**, y que el Corán estableció al decir: ﴿**وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ**﴾ «**y que, cuando juzguéis entre la gente, juzguéis con justicia**»[^2]; y el Profeta ﷺ en su hadiz: «**Cada uno de vosotros es pastor, y cada uno de vosotros es responsable de su rebaño**»[^3].
 
 ---
 
 ### Cuarto: de la mezquita a la civilización
 
-¿Por qué merece todo este esfuerzo? Porque la mezquita que posee una mente institucional **lega**, y la mezquita que no la posee **se derrumba en cada generación**.
+¿Por qué merece la pena todo este esfuerzo? Porque la mezquita que tiene una mente institucional **deja herencia**, y la que no la tiene **se derrumba con cada generación**.
 
-Contempla a Ibn Jaldūn en **La introducción** cuando habló del paso de la construcción entre las generaciones: «**La primera generación construye, la segunda preserva, y la tercera consume y dilapida lo que construyeron sus padres**»[^4]. Este aviso hace 600 años es exactamente lo que vemos diariamente en la comunidad musulmana en Occidente: los fundadores construyen una mezquita con un esfuerzo sobrehumano, la segunda generación la preserva con dificultad, y la tercera generación —si no halla una estructura institucional preservadora— la abandona. ¿Cuántas mezquitas americanas se quebraron así en una sola década? No preguntes.
+Fíjate en lo que dice Ibn Jaldún en la *Muqaddima* (*Introducción*) cuando habla de cómo pasa la civilización de una generación a otra: «**La primera generación construye, la segunda conserva y la tercera consume y dilapida lo que construyeron sus padres**»[^4]. Esta advertencia de hace seiscientos años es exactamente lo que vemos cada día en la comunidad musulmana de Occidente: los fundadores levantan una mezquita con un esfuerzo extraordinario, la segunda generación la conserva a duras penas y la tercera —si no encuentra una estructura institucional que la sostenga— la abandona. ¿Cuántas mezquitas estadounidenses se han venido abajo así en una sola década? Ni lo preguntes.
 
-La mente institucional es **la respuesta intelectual y administrativa a la profecía de Ibn Jaldūn**. Cuando se documenta la fundación, se escribe el pacto, se determinan los legados, y se cualifica la segunda generación antes de que comience el relevo, se quiebra el poder de «la tercera generación dilapidadora», y se vuelve la mezquita un legado vivo, no una herencia litigiosa.
+La mente institucional es **la respuesta, en el pensamiento y en la gestión, a la predicción de Ibn Jaldún**. Cuando se documenta la fundación, se redacta el reglamento, se delimitan las fundaciones piadosas y se forma a la segunda generación antes de que tome el relevo, se rompe el poder de «la tercera generación derrochadora», y la mezquita se convierte en una herencia viva, no en un patrimonio que se disputan los herederos.
 
-Y la paradoja dolorosa: los musulmanes establecieron en su historia las más antiguas instituciones (al-Azhar, al-Qarawiyyīn, al-Zaytūna, al-Niẓāmiyya), pero nosotros en Occidente hoy construimos mezquitas como si nuestra historia no hubiera conocido la gobernanza. **Esta no es una crisis de consciencia legislada; esta es una crisis de comunicación con el patrimonio institucional que vivió tras de nosotros mil años.**
-
----
-
-### Conclusión: la mezquita sin mente institucional = un árbol sin raíces
-
-Puedes plantar un árbol en tu habitación, y regarlo cada día. Brotarán sus hojas y florecerá. Pero cuando venga un viento fuerte, cae de inmediato. Porque está sin raíces.
-
-Toda mezquita que opera con la intuición, el esfuerzo individual, las limosnas en efectivo y el imam único, es un árbol de habitación. Completo en lo aparente, frágil al primer viento. Y toda mezquita que opera con una visión escrita, una gobernanza organizada, una planificación quinquenal, una cualificación continua, y una transparencia financiera, es **un árbol en su brote** —por más que arrecien las tempestades, se inclina y no se quiebra.
-
-Y la pregunta que te plantea este episodio, oh lector de este artículo —seas un imam, o un miembro de una junta directiva, o un donante, o un orante ordinario—: **¿es tu mezquita un árbol de habitación, o un árbol en su brote?** Y si es lo primero, ¿qué es lo que puedes comenzar hoy para trasladarlo a lo segundo?
-
-Porque el futuro de los musulmanes en Occidente no se determina por el sermón fuerte el día del viernes, sino **por la mente que gobierna la mezquita durante el resto de los días**.
+Y la dolorosa paradoja es que los musulmanes crearon a lo largo de su historia algunas de las instituciones más antiguas (al-Azhar, al-Qarawiyyīn, al-Zaytūna, la Niẓāmiyya), pero hoy, en Occidente, construimos mezquitas como si nuestra historia no hubiera conocido la gobernanza. **No es una crisis de conciencia religiosa: es una crisis de desconexión con la tradición institucional que vivió durante mil años antes que nosotros.**
 
 ---
 
-### Un paso práctico tras leer este episodio
+### Conclusión: una mezquita sin mente institucional = un árbol sin raíces
 
-Siéntate con dos o tres de la junta directiva de tu mezquita, y responded juntos a una sola pregunta:
+Puedes plantar un árbol en tu habitación y regarlo todos los días. Le saldrán hojas y florecerá. Pero cuando llegue un viento fuerte, caerá enseguida, porque no tiene raíces.
 
-> **«¿Cuál de las cinco dolencias se aplica a nuestra mezquita hoy?»**
+Toda mezquita que funciona a base de intuición, esfuerzo individual, donaciones en efectivo y un único imam es un árbol de habitación: completo por fuera, frágil al primer viento. Y toda mezquita que funciona con una visión escrita, una gobernanza organizada, un plan quinquenal, una formación continua y una transparencia financiera es **un árbol plantado en su propia tierra**: por fuertes que sean las tormentas, se dobla pero no se quiebra.
 
-Luego elegid una sola dolencia sobre la que concordéis que es la más peligrosa, y obrad en su tratamiento durante **30 días**. No esperéis la perfección ni el acuerdo total sobre todo —comenzad por un solo pilar, y descubriréis que los cuatro pilares restantes siguen.
+Y la pregunta que te hace este episodio a ti, lector —seas imam, miembro de una junta directiva, donante o un fiel corriente—, es esta: **¿tu mezquita es un árbol de habitación o un árbol plantado en su propia tierra?** Y si es lo primero, ¿qué puedes empezar a hacer hoy para que pase a ser lo segundo?
+
+Porque el futuro de los musulmanes en Occidente no lo decide un sermón enérgico el viernes, sino **la mente que gobierna la mezquita el resto de los días**.
 
 ---
 
-### La serie «El imam en Occidente — una escuela para la fabricación del líder»
+### Un paso práctico después de leer este episodio
 
-| El episodio | El título |
+Siéntate con dos o tres miembros de la junta directiva de tu mezquita y responded juntos a una sola pregunta:
+
+> **«¿Cuál de las cinco dolencias se da hoy en nuestra mezquita?»**
+
+Después elegid una sola dolencia, la que todos consideréis más grave, y trabajad para remediarla durante **30 días**. No esperéis a la perfección ni a estar de acuerdo en todo: empezad por un solo pilar, y descubriréis que los otros cuatro vienen detrás.
+
+---
+
+### La serie «El imam en Occidente — una escuela para forjar al líder»
+
+| Episodio | Título |
 |---------|---------|
-| El primero | De la imamía de la oración a la imamía de la sociedad |
-| El segundo | La fabricación del imam contemporáneo: la ciencia, la administración y la contención psicológica |
-| **El tercero (este episodio)** | **¿Por qué necesitan las mezquitas de Occidente una mente institucional?** |
-| El cuarto (próximamente) | El imam entre el dictamen individual y la voz de la comunidad |
+| Primero | De dirigir la oración a dirigir la comunidad |
+| Segundo | Formar al imam de hoy: el saber, la gestión y el acompañamiento psicológico |
+| **Tercero (este episodio)** | **¿Por qué necesitan las mezquitas de Occidente una mente institucional?** |
+| Cuarto (próximamente) | El imam entre la fatwa individual y la voz de la comunidad |
 
 ---
 
-### Las notas
+### Notas
 
-[^1]: Ibn Qudāma, Abū Muhammad ʿAbd Allāh ibn Aḥmad, *al-Mugnī*, el libro del legado, el capítulo sobre el administrador, sus condiciones y sus normas. Es la más larga investigación en la jurisprudencia de la gestión de las instituciones de legado en el patrimonio.
+[^1]: Ibn Qudāma, Abū Muḥammad ʿAbd Allāh ibn Aḥmad, *al-Mughnī*, libro de las fundaciones piadosas (*waqf*), capítulo sobre el administrador, sus requisitos y sus normas. Es el estudio más extenso sobre la gestión de las instituciones de *waqf* en la tradición jurídica.
 
-[^2]: Sura de las Mujeres, aleya 58.
+[^2]: Sura an-Nisāʾ (Las Mujeres), versículo 58.
 
-[^3]: Acordado; lo transmitieron al-Bujārī (893, 7138) y Muslim (1829), de Ibn ʿUmar (Dios esté complacido con ambos).
+[^3]: Hadiz en el que coinciden al-Bujārī y Muslim (*muttafaq ʿalayh*): lo transmitieron al-Bujārī (893, 7138) y Muslim (1829), por vía de Ibn ʿUmar (Dios esté complacido con él y con su padre).
 
-[^4]: Ibn Jaldūn, ʿAbd al-Raḥmān ibn Muhammad, *La introducción*, el segundo capítulo, el apartado que dedicó a «que la construcción no perdura en una sola fase, y que las generaciones de un solo Estado no rebasan las tres por lo general».
+[^4]: Ibn Jaldún, ʿAbd al-Raḥmān ibn Muḥammad, *al-Muqaddima*, libro segundo, en el capítulo que dedica a «que la civilización no permanece en una sola fase, y que las generaciones de un mismo Estado no suelen pasar de tres».
 
 ---
 
-*Lo escribió el imam Dr. Ahmed Muhammad Ali Abouseif — doctor en exégesis y ciencias del Corán por la Universidad de al-Azhar, exdirector de la Administración General de la Orientación Religiosa en el Ministerio de Legados Egipcio, y fundador y presidente de la Academia Americana de los Imanes en Plano-Texas.*
+*Lo escribió el imam Dr. Ahmed Mohamed Abouseif, doctor en Exégesis y Ciencias del Corán por la Universidad de al-Azhar, ex director general de Orientación Religiosa del Ministerio de Awqāf (Asuntos Religiosos) de Egipto, y fundador y presidente de la Academia Americana de Imames en Plano, Texas.*
 
-*El tercer episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder».*
+*Tercer episodio de la serie «El imam en Occidente — una escuela para forjar al líder».*

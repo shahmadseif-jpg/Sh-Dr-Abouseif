@@ -51,7 +51,7 @@ La vivienda del musulmán en Occidente —en una sociedad movida por las leyes d
 
 ## 3. Una lectura desde los *maqāṣid*: la vivienda en la balanza de los cinco grandes fines
 
-Los estudiosos de los fundamentos del derecho acordaron que la sharía vino a proteger cinco bienes esenciales: la fe, la vida, la razón, la descendencia y los bienes. Y la cuestión de la vivienda en Occidente toca tres de ellos de manera directa, no figurada:
+Los especialistas en fundamentos del derecho (*uṣūl al-fiqh*) suelen decir que la sharía vino a proteger cinco bienes esenciales: la fe, la vida, la razón, la descendencia y los bienes. La cuestión de la vivienda en Occidente toca tres de ellos de manera directa, no figurada:
 
 ### Proteger la descendencia
 
@@ -105,17 +105,17 @@ La religión vino a facilitar, no a complicar. Dice Dios, el Altísimo:
 
 > ﴿يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ﴾
 >
-> «Dios quiere para ustedes la facilidad y no quiere para ustedes la dificultad» (Corán 2:185).
+> «Dios quiere para ustedes la facilidad y no quiere para ustedes la dificultad».
 
 Y dice:
 
 > ﴿وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ﴾
 >
-> «Y no les ha puesto ninguna carga excesiva en la religión» (Corán 22:78).
+> «Y no les ha puesto ninguna carga excesiva en la religión».
 
 Los fines de la sharía no se dedujeron para usarlos como artimañas contra los preceptos, sino para asegurar que las normas cumplan su propósito: proteger el bien de las personas y apartar de ellas el daño.
 
-La casa en Occidente no son solo habitaciones y paredes. Es un proyecto de vida. Es un compromiso con la estabilidad, una señal de pertenencia a la tierra en la que vives y a la que aportas, un patrimonio que heredan las generaciones y un lugar donde el musulmán crece y arraiga su identidad en una sociedad a la que quiere hacer su aporte a la civilización.
+La casa en Occidente no son solo habitaciones y paredes. Es un proyecto de vida. Es un compromiso con la estabilidad, una señal de pertenencia a la tierra en la que vives y a la que aportas, un patrimonio que heredan las generaciones y un lugar donde el musulmán crece y arraiga su identidad en una sociedad a cuya civilización quiere aportar.
 
 Al musulmán que está pensando en esto, dile: no te precipites, pero tampoco te descuides. Busca en serio la alternativa islámica. Si la encuentras, alabado sea Dios. Y si no la encuentras después de buscar de verdad, no creas que el *fiqh* se acabó en la primera línea ni que la puerta está cerrada. El *fiqh* islámico es más amplio de lo que muestran las fatwas resumidas, y los fines de la sharía son más profundos de lo que alcanza el muftí apresurado.
 

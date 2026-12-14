@@ -1,6 +1,6 @@
 ---
 title: "La filosofía del desplazamiento en el Noble Corán"
-subtitle: "El sexto episodio de la serie «El Corán y la civilización» — una lectura estructural de cinco modelos coránicos que descubren las constantes del poder tiránico y la jurisprudencia de la salvación de él"
+subtitle: "Sexto episodio de la serie «El Corán y la Civilización» — una lectura estructural de cinco modelos coránicos que revelan las constantes del poder tiránico y la jurisprudencia de la salvación frente a él"
 date: "2026-05-23"
 locale: "es"
 readingTime: "16 minutos"
@@ -8,25 +8,25 @@ series: "El Corán y la civilización"
 episode: 6
 ---
 
-*Por el Dr. Ahmed Mohamed Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-## Apertura: ¿por qué dedicó el Corán al desplazamiento este espacio?
+## Introducción: ¿por qué dedica el Corán tanto espacio al desplazamiento?
 
-El Corán es en primer lugar un método reformador que define al ser humano el fin de su existencia y la dirección de su movimiento en la vida, le extrae los mecanismos del desarrollo de esta vida, y las causas que pueden conducir a su derrumbe. Expone en su Corán mequí los componentes de la construcción de las personalidades individuales, en los comienzos de las revelaciones medinenses la metodología del establecimiento de la comunidad, el Estado y la sociedad, y en el tercio central del Corán hallamos el hablar condensado de la civilización en formas directas e indirectas, a nivel de la exposición narrativa de las experiencias de los anteriores, las herramientas de la permanencia y el derrumbe, y las causas de la resistencia y la caída.
+El Corán es, ante todo, un método de reforma: enseña al ser humano el fin de su existencia y la dirección de su camino en la vida, y le muestra los mecanismos para desarrollar esa vida y las causas que pueden llevarla al derrumbe. En las partes reveladas en La Meca expone los elementos que forman la personalidad de cada individuo; en las primeras revelaciones de Medina, el método para fundar la comunidad, el Estado y la sociedad; y en el tercio central del Corán encontramos un discurso concentrado sobre la civilización, directo e indirecto: el relato de las experiencias de los pueblos anteriores, las claves de la permanencia y del derrumbe, y las causas de la resistencia y de la caída.
 
-Y de las más importantes instantáneas civilizatorias en las que nos detiene el Noble Corán está **la instantánea del desplazamiento forzado de los reformadores**, que expuso en formas distintas y en tiempos diversos, como si el Corán le dijera al lector: «Mira, esto no es un incidente pasajero, sino un patrón humano constante. Lo verás repetirse en cada época con herramientas nuevas, pero su estructura psicológica y de poder es una sola.»
+Una de las escenas de civilización más importantes en las que el Noble Corán nos hace detenernos es **la escena del desplazamiento forzado de los reformadores**, que presenta de formas distintas y en épocas diversas, como si dijera al lector: «Mira, esto no es un incidente pasajero, sino un patrón humano constante. Lo verás repetirse en cada época con herramientas nuevas, pero su estructura psicológica y de poder es una sola.»
 
-Y como el desplazamiento es un fenómeno contemporáneo que se repite en las urbes de los musulmanes en Occidente, y se renueva en sus herramientas como si no hubiera existido antes, ha llegado para nosotros el momento de releer los modelos del Corán para conocer nuestra posición en el mapa de las leyes divinas, y para determinar cómo actuamos dentro de la lógica coránica y no dentro de las reacciones aleatorias.
+Y como el desplazamiento es un fenómeno actual que se repite en las ciudades donde viven musulmanes en Occidente, y renueva sus herramientas como si nunca hubiera existido, ha llegado el momento de releer los modelos del Corán para saber dónde estamos en el mapa de las leyes divinas (sunan) y decidir cómo actuar según la lógica del Corán y no a base de reacciones improvisadas.
 
 ---
 
 ## Primero: la definición del desplazamiento en la balanza coránica
 
-«El desplazamiento» (tahŷīr) en nuestra lengua contemporánea significa **deshacerse de una persona o de un grupo o categoría de la gente con mecanismos que difieren según las situaciones, pero que se unen en el fin y el propósito**: la expulsión del disidente de su posición, o el silenciamiento de una voz molesta, o la neutralización de una influencia que teme el tirano.
+«El desplazamiento» (tahŷīr), en el lenguaje actual, significa **deshacerse de una persona, de un grupo o de una categoría de gente con mecanismos que cambian según la situación, pero que coinciden en el fin y el propósito**: sacar al disidente de su posición, silenciar una voz molesta o neutralizar una influencia que el tirano teme.
 
-Y el Noble Corán usa para este fenómeno vocablos concretos: **«la expulsión»**, **«la incitación»**, **«la repulsión»**, **«la maquinación de la expulsión»**. Y cada una de estas expresiones porta una dimensión psicológica y un mecanismo de poder que difiere del que la precede y del que la sigue. Pues la expulsión es directa, la incitación es gradual y usa la presión psicológica, la repulsión se apoya en hacer que la sociedad misma repela al apuntado, y la maquinación de la expulsión es un ardid oculto que viste el manto de la ley.
+El Noble Corán usa para este fenómeno palabras concretas: **«la expulsión»**, **«la incitación»**, **«el rechazo»** y **«la maquinación para expulsar»**. Cada una de estas expresiones tiene una dimensión psicológica y un mecanismo de poder distintos de los de las demás. La expulsión es directa; la incitación es gradual y se sirve de la presión psicológica; el rechazo consiste en lograr que la propia sociedad rechace a la persona señalada; y la maquinación para expulsar es un ardid oculto que se viste con el manto de la ley.
 
-Y el Corán, cuando expone estos patrones, no lo hace por la puerta de la documentación histórica solamente, sino para extraer de ellos **leyes constantes que rigen la conducta del poder tiránico a través de las épocas**, de modo que el creyente conozca su posición en el mapa de los sucesos, y se prepare para lo que viene sin turbación ni quiebre.
+Cuando el Corán presenta estos patrones, no lo hace solo para dejar constancia histórica, sino para extraer de ellos **leyes constantes que rigen la conducta del poder tiránico a lo largo de las épocas**, de modo que el creyente sepa dónde está en el mapa de los acontecimientos y se prepare para lo que viene sin turbarse ni quebrarse.
 
 ---
 
@@ -34,179 +34,190 @@ Y el Corán, cuando expone estos patrones, no lo hace por la puerta de la docume
 
 ### El primer modelo: Šuʿayb y su pueblo
 
-En la sura del Muro Divisorio (al-Aʿrāf), aleya 88, dice la Verdad, glorificada sea:
+En la sura al-Aʿrāf, versículo 88, dice Dios, la Verdad, glorificado sea:
 
-> «Dijeron los dignatarios que se ensoberbecieron de su pueblo: ciertamente te expulsaremos, oh Šuʿayb, a ti y a quienes creyeron contigo, de nuestra aldea, o habréis de volver a nuestra religión. Dijo: ¿aunque la aborrezcamos?»
+> ﴿قالَ المَلَأُ الَّذينَ استَكبَروا مِن قَومِهِ لَنُخرِجَنَّكَ يا شُعَيبُ وَالَّذينَ آمَنوا مَعَكَ مِن قَريَتِنا أَو لَتَعودُنَّ في مِلَّتِنا قالَ أَوَلَو كُنَّا كارِهين﴾
+>
+> «Dijeron los dignatarios de su pueblo que se ensoberbecieron: ciertamente te expulsaremos, oh Šuʿayb, a ti y a quienes creyeron contigo, de nuestra aldea, o habréis de volver a nuestra religión. Dijo: ¿aunque la aborrezcamos?»
 
-El punto decisivo aquí es que la expulsión está condicionada por una condición implícita: **el regreso a la religión del pueblo**. Es decir, la aceptación de los moldes conductuales que impone la sociedad dominante, aunque contradigan el principio y la revelación. Pues la opción planteada es bipolar: o la salida de la tierra, o la salida del principio. Como si la residencia en la morada estuviera condicionada por la disolución en su cultura.
+El punto decisivo es que la expulsión va unida a una condición implícita: **volver a la religión del pueblo**. Es decir, aceptar los moldes de conducta que impone la sociedad dominante, aunque contradigan los principios y la revelación. Solo se ofrecen dos opciones: o salir de la tierra, o salir de los propios principios. Es como si el derecho a vivir en ese lugar dependiera de disolverse en su cultura.
 
-Y esta es la primera regla coránica en la filosofía del desplazamiento: **el desplazamiento no es un fin en sí mismo, sino una herramienta de la coacción psicológica para la renuncia a la identidad**. Y la respuesta de Šuʿayb descubrió la debilidad de esta lógica con una pregunta simple: «¿aunque la aborrezcamos?» Es decir: ¿queréis que volvamos aborreciendo, y nos integremos con nuestros cuerpos en una religión que rechazamos con nuestros corazones? Esto es una contradicción en el meollo de la lógica.
+Esta es la primera regla coránica de la filosofía del desplazamiento: **el desplazamiento no es un fin en sí mismo, sino una herramienta de coacción psicológica para que se renuncie a la identidad**. La respuesta de Šuʿayb dejó al descubierto la debilidad de esa lógica con una pregunta sencilla: «¿Aunque la aborrezcamos?». Es decir: ¿queréis que volvamos a disgusto, y que nuestros cuerpos entren en una religión que nuestros corazones rechazan? Es una contradicción en el núcleo mismo de esa lógica.
 
 ### El segundo modelo: Lot y su gente
 
-En la sura de las Hormigas, aleya 56, dice la Verdad:
+En la sura al-Naml, versículo 56, dice Dios:
 
-> «Y no fue la respuesta de su pueblo sino que dijeron: expulsad a la familia de Lot de vuestra aldea; en verdad, son unas gentes que se purifican.»
+> ﴿فَما كانَ جَوابَ قَومِهِ إِلَّا أَن قالوا أَخرِجوا آلَ لوطٍ مِن قَريَتِكُم إِنَّهُم أُناسٌ يَتَطَهَّرون﴾
+>
+> «Y no fue la respuesta de su pueblo sino que dijeron: expulsad a la familia de Lot de vuestra aldea; en verdad, son unas gentes que se purifican»
 
-La justificación aquí es única en su género: **«en verdad, son unas gentes que se purifican»**. Nota cómo se volvió la purificación —que es una virtud en todo orden moral— una acusación que exige la expulsión. Este es un vuelco completo en los valores, donde quien preserva la pureza de su conducta se vuelve un elemento extraño que repele a quienes lo rodean.
+La justificación es única en su género: **«en verdad, son unas gentes que se purifican»**. Fíjate en cómo la pureza, que es una virtud en cualquier sistema moral, se convirtió en una acusación que exige la expulsión. Es una inversión completa de los valores: quien conserva la pureza de su conducta pasa a ser un elemento extraño, y quienes lo rodean lo rechazan.
 
-Y la segunda regla extraída: **cuando se degrada la sociedad, se transforma la virtud en una acusación, y se trata al que se preserva a sí mismo como si insultara a los otros con su mera existencia entre ellos**. Pues el desplazamiento en este caso no es por causa de un acto que cometió el desplazado, sino por causa del **peso de su presencia** que recuerda a la sociedad lo que perdió.
+La segunda regla que se extrae es esta: **cuando la sociedad se degrada, la virtud se convierte en acusación, y a quien se mantiene íntegro se le trata como si insultara a los demás con su sola presencia entre ellos**. En este caso, el desplazamiento no se debe a algo que haya hecho el desplazado, sino al **peso de su presencia**, que recuerda a la sociedad lo que ha perdido.
 
-### El tercer modelo: Muhammad (la paz sea con él) y el ardid de Quraysh
+### El tercer modelo: Muhammad ﷺ y el ardid de Quraysh
 
-En la sura del Botín, aleya 30:
+En la sura al-Anfāl, versículo 30:
 
-> «Y cuando maquinaban contra ti los que renegaron, para retenerte, matarte o expulsarte; y maquinan, y Dios maquina, y Dios es el mejor de los que maquinan.»
+> ﴿وَإِذ يَمكُرُ بِكَ الَّذينَ كَفَروا لِيُثبِتوكَ أَو يَقتُلوكَ أَو يُخرِجوكَ وَيَمكُرونَ وَيَمكُرُ اللَّهُ وَاللَّهُ خَيرُ الماكِرين﴾
+>
+> «Y cuando maquinaban contra ti los que renegaron, para retenerte, matarte o expulsarte; y maquinan, y Dios maquina, y Dios es el mejor de los que maquinan»
 
-Tres opciones planteadas: la retención, o la muerte, o la expulsión. Y la expulsión aquí está en el rango de la muerte en gravedad. Y la regla extraída: **cuando el poder tiránico es incapaz de retener al reformador o eliminarlo, recurre a su expulsión, porque su ausencia del campo realiza su propósito sin el costo de la confrontación directa**.
+Se plantean tres opciones: retenerlo, matarlo o expulsarlo. Aquí la expulsión se pone al mismo nivel de gravedad que la muerte. Y la regla que se extrae es esta: **cuando el poder tiránico no logra retener al reformador ni eliminarlo, recurre a expulsarlo, porque su ausencia del terreno le consigue lo que busca sin el coste de un enfrentamiento directo**.
 
-Y el ardid aquí —es decir, la planificación oculta de la expulsión del reformador— no triunfa al final, porque hay un ardid divino que lo supera. Pues la emigración profética de La Meca a Medina no fue un quiebre para el Mensajero (la paz sea con él), sino el punto de la gran transformación con el que se estableció el primer Estado islámico. Pues la expulsión que creyeron los tiranos que era un final, la hizo Dios un comienzo.
+Pero el ardid, es decir, el plan oculto para expulsar al reformador, no triunfa al final, porque hay un plan divino que lo supera. La emigración del Profeta de La Meca a Medina no fue una derrota para el Mensajero ﷺ, sino el punto de la gran transformación con el que se fundó el primer Estado islámico. La expulsión que los tiranos creyeron un final, Dios la convirtió en un comienzo.
 
 ### El cuarto modelo: el Faraón y la lógica del tirano
 
-En la sura del Muro Divisorio, aleya 123, cuando creyeron los magos en Moisés, se enfureció el Faraón:
+En la sura al-Aʿrāf, versículo 123, cuando los magos creyeron en Moisés, el Faraón se enfureció:
 
-> «Dijo el Faraón: ¿habéis creído en él antes de que os lo permitiera? En verdad, esto es una maquinación que urdisteis en la ciudad para expulsar de ella a su gente. Pues sabréis: ciertamente cortaré vuestras manos y vuestros pies de lados opuestos, y ciertamente os crucificaré a todos.»
+> ﴿قالَ فِرعَونُ آمَنتُم بِهِ قَبلَ أَن آذَنَ لَكُم إِنَّ هذا لَمَكرٌ مَكَرتُموهُ في المَدينَةِ لِتُخرِجوا مِنها أَهلَها فَسَوفَ تَعلَمون لَأُقَطِّعَنَّ أَيدِيَكُم وَأَرجُلَكُم مِن خِلافٍ وَلَأُصَلِّبَنَّكُم أَجمَعين﴾
+>
+> «Dijo el Faraón: ¿habéis creído en él antes de que os lo permitiera? En verdad, esto es una maquinación que urdisteis en la ciudad para expulsar de ella a su gente. Pues sabréis: ciertamente cortaré vuestras manos y vuestros pies de lados opuestos, y ciertamente os crucificaré a todos»
 
-El texto aquí descubre algo filosóficamente profundo: **el tirano acusa a otros de lo que él mismo hace**. El Faraón amenaza con la expulsión por un lado, y acusa a los creyentes de que quieren expulsar a la gente de la ciudad de ella. Y la verdad es que esta gente de la ciudad son los egipcios originales que esclavizó el sistema faraónico, y luego se puso a acusar a los reformadores de que quieren expulsarlos. **Viste el manto de la víctima cuando en realidad es el opresor.**
+El texto revela aquí algo de gran profundidad: **el tirano acusa a otros de lo que él mismo hace**. Por un lado, el Faraón amenaza con expulsar; por otro, acusa a los creyentes de querer expulsar de la ciudad a su gente. Y lo cierto es que esa gente de la ciudad eran los egipcios originarios a los que el sistema faraónico había esclavizado; luego se puso a acusar a los reformadores de querer expulsarlos. **Se viste con el manto de la víctima cuando en realidad es el opresor.**
 
-Luego el Faraón pasa directamente a la amenaza con el descuartizamiento y la crucifixión, descubriendo lo que hay tras la máscara legal: una crueldad pura que se apoya en la capacidad física de infligir dolor.
+Después, el Faraón pasa directamente a amenazar con la mutilación y la crucifixión, y deja ver lo que hay tras la máscara legal: pura crueldad, que se apoya en la capacidad física de causar dolor.
 
 Y la cuarta regla: **la lógica del tirano en toda época tiene tres etapas**:
 
-Primero, comienza con el vuelco legal: se dibuja a sí mismo víctima, y dibuja al reformador criminal.
+Primero, empieza invirtiendo los papeles ante la ley: se presenta a sí mismo como víctima y al reformador como criminal.
 
 Segundo, amenaza con las herramientas de la fuerza física y judicial.
 
-Tercero, usa esta amenaza como medio de presión psicológica sobre el resto para obtener su sometimiento.
+Tercero, usa esa amenaza como presión psicológica sobre los demás para conseguir que se sometan.
 
-### El quinto modelo: Muhammad (la paz sea con él) en el Viaje Nocturno — el intento de incitación
+### El quinto modelo: Muhammad ﷺ en al-Isrāʾ — el intento de incitación
 
-En la sura del Viaje Nocturno, aleya 76 —que es la que dedicamos a nuestro quinto episodio en la serie del Corán y la civilización— dice la Verdad:
+En la sura al-Isrāʾ, versículo 76 (sura a la que dedicamos el quinto episodio de la serie «El Corán y la civilización»), dice Dios:
 
-> «Y por poco te incitan a salir de la tierra para expulsarte de ella; y entonces no permanecerían tras de ti sino poco.»
+> ﴿وَإِن كادوا لَيَستَفِزُّونَكَ مِنَ الأَرضِ لِيُخرِجوكَ مِنها وَإِذاً لا يَلبَثونَ خِلافَكَ إِلَّا قَليلاً﴾
+>
+> «Y por poco te incitan a salir de la tierra para expulsarte de ella; y entonces no permanecerían tras de ti sino poco»
 
-La expresión aquí es «te incitan» (yastafizzūnaka), y es una gradación psicológica estudiada que supera a la expulsión directa. La incitación significa la presión metódica, la creación de un entorno asfixiante, hasta que el apuntado salga por sí mismo, de modo que la expulsión no parezca forzada.
+La expresión es «te incitan» (yastafizzūnaka): un proceso psicológico gradual y calculado, más grave que la expulsión directa. Incitar significa presionar de forma sistemática, crear un ambiente asfixiante, hasta que la persona señalada se vaya por sí misma y la expulsión no parezca forzada.
 
-Y la quinta regla, que es la más peligrosa: **el desplazamiento metódico en la era moderna toma la forma de la incitación, no de la expulsión directa. Se le estrecha al musulmán su vida, se le rodea de miedo, se le amontonan las complicaciones legales, hasta que sale de la morada de residencia por sí mismo, de modo que la emigración es inversa, y el musulmán se entrega a sí mismo la jaula que se le dibujó**.
+La quinta regla es la más peligrosa: **en la era moderna, el desplazamiento sistemático toma la forma de la incitación, no de la expulsión directa. Se le complica la vida al musulmán, se le rodea de miedo, se le acumulan las trabas legales, hasta que abandona por sí mismo el país donde reside; así la emigración se produce a la inversa, y el propio musulmán se entrega a la jaula que le habían preparado**.
 
-Pero el comentario divino en la aleya: **«y entonces no permanecerían tras de ti sino poco»**. Es decir: si salieras, no permanecerían tras de ti mucho. Como si el Corán descubriera que el reformador es la válvula de la permanencia de la sociedad, de modo que si es arrancado, se pierde la sociedad misma.
+Pero el versículo añade un comentario divino: **«y entonces no permanecerían tras de ti sino poco»**. Es decir: si salieras, ellos no durarían mucho después de ti. Es como si el Corán revelara que el reformador es la válvula que mantiene viva a la sociedad: si se le arranca, la propia sociedad se pierde.
 
 ---
 
-## Tercero: lo común entre los modelos — las siete leyes de la expulsión
+## Tercero: lo que tienen en común los modelos — las siete leyes de la expulsión
 
-Cuando contemplamos los cinco modelos juntos, extraemos siete leyes constantes:
+Si miramos los cinco modelos juntos, extraemos siete leyes constantes:
 
-Primero, **la expulsión es una herramienta de la coacción para la renuncia a la identidad, no un fin en sí misma**. El objetivo no es deshacerse del cuerpo, sino desmantelar el principio.
+Primera: **la expulsión es una herramienta de coacción para que se renuncie a la identidad, no un fin en sí misma**. El objetivo no es deshacerse del cuerpo, sino desmontar los principios.
 
-Segundo, **cuando se degrada la sociedad, se vuelca la virtud en una acusación**. Quien reza es acusado de extremismo, y quien difunde un bien es acusado de traición.
+Segunda: **cuando la sociedad se degrada, la virtud se convierte en acusación**. A quien reza se le acusa de extremismo, y a quien difunde el bien, de traición.
 
-Tercero, **la tiranía se reúne en «los dignatarios soberbios», no en las masas**. El Corán en todos los modelos atribuye la conspiración a «los dignatarios» —es decir, la élite influyente— no a la gente común.
+Tercera: **la tiranía se concentra en «los dignatarios soberbios», no en las masas**. En todos los modelos, el Corán atribuye la conspiración a «los dignatarios», es decir, a la élite influyente, y no a la gente común.
 
-Cuarto, **el tirano acusa a otros de lo que él hace**. Quien practica la expulsión pretende que el apuntado quiere la expulsión. Y este es un vuelco mental completo en la formulación de la narrativa.
+Cuarta: **el tirano acusa a otros de lo que él mismo hace**. Quien practica la expulsión afirma que es la persona señalada la que quiere expulsar. Es una inversión mental completa en la manera de construir el relato.
 
-Quinto, **la obstinación con las condiciones imposibles es una táctica conocida**. La condición imposible se plantea para que sea rechazada, y se toma el rechazo como pretexto para la expulsión.
+Quinta: **empeñarse en condiciones imposibles es una táctica conocida**. La condición imposible se plantea para que sea rechazada, y el rechazo se usa como pretexto para la expulsión.
 
-Sexto, **la incitación psicológica supera a la expulsión directa en su malicia**. Fabrica una emigración que parece voluntaria, de modo que el tirano se libra de la responsabilidad.
+Sexta: **la incitación psicológica es más maliciosa que la expulsión directa**. Fabrica una emigración que parece voluntaria, y así el tirano se libra de la responsabilidad.
 
-Séptimo, **el arrancamiento del reformador significa el derrumbe de la sociedad misma**. El comentario coránico en el Viaje Nocturno: «y entonces no permanecerían tras de ti sino poco» se aplica a toda sociedad que expulsa a sus reformadores.
+Séptima: **arrancar al reformador significa el derrumbe de la propia sociedad**. El comentario coránico de la sura al-Isrāʾ, «y entonces no permanecerían tras de ti sino poco», se aplica a toda sociedad que expulsa a sus reformadores.
 
 ---
 
 ## Cuarto: el diagnóstico psicológico del poder tiránico
 
-En nuestra contemplación del modelo del Faraón concretamente, que es el modelo más claro en el Corán, podemos extraer una estructura psicológica repetida que rige todo poder tiránico en la historia. Esta estructura se compone de cinco rasgos:
+Si nos detenemos en el modelo del Faraón, que es el más claro del Corán, podemos extraer una estructura psicológica que se repite en todo poder tiránico de la historia. Esta estructura tiene cinco rasgos:
 
-**El primer rasgo — el sentimiento de grandeza excesiva**: el tirano cree que su influencia en la realidad supera a la realidad misma. El Faraón decía: «Yo soy vuestro señor supremo». Y el Faraón de cada época lo dice con expresiones distintas, pero el sentido es uno.
+**Primer rasgo — un sentimiento de grandeza desmedido**: el tirano cree que su influencia sobre la realidad es mayor que la realidad misma. El Faraón decía: «Yo soy vuestro señor supremo». El Faraón de cada época lo dice con otras palabras, pero el sentido es el mismo.
 
-**El segundo rasgo — la afirmación del propio ser mediante el control del otro**: el tirano no siente su existencia sino cuando controla la existencia de otro. La libertad de los otros es una amenaza a su entidad, así que necesita siempre ver al otro sometido.
+**Segundo rasgo — afirmarse a sí mismo controlando a los demás**: el tirano solo siente que existe cuando controla la existencia de otros. La libertad ajena es una amenaza para su ser, y por eso necesita ver siempre a los demás sometidos.
 
-**El tercer rasgo — el sentir la fuerza ante los cautivos**: contempla la amenaza del Faraón a los magos con el descuartizamiento y la crucifixión. Estaban bajo su mano, y lanzó sus amenazas. **El fuerte desafía a los fuertes, y el tirano desafía a los débiles.**
+**Tercer rasgo — sentirse fuerte ante quienes están en su poder**: fíjate en cómo el Faraón amenazó a los magos con la mutilación y la crucifixión. Estaban en sus manos, y aun así lanzó sus amenazas. **El fuerte desafía a los fuertes; el tirano desafía a los débiles.**
 
-**El cuarto rasgo — la imputación de acusaciones para legislar la opresión**: ha de haber una acusación con la que se comercializa la opresión. «En verdad, esto es una maquinación que urdisteis en la ciudad». La acusación es el paso entre la opresión y la legitimidad legal.
+**Cuarto rasgo — fabricar acusaciones para dar forma legal a la opresión**: siempre hace falta una acusación con la que vender la opresión. «En verdad, esto es una maquinación que urdisteis en la ciudad». La acusación es el puente entre la opresión y la apariencia de legalidad.
 
-**El quinto rasgo — la pretensión del monopolio de lo correcto y la guía**: el tirano cree —o aparenta creer— que él solo posee las llaves de lo correcto. El Corán transmite del Faraón su dicho: «Y no os guío sino al camino de la rectitud». Pues la guía, según su lógica, es exclusiva de él, y todo el que lo contradice es un extraviado que extravía.
+**Quinto rasgo — pretender el monopolio de la verdad y de la guía**: el tirano cree, o finge creer, que solo él tiene las llaves de lo correcto. El Corán recoge estas palabras del Faraón: «Y no os guío sino al camino de la rectitud». Según su lógica, la guía es exclusivamente suya, y todo el que le lleva la contraria está extraviado y extravía a otros.
 
 ---
 
-## Quinto: los indicadores del escape de la garra del tirano
+## Quinto: señales de que el tirano pierde el control
 
-Hay una observación coránica precisa que debe registrarse: cuando el tirano comienza a perder su garra, aparecen sobre su habla señales concretas, que descubren su debilidad antes de su caída.
+Hay una observación coránica precisa que merece señalarse: cuando el tirano empieza a perder el control, aparecen en su forma de hablar señales concretas que revelan su debilidad antes de su caída.
 
-Contempla el grito del Faraón el día que creyeron los magos: «¿Habéis creído en él antes de que os lo permitiera?» Esto no es el habla del que domina, sino el grito de quien se le escapó el asunto de la mano. Luego contempla su discurso mediático después de que salieron los hijos de Israel del campo: «En verdad, estos son una banda pequeña, y nos están enfureciendo, y nosotros estamos todos precavidos». En dos frases, pretende la escasez de los emigrantes y reconoce que lo enfurecen, y enumera la mención de su precaución y su vigilia. **El habla de quien teme, no el habla de quien se aquieta.**
+Fíjate en el grito del Faraón el día en que creyeron los magos: «¿Habéis creído en él antes de que os lo permitiera?». No son las palabras de quien domina, sino el grito de quien ha perdido el control de la situación. Fíjate después en su discurso propagandístico cuando los hijos de Israel se le escaparon: «En verdad, estos son una banda pequeña, y nos están enfureciendo, y nosotros estamos todos precavidos». En dos frases afirma que los emigrantes son pocos, reconoce que lo enfurecen e insiste en su precaución y su vigilancia. **Es el lenguaje de quien tiene miedo, no el de quien está tranquilo.**
 
-Estos son indicadores constantes:
+Estas señales se repiten siempre:
 
-Primero, **el recurso a la expresión mediática tras la pérdida de la garra de campo**. Cuando se escapan las cosas, se condensan las declaraciones de fuego, y se multiplican las pretensiones de victoria.
+Primera: **recurrir a los medios de comunicación cuando se ha perdido el control sobre el terreno**. Cuando las cosas se escapan de las manos, se multiplican las declaraciones incendiarias y los anuncios de victoria.
 
-Segundo, **la contradicción entre la pretensión de la pequeñez y la atención excesiva**. «Una banda pequeña» y «nosotros estamos todos precavidos». ¿Por qué la precaución de la banda pequeña? La contradicción descubre la debilidad de la postura.
+Segunda: **la contradicción entre afirmar que el adversario es insignificante y prestarle una atención excesiva**. «Una banda pequeña» y «nosotros estamos todos precavidos». ¿Por qué tanta precaución ante una banda pequeña? La contradicción revela la debilidad de su posición.
 
-Tercero, **el paso de la conducta del método estudiado al acto aleatorio**. Las persecuciones en las calles, las detenciones sin distinción, la descripción de la gente con calificativos indignos —todos son indicadores de barbarie en la conducta de quien no comprende los mecanismos del verdadero trato con la realidad.
+Tercera: **pasar de una conducta planificada a actos improvisados**. Las persecuciones en las calles, las detenciones indiscriminadas, los calificativos indignos contra la gente: todo ello son señales de barbarie en la conducta de quien no entiende cómo se trata de verdad con la realidad.
 
-Cuarto, **el paso del discurso de la lengua de la ley a la lengua de la difamación personal**. La mezcla entre la descripción administrativa y la descripción ofensiva descubre que el dueño de la decisión habla desde la posición del ofendido, no desde la posición del imponente.
+Cuarta: **pasar del lenguaje de la ley al lenguaje del ataque personal**. Mezclar la descripción administrativa con el insulto revela que quien toma las decisiones habla desde la posición de quien se siente humillado, no desde la de quien inspira respeto.
 
 ---
 
 ## Sexto: las leyes de la salvación — ¿cómo actúa el creyente en el tiempo de la expulsión?
 
-No termina nuestra lectura coránica en el diagnóstico. El Corán es un libro de guía, que presenta el método junto al análisis. Y del conjunto de los cinco modelos, extraemos tres leyes de la salvación:
+Nuestra lectura coránica no se queda en el diagnóstico. El Corán es un libro de guía que ofrece, junto al análisis, el camino a seguir. Del conjunto de los cinco modelos extraemos tres leyes de la salvación:
 
-**La primera ley — no te integres en el juego del pánico**: en todos los modelos, hallamos a los reformadores respondiendo con serenidad. Šuʿayb pregunta una pregunta mental: «¿aunque la aborrezcamos?». Los magos responden al Faraón: «Decreta lo que vas a decretar». La postura de fe es el equilibrio, no la conmoción. Y el equilibrio tiene su fuente en una certeza profunda: «En verdad, mi Señor está conmigo y me guiará» (los Poetas 62).
+**Primera ley — no entres en el juego del pánico**: en todos los modelos vemos a los reformadores responder con serenidad. Šuʿayb plantea una pregunta razonada: «¿Aunque la aborrezcamos?». Los magos responden al Faraón: «Decreta lo que vas a decretar». La postura del creyente es el equilibrio, no el temblor. Y ese equilibrio nace de una certeza profunda: «En verdad, mi Señor está conmigo y me guiará» (al-Shuʿarāʾ 26:62).
 
-**La segunda ley — construye tu institución antes de que la necesites**: el dicho de la Verdad, glorificada sea, a los hijos de Israel en Egipto: «Y revelamos a Moisés y a su hermano: estableced para vuestro pueblo en Egipto casas, y haced de vuestras casas una alquibla, estableced la oración, y da la buena nueva a los creyentes» (Jonás 87). Esta es una aleya decisiva en la jurisprudencia del desplazado. La orden de construir una estructura institucional antes de la salvación de la opresión. Casas que sean una alquibla, es decir, centros de irradiación en torno a los cuales se reúne la comunidad, que preservan los ritos de la religión, y que transforman al desplazado de un individuo temeroso a una comunidad organizada.
+**Segunda ley — construye tu institución antes de necesitarla**: así dijo Dios, glorificado sea, a los hijos de Israel en Egipto: ﴿وَأَوحَينا إِلى موسى وَأَخيهِ أَن تَبَوَّآ لِقَومِكُما بِمِصرَ بُيوتاً وَاجعَلوا بُيوتَكُم قِبلَةً وَأَقيموا الصَّلاةَ وَبَشِّرِ المُؤمِنين﴾ «Y revelamos a Moisés y a su hermano: estableced para vuestro pueblo en Egipto casas, y haced de vuestras casas una alquibla, estableced la oración, y da la buena nueva a los creyentes» (Yūnus 10:87). Es un versículo clave en la jurisprudencia (fiqh) del desplazado: la orden de construir una estructura institucional antes de verse libre de la opresión. Casas que sean una alquibla (la dirección de la oración), es decir, centros que irradian, en torno a los cuales se reúne la comunidad, que preservan los ritos de la religión y que convierten al desplazado de individuo temeroso en comunidad organizada.
 
-**La tercera ley — sabe que el ardid divino supera al ardid humano**: «Y maquinan, y Dios maquina, y Dios es el mejor de los que maquinan» (el Botín 30). La expulsión que planificó Quraysh para el Profeta (la paz sea con él) se volvió una emigración con la que se estableció el primer Estado islámico. La expulsión que padeció Moisés se volvió una salida que arrancó a los hijos de Israel de la servidumbre a la libertad. Lo que cree el tirano un final, puede ser —por el peso divino— un comienzo.
+**Tercera ley — ten presente que el plan de Dios supera al ardid humano**: ﴿وَيَمكُرونَ وَيَمكُرُ اللَّهُ وَاللَّهُ خَيرُ الماكِرين﴾ «Y maquinan, y Dios maquina, y Dios es el mejor de los que maquinan» (al-Anfāl 8:30). La expulsión que Quraysh planeó para el Profeta ﷺ se convirtió en una emigración con la que se fundó el primer Estado islámico. La expulsión que sufrió Moisés se convirtió en una salida que arrancó a los hijos de Israel de la servidumbre y los llevó a la libertad. Lo que el tirano cree un final puede ser, por el poder de Dios, un comienzo.
 
 ---
 
 ## Séptimo: una aplicación en la jurisprudencia de las comunidades contemporáneas
 
-Cuando portamos estas leyes coránicas y las aplicamos sobre la realidad de los musulmanes en Occidente hoy, hallamos una coincidencia asombrosa en la estructura, aunque difieran las herramientas.
+Si tomamos estas leyes coránicas y las aplicamos a la realidad actual de los musulmanes en Occidente, encontramos una coincidencia asombrosa en la estructura, aunque las herramientas sean distintas.
 
-Hoy se usa el estrechamiento legal, donde se rodea al emigrante con una red de complicaciones administrativas que hacen de su permanencia una carga insoportable. Y se usa el discurso mediático que retrata a las comunidades musulmanas como una amenaza, como preludio para la aceptación del estrechamiento sobre ellas. Y se usa la incitación psicológica, donde se crea un entorno de miedo que hace que el musulmán mismo piense en la partida.
+Hoy se recurre a la presión legal: se rodea al inmigrante de una red de trabas administrativas que hacen de su permanencia una carga insoportable. Se recurre al discurso mediático que presenta a las comunidades musulmanas como una amenaza, para preparar a la opinión pública a aceptar las restricciones contra ellas. Y se recurre a la incitación psicológica: se crea un ambiente de miedo que lleva al propio musulmán a pensar en marcharse.
 
-Todos estos son mecanismos que conocemos del Corán. Nada de ellos es nuevo bajo el sol. El Faraón contemporáneo usa la misma lógica, pero con herramientas que se adecuan a su época.
+Todos estos son mecanismos que conocemos por el Corán. Nada de esto es nuevo bajo el sol. El Faraón de hoy usa la misma lógica, pero con herramientas propias de su época.
 
-Y el deber sobre la comunidad musulmana son tres asuntos:
+La comunidad musulmana tiene tres deberes:
 
-Primero, **el equilibrio psicológico**: ni integración en el pánico, ni sueño ante los desafíos.
+Primero, **el equilibrio psicológico**: ni dejarse arrastrar por el pánico, ni dormirse ante los desafíos.
 
-Segundo, **la construcción institucional**: las mezquitas, las escuelas, los centros, las asociaciones legales, los cuadros profesionales. Que construyas tu casa una alquibla antes de necesitarla una alquibla.
+Segundo, **la construcción institucional**: las mezquitas, las escuelas, los centros, las asociaciones legales, los cuadros profesionales. Que hagas de tu casa una alquibla antes de necesitarla como alquibla.
 
-Tercero, **la confianza en las leyes divinas**: quien expulsa a los reformadores, expulsa su permanencia. La regla coránica es constante: «y entonces no permanecerían tras de ti sino poco».
+Tercero, **la confianza en las leyes divinas**: quien expulsa a los reformadores, expulsa su propia permanencia. La regla coránica es constante: «y entonces no permanecerían tras de ti sino poco».
 
 ---
 
 ## Octavo: el legado de los emigrantes
 
-En el cierre de esta contemplación, registramos una observación histórica de la que se ilumina todo el que se halló empujado a pensar en la expulsión:
+Para cerrar esta reflexión, dejamos constancia de una observación histórica que puede iluminar a todo aquel que se vea empujado a pensar en la expulsión:
 
-La civilización humana, en sus más nobles modelos, la fabricaron los emigrantes. Los profetas de Dios casi todos fueron desplazados: Abraham salió de Irak, Moisés salió de Egipto, Muhammad (la paz sea con él) salió de La Meca a Medina. Y las urbes que construyeron no estaban en sus patrias originales, sino en la tierra de la emigración.
+La civilización humana, en sus modelos más nobles, la construyeron los emigrantes. Casi todos los profetas de Dios fueron desplazados: Abraham salió de Irak, Moisés salió de Egipto, Muhammad ﷺ salió de La Meca hacia Medina. Y las ciudades que construyeron no estaban en sus tierras de origen, sino en la tierra de su emigración.
 
-Y si miramos a la civilización americana misma, hallamos que es por esencia una civilización de emigrantes. ¿Quiénes son los americanos en el contexto político, consuetudinario y constitucional sino gente que obtuvo la nacionalidad a través de los canales legítimos? Los grandes líderes vienen de familias emigrantes, de Alemania, de Escocia, de Irlanda, de Italia, de África. Y los primeros ocupantes de las tierras americanas no eran americanos en origen, sino que eran emigrantes sobre los habitantes originales de los indios nativos.
+Y si miramos la propia civilización estadounidense, vemos que es en esencia una civilización de inmigrantes. ¿Quiénes son los estadounidenses, en el sentido político, social y constitucional, sino personas que obtuvieron la nacionalidad por los cauces legítimos? Los grandes líderes proceden de familias inmigrantes: de Alemania, de Escocia, de Irlanda, de Italia, de África. Y los primeros que ocuparon las tierras americanas no eran americanos de origen, sino inmigrantes que llegaron a la tierra de sus habitantes originarios, los pueblos indígenas.
 
-La nacionalidad aquí —y en todo país fundado sobre la base de la ley— es un derecho ganado por el merecimiento, no por la raza. Y los nombres relucientes en todos los campos —el científico, el médico, el técnico, el artístico, el jurídico— la mayoría de ellos si no todos son de los emigrantes que obtuvieron la nacionalidad, y que, si se vaciara de ellos el país, caería sobre su tierra sin un levantamiento renovado.[^1]
+Aquí, y en todo país fundado sobre la ley, la nacionalidad es un derecho que se gana por mérito, no por raza. Y los nombres brillantes en todos los campos (la ciencia, la medicina, la técnica, el arte, el derecho) son en su mayoría, si no todos, inmigrantes que obtuvieron la nacionalidad; si el país se quedara sin ellos, se desplomaría sin poder volver a levantarse.[^1]
 
-Que no se asuste, pues, el musulmán de la descripción de «emigrante». Es la descripción del Profeta (la paz sea con él), la descripción de todos los profetas de Dios, y la descripción de quien fabricó las civilizaciones. La expulsión —si viene— no es un final para el desplazado, sino que puede ser el comienzo de su gran etapa.
-
----
-
-## Conclusión: del pavor a la jurisprudencia
-
-Este sexto episodio de la serie «El Corán y la civilización» no se escribió para aquietar las almas en una crisis momentánea. Se escribió para trasladar al lector de la posición de la interacción emotiva a la posición de la contemplación jurisprudencial. Se escribió para que el musulmán en el destierro sepa que lo que lo asedia no es extraño, y que la solución no está en el pánico, sino en la comprensión.
-
-El Corán posee el mapa de este tiempo. No porque descendió en él, sino porque este tiempo se repite. Los mismos dignatarios soberbios, la misma incitación, las mismas acusaciones imputadas, las mismas pretensiones mediáticas. Difieren los nombres, y permanece el patrón.
-
-Y si el musulmán comprende el patrón, ha comprendido su posición. Y si comprende su posición, ha comprendido su deber. Y el deber —en todo tiempo— es que se equilibre psicológicamente, construya institucionalmente, y confíe divinamente.
-
-Y por último, incluso la expulsión —si ocurre— necesita una metodología y no una aleatoriedad. Y la aleatoriedad en la expulsión, las persecuciones en los caminos, y las descripciones indignas, todas son indicadores de barbarie en la conducta de quien no comprende los mecanismos del verdadero trato con la realidad. Y el Corán da la buena nueva a los creyentes, en cada uno de estos cinco modelos, de que el tirano por más que se prolongue, su final está conectado a las leyes de Dios en la tierra.
-
-«Y no creas que Dios está descuidado de lo que hacen los injustos; solo los aplaza para un día en que las miradas se quedarán fijas» (Abraham 42)
+Que el musulmán no se sienta incómodo, pues, con el calificativo de «emigrante». Es el calificativo del Profeta ﷺ, de todos los profetas de Dios y de quienes construyeron las civilizaciones. La expulsión, si llega, no es un final para el desplazado; puede ser el comienzo de su gran etapa.
 
 ---
 
-*— Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de los Imanes*
+## Conclusión: del pánico a la comprensión (fiqh)
+
+Este sexto episodio de la serie «El Corán y la civilización» no se escribió para calmar los ánimos en una crisis pasajera. Se escribió para llevar al lector de la reacción emocional a la reflexión basada en la comprensión de la religión (fiqh). Se escribió para que el musulmán que vive lejos de su tierra sepa que lo que lo asedia no es algo extraño, y que la solución no está en el pánico, sino en la comprensión.
+
+El Corán tiene el mapa de este tiempo. No porque descendiera en él, sino porque este tiempo se repite: los mismos dignatarios soberbios, la misma incitación, las mismas acusaciones fabricadas, la misma propaganda. Cambian los nombres; el patrón permanece.
+
+Si el musulmán comprende el patrón, comprende cuál es su posición. Y si comprende su posición, comprende su deber. Y el deber, en todo tiempo, es mantener el equilibrio interior, construir instituciones y confiar en Dios.
+
+Por último, incluso la expulsión, si se produce, exige un método y no improvisación. La expulsión improvisada, las persecuciones por los caminos y los calificativos indignos son señales de barbarie en la conducta de quien no entiende cómo se trata de verdad con la realidad. Y el Corán anuncia a los creyentes, en cada uno de estos cinco modelos, que por mucho que dure el tirano, su final está ligado a las leyes de Dios en la tierra.
+
+﴿وَلَا تَحسَبَنَّ اللَّهَ غافِلاً عَمَّا يَعمَلُ الظَّالِمون إِنَّما يُؤَخِّرُهُم لِيَومٍ تَشخَصُ فِيهِ الأَبصار﴾
+«Y no creas que Dios está descuidado de lo que hacen los injustos; solo los aplaza para un día en que las miradas se quedarán fijas» (Ibrāhīm 14:42)
+
+---
+
+*— Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames*
 *Mayo de 2026*
 
 [^1]: Nota del editor: La ciudadanía estadounidense se adquiere por nacimiento en suelo estadounidense o por naturalización, como en la Decimocuarta Enmienda de la Constitución de los Estados Unidos. Los nacidos fuera de los Estados Unidos son alrededor del 14 % de la población según las estimaciones de la Oficina del Censo para 2022, y más de la mitad de ellos están naturalizados. La mayoría de los estadounidenses son, pues, ciudadanos por nacimiento, aunque muchos remonten su origen a la migración; lo dicho sobre los nombres relucientes es una estimación general del autor, no una estadística documentada.
