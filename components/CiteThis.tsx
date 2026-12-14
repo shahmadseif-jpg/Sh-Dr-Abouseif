@@ -39,7 +39,7 @@ export default function CiteThis({
       : locale === 'es'
       ? { cite: 'Citar esta investigación', apa: 'APA', chicago: 'Chicago', bib: 'BibTeX', copy: 'Copiar', done: 'Copiado', scholar: 'Buscar en Google Scholar' }
       : locale === 'ur'
-      ? { cite: 'اس تحقیق کا حوالہ دیں', apa: 'APA', chicago: 'شکاگو', bib: 'BibTeX', copy: 'نقل کریں', done: 'نقل ہو گیا', scholar: 'گوگل اسکالر میں تلاش کریں' }
+      ? { cite: 'اس تحقیق کا حوالہ دیں', apa: 'APA', chicago: 'شکاگو', bib: 'BibTeX', copy: 'کاپی کریں', done: 'کاپی ہو گیا', scholar: 'گوگل اسکالر میں تلاش کریں' }
       : { cite: 'Cite this research', apa: 'APA', chicago: 'Chicago', bib: 'BibTeX', copy: 'Copy', done: 'Copied', scholar: 'Search Google Scholar' };
 
   const src = [venue, publisher].filter(Boolean).join(', ');
@@ -53,7 +53,7 @@ export default function CiteThis({
   const key = (citeKey ?? `abouseif${year}-${slugFromUrl}`).replace(/[^A-Za-z0-9:_-]/g, '');
   const bibtex =
     `@misc{${key},\n` +
-    `  author = {Ahmed Abouseif},\n` +
+    `  author = {Ahmed Mohamed Abouseif},\n` +
     `  title = {${title}},\n` +
     `  year = {${year}},\n` +
     (src ? `  howpublished = {${src}},\n` : '') +

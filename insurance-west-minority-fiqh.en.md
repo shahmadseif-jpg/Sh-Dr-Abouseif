@@ -1,8 +1,8 @@
 ## When the Stranger Falls Ill Alone
 
-This feeling is familiar to many Muslims in the West: you wake to an unusual pain and think twice before calling the doctor. Not because the pain is manageable, but because you know that one night in an American emergency room can run to twenty thousand dollars. So you treat yourself with prayer and paracetamol, delay the visit, and remain suspended in a quiet dread.
+This feeling is familiar to many Muslims in the West: you wake to an unusual pain and think twice before calling the doctor. Not because the pain is manageable, but because you know that one night in an American emergency room can run to twenty thousand dollars. So you treat yourself with prayer and paracetamol, delay the visit, and live with a quiet dread.
 
-Then comes the moment that allows no delay: a car accident, a sudden diagnosis, a bone broken on the playground. You find yourself looking at a bill with numbers you can barely read. Or you think about what becomes of your family if you disappear one day, leaving behind only memory and debt.
+Then comes the moment that allows no delay: a car accident, a sudden diagnosis, your child's bone broken on the playground. You find yourself looking at a bill with numbers you can barely read. Or you think about what becomes of your family if you disappear one day, leaving behind only memory and debt.
 
 And the question surfaces again in Muslim conversations and gatherings: is insurance permissible?
 
@@ -14,23 +14,23 @@ This article is not a quick answer meant to relieve you of the question. It is a
 
 The most common error people make when asking about "insurance" is treating it as a single reality with a single ruling. But insurance comes in distinct forms, and the jurisprudential assessment varies enormously from one type to another.
 
-**The first type — Commercial Insurance:** A company profits from a risk contract. You pay regular premiums, and the company undertakes to cover potential losses. If no disaster occurs, the company keeps your premium; if it does, it pays you. This type is the original subject of jurisprudential dispute, because it contains elements of gharar (uncertainty), ignorance of the final exchange, and a structural resemblance to gambling in its basic form.
+**The first type — Commercial Insurance:** A company profits from a risk contract. You pay regular premiums, and the company undertakes to cover potential losses. If no disaster occurs, the company keeps your premium; if it does, it pays you. This type is the original subject of jurisprudential dispute, because it contains elements of gharar (uncertainty), not knowing in advance what each side will finally pay or receive, and a structural resemblance to gambling in its basic form.
 
 **The second type — Cooperative Insurance:** A group of individuals share risks among themselves, each contributing to a common pool from which damages suffered by any of them are compensated. The aim here is mutual support, not profit. The majority of scholars have accepted this form as a practical application of the principle of takaful (social solidarity) that Islam encourages.
 
-**The third type — Takaful Insurance:** The organized Islamic form of cooperative insurance, to which Sharia-compliant mechanisms are added: donation or waqf instead of a commercial contract, disciplined management of surplus, and separation between participants' funds and the managing company's account. This is the ideal model that Islamic jurisprudential bodies work toward.
+**The third type — Takaful Insurance:** The organized Islamic form of cooperative insurance, to which Sharia-compliant mechanisms are added: donation or waqf (endowment) instead of a commercial contract, disciplined management of surplus, and separation between participants' funds and the managing company's account. This is the ideal model that Islamic jurisprudential bodies work toward.
 
-This distinction is not academic luxury; it is the key to understanding everything that follows.
+This distinction is not an academic luxury; it is the key to understanding everything that follows.
 
 ---
 
-## Part Two: Jurisprudential Positions
+## Part Two: Jurisprudential Positions — Presentation and Assessment
 
 ### Position One: Prohibition
 
 A large number of scholars across the Islamic world hold this position, resting their case on three core objections:
 
-**Gharar (uncertainty):** Ignorance of the final amounts to be paid and received, which falls under the category of gharar prohibited by the Prophet's hadith: "The Messenger of God, peace be upon him, forbade transactions of gharar."
+**Gharar (uncertainty):** Ignorance of the final amounts to be paid and received, which falls under the category of gharar prohibited by the Prophet's hadith: "The Messenger of God ﷺ forbade transactions of gharar."
 
 **Maysir (gambling):** Some forms of insurance resemble gambling in the structure of profit and loss on probability, and God has explicitly prohibited maysir.
 
@@ -40,23 +40,23 @@ This is a serious and authoritative position that deserves reflection before any
 
 ### Position Two: Permissibility Subject to Controls
 
-A wide range of contemporary scholars who have examined the practical need and the nature of modern contracts with objective care have issued fatwas of permissibility. Among the leading jurisprudential references in this area:
+A wide range of contemporary scholars who have examined the practical need and the nature of modern contracts with objective care have issued fatwas permitting it. Among the leading jurisprudential references in this area:
 
-**The Assembly of Muslim Jurists of America (AMJA):** Issued a fatwa permitting health insurance when it is legally mandatory or when the Muslim cannot find a Sharia-compliant alternative, with direction to seek takaful wherever available.
+**The Assembly of Muslim Jurists of America (AMJA):** Issued a fatwa permitting health insurance when it is legally mandatory or when the Muslim cannot find a Sharia-compliant alternative, while directing Muslims to seek takaful wherever it is available.
 
 **The European Council for Fatwa and Research (ECFR):** Determined that the general need of Muslims in Europe and North America permits commercial insurance in its various forms, provided it does not contain explicit riba and the need is genuine and not merely a preference.
 
-**The shared jurisprudential basis:** The principle of removing hardship established in the verse: *"He has placed no hardship upon you in the religion"* (22:78); the rule that general sustained need descends to the level of necessity; and the specific context of minorities living in an economic environment without accessible alternatives.
+**The shared jurisprudential basis:** The principle of removing hardship established in the verse: *"He has placed no hardship upon you in the religion"* (22:78); the rule that need is treated as necessity in removing hardship; and the specific context of minorities living in an economic environment without accessible alternatives.
 
 ---
 
-## Part Three: A Maqasid Reading
+## Part Three: A Reading in Light of the Higher Objectives (Maqasid) — Weighing Insurance Against the Five Universals
 
 When the major types of insurance are examined through the lens of Islamic objectives (maqasid), the picture looks quite different from what short fatwas tend to suggest.
 
 ### Health Insurance
 
-Healthcare in America is among the most complex equations: a single hospital night can run to twenty thousand dollars, and a routine procedure can burden a family with debt for years. This reality means that health insurance is not a luxury but a genuine necessity touching the preservation of life — the second of the five universal objectives (kulliyyat) that Sharia exists to protect.
+Healthcare in America is one of the most complicated problems: a single hospital night can run to twenty thousand dollars, and a routine procedure can burden a family with debt for years. This reality means that health insurance is not a luxury but a genuine necessity touching the preservation of life — the second of the five universal objectives (kulliyyat) that Sharia exists to protect.
 
 There are important distinctions every Muslim in America should understand:
 
@@ -64,7 +64,7 @@ There are important distinctions every Muslim in America should understand:
 
 **Medicaid** for lower-income families: A fully government program that functions more like a public civil service than insurance in the jurisprudential sense.
 
-**Private health insurance:** This is where the genuine dispute lies. The position of investigating scholars is that it falls under the category of general need for Muslims in the West when no Sharia-compliant alternative is accessible.
+**Private health insurance:** This is where the genuine dispute lies. According to the scholars who have studied the question closely, the answer closest to being correct is that it falls under the category of general need for Muslims in the West when no Sharia-compliant alternative is accessible.
 
 ### Life Insurance
 
@@ -74,11 +74,11 @@ Two forms must be clearly distinguished before any ruling is reached:
 
 **Whole / Universal Life Insurance:** Combines insurance with savings, accumulating a cash value over time that can be accessed or inherited. Scholars who have studied it closely have found that in its actual structure it resembles organized savings and investment more than it resembles pure gambling.
 
-The practical ruling: if you are the sole provider for a family in the West and would leave them nothing if you disappeared suddenly, life insurance touches the maqasid objective of preserving lineage and family in a direct, not merely theoretical, way. A number of authoritative scholars in minority fiqh have issued fatwas permitting it in this context.
+The practical ruling: if you are the sole provider for a family in the West and would leave them nothing if you disappeared suddenly, life insurance touches the Sharia objective of preserving lineage and family in a direct, not merely theoretical, way. A number of authoritative scholars in minority fiqh have issued fatwas permitting it in this context.
 
 ### Auto Insurance
 
-In most American states and many Western countries, car insurance is legally mandatory. Here the jurisprudential dispute narrows considerably: when the state compels you to do something and penalizes you for not doing it, this falls under the category of legal compulsion (idtirar), which carries a different ruling than free choice. No jurist of minority fiqh is known to have prohibited a Muslim from mandatory auto insurance.
+In most American states and many Western countries, car insurance is legally mandatory. Here the jurisprudential dispute narrows considerably: when the state compels you to do something and penalizes you for not doing it, this falls under the category of legal compulsion (idtirar), which carries a different ruling than free choice. No scholar of minority fiqh is known to have forbidden a Muslim from taking out mandatory auto insurance.
 
 ### Professional Liability Insurance
 

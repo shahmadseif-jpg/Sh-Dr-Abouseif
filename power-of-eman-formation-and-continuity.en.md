@@ -1,5 +1,5 @@
 ---
-title: "The power of Eman between formation and continuity"
+title: "The Power of Īmān Between Formation and Continuity"
 subtitle: "Why the faith that filled the masjid in Ramadan has to outlast it"
 date: "2026-03-27"
 locale: "en"
@@ -7,9 +7,9 @@ slug: "power-of-eman-formation-and-continuity"
 readingMinutes: 10
 ---
 > Occasion: Summary of a Jumuʿah khutbah delivered on March 27, 2026.
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=djg7h0cwxKw)
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=djg7h0cwxKw)
 
-All praise belongs to Allah. We praise Him, seek His help and His forgiveness, and ask Him to increase the īmān in our hearts and to protect us from the devils. I bear witness that there is no god but Allah, and that Muḥammad ﷺ is His final Messenger and Prophet.
+All praise belongs to Allah. We praise Him, seek His help and His forgiveness, and ask Him to increase the īmān (faith) in our hearts and to protect us from the devils. I bear witness that there is no god but Allah, and that Muḥammad ﷺ is His final Messenger and Prophet.
 
 Our topic today, as the flyer said, is the power of īmān between formation and continuity. That gives us three ideas to hold together: power, the way īmān is formed, and the way it lasts.
 
@@ -23,7 +23,7 @@ So what can īmān give a person?
 
 ### The power of īmān
 
-Consider a man who was once among the fiercest enemies of Islam. He used his strength in front of people. Then, in a single moment, īmān touched his heart. He had been on the road to kill the Prophet ﷺ; along the way he heard the Qurʾān, it reached his heart, and he became a Muslim. He took the same road again, to the same man, to say what he had come to say. Compare the man before Islam with the man after, and you see two different people. What made the difference was īmān.[^1]
+Consider a man who was once among the fiercest enemies of Islam. He used his strength in front of people. Then, in a single moment, īmān touched his heart. He had been on the road to kill the Prophet ﷺ; along the way he heard the Qur'an, it reached his heart, and he became a Muslim. He took the same road again, to the same man, to say what he had come to say. Compare the man before Islam with the man after, and you see two different people. What made the difference was īmān.[^1]
 
 Allah gave us another picture in the magicians who came to Pharaoh. They had come seeking money and position at his hand. But once īmān opened their hearts, what did they say? He threatened to kill them, and they answered:
 
@@ -34,15 +34,15 @@ You decide for this life; the next is in the hands of Allah. Where did they find
 
 ### Ramadan asked, and we answered
 
-At the beginning of Ramadan Allah called all of us with the same words, addressing us as believers: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا﴾.[^3] He called us by our level of īmān, and then gave us a task that would move us up from that level. The expectation is that after Ramadan we pass beyond being merely Muslim toward the higher station of the believer.
+At the beginning of Ramadan Allah called all of us with the same words, addressing us as believers: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا﴾.[^3] He called us by our level of īmān, and then gave us a task that would move us up from that level. The expectation is that after Ramadan we move beyond the bare description of being Muslim to the higher rank of the believer (muʾmin).
 
-And we saw it in you. During Ramadan you stood behind the imam night after night. You fasted all day and listened to the Qurʾān, and made duʿāʾ. When we stood here and asked for money, you raised your hands and gave generously, mā shāʾ Allāh. All of it came at once, because the roots of īmān in your hearts had grown. Allah asked, and we said yes.
+And we saw it in you. During Ramadan you stood behind the imam night after night. You fasted all day, listened to the Qur'an and made duʿāʾ (supplication). When we stood here and asked for money, you raised your hands and gave generously, mā shāʾ Allāh. All of it came at once, because the roots of īmān in your hearts had grown. Allah asked, and we said yes.
 
-Then Ramadan ended. Same building, same place, same imam, same Qurʾān, same form of prayer, and nobody shows up. After every Ramadan the imam asks the same question: where are you? What do you mean, you disappeared? What is wrong with me, or with you? I see people come to pray and then rush away, even from the witr. I do not know what permission they carry from home: a few minutes, and be back, or you will be in trouble. Is there anyone like that among us? Why am I not going on at the same level? I am supposed to go up.
+Then Ramadan ended. Same building, same place, same imam, same Qur'an, same form of prayer, and nobody shows up. After every Ramadan the imam asks the same question: where are you? How did you disappear? What is wrong with me, or with you? I see people come to pray and then rush away, even from the witr. I do not know what kind of permission they got at home: "A few minutes, then come back, or you will be in trouble." Is there anyone like that among us? Why do I not carry on at the same level? I am supposed to keep rising.
 
 ### Expectations rise
 
-Here is how I think about it. Say you work for a company and they give you a task, and you do it perfectly, mā shāʾ Allāh. What do they expect next? They expect something more from you, not something less. And if the One watching me is Allah, what is the expectation? I am not speaking of expectation in His case, since He is above it; I am speaking of the idea itself. What do you think Allah is waiting for you to do for yourself, to support your īmān and to raise it in your heart? If He guided me to come here once, and then for night after night, and most of us went home to continue the prayer, or opened a muṣḥaf and read some pages, filling the heart with īmān in Ramadan, what happened afterwards?
+Here is how I think about it. Say you work for a company and they give you a task, and you do it perfectly, mā shāʾ Allāh. What do they expect next? They expect something more from you, not something less. And if the One watching me is Allah, what is the expectation? I am not speaking of expectation in His case, since He is above it; I am speaking of the idea itself. What do you think Allah is waiting for you to do for yourself, to support your īmān and to raise it in your heart? He guided me to come here once, and then night after night. Most of us went home to continue the prayer, or opened a muṣḥaf (a copy of the Qur'an) and read some pages, filling the heart with īmān in Ramadan. So what happened afterwards?
 
 If we reach a level of performance and let it drop, we are answerable for the gap between the two.
 
@@ -55,22 +55,22 @@ There is a hadith about this, and it is worth telling again. A Companion came to
 > «وَالَّذِي نَفْسِي بِيَدِهِ، لَوْ تَدُومُونَ عَلَى مَا تَكُونُونَ عِنْدِي وَفِي الذِّكْرِ، لَصَافَحَتْكُمُ الْمَلَائِكَةُ عَلَى فُرُشِكُمْ وَفِي طُرُقِكُمْ، وَلَكِنْ يَا حَنْظَلَةُ سَاعَةً وَسَاعَةً»
 > "By Him in whose hand is my soul, if you remained as you are with me and in remembrance, the angels would shake your hands on your beds and in your paths. But, Ḥanẓalah, there is an hour and an hour."[^4]
 
-You can balance this and that. But what matters is where I stand when I deal with each. When īmān is alive in me, I know that Allah has the last word in my life. I know that the money in my hand does not grow without His permission. And a man who believes that does not give up the call to prayer in the masjid for the sake of earning. He does not look for another kind of money by haram means, or by cheating anybody, because he knows the decision comes from Allah.
+You can balance this and that. But what matters is where I stand when I deal with each. When īmān is alive in me, I know that Allah has the last word in my life. I know that the money in my hand does not grow without His permission. And a man who believes that does not give up the call to prayer in the masjid for the sake of earning. He does not look for other money by haram (forbidden) means, or by cheating anyone, because he knows the decision comes from Allah.
 
-Recently, after prayer, I told myself first, and the others praying beside me, not to think that when you come to pray you are doing a favour to the religion. You are doing something for yourself. For the religion itself there is another kind of responsibility, and we should think about our real future. If you come to the masjid you lose nothing. On the contrary, you grow in the strength you carry in your heart.
+Recently, after prayer, I told myself first, and the others praying beside me, not to think that when you come to pray you are doing the religion a favor. You are doing something for yourself. For the religion itself there is another kind of responsibility, and we should think about our real future. If you come to the masjid you lose nothing. On the contrary, you grow in the strength you carry in your heart.
 
 ### How do we keep it?
 
 My dear brothers and sisters: there is an umbrella over all of us, and all of us sit under its shade. That is Islam. We have a religion, and nobody else has anything of the same value. Do not lose it yourself. Do not choose to remove yourself from īmān.
 
-How do we keep our īmān alive? Allah made it easy. We have the five prayers each day. Five times a day I scan my heart and stand before Allah to show my loyalty to the religion. *Allāhu akbar*, greater than anything, comes as training, to keep me connected to Allah all day.
+How do we keep our īmān alive? Allah made it easy. We have the five prayers each day. Five times a day I check my heart and stand before Allah to show my loyalty to the religion. *Allāhu akbar*, greater than anything, comes as training, to keep me connected to Allah all day.
 
-And He asks us to read the Qurʾān. Someone will say that is hard, and I answer that Allah has already answered it:
+And He asks us to read the Qur'an. Someone will say that is hard, and I answer that Allah has already answered it:
 
 > ﴿عَلِمَ أَن سَيَكُونُ مِنكُم مَّرْضَىٰ ۙ وَآخَرُونَ يَضْرِبُونَ فِي الْأَرْضِ يَبْتَغُونَ مِن فَضْلِ اللَّهِ ۙ وَآخَرُونَ يُقَاتِلُونَ فِي سَبِيلِ اللَّهِ ۖ فَاقْرَءُوا مَا تَيَسَّرَ مِنْهُ﴾ [al-Muzzammil 73:20]
 > "He knows that some of you will be ill, others will travel through the land seeking Allah's bounty, and others will fight in the way of Allah. So recite what is easy of it."[^5]
 
-He knows some of us will be sick, some of us busy from morning to night, some of us in the field for the sake of the religion. None of that is an excuse. What matters is whether you look at the muṣḥaf every day. The command comes twice in the same verse, and Allah addresses the whole community at the end of that sūrah, not the Prophet ﷺ alone. And it is reported that the Prophet ﷺ said: «شَرَفُ الْمُؤْمِنِ قِيَامُهُ بِاللَّيْلِ», "The honour of the believer is his standing at night."[^6] Are we believers, or not? Why do we let this world steal our minds and weaken our conviction?
+He knows some of us will be sick, some of us busy from morning to night, some of us in the field for the sake of the religion. None of that is an excuse. What matters is whether you look at the muṣḥaf every day. The command comes twice in the same verse, and Allah addresses the whole community at the end of that sūrah, not the Prophet ﷺ alone. And it is reported that the Prophet ﷺ said: «شَرَفُ الْمُؤْمِنِ قِيَامُهُ بِاللَّيْلِ», "The honor of the believer is his standing at night."[^6] Are we believers, or not? Why do we let this world steal our minds and weaken our conviction?
 
 We need to focus on our target. What will we have with us on the Day of Judgment? Nothing except what I did for the sake of Allah, here or in other places. Nothing comes with me unless I did it for Him.
 

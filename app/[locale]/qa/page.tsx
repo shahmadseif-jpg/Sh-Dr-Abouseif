@@ -20,16 +20,16 @@ const TXT = {
     caseCta: 'Book a consultation',
   },
   es: {
-    title: 'Preguntas y Respuestas',
+    title: 'Preguntas y respuestas',
     subtitle: 'Un archivo de preguntas religiosas respondidas con un estilo accesible y orientado a los fines —atento a la adoración, las transacciones, la familia y las cuestiones del musulmán en Occidente.',
-    howLink: 'Cómo respondemos: conozca nuestro método',
-    caseNote: 'Si su pregunta es un caso personal que requiere detalles y seguimiento, le conviene más una consulta familiar.',
+    howLink: 'Cómo respondemos: conoce nuestro método',
+    caseNote: 'Si tu pregunta es un caso personal que requiere detalles y seguimiento, te conviene más una consulta familiar.',
     caseCta: 'Reservar una consulta',
   },
   ur: {
     title: 'سوال و جواب',
     subtitle: 'شرعی سوالات اور ان کے آسان، مقاصدی جوابات کا ذخیرہ—مغرب میں مسلمانوں کی عبادات، معاملات، خاندان اور معاصر مسائل پر خصوصی توجہ کے ساتھ۔',
-    howLink: 'ہم کیسے جواب دیتے ہیں؟ ہمارا منہج جانیے',
+    howLink: 'ہم کیسے جواب دیتے ہیں؟ ہمارا منہج جانیں',
     caseNote: 'اگر آپ کا سوال کوئی ذاتی معاملہ ہے جس میں تفصیل اور پیروی درکار ہو، تو خاندانی مشاورت زیادہ مناسب ہے۔',
     caseCta: 'مشاورت کا وقت لیں',
   },
@@ -45,7 +45,7 @@ export async function generateMetadata({
   return pageMetadata({
     locale,
     path: '/qa',
-    title: `${t.title} — ${locale === 'ar' ? 'د. أحمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Abouseif'}`,
+    title: `${t.title} — ${locale === 'ar' ? 'د. أحمد محمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Mohamed Abouseif'}`,
     description: t.subtitle,
   });
 }

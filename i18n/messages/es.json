@@ -1,9 +1,9 @@
 {
   "site": {
-    "name": "Imam Dr. Ahmed Abouseif",
-    "title": "Imam Dr. Ahmed Abouseif - Doctor en Tafsīr y Ciencias Coránicas",
+    "name": "Dr. Ahmed Mohamed Abouseif",
+    "title": "Imam Dr. Ahmed Mohamed Abouseif - Doctor en Tafsīr y Ciencias Coránicas",
     "tagline": "Imam y Fundador · Academia Americana de Imames",
-    "description": "Sitio oficial del Imam Dr. Ahmed Abouseif, Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, portador de ijāzas coránicas con cadena de transmisión conectada, y Fundador y Presidente de la Academia Americana de Imames en Texas."
+    "description": "Sitio oficial del Imam Dr. Ahmed Mohamed Abouseif, Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, portador de ijāzas coránicas con cadena de transmisión conectada, y Fundador y Presidente de la Academia Americana de Imames."
   },
   "nav": {
     "home": "Inicio",
@@ -16,35 +16,35 @@
     "research": "Investigación",
     "events": "Eventos",
     "gallery": "Momentos",
-    "consultations": "Consultas",
+    "consultations": "Consultas familiares",
     "contact": "Contacto",
-    "fatwa": "Fetuas",
-    "qa": "Preguntas y Respuestas",
+    "fatwa": "Fatwas",
+    "qa": "Preguntas y respuestas",
     "language": "العربية",
     "maqasid": "Tafsīr orientado a los fines",
     "search": "Buscar"
   },
   "hero": {
     "role": "Imam y Fundador · Academia Americana de Imames",
-    "name": "Dr. Ahmed Abouseif",
-    "description": "Doctorado en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, con ijāzas coránicas de cadena conectada (isnād) hasta el Profeta ﷺ. Ex Director del Departamento General de Orientación Religiosa del Ministerio de Awqāf de Egipto. Más de tres décadas de experiencia en el imamato, la docencia universitaria, la investigación académica y la orientación familiar entre Egipto y los Estados Unidos.",
+    "name": "Dr. Ahmed Mohamed Abouseif",
+    "description": "Doctorado en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar, con ijāzas coránicas de cadena conectada (isnād) hasta el Profeta ﷺ. Exdirector del Departamento General de Orientación Religiosa del Ministerio de Awqāf de Egipto. Más de tres décadas de experiencia en el imamato, la docencia universitaria, la investigación académica y la orientación familiar entre Egipto y los Estados Unidos.",
     "cta_primary": "Ver conferencias",
     "cta_secondary": "Sobre la Academia"
   },
   "mission": {
-    "eyebrow": "El Proyecto Intelectual",
-    "title": "Un Proyecto Coránico, Educativo y Civilizatorio",
+    "eyebrow": "El proyecto intelectual",
+    "title": "Un proyecto coránico, educativo y civilizatorio",
     "body": "Una lectura orientada a los fines (maqāṣidī) del Corán que conecta la revelación con el ser humano y con la realidad vivida — llevando el versículo del texto a la vida: en la formación del individuo, el renacimiento de la umma y la jurisprudencia del musulmán contemporáneo en Occidente. No una exhortación pasajera, sino una visión con la que se lee la vida misma.",
     "pillar_1_title": "El Corán",
     "pillar_1_desc": "Una lectura estructural y orientada a los fines que extrae las leyes de la revelación.",
-    "pillar_2_title": "La Educación",
+    "pillar_2_title": "La educación",
     "pillar_2_desc": "Llevar el significado del texto al corazón y a la conducta.",
-    "pillar_3_title": "La Civilización",
-    "pillar_3_desc": "La jurisprudencia del auge de las naciones y el lugar del musulmán en Occidente."
+    "pillar_3_title": "La civilización",
+    "pillar_3_desc": "Comprender cómo se levantan las naciones y cuál es el lugar del musulmán en Occidente."
   },
   "projects": {
     "eyebrow": "Itinerarios de lectura",
-    "title": "Una Escuela de Pensamiento, No un Archivo",
+    "title": "Una escuela de pensamiento, no un archivo",
     "subtitle": "Los escritos se despliegan en itinerarios integrados que se completan unos a otros — elige tu camino y comienza el viaje.",
     "explore": "Explorar este itinerario",
     "count_label": "artículos",
@@ -78,7 +78,7 @@
   "about": {
     "title": "Biografía y CV académico",
     "subtitle": "Formación azharí, servicio de daʿwa, producción académica y liderazgo institucional",
-    "intro": "El Imam Dr. Ahmed Abouseif es Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar (2008), con una ijāza coránica en la recitación de Ḥafṣ por las vías Shāṭibiyyah y Ṭayyibah, con cadena de transmisión (isnād) conectada hasta el Profeta ﷺ. Es Fundador y Presidente de la Academia Americana de Imames en Plano, Texas (desde marzo de 2017), y se desempeña como Imam y Director de Asuntos Religiosos de la Mezquita de la Academia (desde noviembre de 2021). Su trayectoria abarca más de tres décadas en el imamato, la docencia universitaria, la investigación académica, el liderazgo institucional y la labor mediática, tanto en Egipto como en los Estados Unidos.",
+    "intro": "El Imam Dr. Ahmed Mohamed Abouseif es Doctor en Tafsīr y Ciencias Coránicas por la Universidad de Al-Azhar (2008), con una ijāza coránica en la recitación de Ḥafṣ por las vías Shāṭibiyyah y Ṭayyibah, con cadena de transmisión (isnād) conectada hasta el Profeta ﷺ. Es Fundador y Presidente de la Academia Americana de Imames en Plano, Texas (desde marzo de 2017), y se desempeña como Imam y Director de Asuntos Religiosos de la Mezquita de la Academia (desde noviembre de 2021). Su trayectoria abarca más de tres décadas en el imamato, la docencia universitaria, la investigación académica, el liderazgo institucional y la labor mediática, tanto en Egipto como en los Estados Unidos.",
     "sections": {
       "academic": "Titulaciones académicas e ijāzas",
       "scholarly": "Contribuciones académicas y mediáticas",
@@ -102,7 +102,7 @@
     "archive_link": "Ver el archivo completo en YouTube"
   },
   "articles": {
-    "title": "Artículos y Blog",
+    "title": "Artículos y blog",
     "subtitle": "Escritos sobre jurisprudencia, pensamiento y daʿwa",
     "read_more": "Leer más",
     "no_articles": "Aún no se han publicado artículos. Vuelve pronto."
@@ -128,11 +128,11 @@
     "more_khawatir": "Más reflexiones"
   },
   "research": {
-    "title": "Investigación y Publicaciones",
+    "title": "Investigación y publicaciones",
     "subtitle": "Investigaciones, contribuciones a congresos y libros sobre jurisprudencia y pensamiento islámico",
     "filter_all": "Todo",
     "featured": "Destacado",
-    "venue": "Sede",
+    "venue": "Institución",
     "location": "Lugar",
     "date": "Fecha",
     "publisher": "Editorial",
@@ -158,7 +158,7 @@
     "details": "Detalles",
     "no_events": "No hay eventos próximos por el momento.",
     "scheduleNoteTitle": "Horario pendiente de confirmación por la Academia",
-    "scheduleNote": "Estas sesiones periódicas se muestran como orientación; su día, hora y lugar aún no se han confirmado. Consulte con la Academia antes de asistir.",
+    "scheduleNote": "Estas sesiones periódicas se muestran como orientación; su día, hora y lugar aún no se han confirmado. Consulta con la Academia antes de asistir.",
     "lastConfirmed": "Última confirmación del horario: {date}",
     "lastConfirmedNone": "Todavía no se ha registrado una fecha de confirmación para este horario.",
     "statusConfirmed": "Confirmado",
@@ -172,7 +172,7 @@
   },
   "gallery": {
     "title": "Momentos de daʿwa",
-    "subtitle": "Destellos de un camino de enseñanza, liderazgo y servicio institucional",
+    "subtitle": "Escenas de un camino de daʿwa, enseñanza y labor institucional",
     "all": "Todo",
     "categories": {
       "lectures": "Conferencias y clases",
@@ -184,18 +184,18 @@
     "empty": "Aún no se han añadido imágenes. Vuelve pronto."
   },
   "fatwa": {
-    "title": "Consultas Islámicas (Fetua)",
-    "subtitle": "Envíe su pregunta islámica y llegará directamente al Imam. Las respuestas siguen las normas de la Sharía.",
+    "title": "Consultas islámicas (fatwa)",
+    "subtitle": "Envía tu pregunta islámica y llegará directamente al imam. Las respuestas siguen las normas de la Sharía.",
     "name": "Nombre",
     "email": "Correo electrónico",
     "country": "País (opcional)",
     "topic": "Tema de la pregunta",
-    "chooseTopic": "Elija un tema",
+    "chooseTopic": "Elige un tema",
     "topics": [
       "Credo (Aqeedah)",
       "Purificación y oración",
       "Ayuno",
-      "Zakah",
+      "Zakat",
       "Hajj y Umrah",
       "Asuntos financieros",
       "Asuntos familiares (matrimonio/divorcio)",
@@ -209,29 +209,29 @@
       "Inglés",
       "Español"
     ],
-    "question": "Su pregunta",
-    "namePlaceholder": "Su nombre",
+    "question": "Tu pregunta",
+    "namePlaceholder": "Tu nombre",
     "emailPlaceholder": "example@email.com",
     "countryPlaceholder": "País",
-    "questionPlaceholder": "Escriba su pregunta con claridad...",
-    "disclaimer": "Nota: Las respuestas son opiniones académicas generales basadas en la información proporcionada y no sustituyen una consulta directa en asuntos complejos o privados. Algunas preguntas y respuestas podrán publicarse en el archivo sin sus datos personales.",
+    "questionPlaceholder": "Escribe tu pregunta con claridad...",
+    "disclaimer": "Nota: Las respuestas son opiniones académicas generales basadas en la información proporcionada y no sustituyen una consulta directa en asuntos complejos o privados. Algunas preguntas y respuestas podrán publicarse más adelante en el archivo de fatwas sin tus datos personales.",
     "submit": "Enviar pregunta",
     "sending": "Enviando...",
-    "success": "El servicio de envío aceptó su pregunta y la remitió al buzón del Imam. Esto solo confirma el envío, todavía no es una respuesta; la respuesta llegará al correo que indicó.",
-    "error": "Error al enviar. Su texto sigue en los campos; inténtelo de nuevo o use la página de contacto.",
+    "success": "El servicio de envío aceptó tu pregunta y la remitió al buzón del imam. Esto solo confirma el envío, todavía no es una respuesta; la respuesta llegará al correo que indicaste, si Dios quiere.",
+    "error": "Error al enviar. Tu texto sigue en los campos; inténtalo de nuevo o usa la página de contacto.",
     "requiredNote": "Los campos marcados con * son obligatorios.",
     "policyLink": "Cómo tratamos y publicamos las preguntas",
     "consentLegend": "Consentimiento",
     "consentProcessing": "Acepto que mi pregunta y mis datos de contacto se envíen mediante el servicio externo FormSubmit al correo del imam para recibir una respuesta.",
     "consentPublish": "Opcional: autorizo que mi pregunta y su respuesta se publiquen en el archivo del sitio después de eliminar mi nombre, mi correo y cualquier dato que me identifique.",
     "errRequired": "Este campo es obligatorio.",
-    "errEmail": "Escriba un correo electrónico válido, p. ej. nombre@ejemplo.com.",
+    "errEmail": "Escribe un correo electrónico válido, p. ej. nombre@ejemplo.com.",
     "errTooLong": "El texto supera la longitud permitida.",
-    "errConsent": "No se puede enviar la pregunta sin aceptar que se envíe por correo al Imam.",
-    "errSummary": "Corrija los campos señalados y vuelva a enviar.",
-    "activation": "Su pregunta aún no se ha entregado: el buzón receptor no ha activado este formulario en el servicio de envío. Su texto sigue en los campos; inténtelo más tarde o escríbanos desde la página de contacto.",
-    "timeout": "El servicio de envío no respondió a tiempo. Su texto sigue en los campos; inténtelo de nuevo.",
-    "privacyNote": "La información que introduce se envía mediante el servicio externo FormSubmit al correo del imam. No envíe datos sensibles ni detalles que identifiquen a otras personas."
+    "errConsent": "No se puede enviar la pregunta sin aceptar que se envíe por correo al imam.",
+    "errSummary": "Corrige los campos señalados y vuelve a enviar.",
+    "activation": "Tu pregunta aún no se ha entregado: el buzón receptor no ha activado este formulario en el servicio de envío. Tu texto sigue en los campos; inténtalo más tarde o escríbenos desde la página de contacto.",
+    "timeout": "El servicio de envío no respondió a tiempo. Tu texto sigue en los campos; inténtalo de nuevo.",
+    "privacyNote": "La información que introduces se envía mediante el servicio externo FormSubmit al correo del imam. No envíes datos sensibles ni detalles que identifiquen a otras personas."
   },
   "footer": {
     "rights": "Todos los derechos reservados",
@@ -271,8 +271,8 @@
     "success": "Tu comentario ha sido recibido y se publicará tras su revisión, si Dios quiere. Que Dios te recompense.",
     "error": "No se pudo enviar. Tu texto se conserva; inténtalo de nuevo.",
     "empty": "Aún no hay comentarios publicados. Sé el primero en comentar.",
-    "moderationNote": "Esperamos que el artículo te haya sido de provecho, y agradecemos tu comentario y tu consejo. La información que introduce se envía mediante el servicio externo FormSubmit al correo del imam. No envíe datos sensibles ni detalles que identifiquen a otras personas.",
-    "replyLabel": "Respuesta del jeque",
+    "moderationNote": "Esperamos que el artículo te haya sido de provecho, y agradecemos tu comentario y tu consejo. La información que introduces se envía mediante el servicio externo FormSubmit al correo del imam. No envíes datos sensibles ni detalles que identifiquen a otras personas.",
+    "replyLabel": "Respuesta del Shaykh",
     "errRequired": "Este campo es obligatorio.",
     "errEmail": "Escribe un correo válido o deja el campo vacío.",
     "errTooLong": "El texto supera la longitud permitida.",
@@ -286,13 +286,13 @@
     "search": "Buscar en el sitio"
   },
   "ui": {
-    "siteOwner": "Dr. Ahmed Abouseif",
+    "siteOwner": "Dr. Ahmed Mohamed Abouseif",
     "academyShort": "Academia de Imames",
     "mainNav": "Navegación principal",
     "languageSwitcher": "Elegir idioma",
     "menuOpen": "Abrir menú",
     "menuClose": "Cerrar menú",
-    "askSheikh": "Pregunta al Jeque",
+    "askSheikh": "Pregunta al Shaykh",
     "textSize": "Tamaño del texto",
     "textSmaller": "Reducir texto",
     "textLarger": "Ampliar texto",
@@ -305,7 +305,7 @@
     "readArticle": "Leer el artículo",
     "readReflection": "Leer la reflexión",
     "containsVideo": "Contiene vídeo",
-    "muslimsWest": "Islam en Occidente",
+    "muslimsWest": "Musulmanes de Occidente",
     "episode": "Ep.",
     "readingMinutes": "{count, plural, one {{n} min} other {{n} min}}",
     "articleCount": "{count, plural, one {{n} artículo} other {{n} artículos}}",
@@ -315,28 +315,28 @@
     "shareOn": "Compartir en {network}",
     "fbTitle": "Síguenos en Facebook",
     "fbSubtitle": "Más de 86 mil seguidores — únete a nuestra comunidad",
-    "fbPoint1": "Conferencias diarias y publicaciones educativas",
+    "fbPoint1": "Conferencias diarias y publicaciones que remiten a las fuentes",
     "fbPoint2": "Transmisiones en directo de clases y jutbas",
     "fbPoint3": "Participa en una comunidad musulmana activa",
     "fbVisit": "Visitar en Facebook",
-    "fbFrameTitle": "Página de Facebook del Dr. Ahmed Abouseif"
+    "fbFrameTitle": "Página de Facebook del Dr. Ahmed Mohamed Abouseif"
   },
   "newsletter": {
     "title": "Boletín",
-    "desc": "Deja tu correo para pedir que te avisemos de nuevos artículos e investigaciones. La solicitud llega al buzón del Imam; aún no hay una lista de correo automática. La información que introduce se envía mediante el servicio externo FormSubmit al correo del imam. No envíe datos sensibles ni detalles que identifiquen a otras personas.",
+    "desc": "Deja tu correo para pedir que te avisemos de nuevos artículos e investigaciones. La solicitud llega al buzón del imam; aún no hay una lista de correo automática. La información que introduces se envía mediante el servicio externo FormSubmit al correo del imam. No envíes datos sensibles ni detalles que identifiquen a otras personas.",
     "label": "Tu correo electrónico",
     "ph": "Tu correo electrónico",
     "btn": "Enviar solicitud",
     "sending": "Enviando…",
-    "ok": "Tu solicitud llegó al buzón del Imam. Es una petición de aviso, no una suscripción automática; para retirarla, escríbenos desde la página de contacto.",
+    "ok": "Tu solicitud llegó al buzón del imam. Es una petición de aviso, no una suscripción automática; para retirarla, escríbenos desde la página de contacto.",
     "errEmail": "Escribe un correo electrónico válido.",
     "activation": "Tu solicitud aún no se ha entregado porque el formulario receptor no está activado. Inténtalo más tarde.",
     "timeout": "El servicio de envío no respondió a tiempo. Inténtalo de nuevo.",
     "error": "No se pudo enviar, inténtalo más tarde."
   },
   "consultationsPage": {
-    "title": "Servicio de Asesoramiento Familiar",
-    "subtitle": "Patrocinado por el Dr. Ahmed Abouseif",
+    "title": "Servicio de asesoramiento familiar",
+    "subtitle": "Bajo el auspicio del Dr. Ahmed Mohamed Abouseif",
     "intro": "Un servicio especializado de asesoramiento familiar islámico para nuestra comunidad musulmana. Se atiende a hermanos y hermanas en dos franjas semanales en cualquiera de las dos mezquitas indicadas, previa confirmación de la cita mediante contacto directo.",
     "select_location": "Elige el lugar de tu consulta",
     "aia_name": "Mezquita de la Academia Americana de Imames",
@@ -355,18 +355,18 @@
     "type_parenting": "Crianza de los hijos",
     "type_other": "Otro",
     "message_label": "Tema de la consulta en breve (opcional; sin datos sensibles)",
-    "message_placeholder": "Indique solo el tema, sin nombres de otras personas ni detalles sensibles de salud, económicos o familiares.",
+    "message_placeholder": "Indica solo el tema, sin nombres de otras personas ni detalles sensibles de salud, económicos o familiares.",
     "submit": "Abrir el borrador del correo",
     "note_title": "Notas importantes",
     "notes": [
-      "En la solicitud inicial, incluya solo sus datos de contacto y el tema de la consulta",
+      "En la solicitud inicial, incluye solo tus datos de contacto y el tema de la consulta",
       "El correo pasa por los proveedores del remitente y del destinatario; este medio no garantiza una confidencialidad absoluta",
-      "A los hermanos los recibe el Shaij; a las hermanas las recibe una asesora",
+      "A los hermanos los recibe el Shaykh; a las hermanas las recibe una asesora designada por él",
       "Las sesiones pueden reprogramarse en caso de emergencia",
-      "Por favor, reserva con al menos 24 horas de antelación"
+      "Se recomienda reservar con al menos 24 horas de antelación"
     ],
     "success": "Ahora debería estar abierto un borrador en tu aplicación de correo. Tu solicitud no se envía hasta que envíes ese correo, y no hay cita reservada hasta recibir una respuesta de confirmación. Si no se abrió ninguna aplicación de correo, escríbenos directamente a:",
-    "mailto_note": "Este formulario no reserva una cita ni envía nada por sí mismo: prepara un correo en la aplicación de correo de tu dispositivo, dirigido a {email}. No se envía nada hasta que pulses Enviar allí, y la cita solo queda confirmada cuando recibas una respuesta que la confirme. No envíe datos personales sensibles ni detalles que identifiquen a otras personas. El correo pasa por los proveedores del remitente y del destinatario; no se puede garantizar una confidencialidad absoluta.",
+    "mailto_note": "Este formulario no reserva una cita ni envía nada por sí mismo: prepara un correo en la aplicación de correo de tu dispositivo, dirigido a {email}. No se envía nada hasta que pulses Enviar allí, y la cita solo queda confirmada cuando recibas una respuesta que la confirme. No envíes datos personales sensibles ni detalles que identifiquen a otras personas. El correo pasa por los proveedores del remitente y del destinatario; no se puede garantizar una confidencialidad absoluta.",
     "err_required": "Este campo es obligatorio.",
     "err_email": "Escribe un correo electrónico válido."
   },
@@ -389,8 +389,8 @@
     "next": "Siguiente",
     "page": "Página",
     "results": "{countText} — página {page} de {pages}",
-    "empty": "No hay artículos coincidentes. Pruebe otra palabra u otro itinerario.",
-    "noScript": "Los filtros y la búsqueda interactivos requieren JavaScript. Sin activarlo, puede recorrer las páginas del índice y los enlaces de todos los artículos que aparecen abajo.",
+    "empty": "No hay artículos coincidentes. Prueba otra palabra u otro itinerario.",
+    "noScript": "Los filtros y la búsqueda interactivos requieren JavaScript. Sin activarlo, puedes recorrer las páginas del índice y los enlaces de todos los artículos que aparecen abajo.",
     "pageTitle": "Artículos — página {page}"
   }
 }

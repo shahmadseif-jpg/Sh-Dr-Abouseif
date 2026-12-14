@@ -1,104 +1,114 @@
 ---
-title: "Las albricias del Corán"
-subtitle: "La fabricación de la esperanza mediante la ingeniería del orden de las suras"
+title: "Las Buenas Nuevas del Corán"
+subtitle: "Cómo el orden de las suras construye la esperanza"
 date: "2026-05-24"
 locale: "es"
 slug: "engineering-of-hope"
-series: "Las albricias del Corán"
+series: "Las Buenas Nuevas del Corán"
 episode: 1
 readingMinutes: 7
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-### Entrada: cuando el orden mismo es un mensaje
+### Introducción: cuando el orden mismo es un mensaje
 
-El orden de las suras del Corán no es solo un orden temático, sino que es un orden anímico y educativo admirable. El Corán no educa al ser humano con sus significados aislados solamente, sino con la sucesión misma de sus suras; hace que la albricia venga tras la amenaza, y el alba tras al-Gāšiya (la Envolvente), y el resplandor de la mañana tras la quietud de la noche, para plantar en el alma la esperanza con firmeza.
+El orden de las suras del Corán no es solo una secuencia de temas. Es también una admirable secuencia psicológica y educativa. El Corán no educa al ser humano solo con el significado de cada pasaje, sino también con la sucesión misma de sus suras. Hace que la buena nueva llegue después del temor, el alba después de al-Ghāshiya (la Envolvente) y la claridad de la mañana después de la noche que reposa, para sembrar la esperanza en el alma con raíces firmes.
 
-Esto es lo que llama la atención del lector reflexivo cuando abre el Códice contemplándolo, no solo recitándolo. Las suras están contiguas como lo están las etapas mismas del corazón: miedo y luego sosiego, dureza y luego alivio, noche y luego alba. Y este orden —como está establecido entre la mayoría de la gente de ciencia— es de transmisión fija (tawqīfī) del Profeta (la paz sea con él), por lo que Gabriel (la paz sea con él) le enseñó; no hay en él vanidad ni arbitrariedad. Y los teóricos de la ciencia de las correspondencias —como al-Biqāʿī en «El ensartado de las perlas», al-Suyūṭī en «Los secretos del orden del Corán», y Abū Ŷaʿfar ibn al-Zubayr en «al-Burhān»— nos abrieron la puerta de la reflexión sobre la contigüidad de las suras. Y esta serie abre un ángulo de ello: el ángulo de **la albricia que se alterna con la advertencia**, lo comenzamos con este primer episodio: cómo Dios diseñó la estructura del Códice para que fuera en sí misma una fábrica de esperanza.
+Esto es lo que llama la atención de quien lee con reflexión cuando abre el muṣḥaf (el ejemplar escrito del Corán) para meditarlo, y no solo para recitarlo. Las suras se suceden como se suceden las etapas del propio corazón: miedo y luego sosiego, angustia y luego alivio, noche y luego alba. Según la mayoría de los sabios, este orden es *tawqīfī*: fijado por el Profeta ﷺ conforme a lo que le enseñó Gabriel (la paz sea con él). No hay en él nada ocioso ni arbitrario. Los estudiosos de la ciencia de las correspondencias entre suras (*ʿilm al-munāsabāt*) —como al-Biqāʿī en *Naẓm al-durar*, al-Suyūṭī en *Asrār tartīb al-Qurʾān* y Abū Ŷaʿfar ibn al-Zubayr en *al-Burhān*— nos abrieron la puerta para meditar sobre la vecindad de las suras. Esta serie se asoma a esa puerta desde un ángulo: **la buena nueva que se alterna con la advertencia**. La empezamos con este primer episodio: cómo Dios dispuso la estructura del muṣḥaf para que fuera, en sí misma, una fábrica de esperanza.
 
-### Primero: tres escenas firmes de la contigüidad de las suras
+---
 
-Escogemos en este episodio tres contigüidades en las que se manifiesta la idea de «la albricia tras la amenaza» de una manera resplandeciente, que el lector casi capta sin la fatiga de la interpretación.
+### Primero: tres escenas claras de suras vecinas
 
-#### (1) al-Gāšiya y al-Faŷr — cuando se cierra la Catástrofe y luego se revela la luz
+En este episodio elegimos tres pares de suras vecinas en los que la idea de «la buena nueva tras el temor» se ve con tanta claridad que el lector casi la capta sin esfuerzo de interpretación.
 
-«al-Gāšiya» en los diccionarios de los árabes es de la raíz **(g-š-y)** que indica el cubrir y el envolver total. Dijo Ibn Fāris en «al-Maqāyīs»: «una raíz auténtica que indica cubrir una cosa con otra», y dijo al-Rāgib al-Aṣfahānī: «gašiyahu: lo cubrió». Y se llamó al Día de la Resurrección con ella porque —como dijo Ibn Kaṯīr— «envuelve a la gente y los abarca». Comenzó la sura con una pregunta impactante que penetra hasta el corazón:
+#### (1) al-Ghāshiya y al-Faŷr: cuando la catástrofe lo cubre todo y luego aparece la luz
 
-> «¿Acaso te ha llegado el relato de la Envolvente?» [al-Gāšiya: 1]
+En los diccionarios árabes, «al-Ghāshiya» viene de la raíz **(gh-sh-y)**, que indica cubrir y envolver por completo. Ibn Fāris dijo en *al-Maqāyīs*: «Es una raíz auténtica que indica cubrir una cosa con otra». Y al-Rāghib al-Aṣfahānī dijo: «*Ghashiyahu* significa: lo cubrió». Al Día de la Resurrección se le dio este nombre porque, como dijo Ibn Kathīr, «cubre a la gente y la abarca a toda». La sura empieza con una pregunta estremecedora que llega hasta el corazón:
 
-Luego se suceden las imágenes de la humillación y el abrasamiento. Hasta que, cuando se anuda el espanto en el pecho del recitador, viene tras ella inmediatamente en el orden del Códice un juramento por los más nobles tiempos:
+> ﴿هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ﴾ «¿Te ha llegado el relato de la Envolvente?» [al-Ghāshiya 88:1]
 
-> «¡Por el alba! ¡Y por diez noches!» [al-Faŷr: 1–2]
+Después se suceden las imágenes de humillación y de fuego. Y cuando el espanto ya oprime el pecho de quien recita, llega justo después, en el orden del muṣḥaf, un juramento por los tiempos más nobles:
 
-Tras una envolvente que envuelve la vista con su tiniebla, jura el Majestuoso por la hora del despuntar, la hora del nacimiento del día del vientre de la noche. Es como si Dios diera palmadas sobre los corazones de Sus siervos: no os aterréis, pues tras cada envolvente hay un alba.
+> ﴿وَالْفَجْرِ وَلَيَالٍ عَشْرٍ﴾ «¡Por el alba! ¡Y por diez noches!» [al-Faŷr 89:1–2]
 
-#### (2) al-Layl y al-Ḍuḥā — el juramento del Amado a Su amado
+Tras una envolvente que cubre la vista con su oscuridad, el Majestuoso jura por la hora en que despunta el día, la hora en que el día nace del vientre de la noche. Es como si Dios diera una palmada de consuelo en el corazón de Sus siervos: no tengáis miedo, que tras cada envolvente hay un alba.
 
-La sura de la Noche (al-Layl) se sella con la albricia de la complacencia para el temeroso que da en limosna:
+#### (2) al-Layl y al-Ḍuḥā: el juramento del Amado a Su amado
 
-> «Y ciertamente quedará complacido.» [al-Layl: 21]
+La sura de la Noche (al-Layl) termina con la buena nueva de la satisfacción para el temeroso de Dios que da de sus bienes:
 
-Luego abre al-Ḍuḥā (la Mañana) con la albricia misma, dirigida al Profeta (la paz sea con él):
+> ﴿وَلَسَوْفَ يَرْضَىٰ﴾ «Y ciertamente quedará satisfecho.» [al-Layl 92:21]
 
-> «Y ciertamente tu Señor te dará y quedarás complacido.» [al-Ḍuḥā: 5]
+Luego la sura de la Mañana (al-Ḍuḥā) se abre con esa misma buena nueva, dirigida esta vez al Profeta ﷺ:
 
-Y esta repetición no es una coincidencia compositiva, sino una extensión intencionada entre las dos suras. Y al-Ḍuḥā —como está establecido en la causa de su revelación— descendió cuando se demoró la revelación del Profeta (la paz sea con él), y dijo Quraysh: «su Señor lo ha abandonado y lo ha aborrecido», entonces vino el juramento dulce:
+> ﴿وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ﴾ «Y ciertamente tu Señor te dará y quedarás satisfecho.» [al-Ḍuḥā 93:5]
 
-> «¡Por la mañana! ¡Y por la noche cuando reposa! Tu Señor no te ha abandonado ni te ha aborrecido.» [al-Ḍuḥā: 1–3]
+Esta repetición no es una coincidencia de redacción, sino una continuidad intencionada entre las dos suras. Según lo establecido sobre el motivo de su revelación, al-Ḍuḥā descendió cuando la revelación tardó en llegar al Profeta ﷺ y Quraysh dijo: «Su Señor lo ha abandonado y lo detesta». Entonces llegó el dulce juramento:
 
-Y nota una sutileza: Dios no juró por la mañana sola, sino que juró por la noche junto a ella. Porque el valor de la luz de la mañana no se conoce sino por la negrura de la quietud que la precede.
+> ﴿وَالضُّحَىٰ ۝ وَاللَّيْلِ إِذَا سَجَىٰ ۝ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ﴾ «¡Por la mañana! ¡Y por la noche cuando reposa! Tu Señor no te ha abandonado ni te detesta.» [al-Ḍuḥā 93:1–3]
 
-#### (3) al-Ḍuḥā y al-Šarḥ — la continuación del consuelo en dos suras
+Fíjate en un detalle fino: Dios no juró solo por la mañana, sino también por la noche. Porque el valor de la luz de la mañana solo se aprecia por la oscuridad de la noche quieta que la precede.
 
-Y aquí está la sutileza dorada. Apenas se sella al-Ḍuḥā con Su dicho: «Y en cuanto al favor de tu Señor, divúlgalo», abre la sura del Ensanchamiento (al-Šarḥ) con lo que continúa en el consuelo al corazón del Profeta (la paz sea con él):
+#### (3) al-Ḍuḥā y al-Sharḥ: un consuelo que continúa en dos suras
 
-> «¿Acaso no te hemos ensanchado el pecho?» [al-Šarḥ: 1]
+Y aquí está el detalle más precioso. En cuanto al-Ḍuḥā termina con Sus palabras ﴿وأمّا بنِعمَةِ ربِّكَ فحَدِّث﴾ «Y en cuanto al favor de tu Señor, proclámalo», se abre la sura del Ensanchamiento (al-Sharḥ) con palabras que siguen consolando el corazón del Profeta ﷺ:
 
-Es como si el consuelo no se contentara con una sola sura, sino que se extendiera a una segunda. Y por la intensidad de esta cohesión un grupo de los predecesores —como Ubayy ibn Kaʿb en su Códice— sostuvo que ambas son como una sola sura. Luego viene en el corazón de al-Šarḥ la mayor albricia cósmica:
+> ﴿أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ﴾ «¿No te hemos abierto el pecho?» [al-Sharḥ 94:1]
 
-> «Pues, en verdad, con la dificultad viene la facilidad. En verdad, con la dificultad viene la facilidad.» [al-Šarḥ: 5–6]
+Es como si el consuelo no cupiera en una sola sura y se prolongara en una segunda. Por lo estrecha que es esta unión, un grupo de los primeros musulmanes (*salaf*) —como Ubayy ibn Kaʿb en su muṣḥaf— consideró que las dos son como una sola sura. Luego, en el corazón de al-Sharḥ, llega la gran buena nueva universal:
 
-Hasta que imaginas que tres suras contiguas —la Noche, la Mañana y el Ensanchamiento— componen una sola sinfonía divina, cuyo tema es: la complacencia, el consuelo, y el desahogo de la dificultad con su facilidad.
+> ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ «Pues, en verdad, con la dificultad viene la facilidad. En verdad, con la dificultad viene la facilidad.» [al-Sharḥ 94:5–6]
 
-### Segundo: aproximaciones de patrones contiguos
+Llegas a sentir que tres suras vecinas —la Noche, la Mañana y el Ensanchamiento— forman una sola sinfonía divina, cuyo tema es la satisfacción, el consuelo y la dificultad que se abre con su facilidad.
 
-Junto al patrón anterior (advertencia → albricia), aparecen en la contigüidad de las suras otros patrones cercanos a él, aunque no sean exactamente de su género. Mencionamos aquí dos ejemplos de ellos a modo de **aproximación**, no de argumentación, para que se le revele al lector la amplitud de esta puerta reflexiva:
+---
 
-#### (1) Hūd y Yūsuf — la prueba y luego el establecimiento
+### Segundo: apoyos tomados de patrones vecinos
 
-La sura de Hūd, de la que dijo el Profeta (la paz sea con él): «Me han encanecido Hūd y sus hermanas», se sella con las noticias de los profetas probados. Y si pasas a Yūsuf, hallas la historia del establecimiento tras la prueba: el trono tras el pozo, el reino tras la prisión, y el reencuentro tras la separación. Es una correspondencia reflexiva temática, no estructural como la anterior, pues Yūsuf tiene su construcción independiente. Pero —con todo— hace señas al mismo significado: que lo que hay tras la prueba no es nada, sino establecimiento.
+Junto al patrón anterior (advertencia → buena nueva), en la vecindad de las suras aparecen otros patrones parecidos, aunque no sean exactamente del mismo tipo. Mencionamos aquí dos ejemplos solo como **apoyo** (*istiʾnās*), no como prueba, para que el lector vea lo amplia que es esta puerta de la meditación:
 
-#### (2) al-Fīl y Quraysh — la protección y luego la bendición
+#### (1) Hūd y Yūsuf: la prueba y luego el afianzamiento
 
-Y esta contigüidad es de otro patrón pegado a nuestro patrón principal, y es el patrón de «la protección y luego la merced». Pues en al-Fīl (el Elefante): la preservación de Dios de Su Casa del ejército de Abraha. Y si pasas a Quraysh, comienza con una letra que anuda las dos suras con un nudo firme: «Por el pacto de Quraysh». La lām —como dijo un grupo de exegetas— remite a lo que la precede: hicimos eso con el Elefante por el pacto de Quraysh. Y algunos predecesores como Ubayy sostuvieron que ambas son una sola sura en su Códice. Es una albricia implícita de que el cuidado divino no termina en los límites de la protección, sino que se extiende a la prosperidad.
+La sura de Hūd, de la que el Profeta ﷺ dijo: «Me han hecho encanecer Hūd y sus hermanas», termina con las historias de los profetas que fueron puestos a prueba. Si pasas a Yūsuf, encuentras la historia del afianzamiento después de la prueba: el trono después del pozo, el poder después de la cárcel y el reencuentro después de la separación. Es una correspondencia de tema, descubierta por la meditación, y no de estructura como las anteriores, porque Yūsuf tiene su propia construcción independiente. Aun así, apunta al mismo sentido: lo que viene tras la prueba no es la nada, sino el afianzamiento.
 
-### Tercero: leyes predominantes en las albricias del Corán
+#### (2) al-Fīl y Quraysh: la protección y luego la bendición
 
-Si el lector traspasa estas escenas parciales, se le hace patente tras ellas —en el Corán como un todo— **leyes predominantes** que rigen la albricia en él. Y no pretendemos que sean leyes constantes en absoluto, pues hay en el Corán albricias que se salen de este patrón, pero estas leyes son las más prominentes y las más repetidas:
+Esta vecindad pertenece a otro patrón muy cercano al nuestro: el de «la protección y luego el favor». En al-Fīl (el Elefante) está la protección que Dios dio a Su Casa frente al ejército de Abraha. Si pasas a Quraysh, la sura empieza con una letra que ata las dos suras con un nudo firme: ﴿لإيلافِ قُريش﴾ «Por el pacto de Quraysh». Según un grupo de exégetas, esa *lām* («por») remite a lo anterior: hicimos aquello con el Elefante por el pacto de Quraysh. Y algunos de los primeros musulmanes, como Ubayy, consideraron que las dos forman una sola sura en su muṣḥaf. Es una buena nueva implícita: el cuidado de Dios no se queda en la protección, sino que se extiende hasta la prosperidad.
 
-**(1) La albricia va precedida de una prueba por lo general.** Dijo el Altísimo: «Y ciertamente os pondremos a prueba con algo de miedo, hambre, y merma de bienes, vidas y frutos; y da la buena nueva a los pacientes.» [al-Baqara: 155]. La albricia en el Corán rara vez viene desnuda del contexto de una paciencia o una prueba.
+---
 
-**(2) La facilidad con la dificultad, no después de ella.** Dios antepuso la partícula «con», no «después»; la facilidad es solidaria de la dificultad, acompañante de ella, hasta que es como si el vientre de la adversidad portara en sus pliegues la buena nueva del alivio. Dijeron Ibn ʿAbbās e Ibn Masʿūd: «No vencerá una dificultad a dos facilidades».
+### Tercero: leyes frecuentes en las buenas nuevas del Corán
 
-**(3) La albricia abunda en los momentos más oscuros.** Cuando Moisés llegó al mar y tras él el Faraón, dijo su pueblo: «¡Estamos alcanzados!» [al-Šuʿarāʾ: 61], y respondió con la confianza de quien confía en la albricia de su Señor: «¡No! En verdad, mi Señor está conmigo y me guiará.» [al-Šuʿarāʾ: 62]. Y cuando se estrechó Jacob hasta que blanquearon sus ojos, descendió la buena nueva: «Id e indagad acerca de José y su hermano.» [Yūsuf: 87]. Y cuando ahogaron a los creyentes los confederados por encima de ellos y por debajo de ellos, descendió la victoria con un viento y unos ejércitos que no vieron.
+Si el lector va más allá de estas escenas concretas, descubre detrás de ellas —en el Corán en su conjunto— unas **leyes frecuentes** (*sunan*) que rigen la buena nueva. No afirmamos que se cumplan siempre y sin excepción, pues en el Corán hay buenas nuevas que se salen de este patrón. Pero estas leyes son las más visibles y las que más se repiten:
 
-**(4) La albricia está ligada a la obra, no a los anhelos.** «Y da la buena nueva a quienes han creído y obrado rectamente» —no una buena nueva colgada en el vacío, sino una buena nueva que tiene un apoyo de fe y obra. Es una educación, no un narcótico, y un llamado, no un sedante; fabrica hombres, no fabrica gente recostada sobre los anhelos.
+**(1) La buena nueva suele ir precedida de una prueba.** Dice el Altísimo: ﴿وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ﴾ «Y ciertamente os pondremos a prueba con algo de miedo, de hambre y de pérdida de bienes, de vidas y de frutos. Y anuncia la buena nueva a los pacientes.» [al-Baqara 2:155]. En el Corán, la buena nueva rara vez llega fuera de un contexto de paciencia o de prueba.
 
-### Una indicación metodológica antes de la conclusión
+**(2) La facilidad llega con la dificultad, no después de ella.** Dios usó la palabra «con» y no «después». La facilidad está unida a la dificultad y la acompaña, como si la adversidad llevara dentro de sí el anuncio del alivio. Ibn ʿAbbās e Ibn Masʿūd dijeron: «Una dificultad no vencerá a dos facilidades».
 
-Lo que hemos presentado aquí es una lectura reflexiva dentro de las tradiciones de la ciencia de las correspondencias, no una pretensión de una ley cósmica que no falla. Y el Corán es más amplio que para ser encerrado en un solo patrón, y hay en él un orden que sirve a otros fines que no son de la puerta de «la albricia tras la advertencia». Pero lo que hemos visto en estas tres contigüidades —la Envolvente y el Alba, la Noche y la Mañana, la Mañana y el Ensanchamiento— basta por sí solo para probar que este patrón es **un rasgo verdadero e intencionado** en la estructura del Códice, que merece la contemplación, la escucha y el aprendizaje.
+**(3) La buena nueva abunda en los momentos más oscuros.** Cuando Moisés llegó al mar con el Faraón a sus espaldas, su pueblo dijo: ﴿إِنَّا لَمُدْرَكُونَ﴾ «¡Nos van a alcanzar!» [al-Shuʿarāʾ 26:61]. Y él respondió con la seguridad de quien confía en la buena nueva de su Señor: ﴿كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ﴾ «¡De ningún modo! Mi Señor está conmigo y me guiará.» [al-Shuʿarāʾ 26:62]. Cuando la angustia de Jacob llegó a tal punto que sus ojos se volvieron blancos, llegó la buena nueva: ﴿اذْهَبُوا فَتَحَسَّسُوا مِن يُوسُفَ وَأَخِيهِ﴾ «Id y buscad noticias de José y de su hermano.» [Yūsuf 12:87]. Y cuando los Coligados asfixiaban a los creyentes por arriba y por abajo, llegó la victoria con un viento y con ejércitos que no visteis.
 
-### Conclusión: leer el universo con el ojo del Corán
+**(4) La buena nueva va unida a las obras, no a los deseos vanos.** ﴿وَبَشِّرِ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ﴾ «Y anuncia la buena nueva a quienes creen y obran el bien». No es una buena nueva colgada en el vacío, sino una que se apoya en la fe y en las obras. Es educación y no anestesia; es una llamada a actuar y no un calmante. Forma personas firmes, no gente que se recuesta en sus deseos.
 
-Quien reflexiona sobre estas leyes, se le revelan las sutilezas del universo entero; no ve una noche sin saber que el alba viene, ni siente una quietud sin tener certeza de una mañana cercana, ni le desciende una envolvente sin ver la luz del alba destellar tras la colina.
+---
 
-Y el Corán —en este su orden— no se contenta con la promesa abstracta, sino que presenta la promesa dibujada en la contigüidad misma de sus suras. Pues todo el que abre el Códice y recita la sura de la Envolvente, halla el Alba esperándolo en la página siguiente. Y todo el que recita la sura de la Noche, lo recibe la Mañana tras ella. Es una ingeniería divina que hace de la estructura misma del Códice un mensaje de esperanza encarnado.
+### Una observación de método antes de concluir
 
-> «Y ciertamente la otra vida es mejor para ti que la primera.» [al-Ḍuḥā: 4]
+Lo que hemos presentado aquí es una lectura meditativa dentro de la tradición de la ciencia de las correspondencias entre suras. No pretendemos haber hallado una ley cósmica que nunca falla. El Corán es demasiado amplio para encerrarlo en un solo patrón, y parte de su orden sirve a otros fines que no tienen que ver con «la buena nueva tras la advertencia». Pero lo que hemos visto en estos tres pares —la Envolvente y el Alba, la Noche y la Mañana, la Mañana y el Ensanchamiento— basta por sí solo para mostrar que este patrón es **un rasgo real e intencionado** de la estructura del muṣḥaf, que merece meditación, escucha atenta y aprendizaje.
 
-Es el resumen de todas las leyes: que los finales de los decretos de Dios son más misericordiosos que sus comienzos, que sus desenlaces son más dulces que sus aperturas, y que quien confió en Él no se arrepintió. Así que si se cierra sobre ti una envolvente, tranquilízate, pues Dios, que ordenó las suras así, te ha escrito un alba tras ella —por más que se prolongue tu noche.
+---
 
-Y en los próximos episodios de esta serie, abordaremos —con el permiso de Dios— otros ángulos de las albricias del Corán: en los cierres de las suras, en las albricias de los profetas en la adversidad, y en el ritmo coránico entre la dificultad y la facilidad.
+### Conclusión: leer el universo con los ojos del Corán
 
-Y que Dios bendiga a nuestro señor Muhammad, que vino como albriciador y advertidor, y a su familia y a todos sus Compañeros.
+Quien medita en estas leyes descubre los detalles finos del universo entero. No ve una noche sin saber que el alba llegará; no siente la quietud de la noche sin estar seguro de que la mañana está cerca; y no le cae encima una envolvente sin ver la luz del alba brillar detrás de la colina.
+
+En este orden suyo, el Corán no se conforma con una promesa abstracta: presenta la promesa dibujada en la propia vecindad de sus suras. Todo el que abre el muṣḥaf y recita la sura de la Envolvente encuentra el Alba esperándolo en la página siguiente. Y a todo el que recita la sura de la Noche, la Mañana lo recibe justo después. Es una arquitectura divina que convierte la estructura misma del muṣḥaf en un mensaje de esperanza hecho visible.
+
+> ﴿وَلَلْآخِرَةُ خَيْرٌ لَكَ مِنَ الْأُولَىٰ﴾ «Y ciertamente la otra vida es mejor para ti que la primera.» [al-Ḍuḥā 93:4]
+
+Este versículo resume todas esas leyes: los finales de lo que Dios decreta son más misericordiosos que sus comienzos, sus desenlaces son más dulces que sus inicios, y quien confió en Él nunca se arrepintió. Así que, si una envolvente se cierra sobre ti, tranquilízate: Dios, que ordenó así las suras, te ha escrito un alba después de ella, por mucho que se alargue tu noche.
+
+En los próximos episodios de esta serie trataremos, si Dios quiere, otros aspectos de las buenas nuevas del Corán: en los finales de las suras, en las buenas nuevas que recibieron los profetas en la adversidad y en el ritmo coránico entre la dificultad y la facilidad.
+
+Y que Dios bendiga a nuestro señor Muhammad, que vino como portador de buenas nuevas y como advertidor, y a su familia y a todos sus Compañeros.

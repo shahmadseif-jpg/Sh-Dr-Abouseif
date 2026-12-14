@@ -1,5 +1,5 @@
 ---
-title: "‹Say: I Am Only a Man Like You›: The First Recipient Is the First to Act"
+title: "﴿قُلْ إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ﴾ “Say: I Am Only a Man Like You”: The First Recipient Is the First to Act"
 subtitle: "From Sūrat Fuṣṣilat: \"Say, I am only a man like you,\" and the First Recipient Is the First to Act"
 date: "2026-03-03"
 locale: "en"
@@ -7,9 +7,9 @@ slug: "hawameem-8-bashar-mithlukum"
 readingMinutes: 2
 ---
 > Occasion: Transcription of a khatira delivered on 3 March 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3pTzpW8eQ5I)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3pTzpW8eQ5I)
 
-This khatira is from the series on the "Ḥawāmīm," that is, the surahs that begin with "Ḥā Mīm." In it he referred to Sūrat Ghāfir and what it contains of Pharaoh and Mūsā, peace be upon him, then recited: ﴿فَلَمْ يَكُ يَنْفَعُهُمْ إِيمَانُهُمْ لَمَّا رَأَوْا بَأْسَنَا﴾ (But their belief did not benefit them once they saw Our punishment) ﴿سُنَّتَ اللَّهِ الَّتِي قَدْ خَلَتْ فِي عِبَادِهِ﴾ (The established way of Allah which has preceded among His servants).[^1]
+This khatira is from the series on the "Ḥawāmīm," that is, the surahs that begin with "Ḥā Mīm." In it the speaker referred to Sūrat Ghāfir and its account of Pharaoh and Mūsā, peace be upon him, then recited: ﴿فَلَمْ يَكُ يَنْفَعُهُمْ إِيمَانُهُمْ لَمَّا رَأَوْا بَأْسَنَا﴾ (But their belief did not benefit them once they saw Our punishment) ﴿سُنَّتَ اللَّهِ الَّتِي قَدْ خَلَتْ فِي عِبَادِهِ﴾ (The established way of Allah which has preceded among His servants).[^1]
 
 ### A Book whose verses are set out in detail
 
@@ -17,13 +17,13 @@ Then he returned to Sūrat Fuṣṣilat and recited: ﴿كِتَابٌ فُصِ�
 
 ### "Say, I am only a man like you"
 
-And he recited the Prophet's ﷺ answer: ﴿قُلْ إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ يُوحَى إِلَيَّ أَنَّمَا إِلَهُكُمْ إِلَهٌ وَاحِدٌ فَاسْتَقِيمُوا إِلَيْهِ وَاسْتَغْفِرُوهُ وَوَيْلٌ لِلْمُشْرِكِينَ﴾ (Say, "I am only a man like you, to whom it is revealed that your god is one God; so take a straight course to Him and seek His forgiveness. And woe to the polytheists"), and he repeated it. Then he explained that his being a man like us does not mean that the first recipient of the message does not do what is asked of us; rather, he bears two burdens: the burden of receiving the message, and the burden of carrying out what he received and then conveying it to us. And he ﷺ is the first to pray, standing before the people, and the first to spend money in charity.[^3]
+And he recited the Prophet's ﷺ answer: ﴿قُلْ إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ يُوحَى إِلَيَّ أَنَّمَا إِلَهُكُمْ إِلَهٌ وَاحِدٌ فَاسْتَقِيمُوا إِلَيْهِ وَاسْتَغْفِرُوهُ وَوَيْلٌ لِلْمُشْرِكِينَ﴾ (Say, "I am only a man like you, to whom it is revealed that your god is one God; so take a straight course to Him and seek His forgiveness. And woe to the polytheists"), and he repeated it. Then he explained that the Prophet's being a man like us does not mean that he, the first to receive the message, is spared what is asked of us. Rather, he bears two burdens: the burden of receiving the message, and the burden of carrying out what he received and then conveying it to us. And he ﷺ is the first to pray, standing before the people, and the first to spend money in charity.[^3]
 
 ### The polytheists and withholding zakat
 
-Then he recited: ﴿وَوَيْلٌ لِلْمُشْرِكِينَ الَّذِينَ لَا يُؤْتُونَ الزَّكَاةَ وَهُمْ بِالْآخِرَةِ هُمْ كَافِرُونَ﴾ (And woe to the polytheists, those who do not give zakat, and they, in the Hereafter, are disbelievers), and he mentioned, in the context of zakat and charity: «الطُّهور شطر الإيمان» ("Purification is half of faith"), and «الصلاة نور، والصدقة برهان» ("Prayer is light, and charity is proof").[^4] Then he recited what comes after it: ﴿إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ﴾ (Indeed, those who believe and do righteous deeds will have a reward uninterrupted).
+Then he recited: ﴿وَوَيْلٌ لِلْمُشْرِكِينَ الَّذِينَ لَا يُؤْتُونَ الزَّكَاةَ وَهُمْ بِالْآخِرَةِ هُمْ كَافِرُونَ﴾ (And woe to the polytheists, those who do not give zakat, and they, in the Hereafter, are disbelievers), and, speaking of zakat and charity, he quoted: «الطُّهور شطر الإيمان» ("Purification is half of faith"), and «الصلاة نور، والصدقة برهان» ("Prayer is light, and charity is proof").[^4] Then he recited what comes after it: ﴿إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ﴾ (Indeed, those who believe and do righteous deeds will have a reward uninterrupted).
 
-Then he recited the opening of the verses that follow ﴿قُلْ أَئِنَّكُمْ لَتَكْفُرُونَ بِالَّذِي خَلَقَ الْأَرْضَ فِي يَوْمَيْنِ وَتَجْعَلُونَ لَهُ أَنْدَادًا ذَلِكَ رَبُّ الْعَالَمِينَ﴾ (Say, "Do you indeed disbelieve in He who created the earth in two days and attribute to Him equals? That is the Lord of the worlds") and what follows it up to His saying ﴿قَالَتَا أَتَيْنَا طَائِعِينَ﴾ (they said, "We have come willingly").
+Then he recited the opening of the verses that follow, ﴿قُلْ أَئِنَّكُمْ لَتَكْفُرُونَ بِالَّذِي خَلَقَ الْأَرْضَ فِي يَوْمَيْنِ وَتَجْعَلُونَ لَهُ أَنْدَادًا ذَلِكَ رَبُّ الْعَالَمِينَ﴾ (Say, "Do you indeed disbelieve in Him who created the earth in two days and attribute to Him equals? That is the Lord of the worlds") and what follows it up to His saying ﴿قَالَتَا أَتَيْنَا طَائِعِينَ﴾ (they said, "We have come willingly").
 
 ---
 [^1]: Editor's documentation: Sūrat Ghāfir, verse 85. At this point the speaker referred to Pharaoh and Mūsā, peace be upon him; what has been recorded is limited to the verse as far as it was uttered.

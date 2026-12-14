@@ -1,0 +1,46 @@
+---
+title: "La gente del foso y la reconstrucción de la conciencia"
+subtitle: "La sura al-Buruj y la formación de una mentalidad capaz de asimilar las crisis que se repiten."
+date: "2026-05-10"
+locale: "es"
+slug: "surat-al-buruj-building-awareness"
+readingMinutes: 4
+---
+> Ocasión: transcripción de una reflexión pronunciada después de la oración del Fajr el 10 de mayo de 2026   
+> Fuente: transcripción de una reflexión en vídeo del Dr. Ahmed Mohamed Abouseif, [ver el vídeo original en YouTube](https://www.youtube.com/watch?v=6n_VHc7CYyU)
+
+Nos refugiamos en Ti, Señor nuestro, del mal de este día, del mal que hay en él y del mal de lo que viene después. Oh Dios, haznos rectos, rectifica nuestros corazones y nuestras almas, guíanos a lo que Tú amas y te complace, facilítanos los medios de salvación en este mundo y en la otra vida, y afianza en nosotros los medios de la obediencia mientras vivamos. No nos avergüences en nuestra religión ni nos pongas a prueba en nuestra vida mundana; conserva para nosotros los dones que nos has confiado y amplíanos el sustento con el que podamos ayudarnos a obedecerte. No nos hagas de los que se extralimitaron, cambiaron [lo que recibieron] y corrompieron, y haznos de los que se salvaron en su religión y en su vida mundana. Oh Dios, haz que nuestras familias y nuestros hijos sean un argumento a nuestro favor ante Ti; oh Dios, los hemos traído a este país, así que no nos pongas a prueba en ellos ni por medio de ellos, consuélanos con ellos el día en que Te encontremos, y haz que sean testigos a nuestro favor cuando estemos de pie ante Ti, oh el más Misericordioso de los misericordiosos. Oh Dios, Te pedimos que extiendas sobre nosotros el velo protector de la fe y el bienestar de la piedad, y vístenos con la vestimenta de los piadosos.
+
+Y después: que Dios os bendiga, esté complacido con vosotros y os acepte [vuestras obras], que ponga vuestros pasos hacia Su casa en la balanza de vuestras buenas obras, y que no os avergüence ni en la religión ni en la vida mundana.
+
+### La epopeya de la gente de la fe sencilla
+
+Hemos escuchado la sura al-Buruj en la oración del Fajr, y esta sura en concreto es un legado que deja constancia de una epopeya enorme protagonizada por la gente de fe, que vivía según la disposición natural sencilla (fiṭra): no habían recibido muchas enseñanzas ni estudiado a fondo muchos textos; eran gente sencilla que creyó en una sola palabra, una frase sin otra igual: «No hay más dios que Dios». Creyeron que este universo tiene un Dios. Pero Satanás no permite a sus seguidores dejar que gente así se mueva por la tierra o viva en ella; no les permite quedarse ni asentarse en este mundo, porque siempre los quiere abajo.
+
+Es más, Dios —bendito y exaltado sea— nos relata esta escena que nadie podría imaginar: ﴿النَّارِ ذَاتِ الْوَقُودِ ۝ إِذْ هُمْ عَلَيْهَا قُعُودٌ ۝ وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِالْمُؤْمِنِينَ شُهُودٌ﴾ («El fuego bien alimentado, cuando estaban sentados junto a él, siendo testigos de lo que hacían a los creyentes»).[^1] Lo que esto quiere decir es que aquellos opresores trajeron a esos creyentes en el Dios único, les cavaron una zanja, encendieron en ella un fuego y lo avivaron, y luego los arrojaron al interior del fuego.
+
+Entre las narraciones hay una según la cual una mujer dijo: «¿Cómo voy a ir allí con mi hijo sobre el hombro?». Y Dios hizo hablar a su hijo: «¿Acaso no estás en la verdad? No vaciles». Y luego la arrojaron al fuego.[^4] Sea auténtica la narración o tenga algún problema, Dios —bendito y exaltado sea— no nos muestra de este legado y de esta historia algo que nos asuste, sino algo que afianza los corazones de los creyentes ante las adversidades y las crisis. Nuestro Señor —glorificado y exaltado sea— no nos presenta una historia que aterrorice los corazones o inquiete las almas, sino que vuelve a formar la mentalidad capaz de asimilar las crisis que se repiten a lo largo del tiempo. La vida no es tan sencilla como la sueñan las mentes blandas, mansas e infantiles; está hecha para mentes con sabiduría, experiencia y madurez.
+
+### Los niños y el dinero
+
+Mira, por ejemplo, a los niños cuando tratan con el dinero: lo ven como simples billetes que les han llegado a las manos, que gastan donde quieren, y disfrutan del momento. Tus hijos cogen el dinero y lo gastan en cualquier sitio. Pero no se imaginan el momento en que tu frente se fatigó y te corrió el sudor, ni el momento en que recibiste una palabra dura de tu jefe y te sentiste avergonzado ante ti mismo, ni el momento en que anhelabas un aumento de sueldo para darles algo que disfrutar más adelante. No se imaginan que trabajas en un campo que quizá no te gusta ni te resulta cómodo, pero no tienes más remedio, porque tienes una familia que depende de ti. No se lo imaginan; con su mentalidad tratan el dinero como un juguete. En cambio, los mayores, que lo consiguieron tras fatiga, cansancio, esfuerzo y perseverancia, conocen el valor del dírham, el valor del céntimo, el valor del dólar, sea lo que sea; conocen el valor de lo que les llegó a las manos y lo retienen.
+
+Y el resultado es que, con el tiempo, esos hijos te acusan de tacaño y mezquino con ellos, de que no quieres que tengan tal o cual cosa, de que les impides ser felices. Y tú los disculpas, porque son niños que todavía no saben valorar como es debido los bienes de este mundo.
+
+### Reconstruir la conciencia
+
+Lo que quiero decir es que, cuando nuestro Señor —glorificado y exaltado sea— nos confía algo como la sura al-Buruj, o nos dice: ﴿أَحَسِبَ النَّاسُ أَن يُتْرَكُوا أَن يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ﴾ («¿Acaso piensa la gente que se la dejará decir "Creemos" sin ser puesta a prueba?»),[^2] con este reproche severo y fuerte nos pone frente a la realidad de este mundo y de quienes lo habitan: de quienes no quieren que existamos, de quienes no saben aceptar la opinión ajena y no están acostumbrados a escuchar una palabra de verdad que les reproche algo o comente alguno de sus actos; no lo aceptan. Nuestro Señor reconstruye nuestra conciencia.
+
+Por eso ves que la sura al-Buruj vino después de la sura al-Inshiqaq (la Hendidura), y la hendidura llega después de la defraudación en la medida (taṭfīf, el tema de la sura al-Mutaffifin), ¿no es así? Hay una defraudación que proviene de mentes que juegan con la vida, y entonces la sociedad se hiende y se divide en capitalistas enormemente grandes, los de gran riqueza en este mundo, y el resto de la gente, a la que ni siquiera se le permite ser de clase media: «Baja, abajo del todo». Y cuando ellos están allí arriba y el resto de la gente se queda abajo, ves que, tras esta hendidura, el asunto llega al punto de al-Buruj. Y la gente del foso —los de la tiranía, los que dan las órdenes de encender ese fuego— no se dan cuenta de que hay un «visitante nocturno» (ṭāriq) que llega de vez en cuando.
+
+En consecuencia, la tarea de la gente del monoteísmo (tawḥīd) es: ﴿سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى﴾ («Glorifica el nombre de tu Señor, el Altísimo»),[^3] con lo cual se disipa lo que todo lo envuelve (al-Ghashiya), se renueva un nuevo amanecer (al-Fajr) con el que se hacen prosperar los países, y el sol (ash-Shams) sigue encendiendo una luz que se filtra en las tinieblas de la noche, y su mañana luminosa (ad-Duha) sigue ensanchando los pechos (ash-Sharh) de la gente. Así podemos comprender cómo el noble Corán forma una mentalidad nueva que trata con los acontecimientos que se repiten, los asimila, soporta con paciencia sus penalidades, renueva en ellos la fe, y entonces es capaz de afrontar el desafío.
+
+### La súplica
+
+Pido a Dios, el Altísimo, el Todopoderoso, que nos haga comprender lo que quiere de Su Libro, que nos ayude a obrar según lo que nos reveló, y que nos afiance a nosotros y a vosotros con la palabra firme en la vida de este mundo y en la otra. Señor nuestro, no desvíes nuestros corazones después de habernos guiado, y concédenos misericordia de Tu parte; Tú eres el Dador generoso. Señor nuestro, danos lo bueno en este mundo y lo bueno en la otra vida, y protégenos del castigo del Fuego. Señor nuestro, ponnos a nosotros, a nuestras familias y a nuestros hijos en el Paraíso. Oh Dios, nos refugiamos en Ti de la separación en este mundo o en el Paraíso, oh Señor de los mundos. Y pido a Dios —bendito y exaltado sea— que bendiga vuestro día y que nos conceda a nosotros y a vosotros, en este día noble, un sustento lícito, bueno y bendito, por misericordia y complacencia Suyas. Y que Dios bendiga a nuestro Profeta y le dé paz.
+
+---
+[^1]: Nota del editor: sura al-Buruj (85), versículos 5–7.
+[^2]: Nota del editor: sura al-ʿAnkabut (29), versículo 2.
+[^3]: Nota del editor: sura al-Aʿla (87), versículo 1. En el texto hay una alusión a los nombres de las suras al-Ghashiya, al-Fajr, ash-Shams, ad-Duha y ash-Sharh según el orden del Corán, y el orador no recitó sus versículos.
+[^4]: Nota del editor: el orador relató la narración sin indicar su fuente y con reservas sobre su autenticidad; el origen de la historia de la gente del foso está en el Sahih de Muslim, del hadiz de Suhayb (Dios esté complacido con él), donde se dice que un niño habló a su madre y le dijo: «Madre, ten paciencia, pues estás en la verdad». Aquí no se afirma con certeza que la formulación del orador figure en el hadiz.

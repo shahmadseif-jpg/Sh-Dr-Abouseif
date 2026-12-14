@@ -7,15 +7,15 @@ slug: "calls-to-faith-taqwa"
 readingMinutes: 3
 ---
 > Occasion: A transcription of a lecture delivered after the ʿIshāʾ prayer at AIA on June 16, 2026, as part of the series "Calls to Faith in the Qur’an" (16)
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=K0sc6y1468w)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=K0sc6y1468w)
 
 > Editor's note: This text summarizes what could be established from the lecture, which consists mostly of recited verses; no explanation that was not in the lecture has been added.
 
-The session begins with the call in Sūrat Āl ʿImrān: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِن تُطِيعُوا فَرِيقًا مِّنَ الَّذِينَ أُوتُوا الْكِتَابَ يَرُدُّوكُم بَعْدَ إِيمَانِكُمْ كَافِرِينَ﴾ [آل عمران: 100] (O you who believe, if you obey a group of those who were given the Book, they will turn you back, after your belief, into disbelievers) [Āl ʿImrān: 100], then another call: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾ [آل عمران: 102] (O you who believe, fear Allah as He should be feared, and do not die except as Muslims) [Āl ʿImrān: 102].
+The session begins with the call in Sūrat Āl ʿImrān: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِن تُطِيعُوا فَرِيقًا مِّنَ الَّذِينَ أُوتُوا الْكِتَابَ يَرُدُّوكُم بَعْدَ إِيمَانِكُمْ كَافِرِينَ﴾ (O you who believe, if you obey a group of those who were given the Book, they will turn you back, after your belief, into disbelievers) [Āl ʿImrān: 100], then another call: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾ (O you who believe, fear Allah as He should be feared, and do not die except as Muslims) [Āl ʿImrān: 102].
 
 ### Great terms from which we do not deviate
 
-The speaker says: In the Book of the Lord of the worlds, glorified and exalted be He, we have a set of great terms from which we do not deviate: divinity (ulūhiyyah), Islam, īmān, iḥsān, taqwā. Then he pauses at taqwā and passes through the verses in which it occurs.
+The speaker says: In the Book of the Lord of the worlds, glorified and exalted be He, we have a set of great terms from which we do not deviate: divinity (ulūhiyyah), Islam, īmān (faith), iḥsān (excellence in worship), and taqwā (mindfulness of Allah). Then he pauses at taqwā and goes through the verses in which it occurs.
 
 ### Taqwa in worship and transactions
 
@@ -23,7 +23,7 @@ He recites: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُت�
 
 ### Taqwa in the family, in speech and in reconciliation
 
-Then ﴿وَلِلْمُطَلَّقَاتِ مَتَاعٌ بِالْمَعْرُوفِ ۖ حَقًّا … الْمُتَّقِينَ﴾ (For divorced women there is provision according to what is fair, a duty … upon the muttaqīn), and he mentions Sūrat al-Ṭalāq, then "let them fear Allah" without context. Then Sūrat al-Nisāʾ: ﴿وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ﴾ [النساء: 1] (And fear Allah, through whom you ask one another, and the wombs) [al-Nisāʾ: 1], then ﴿اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا﴾ (Fear Allah and speak words of appropriate justice). Then: ﴿فَلَا تَتَنَاجَوْا بِالْإِثْمِ وَالْعُدْوَانِ … وَتَنَاجَوْا بِالْبِرِّ وَالتَّقْوَىٰ﴾ (and confer together in righteousness and taqwā, and do not confer together in sin and transgression), ﴿فَاتَّقُوا اللَّهَ وَأَصْلِحُوا ذَاتَ بَيْنِكُمْ﴾ (So fear Allah and set right what is between you).
+Then ﴿وَلِلْمُطَلَّقَاتِ مَتَاعٌ بِالْمَعْرُوفِ ۖ حَقًّا … الْمُتَّقِينَ﴾ (For divorced women there is provision according to what is fair, a duty … upon the muttaqīn, those mindful of Allah), and he mentions Sūrat al-Ṭalāq, then the words "let them fear Allah," without context. Then Sūrat al-Nisāʾ: ﴿وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ﴾ (And fear Allah, through whom you ask one another, and the wombs) [al-Nisāʾ: 1], then ﴿اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا﴾ (Fear Allah and speak words that are sound and right). Then: ﴿فَلَا تَتَنَاجَوْا بِالْإِثْمِ وَالْعُدْوَانِ … وَتَنَاجَوْا بِالْبِرِّ وَالتَّقْوَىٰ﴾ (do not confer together in sin and transgression … but confer together in righteousness and taqwā), ﴿فَاتَّقُوا اللَّهَ وَأَصْلِحُوا ذَاتَ بَيْنِكُمْ﴾ (So fear Allah and set right what is between you).
 
 ### Taqwa in justice
 
@@ -31,9 +31,9 @@ Then ﴿وَلِلْمُطَلَّقَاتِ مَتَاعٌ بِالْمَعْر
 
 ### Taqwa and the Hereafter
 
-Then he mentions the Hereafter: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ﴾ (O you who believe, fear Allah, and let every soul look to what it has sent ahead for tomorrow; and fear Allah; indeed Allah is aware of what you do), ﴿وَاتَّقُوا فِتْنَةً لَّا تُصِيبَنَّ الَّذِينَ ظَلَمُوا مِنكُمْ خَاصَّةً ۖ وَاعْلَمُوا أَنَّ اللَّهَ شَدِيدُ الْعِقَابِ﴾ (And fear a trial that will not strike only those among you who have wronged; and know that Allah is severe in penalty),[^3] ﴿وَاتَّقُوا النَّارَ الَّتِي أُعِدَّتْ لِلْكَافِرِينَ﴾ (And fear the Fire which has been prepared for the disbelievers). And he concludes by saying that taqwā is the character of...[^1]
+Then he mentions the Hereafter: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ﴾ (O you who believe, fear Allah, and let every soul look to what it has sent ahead for tomorrow; and fear Allah; indeed Allah is aware of what you do), ﴿وَاتَّقُوا فِتْنَةً لَّا تُصِيبَنَّ الَّذِينَ ظَلَمُوا مِنكُمْ خَاصَّةً ۖ وَاعْلَمُوا أَنَّ اللَّهَ شَدِيدُ الْعِقَابِ﴾ (And fear a trial that will not strike only those among you who have wronged; and know that Allah is severe in penalty),[^3] ﴿وَاتَّقُوا النَّارَ الَّتِي أُعِدَّتْ لِلْكَافِرِينَ﴾ (And fear the Fire which has been prepared for the disbelievers). He concludes by saying that taqwā is the character of...[^1]
 
 ---
-[^1]: Editor's documentation: The speaker did not name in the body the sūrahs of most of the verses mentioned; the attribution to them is the editor's.
-[^2]: Editor's documentation: The attribution of the following verses is the editor's, since the speaker did not name their sūrahs: ﴿اتَّقُوا اللَّهَ … وَيُعَلِّمُكُمُ اللَّهُ﴾ al-Baqarah: 282; usury, al-Baqarah: 278; ﴿وَلِلْمُطَلَّقَاتِ…﴾ al-Baqarah: 241; ﴿قَوْلًا سَدِيدًا﴾ al-Aḥzāb: 70; ﴿وَتَنَاجَوْا﴾ al-Mujādilah: 9; ﴿وَأَصْلِحُوا ذَاتَ بَيْنِكُمْ﴾ al-Anfāl: 1; ﴿اعْدِلُوا﴾ al-Māʾidah: 8; ﴿فَمَنِ اعْتَدَىٰ﴾ al-Baqarah: 194; ﴿فَمَا اسْتَقَامُوا﴾ al-Tawbah: 7; ﴿وَلْتَنظُرْ نَفْسٌ﴾ al-Ḥashr: 18; ﴿وَاتَّقُوا النَّارَ﴾ Āl ʿImrān: 131.
+[^1]: Editor's documentation: For most of the verses mentioned, the speaker did not name the sūrah in the text; the identification is the editor's.
+[^2]: Editor's documentation: The identification of the following verses is the editor's, since the speaker did not name their sūrahs: ﴿اتَّقُوا اللَّهَ … وَيُعَلِّمُكُمُ اللَّهُ﴾ al-Baqarah: 282; usury, al-Baqarah: 278; ﴿وَلِلْمُطَلَّقَاتِ…﴾ al-Baqarah: 241; ﴿قَوْلًا سَدِيدًا﴾ al-Aḥzāb: 70; ﴿وَتَنَاجَوْا﴾ al-Mujādilah: 9; ﴿وَأَصْلِحُوا ذَاتَ بَيْنِكُمْ﴾ al-Anfāl: 1; ﴿اعْدِلُوا﴾ al-Māʾidah: 8; ﴿فَمَنِ اعْتَدَىٰ﴾ al-Baqarah: 194; ﴿فَمَا اسْتَقَامُوا﴾ al-Tawbah: 7; ﴿وَلْتَنظُرْ نَفْسٌ﴾ al-Ḥashr: 18; ﴿وَاتَّقُوا النَّارَ﴾ Āl ʿImrān: 131.
 [^3]: Editor's documentation: The wording of the verse is «شديد العقاب» (al-Anfāl: 25).

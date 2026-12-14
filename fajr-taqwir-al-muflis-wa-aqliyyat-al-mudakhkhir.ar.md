@@ -7,7 +7,7 @@ slug: "fajr-taqwir-al-muflis-wa-aqliyyat-al-mudakhkhir"
 readingMinutes: 4
 ---
 > المناسبة: تفريغ خاطرة فجر أُلقيت بتاريخ 2025-09-23م   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=pDQCzHK45DQ)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=pDQCzHK45DQ)
 
 ### سورة التكوير ومقدّمة القيامة
 

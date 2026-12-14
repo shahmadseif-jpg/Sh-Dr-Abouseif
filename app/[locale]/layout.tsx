@@ -11,9 +11,9 @@ import { SITE_URL, SITE_NAME } from '@/lib/site';
 import '../globals.css';
 
 const FEED_LINK_TITLE: Record<string, string> = {
-  ar: 'د. أحمد أبوسيف — أحدث المحتوى (RSS)',
-  en: 'Dr. Ahmed Abouseif — Latest (RSS)',
-  es: 'Dr. Ahmed Abouseif — Lo más reciente (RSS)',
+  ar: 'د. أحمد محمد أبوسيف — أحدث المحتوى (RSS)',
+  en: 'Dr. Ahmed Mohamed Abouseif — Latest (RSS)',
+  es: 'Dr. Ahmed Mohamed Abouseif — Lo más reciente (RSS)',
   ur: 'ڈاکٹر احمد ابو سیف — تازہ ترین مواد (RSS)',
 };
 

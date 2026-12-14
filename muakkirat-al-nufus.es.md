@@ -10,9 +10,9 @@ Puede que una persona tenga todo lo necesario para vivir bien y, aun así, no pu
 
 Quizá, al repasar nuestra vida, descubramos que ponemos más esfuerzo en conseguir los medios de la felicidad que en preparar nuestras almas para aprovecharlos, y que nos preocupa más atraer los dones que cuidar el lugar donde esos dones se reciben.
 
-¡Cuántas veces la parte que a uno le toca de un don depende del estado de su alma, y no de cuánto posee de él!
+¡Cuántas veces lo que uno disfruta de un don depende del estado de su alma, y no de cuánto tiene de él!
 
-Por eso necesitamos mucho una forma de *tazkiya* (purificación del alma) que ayude a la persona a ver lo que enturbia su alma, a conocer las puertas por donde entra y a saber tratarlo bien. Así, su esfuerzo por arreglar el lado exterior de su vida no irá acompañado del abandono del lado interior.
+Por eso necesitamos mucho una forma de *tazkiya* (purificación del alma) que ayude a la persona a ver lo que enturbia su alma, a conocer las puertas por donde entra y a saber cómo tratarlo. Así, su esfuerzo por arreglar el lado exterior de su vida no irá acompañado del abandono del lado interior.
 
 Con «lo que enturbia el alma» nos referimos a los pensamientos, emociones y estados que le llegan al alma y le quitan su claridad. Le impiden aprovechar bien los dones de Dios y mirarse a sí misma y a los demás con justicia.
 
@@ -24,7 +24,7 @@ Algo parecido pasa con el alma humana. Cuando se enturbia, ya no ve con claridad
 
 El alma llena de desconfianza se siente sola incluso entre amigos. El alma llena de envidia sufre al ver lo bueno que tienen otros. Y el alma hundida en el descontento casi no ve en lo que Dios decreta más que lo que va contra sus deseos.
 
-¡Cuántas disputas han nacido no de la realidad de lo que ocurrió entre las personas, sino de la realidad de lo que ya se había asentado en sus almas antes de que ocurriera!
+¡Cuántas disputas han nacido no de lo que realmente ocurrió entre las personas, sino de lo que ya se había asentado en sus almas antes de que ocurriera!
 
 Lo que enturbia el alma no solo le quita a la persona su paz; también puede quitarle parte de su justicia al juzgar, de su acierto al valorar las cosas y de su sensatez al actuar.
 
@@ -73,7 +73,7 @@ Dice Dios, ensalzado sea:
 ﴿وَلْيَعْفُوا وَلْيَصْفَحُوا أَلَا تُحِبُّونَ أَنْ يَغْفِرَ اللَّهُ لَكُمْ وَاللَّهُ غَفُورٌ رَحِيمٌ﴾ [al-Nūr 24:22]
 *«Que perdonen y pasen por alto. ¿Acaso no amáis que Dios os perdone? Y Dios es Perdonador, Misericordioso».*
 
-Esto no significa renunciar a los derechos ni abandonar los medios de rechazar la injusticia. Significa que reclamar uno su derecho no debe depender de mantener vivo el rencor en su corazón.
+Esto no significa renunciar a los derechos ni abandonar los medios de rechazar la injusticia. Significa que reclamar el propio derecho no tiene por qué depender de mantener vivo el rencor en el corazón.
 
 ### 2. Adelantarse a lo penoso y sufrirlo antes de que llegue
 
@@ -81,9 +81,9 @@ Hay personas a quienes no les bastan las penalidades que la vida les presenta, s
 
 Una persona así vive hoy los miedos de mañana. En tiempos buenos imagina que los perderá, y antes de empezar una tarea ya se ve fracasando. Cuando por fin llega el futuro, ya ha gastado buena parte de sus fuerzas sufriendo lo que podía pasar.
 
-Grande es la diferencia entre prepararse para lo penoso y sufrirlo por adelantado: lo primero lo exige la sabiduría; lo segundo puede ser un desgaste del alma donde no hace falta.
+Grande es la diferencia entre prepararse para lo penoso y sufrirlo por adelantado: lo primero lo exige la sabiduría; lo segundo puede desgastar el alma sin necesidad.
 
-La verdadera *tawakkul* (confianza en Dios) libera a la persona de la ilusión de que debe controlar todos los desenlaces de sus asuntos. Hace lo que está a su alcance, recurre a los medios de que dispone y deja lo que escapa a su poder a Aquel, glorificado sea, a cuyo poder nada escapa.
+El verdadero *tawakkul* (confianza en Dios) libera a la persona de la ilusión de que debe controlar todos los desenlaces de sus asuntos. Hace lo que está a su alcance, recurre a los medios de que dispone y deja lo que escapa a su poder a Aquel, glorificado sea, a cuyo poder nada escapa.
 
 Dice Dios, ensalzado sea:
 
@@ -96,11 +96,11 @@ Parte de entender bien la vida es no permitir que los temores de lo que no ha oc
 
 Puede que una persona se vea afligida por un anhelo que se adueña de ella hasta casi ocultarle todo aquello con que Dios la ha agraciado.
 
-En su casa, está ocupada en otra casa que desea; entre los suyos, en lo que espera de su situación; en su trabajo, en un rango que no ha alcanzado; y, en medio de una provisión holgada, la inquieta una holgura que ha visto en otro.
+En su casa, está ocupada en otra casa que desea; entre los suyos, en cómo desearía que estuvieran; en su trabajo, en un rango que no ha alcanzado; y, en medio de una provisión holgada, la inquieta una holgura que ha visto en otro.
 
 No deja de aplazar su contento hasta alcanzar algún objetivo; y cuando lo alcanza, de él nace otro, hasta que pasan años de su vida mientras espera el momento en que empezará a disfrutar de ella.
 
-El Corán orienta a guardar la mirada de dejarse llevar hacia lo que otros tienen en sus manos. Dice Dios, glorificado sea:
+El Corán enseña a no dejar que la mirada se vaya tras lo que otros tienen en sus manos. Dice Dios, glorificado sea:
 
 ﴿وَلَا تَمُدَّنَّ عَيْنَيْكَ إِلَىٰ مَا مَتَّعْنَا بِهِ أَزْوَاجًا مِنْهُمْ زَهْرَةَ الْحَيَاةِ الدُّنْيَا لِنَفْتِنَهُمْ فِيهِ وَرِزْقُ رَبِّكَ خَيْرٌ وَأَبْقَىٰ﴾ [Ṭā Hā 20:131]
 *«No alargues tus ojos hacia aquello que hemos dado a disfrutar a algunos grupos de ellos, el esplendor de la vida de este mundo, para ponerlos a prueba con ello. La provisión de tu Señor es mejor y más duradera».*
@@ -124,7 +124,7 @@ Por eso dice Dios, ensalzado sea:
 ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ﴾ [al-Ḥujurāt 49:12]
 *«¡Oh, vosotros que creéis! Evitad gran parte de las sospechas; ciertamente, algunas sospechas son pecado».*
 
-Una forma elevada de la *tazkiya* es aprender a desprenderse del afán innecesario de interpretar la conducta ajena, y guardar para uno mismo, del esfuerzo que gasta en leer los corazones de los demás, lo que le ayude a reparar el suyo.
+Una forma elevada de la *tazkiya* es aprender a desprenderse del afán innecesario de interpretar la conducta ajena, y reservar parte del esfuerzo que gasta en leer los corazones ajenos para reparar el suyo.
 
 No todo silencio es frialdad, ni todo olvido es desatención, ni toda discrepancia es enemistad, ni toda falta en lo que se te debe es prueba de lo poco que se te aprecia.
 
@@ -141,19 +141,19 @@ La educación coránica libera los motivos de la bondad de esta dependencia:
 ﴿إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ اللَّهِ لَا نُرِيدُ مِنْكُمْ جَزَاءً وَلَا شُكُورًا﴾ [al-Insān 76:9]
 *«Os alimentamos solo por la faz de Dios; no queremos de vosotros recompensa ni agradecimiento».*
 
-Uno de los mayores frutos de la sinceridad en la vida interior de la persona es que le preserva el valor de su obra, por mucho que la gente difiera en apreciarla.
+Uno de los mayores frutos de la sinceridad en la vida interior de la persona es que conserva el valor de su obra, por mucho que varíe el aprecio que la gente le tenga.
 
 La ingratitud de nadie puede arrebatarte el valor del favor que hiciste buscando la faz de Dios, ni la falta de agradecimiento de la gente puede privarte de la recompensa por el bien que hiciste.
 
 ### 6. Dejar todas las puertas del alma abiertas a cuanto llega
 
-Ya no hace falta que la persona salga de su casa para recibir, de las noticias del mundo, de sus escenas de conflicto y de sus focos de agitación, lo que las generaciones pasadas no recibían en semanas y meses.
+Hoy, sin necesidad de salir de casa, una persona recibe de las noticias del mundo, de sus escenas de conflicto y de sus focos de agitación lo que las generaciones pasadas no recibían en semanas y meses.
 
 En una sola hora el alma recibe ahora imágenes de tragedias, toda clase de disputas, escenas de lujo, charlas ociosas y querellas que nada tienen que ver con ninguna de las responsabilidades de su dueño.
 
 Luego la persona se levanta de su asiento cargando preocupaciones, agitaciones y comparaciones que no llevaba cuando se sentó.
 
-No todo lo que los medios de una persona le permiten ver es algo que su alma deba abrirse a recibir.
+No todo lo que los medios a su alcance le permiten ver es algo a lo que deba abrir su alma.
 
 Dijo el Mensajero de Dios ﷺ:
 
@@ -168,7 +168,7 @@ Esto no significa que el creyente deba desentenderse de las preocupaciones de su
 
 ### 7. La acumulación de pecados y la desatención a sus efectos
 
-Hay, además, lo que enturbia el alma sin tener que ver con la relación de la persona con la gente, sino con su vínculo con Dios, glorificado sea.
+Hay, además, cosas que enturbian el alma y que no tienen que ver con la relación de la persona con la gente, sino con su vínculo con Dios, glorificado sea.
 
 El pecado puede terminar en su forma exterior mientras su efecto permanece en el corazón. Cuando los pecados se suceden y se acumulan, al alma le pesan las obras de obediencia que antes le resultaban ligeras, y responde menos a las ocasiones de guía que se le presentan.
 
@@ -212,7 +212,7 @@ Puede que uno pierda parte de sus bienes y añada a la pérdida de los bienes la
 
 Puede que reciba una ofensa de alguien y que, por su causa, esa ofensa pase a sus hijos, a su familia y a sus amigos, de modo que castiga a los más cercanos por lo que hicieron los más lejanos.
 
-Es de sensatez que la persona confine el efecto de lo adverso a su propio ámbito y no le permita extenderse al resto de su vida.
+Es sensato que la persona limite el efecto de lo adverso a su propio ámbito y no le permita extenderse al resto de su vida.
 
 Así, no deja que un desacuerdo en el trabajo enturbie su hogar, ni convierte una experiencia de fracaso en un veredicto definitivo sobre sus capacidades, ni toma la ingratitud de aquel a quien favoreció como pretexto para dejar de hacer el bien.
 
@@ -220,15 +220,15 @@ Porque parte de la sabiduría del creyente ante la prueba es no provocar, a caus
 
 ## También el alma tiene derecho a su cuidado
 
-La gente acostumbra reservar tiempos para el mantenimiento de las cosas que posee, a fin de que no se acumulen en ellas las causas del deterioro; pero pocos dan a su propia alma una parte regular de ese cuidado.
+La gente suele reservar tiempo para el mantenimiento de las cosas que posee, a fin de que no se acumulen en ellas las causas del deterioro; pero pocos dan a su propia alma una parte regular de ese cuidado.
 
 Puede que la persona siga con sus ocupaciones, pasando de una responsabilidad a otra y de un encuentro a otro, hasta perder la capacidad de escucharse, de reconocer lo que la afecta y de darse cuenta de lo que se ha acumulado en ella.
 
-De ahí la necesidad de remediar algo de esta carencia reavivando algunas prácticas de *tazkiya*, entre ellas:
+Por eso hace falta remediar en parte esta carencia recuperando algunas prácticas de *tazkiya*, entre ellas:
 
 1. Apartarse un rato para revisarse: que la persona mire las huellas que los acontecimientos han dejado en su alma y distinga lo que necesita atención de lo que es mejor dejar atrás. Bastan unos minutos antes de dormir para preguntarse: ¿qué cargué hoy que no merecía cargar?
 
-2. Renovar el arrepentimiento y pedir perdón: el alma acostumbrada a volver a Dios puede reparar mejor lo que los pecados y los descuidos le han hecho. Así, tiene cada día un momento fijo para pedir perdón a Dios que no abandona, y tras cada falta se arrepiente antes de que su efecto se asiente.
+2. Renovar el arrepentimiento y pedir perdón: el alma acostumbrada a volver a Dios puede reparar mejor lo que los pecados y los descuidos le han hecho. Así, se fija una porción regular (*wird*) de petición de perdón que no abandona, y tras cada falta se arrepiente antes de que su efecto se asiente.
 
 3. Educarse en la gratitud: recordar los dones de siempre que la costumbre ha ocultado, para que el don que falta no ocupe toda la mente hasta borrar los dones presentes. Por ejemplo, cada día puede contar tres dones que Dios le ha dado y darle gracias por cada uno, nombrándolo.
 
@@ -253,7 +253,7 @@ Dice Dios, glorificado sea:
 
 Hay en ello una noble indicación de que la dicha de la persona no depende solo de la belleza de lo que la rodea, sino también de la salud de lo que lleva en su pecho.
 
-Así pues, quien aspire a algo de la buena vida en este mundo, que tome para sí una parte de este sentido: que luche contra su alma para librarla de lo que le estropea el aprovechar el favor de Dios, y que repita a menudo la súplica que el Corán nos enseñó:
+Así pues, quien aspire a algo de la buena vida en este mundo, que tome para sí una parte de este sentido: que luche contra su alma para librarla de lo que le impide aprovechar el favor de Dios, y que repita a menudo la súplica que el Corán nos enseñó:
 
 ﴿رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ﴾ [al-Ḥašr 59:10]
 *«¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los que creen. ¡Señor nuestro! Tú eres Compasivo, Misericordioso».*
@@ -262,7 +262,7 @@ Si la persona no puede lograr que el curso de su vida quede libre de todo lo que
 
 ¡Cuánto necesitamos revisar de vez en cuando todo lo que llevamos en el alma! ¿Cuánto de ello nos ayuda a alcanzar nuestras metas? ¿Cuánto nos aparta de ellas? ¿Cuántos asuntos seguimos cargando cuando hace tiempo que dejó de hacernos falta cargarlos? ¿Y cuántos sentimientos, si nos libráramos de ellos, dejarían en nuestras almas espacio para lo que más lo merece: el amor a Dios, el amor a las criaturas, la conciencia de Sus dones y el deleite en la obediencia?
 
-Parte del buen cuidado que la persona tiene de su vida es guardarse de gastar en lo que no lo merece tanta parte de ella, y comprender que el corazón, destinado a ser lugar del conocimiento de Dios, de Su amor y de la intimidad con Él, es demasiado noble para convertirse en almacén de restos de disputas, amarguras de experiencias pasadas y vanidades de este mundo.
+Parte del buen cuidado que la persona tiene de su vida es no gastar tanta parte de ella en lo que no lo merece, y comprender que el corazón, destinado a ser lugar del conocimiento de Dios, de Su amor y de la intimidad con Él, es demasiado noble para convertirse en almacén de restos de disputas, amarguras de experiencias pasadas y vanidades de este mundo.
 
 Quizá una de las ayudas más completas para este propósito sea la súplica del Mensajero de Dios ﷺ:
 

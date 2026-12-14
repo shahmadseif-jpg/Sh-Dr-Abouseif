@@ -1,13 +1,13 @@
 ---
-title: "Key to Paradise 2"
+title: "Key to Paradise (2)"
 subtitle: "Knowledge is the first thing Paradise asks of us, and the first thing our children are owed"
 date: "2026-05-08"
 locale: "en"
 slug: "key-to-paradise-2"
 readingMinutes: 9
 ---
-> Occasion: Summary of a Jumuʿah khutbah delivered at Bayt Al-Karim on May 8, 2026.
-> Source: transcription of a recorded khutbah by Dr. Ahmed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=nHrMG1ItT3Y)
+> Occasion: Summary of a Jumuʿah khutbah delivered by Dr. Ahmed Mohamed Abouseif at Bayt Al-Karim Mosque, May 8, 2026.
+> Source: transcription of a recorded khutbah by Dr. Ahmed Mohamed Abouseif — [watch the original video on YouTube](https://www.youtube.com/watch?v=nHrMG1ItT3Y)
 
 All praise belongs to Allah. We praise Him, seek His help and His forgiveness, and ask Him to place īmān in our hearts and to keep it safe in our minds as well. I bear witness that there is no god but Allah, and that Muḥammad ﷺ is His final Messenger and Prophet.
 
@@ -26,7 +26,7 @@ This is why the very first word that reached the Prophet ﷺ at the start of his
 > ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾ [al-ʿAlaq 96:1]
 > "Read in the name of your Lord who created."
 
-We usually translate *iqraʾ* as "read," and that is correct as far as it goes. But think about what reading actually involves. You look at shapes and tell which letter each one is. You notice that one letter looks like another until you see its position. You hear whether a letter is sounded or silent. Behind the eyes, a mind is following step by step. Reading is a kind of conscious attention, and the word that came to the Prophet ﷺ asked for all of it.
+We usually take *iqraʾ* to mean "read," and that is correct as far as it goes. But think about what reading actually involves. You look at shapes and tell which letter each one is. You notice that one letter looks like another until you see its position. You hear whether a letter is sounded or silent. Behind the eyes, a mind is following step by step. Reading is a kind of conscious attention, and the word that came to the Prophet ﷺ asked for all of it.
 
 He did not read from a book, and yet he was the greatest of readers. What he read was the world around him. He read people: where each one came from, what moved him, and the best way to speak to him. On one occasion he answered a man in that man's own tribal manner of speech, which swaps one letter for another. Had he not understood the man's background and mindset, he could not have replied in that way.
 
@@ -41,9 +41,9 @@ From there Allah turns to the Prophet ﷺ with a second command:
 
 Knowledge first, then speech and action. How could it be otherwise? You cannot act well on something you have not understood.
 
-Our religion arranges this in levels. Some things everyone must know, because everyone is commanded to do them: no Muslim anywhere has an excuse to neglect the prayer. Other duties fall on you only when you reach them. A man with no wealth does not owe zakāh and need not study its details. Someone who is not yet able to go on Ḥajj is not yet required to master its rites. But the moment you step into any of these, learning becomes a must, with no alternative.
+Our religion arranges this in levels. Some things everyone must know, because everyone is commanded to do them: no Muslim anywhere has an excuse to neglect the prayer. Other duties fall on you only when you reach them. A man with no wealth does not owe zakāh and need not study its details. Someone who is not yet able to go on Ḥajj is not yet required to master its rites. But the moment you step into any of these, you must learn; there is no other way.
 
-Take marriage. Before you enter it, you should know its rulings. Marriage can be obligatory for one person, recommended for another, merely permitted, disliked, or even forbidden, depending on the person and his circumstances. A man who says to his wife, "You are divorced," and only afterwards comes to the shaykh to ask what follows from it, has done the thing in the wrong order. The shaykh sitting in his office did nothing; he only gives the ruling. The one who spoke the word should have learned before he spoke.
+Take marriage. Before you enter it, you should know its rulings. Marriage can be obligatory for one person, recommended for another, merely permitted, disliked, or even forbidden, depending on the person and his circumstances. A man who says to his wife, "You are divorced," and only afterwards comes to the sheikh to ask what follows from it, has done the thing in the wrong order. The sheikh sitting in his office did nothing; he only gives the ruling. The one who spoke the word should have learned before he spoke.
 
 The Prophet ﷺ dealt with people exactly this way. When they came with questions, he told one person to do a thing and another person to keep away from it entirely.
 
@@ -90,7 +90,7 @@ Paradise has its key, and nothing opens without it. If we stay ignorant, we lose
 
 You are free to decide what you will do with yourselves. What I am begging you for today is something else: bring your children to us.
 
-They are not at fault for what we do with our own lives, and they have no way to reach us unless you bring them. We have classes, a Qurʾān programme, lessons, a Q&A, and time that we have set aside for them. We do not need your money. We do not need anything from you except your children. I swear by Allah that you will be asked about them more than you will be asked about yourselves. If you want to protect what remains of your life, protect them.
+They are not at fault for what we do with our own lives, and they have no way to reach us unless you bring them. We have classes, a Qur'an programme, lessons, a Q&A, and time that we have set aside for them. We do not need your money. We do not need anything from you except your children. I swear by Allah that you will be asked about them more than you will be asked about yourselves. If you want to protect what remains of your life, protect them.
 
 Give them the chance to learn in the masjid who Allah is, why the Prophet ﷺ should be the role model of their lives, and what their actions will lead to in Paradise or in the Fire. Let them understand their dignity as Muslims and what awaits them if they keep to this road. Let them taste tranquility, and see that money is nothing, and that worldly rank is nothing.
 

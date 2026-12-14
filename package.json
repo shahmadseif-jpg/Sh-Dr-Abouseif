@@ -2,7 +2,7 @@
   "name": "dr-ahmed-abouseif",
   "version": "1.0.0",
   "private": true,
-  "description": "Official website for Dr. Ahmed Abouseif - Islamic Scholar and President of American Imams Academy",
+  "description": "Official website for Dr. Ahmed Mohamed Abouseif - Islamic Scholar and President of American Imams Academy",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

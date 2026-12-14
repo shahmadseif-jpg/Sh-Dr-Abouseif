@@ -9,131 +9,131 @@ episode: 5
 readingMinutes: 11
 ---
 
-*By Dr. Ahmed Mohamed Ali Abouseif, President of the American Imams Academy.*
+*By Dr. Ahmed Mohamed Abouseif, President of the American Imams Academy.*
 
 ### One Home, Two Worlds
 
-There is a secret known only to those who have lived it: that within the imam's home there are not one but two environments. One that people see; and another that no one sees but he and his family. His children are the sole bridge between the two worlds, crossing it twice a day — once when they walk out with their father to the mosque, and once when they return with him to the house.
+There is a secret known only to those who have lived it: the imam's home holds not one world but two. One is the world people see. The other is seen by no one but him and his family. His children are the only bridge between the two, and they cross it twice a day: once when they walk out with their father to the mosque, and once when they come back home with him.
 
-Not everything said here applies to every household. Doors differ, statures vary, and children's portions of ease and hardship are far from uniform. Yet the breath from which this wind blows is one and the same — and whoever finds himself in any of these images should know that he is not alone.
+Not everything said here applies to every household. Homes differ, standing differs, and children do not all receive the same share of ease and hardship. Yet the wind blows from the same source. Whoever finds himself in any of these pictures should know that he is not alone.
 
-Outside, they see another man. They watch him lead the people in prayer, ascend the pulpit until necks fall silent before him, sought out for the settling of disputes, consulted in the gravest matters, his head kissed in reverence, pointed out wherever he goes. They see a man of dignity, ready of answer, firm of heart, as though he stands above what afflicts ordinary human beings.
+Outside, they see one man. They watch him lead the people in prayer and climb the pulpit while the whole room falls silent. People seek him out to settle disputes and consult him on the gravest matters. They kiss his head out of reverence and point him out wherever he goes. His children see a man of dignity, quick to answer and steady of heart, as if he stood above what troubles ordinary people.
 
 Then they return home with him… and they see another man entirely.
 
-They see him as a tired human being who removes his turban — and with it removes a portion of his awe. They see him sometimes sleep before the night prayer from sheer exhaustion, and sometimes stay awake until dawn carrying the burdens of others. They see on him the marks of marital disagreements that visit every home. They see him laugh and grow angry, succeed and err, rejoice and grieve. They see him — and this is the hardest of what they see — sometimes fail at what ordinary people manage with ease.
+They see a tired human being who takes off his turban, and with it some of his awe. Sometimes they see him fall asleep before the night prayer from sheer exhaustion; at other times they see him stay awake until dawn carrying other people's burdens. They see on him the marks of the marital disagreements that visit every home. They see him laugh and get angry, succeed and make mistakes, rejoice and grieve. And, hardest of all, they sometimes see him fail at what ordinary people manage with ease.
 
-And this is none other than the way of the best who ever walked the earth ﷺ. ʿĀʾisha (may Allah be pleased with her) was asked: *What did he do in his house?* She replied: *"He was in service to his family; and when the time of prayer arrived, he would rise to the prayer."* A man in his home, an imam in his prayer-niche — a single step in distance between the two states, and an entire world of meaning. If this was the condition of the infallible one, what then of those below him?
+This is exactly the way of the best person who ever walked the earth ﷺ. ʿĀʾisha (may Allah be pleased with her) was asked: *What did he do in his house?* She replied: *"He was in service to his family; and when the time of prayer arrived, he would rise to the prayer."* A man in his home, an imam in his prayer niche: the two are a single step apart, yet a whole world apart in meaning. If this was the state of the one who was protected from sin, what then of those far below him?
 
-So which of the two images is their real father? And whom do they believe — the people who see half of him, or their own eyes that see the whole?
+So which of the two pictures is their real father? And whom should they believe: the people who see half of him, or their own eyes that see all of him?
 
 ### The Paradox of the "Impoverished Eminence"
 
-Among the most painful realities these children live is a silent paradox that few dare to voice: that the very father to whom people come with their needs — who urges charity and gives to the poor — sometimes finds himself in such straits that he has not enough in his hand to suffice his own home.
+One of the most painful things these children live with is a silent paradox that few dare to mention. The father to whom people bring their needs, who urges charity and gives to the poor, is sometimes so hard-pressed that he does not have enough to provide for his own home.
 
-They watch people assume he must be well-off given his standing, while they themselves know that money in their house is scarce, that dignity conceals poverty, and that reverence does not feed a child bread. They see their father give away the last of what he has, then return home to find his own children awaiting from him what he no longer possesses.
+They watch people assume that a man of his standing must be well-off. Yet they know that money is scarce at home, that dignity hides poverty, and that reverence does not put bread in a child's mouth. They see their father give away the last of what he has, then come home to children who are waiting for what he no longer has.
 
-This condition is no novelty in the houses of God's people. ʿĀʾisha (may Allah be pleased with her) used to say: *"Indeed, we — the family of Muhammad ﷺ — would let a month pass without kindling a fire; there was nothing but water and dates."* The house of the greatest imam who ever walked the earth, and this was its state! So the children of imams learn early that the "eminence" may be impoverished, that the "leader" may be exhausted, and that pulpits do not provision homes.
+This is nothing new in the houses of the people of Allah. ʿĀʾisha (may Allah be pleased with her) used to say: *"Indeed, we — the family of Muhammad ﷺ — would let a month pass without kindling a fire; there was nothing but water and dates."* That was the state of the house of the greatest imam who ever walked the earth! So the children of imams learn early that "eminence" may be poor, that a "leader" may be exhausted, and that pulpits do not put food on the table.
 
-This is a harsh lesson for children — yet later it forges men who understand the weight of a word, and who know that true standing is not measured by what lies in a pocket.
+It is a harsh lesson for children. Yet later it shapes men who understand the weight of a word and who know that true standing is not measured by what is in one's pocket.
 
 ### When the Home Carries the Burdens of All the People
 
-The imam's son does not merely live with his father; he lives alongside him the burdens of every person who comes to him. The father returns home laden with what stone itself could not bear: a wife who complained of her husband and whose pain pierced him; a deceased man whose funeral prayer he led, while the image of his bereaved family will not leave him; a sick person he visited, returning with a heart in pain; a quarrel between neighbors he tried to mend but could not; a wounding criticism from some people that he did not deserve.
+The imam's son does not just live with his father; he lives with him through the burdens of everyone who comes to him. The father comes home carrying what even stone could not bear: a wife who complained about her husband and whose pain pierced him; a dead man whose funeral prayer he led, and whose grieving family he cannot stop picturing; a sick person he visited, leaving with an aching heart; a quarrel between neighbors he tried and failed to settle; hurtful criticism from some people that he did not deserve.
 
-All of this enters the house with the father. It sits at the table. It spends the night beneath the roof. It seeps into the children's hearts without their knowing. And Allah spoke the truth: *"Indeed, We shall cast upon you a weighty word"* (al-Muzzammil 73:5). The burden of the people is but a single ember of that weighty word — the father carries it on his pulpit, while the members of his household help him bear it in secret, from where no one perceives.
+All of this enters the house with the father. It sits at the table. It spends the night beneath the roof. It seeps into the children's hearts without their knowing. And Allah spoke the truth: ﴿إِنَّا سَنُلْقِي عَلَيْكَ قَوْلًا ثَقِيلًا﴾ ("Indeed, We shall cast upon you a weighty word"). The burden of the people is only one spark of that weighty word. The father carries it on his pulpit, and his family help him carry it in secret, where no one sees.
 
-So these children grow up faster than their ages. They carry, while still small, what grown men do not. They learn to listen before they learn to speak, and they learn to swallow grief before they learn to give it voice.
+So these children grow up faster than their years. While still small, they carry what grown men do not. They learn to listen before they learn to speak, and they learn to swallow grief before they learn to give it voice.
 
 ### The Trial of Identity: When Your Name Is a Shadow
 
-Among the most intricate trials the imam's son lives is the feeling that he lives in his father's shadow rather than beside him. He scarcely meets a person before they hasten to say:
+One of the most complex trials the imam's son lives through is the feeling that he lives in his father's shadow rather than beside him. Hardly does he meet someone before they rush to say:
 *"You're the son of Sheikh So-and-so? Mā shāʾ Allāh!"*
 *"Surely you'll grow up to be just like your father!"*
 *"The imam's son… may Allah bless you!"*
 
-Phrases of admiration on their face — but settling into his depths as a silent, wounding message: *Your value is not in you… it is in your father.*
+On the surface these are words of admiration. But deep inside him they land as a silent, wounding message: *Your value is not in you… it is in your father.*
 
 A question grows within him that he dares not utter: *Do people love me because I am me, or because I am the imam's son? And will I remain, all my life, an appendage to someone else's name — even if that "someone" is the father I love?*
 
-He then finds himself between two roads, both bitter: either he imitates his father by compulsion even if he does not resemble him — losing himself to gain the approval of others; or he rebels completely to prove he is someone else — losing something of his father to gain himself. Between the two roads, the real self is misplaced, and the question hangs unresolved: *Who am I, when stripped of my father's name?*
+Then he finds himself between two roads, both bitter. Either he forces himself to imitate his father even though he is not like him, losing himself to win others' approval. Or he rebels completely to prove he is someone else, losing something of his father to find himself. Between the two roads his real self gets lost, and the question stays unanswered: *Who am I, when stripped of my father's name?*
 
-The truth is that Allah has fashioned every soul for its own affair, and the Truthful one ﷺ informed us: *"Each is made easy for that for which he was created."* The imam's son is not bound to be a copy of his father — but he is commanded to be a worthy version of himself. The prophets of Allah had progeny who walked their fathers' very road, and progeny who carved within righteousness a path different from their fathers'. The true heir is the one who inherits the meaning, not the form.
+The truth is that Allah made every soul for its own purpose, and the Truthful One ﷺ told us: *"Each is made easy for that for which he was created."* The imam's son does not have to be a copy of his father, but he is called to be a worthy version of himself. Some of the prophets' descendants walked the very road of their fathers, and others carved out a different path within righteousness. The true heir is the one who inherits the meaning, not the outward form.
 
 ### And the Daughters of Imams… A Doubled Trial
 
-All that has been said of the sons has a doubled effect upon the daughters. The imam's daughter lives beneath two lenses: an eye that watches her because she is a woman, and an eye that watches her because she is the sheikh's daughter. She is held to account for her laugh, her dress, her companions, even her smile to a distant relative. It is expected of her — by her very nature, not merely by upbringing — that she be a model of modesty and decorum, as if she were born already reciting, remembering, devoted.
+Everything said about the sons weighs twice as heavily on the daughters. The imam's daughter lives under two lenses: one eye watches her because she is a woman, and another because she is the sheikh's daughter. She is judged for her laugh, her clothes, her friends, even her smile at a distant relative. People expect her to be a model of modesty and good manners by her very nature, not merely by upbringing, as if she had been born already reciting, remembering Allah and devoted to worship.
 
-Within her own house she learns what no one else learns: to shield her father with her silence, to protect her mother with her discretion, and to smile at the women of the neighborhood after a long night of weeping. She has a right upon the community: the right to be treated fairly, before the right to be respected.
+In her own house she learns what no one else learns: to shield her father with her silence, to protect her mother with her discretion, and to smile at the neighborhood women after a long night of weeping. She has a right over the community: the right to be treated fairly, before the right to be respected.
 
 ### The Inheritance of Mistakes: When the Son Pays for What He Did Not Do
 
-Then comes another, bitterer trial: that the son inherits not only his father's standing but his disputes — and people's interpretations of his father.
+Then comes another, more bitter trial: the son inherits not only his father's standing but also his disputes, and the way people interpret his father.
 
-For the imam, however great his knowledge and piety, remains a human being who errs and is right. A view may come from him that he holds correct while others judge it mistaken. There may be those who lie in wait to attribute to him what is not in him. He may be criticized rightly at times and unjustly at others. And in all of this, the shrapnel reaches the children.
+However great his knowledge and piety, the imam is still a human being who is sometimes right and sometimes wrong. He may hold a view he believes is correct while others judge it mistaken. Some may lie in wait to pin on him things that are not true of him. He may be criticized fairly at times and unfairly at others. And in all of this, the shrapnel hits the children.
 
-The son is then taunted with his father in gatherings, alluded to in schools, jabbed at in marketplaces. He hears about a man he loves words that pierce his heart. And he is forced — while still tender in years — to defend his father in places where he should have been nothing more than an ordinary young man laughing with his peers.
+The son is taunted about his father at gatherings, hinted at in school and needled in the marketplace. He hears words about a man he loves that pierce his heart. And while still young, he is forced to defend his father in places where he should have been just an ordinary young man laughing with his friends.
 
-Allah has settled this matter with finality: *"No bearer of burdens shall bear the burden of another"* (al-Anʿām 6:164). Yet the customs of the marketplace and the gathering know nothing of this divine distinction! And so the son keeps carrying what he did not earn, called to answer for what he did not commit.
+Allah has settled this matter with finality: ﴿وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ﴾ ("No bearer of burdens shall bear the burden of another"). Yet the customs of the marketplace and the gathering know nothing of this divine distinction! So the son keeps carrying what he did not earn and answering for what he did not do.
 
-The cruelest part of the matter is that the son knows of his father what the detractors do not: he knows his mercy, his tears in prostration, his hidden charities, his sleepless concern for the people. He stands powerless between what he knows of his father and what people say of him. This is one of the deepest forms of solitude a human being can live.
+The cruelest part is that the son knows things about his father that the critics do not: his mercy, his tears in prostration, his hidden charity, his sleepless worry for the people. He stands helpless between what he knows of his father and what people say about him. This is one of the deepest kinds of loneliness a person can live.
 
 ### Among Peers: A Loneliness of Another Kind
 
-This solitude has another hidden face: the relationship between the imam's son and his peers. Children draw back from one they suspect to be a "watcher"; fathers warn their sons against playing in his presence — *"Don't play in front of him; his father will report to his father!"* — and teachers measure him by a scale different from his classmates': another's slip is overlooked, while his is held against him.
+This loneliness has another hidden side: the imam's son and his peers. Children keep away from someone they suspect of "watching" them. Fathers warn their sons not to play in front of him: *"Don't play in front of him; he'll tell his father!"* And teachers judge him by a different standard from his classmates: another boy's slip is overlooked, while his is held against him.
 
-So the imam's son loses one of the greatest of childhood's blessings: spontaneity. He lives a childhood with half a laugh, friendships with half a heart. And this — by any psychological measure — is among the heaviest burdens a soul can bear.
+So the imam's son loses one of childhood's greatest blessings: spontaneity. He lives a childhood of half-laughter and friendships of half a heart. Psychologically, this is one of the heaviest burdens a person can carry.
 
 ### When the Home Itself Becomes a Test
 
-The trial intensifies when the family itself passes through an internal crisis: a dispute between the parents, an enduring tension, or — in the hardest cases — a separation.
+The trial grows heavier when the family itself goes through a crisis: a dispute between the parents, lasting tension, or, in the hardest cases, a separation.
 
-Here the paradox reaches its peak. People see the imam as a symbol of stability and refer their disagreements to him so that he may reconcile between them, while the son sees, inside his own house, what no person would imagine. He lives a layered shock, and a painful question echoes within him: *How can one who mends others sometimes fail to mend his own home?*
+Here the paradox reaches its peak. People see the imam as a symbol of stability and bring him their disagreements so that he can reconcile them, while inside his own house the son sees what no one would imagine. He lives through shock upon shock, and a painful question echoes inside him: *How can one who mends others sometimes fail to mend his own home?*
 
-And yet, contemplating this, we find that such trial is no innovation in the houses of the righteous. Nūḥ (peace be upon him) was tested through his son; Lūṭ through his wife; Yaʿqūb through his sons; Ayyūb through his family and his wealth. This did not diminish their rank with Allah by a single degree — rather it raised them by stations. The doors of trial upon the houses of daʿwah are wider — and the doors of reward upon them are wider still.
+And yet, when we reflect on it, we find that such trials are nothing new in the houses of the righteous. Nūḥ (peace be upon him) was tested through his son; Lūṭ through his wife; Yaʿqūb through his sons; Ayyūb through his family and his wealth. None of this lowered their rank with Allah by a single degree; rather, it raised them higher. The doors of trial are wider for the houses of daʿwah (calling people to Allah), and the doors of reward are wider still.
 
-Then comes the cruelest part: the son — who bears no blame in the dispute of his parents — becomes, in society's reckoning, the inheritor of both their faults. He is reproached with his father before his mother, and with his mother before his father, and with both before the people. As if children had become — in the convention of some — a storehouse for the errors of fathers, and a field for the settling of scores.
+Then comes the cruelest part. The son, who bears no blame for his parents' dispute, becomes in society's eyes the heir of both their faults. He is blamed for his father in front of his mother, for his mother in front of his father, and for both in front of people. It is as if, for some people, children have become a storehouse for their parents' mistakes and a field for settling scores.
 
-In small communities this anguish is multiplied, for news travels swiftly, and the space of privacy contracts. The son lives between two walls: the pain of home from within, and the pressure of society from without.
+In small communities this pain is multiplied, because news travels fast and there is little room for privacy. The son lives between two walls: the pain of home from within, and the pressure of society from without.
 
 ### Behind All of This… A Mother Who Bears the Home
 
-The conversation about the imam's house is not complete without mention of the one who upholds its pillars from behind the curtain. The imam's wife lives the trial twice. Once by herself, when she carries her husband's absence on his children, and covers what he cannot give by her own presence — raising, teaching, shielding, enduring. And a second time, when she is commanded — by the custom of others — to keep her own trial silent: not to complain, not to grumble, not to ask anyone for what she rightfully deserves.
+No talk of the imam's house is complete without the one who holds it up from behind the curtain. The imam's wife lives the trial twice. First on her own account: she bears the weight of her husband's absence from his children and fills, with her own presence, what he cannot give, raising, teaching, shielding and enduring. Second, when other people's customs require her to keep her own trial silent: not to complain, not to grumble, not to ask anyone for what she rightly deserves.
 
-People see her as the sheikh's wife, and they assume in her what they assume in him — the perfection of the model. Women come to her with their questions; they look upon her home as if it were a garden of tranquility, while she knows — and dares not utter it — that a scratch in her household is like a scratch in any other, that exhaustion is exhaustion even when wrapped in the cloth of dignity.
+People see her as the sheikh's wife and expect from her what they expect from him: a perfect model. Women bring her their questions and look at her home as if it were a garden of calm. But she knows, and dares not say, that a scratch in her household is like a scratch in any other, and that exhaustion is still exhaustion even when wrapped in dignity.
 
-If granted success, she is — after Allah — the greatest reliever of the trial upon her children. She pours into their hearts a tenderness that softens the harshness of the equation, translates for them the humanity of their father through her mercy, and makes of the home a cradle, not an arena. But if the burden has exhausted her, the children's suffering is doubled: neither a father fully present, nor a mother spared from being worn down. This — in the decree of Allah — is another field of patience, and another scale of reward, which the community ought not to forget when it remembers its imam.
+If Allah grants her success, she is, after Allah, the one who most eases the trial for her children. She pours into their hearts a tenderness that softens the harshness of their situation. Through her mercy she explains their father's humanity to them, and she makes the home a cradle, not a battleground. But if the burden has worn her out, the children suffer twice over: their father is not fully present, and their mother is not spared exhaustion. By Allah's decree this is another field of patience and another measure of reward, which the community should not forget when it remembers its imam.
 
 ### The Face of Grace (1): A School Whose Doors Open to None Else
 
-Despite all that has preceded, the picture is not entirely bleak. These children — if they are patient and reflective — leave this experience with fruits no one else can pluck.
+Despite all of the above, the picture is not entirely bleak. If these children are patient and reflective, they come out of this experience with fruits no one else can pick.
 
-They leave having seen religion alive, not merely as words. They saw the tears of repentance, the mending of relations, the hidden charities, the carrying of a community's burdens. They saw their father at dawn — broken — and on the pulpit — dignified — and they understood that dignity is itself a fruit of brokenness, that elevation begins from the ground. This is a school whose doors open to no one outside its walls, and whose diplomas are granted only to those who lived in its house for years.
+They come out having seen religion alive, not just as words. They saw tears of repentance, broken ties mended, hidden charity, and the burdens of a community being carried. They saw their father broken before Allah at dawn and dignified on the pulpit, and they understood that dignity itself grows out of that brokenness, and that rising begins from the ground. This is a school that opens its doors to no one outside its walls, and grants its diplomas only to those who lived in its house for years.
 
 ### The Face of Grace (2): An Early Closeness to the Great Meanings
 
-The imam's child sits, from his earliest years, at the tables of the Qurʾān. He hears the exegesis of an āyah in the kitchen, the takhrīj of a ḥadīth on the threshold of the door, the fiqh of a contingency on the way to the mosque. He grows up with books around him, and the names of scholars on his tongue before others even know who they are. This is an environment for which others pay the price of years of study, while it is bestowed upon him along with his mother's milk.
+From his earliest years, the imam's child sits at the table of the Qurʾān. He hears the explanation of a verse in the kitchen, the sourcing (takhrīj) of a ḥadīth at the front door, and the fiqh (jurisprudence) of some situation on the way to the mosque. He grows up surrounded by books, with the names of scholars on his tongue before others even know who they are. Others pay for such an environment with years of study; he receives it with his mother's milk.
 
-He comes to know of the meanings of worship what leaves others at its surface. He knows the difference between a preacher addressing the people and one addressing himself before them. He knows that the dawn adhān is not a sound through a speaker, but a man's standing before his Lord before he wakes the sleeping.
+He comes to know depths of worship that others only touch on the surface. He knows the difference between a preacher who addresses the people and one who addresses himself before them. He knows that the dawn adhān (call to prayer) is not a sound from a loudspeaker, but a man standing before his Lord before he wakes those who sleep.
 
 ### The Face of Grace (3): A Character Absorbed Without Being Dictated
 
-Among the greatest of what the imam's son inherits: humility before those who deserve it, and dignified pride away from those who do not. He sees his father kiss the head of an upright commoner, and turn away from the praise of a man of authority. He sees generosity from a narrow hand, preference of others in a moment of need, patient endurance of harm from one who, by every measure, deserved to be answered. These are virtues that may be taught from books — but what is learned through living can never be matched by any book.
+Among the greatest things the imam's son inherits are humility toward those who deserve it and dignified reserve toward those who do not. He sees his father kiss the head of an upright ordinary man and turn away from the praise of a man in power. He sees generosity from someone with little, putting others first in a time of need, and patient endurance of harm from someone who deserved a reply. These virtues can be taught from books, but no book can match what is learned by living it.
 
-Allah has made imamate the fruit of patience: *"And We appointed from among them leaders, guiding by Our command, when they were patient"* (al-Sajdah 32:24). Whoever was patient alongside his imam-father is the foremost among people to inherit his station one day — *if* he too is patient.
+Allah made leadership (imamate) the fruit of patience, saying: ﴿وَجَعَلْنَا مِنْهُمْ أَئِمَّةً يَهْدُونَ بِأَمْرِنَا لَمَّا صَبَرُوا﴾ ("And We appointed from among them leaders, guiding by Our command, when they were patient"). Whoever was patient alongside his imam father is the most likely of all people to inherit his station one day, *if* he too is patient.
 
-The trial, when read aright, turns into a grace of a deeper kind: a harsh upbringing, but an honest one — fashioning men and women who know life as it truly is, and who know the weight of a word because they have seen what one costs.
+Read rightly, the trial becomes a deeper kind of grace: a harsh upbringing, but an honest one. It shapes men and women who know life as it truly is, and who know the weight of a word because they have seen what a word can cost.
 
 ### A Final Word: To Society — and to the Children Themselves
 
-As for you, sons and daughters of the imams: hear it plainly before I lay down my pen. You are not shadows; you are an origin standing on its own. Your father's name is an honor, not a shackle; his legacy is a gift, not a sentence. Be yourselves within the expanse of what he bequeathed to you, and do not strive to be a copy of anyone — even if that "anyone" is the father whom you love.
+As for you, sons and daughters of imams: hear it plainly before I put down my pen. You are not shadows; each of you stands on your own. Your father's name is an honor, not a shackle; his legacy is a gift, not a sentence. Be yourselves within the wide space of what he left you, and do not try to be a copy of anyone, even if that "anyone" is the father you love.
 
-Know that the trial cannot be read rightly except from both its angles together. Make of your homes a school, not a prison; make of people's pressure a mirror through which you discover yourselves, not a fate that writes you. Do not be ashamed to choose a path other than your father's, so long as it lies within the bounds of righteousness. How many a son of an imam took up medicine, teaching, craftsmanship, or writing — and carried his father's legacy in his own way, becoming a support to his family and a benefit to his community without ever ascending the pulpit. Imamate is an inheritance of meaning, not of form. Whoever is true in that inheritance, his father bears witness to his success — even if he never wore the turban.
+Know that the trial can only be read rightly from both sides at once. Make your homes a school, not a prison. Make people's pressure a mirror in which you discover yourselves, not a fate that writes your story. Do not be ashamed to choose a path other than your father's, as long as it lies within the bounds of righteousness. Many a son of an imam took up medicine, teaching, a craft or writing, and carried his father's legacy in his own way. He became a support to his family and a benefit to his community without ever climbing the pulpit. Imamate is an inheritance of meaning, not of form. Whoever is true to that inheritance, his father bears witness to his success, even if he never wore the turban.
 
-And if people wound you, remember that the best of creation ﷺ was wounded by the closest of people to him, then was delivered and exalted — and you are more deserving of being delivered.
+And if people hurt you, remember that the best of creation ﷺ was hurt by those closest to him, yet he came through and rose above it. You have all the more reason to come through.
 
-As for society, it needs to recognize that the imam is not a project of sanctification — he is a human being carrying a message. That he preaches mercy does not mean he will not grow angry. That he mends relations between people does not mean his own life is free of complication. That he is a caller to Allah does not mean his house has no need of prayer, of patience, of containment.
+As for society, it needs to recognize that the imam is not someone to be made holy; he is a human being carrying a message. Preaching mercy does not mean he never gets angry. Mending relations between people does not mean his own life is free of complications. Calling others to Allah does not mean his own house has no need of supplication, patience and care.
 
-Perhaps among the greatest injustices done to imams and their children is this: that they are asked to live above the level of human beings, and then held accountable when they descend to the level they were always at. When people forget the imam's humanity, his children are the first to pay the price… and the first to deserve to be vindicated.
+Perhaps one of the greatest injustices done to imams and their children is this: they are asked to live above the level of human beings, and then blamed when they come down to the level they were always at. When people forget the imam's humanity, his children are the first to pay the price… and the first to deserve to be vindicated.
 
-O Allah, as You entrusted our imams with Your trust, preserve their offspring, and make them a comfort to the eyes of their fathers and mothers. Make them — they and their fathers — a comfort to the eyes of Your community. *"Our Lord, grant us comfort of the eyes from our wives and our offspring, and make us a leader for the righteous"* (al-Furqān 25:74).
+O Allah, as You entrusted our imams with Your trust, protect their children, and make them a comfort to the eyes of their fathers and mothers. Make them and their fathers a comfort to the eyes of Your community. ﴿رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا﴾ ("Our Lord, grant us comfort of the eyes from our spouses and our offspring, and make us a leader for the righteous").

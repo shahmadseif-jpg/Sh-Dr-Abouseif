@@ -7,9 +7,9 @@ slug: "fajr-zakat-al-fitr-guidance"
 readingMinutes: 4
 ---
 > Occasion: Transcript of a Fajr khatira delivered on March 11, 2026  
-> Source: Transcript of a recorded khatira by Dr. Ahmed Abou Seif, [watch the original video on YouTube](https://www.youtube.com/watch?v=rv2DPPzSy8M)
+> Source: Transcript of a recorded khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=rv2DPPzSy8M)
 
-A lot of questions are coming to us about Zakat al-Fitr. The foundation is the hadith in which the Companion said that the Prophet Muhammad ﷺ imposed it upon us as a binding obligation. That means we have no choice whether to give it or not. Some scholars said it is a sunnah, and some said it is not just a sunnah, but we go with the majority, who hold it obligatory.
+A lot of questions are coming to us about Zakat al-Fitr. The foundation is the hadith in which the Companion said that the Prophet Muhammad ﷺ imposed it upon us as a binding obligation. That means we have no choice whether to give it or not. Some scholars said it is a sunnah, and some said it is more than a sunnah, but we follow the majority, who hold that it is obligatory.
 
 ### How much?
 
@@ -25,7 +25,7 @@ At the end of the day, any lack in the community is a responsibility of the whol
 
 ### Give it as soon as you can
 
-The third thing: give it as soon as you can, because it is better for you. The people are already waiting for it. Everybody is making his calculation, expecting to receive a certain amount to cover this and that.
+The third thing: give it as soon as you can, because it is better for you. The people are already waiting for it. Each of them has done his sums, expecting a certain amount to cover this and that.
 
 ### Trust in Allah
 

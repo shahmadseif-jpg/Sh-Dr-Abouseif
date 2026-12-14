@@ -7,7 +7,7 @@ slug: "hawameem-5-ghafir-musa-and-the-book"
 readingMinutes: 1
 ---
 > Occasion: Transcription of a khatira delivered on 26 February 2026   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Unp2LWXusTY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=Unp2LWXusTY)
 
 ### Ghāfir and the Believer from the House of Pharaoh
 
@@ -15,11 +15,11 @@ In this khatira Dr. Ahmed continues his reflections on Sūrat Ghāfir and Sūrat
 
 ### Moses, peace be upon him, the Guidance and the Book
 
-Then he pauses at the words of the Glorified: ﴿وَلَقَدْ آتَيْنَا مُوسَى الْهُدَىٰ وَأَوْرَثْنَا بَنِي إِسْرَائِيلَ الْكِتَابَ﴾ (“And We certainly gave Moses the guidance and caused the Children of Israel to inherit the Book”). The guidance given to Moses, peace be upon him, is the Torah, and the Book that the Children of Israel were made to inherit is the book of the Torah. This is followed by the words of the Exalted: ﴿هُدًى وَذِكْرَىٰ لِأُولِي الْأَلْبَابِ﴾ (“as guidance and a reminder for those of understanding”), and “al-albāb” means the enlightened minds.[^2]
+Then he pauses at the words of the Glorified One: ﴿وَلَقَدْ آتَيْنَا مُوسَى الْهُدَىٰ وَأَوْرَثْنَا بَنِي إِسْرَائِيلَ الْكِتَابَ﴾ (“And We certainly gave Moses the guidance and caused the Children of Israel to inherit the Book”). The guidance given to Moses, peace be upon him, is the Torah, and the Book that the Children of Israel were made to inherit is the book of the Torah. This is followed by the words of the Exalted: ﴿هُدًى وَذِكْرَىٰ لِأُولِي الْأَلْبَابِ﴾ (“as guidance and a reminder for those of understanding”), and “al-albāb” (understanding) means enlightened minds.[^2]
 
 ### The Nations’ Denial of Their Messengers
 
-Then he moves on to the denial of their messengers by the earlier nations in Ghāfir: ﴿كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَالْأَحْزَابُ مِن بَعْدِهِمْ وَهَمَّتْ كُلُّ أُمَّةٍ بِرَسُولِهِمْ لِيَأْخُذُوهُ﴾ (“The people of Noah denied before them, and the factions after them, and every nation intended to seize its messenger”).[^3]
+Then he moves on to how the earlier nations denied their messengers, in Ghāfir: ﴿كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَالْأَحْزَابُ مِن بَعْدِهِمْ وَهَمَّتْ كُلُّ أُمَّةٍ بِرَسُولِهِمْ لِيَأْخُذُوهُ﴾ (“The people of Noah denied before them, and the factions after them, and every nation intended to seize its messenger”).[^3]
 
 ### The Blind and the Seeing
 
@@ -31,7 +31,7 @@ And in Fuṣṣilat he pauses at the words of those who turn away: ﴿وَقَا
 
 ### Travelling through the Earth and the Fates of the Nations
 
-Then he mentions the words of the Glorified: ﴿أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ كَانُوا أَكْثَرَ مِنْهُمْ وَأَشَدَّ قُوَّةً وَآثَارًا فِي الْأَرْضِ﴾ (“Have they not travelled through the earth and seen how was the end of those before them? They were more numerous than them and greater in strength and in impact on the earth”), and with it he recalls what came in Sūrat al-Qamar of the destruction of ʿĀd by the furious wind, of Thamūd by the blast ﴿فَكَانُوا كَهَشِيمِ﴾ (“and they became like the dry twigs”), and of the people of Lot by the stone-storm, except the family of Lot, whom Allah saved before dawn.[^6]
+Then he mentions the words of the Glorified One: ﴿أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ كَانُوا أَكْثَرَ مِنْهُمْ وَأَشَدَّ قُوَّةً وَآثَارًا فِي الْأَرْضِ﴾ (“Have they not travelled through the earth and seen how was the end of those before them? They were more numerous than them and greater in strength and in impact on the earth”), and with it he recalls what Sūrat al-Qamar tells of the destruction of ʿĀd by the furious wind, of Thamūd by the blast ﴿فَكَانُوا كَهَشِيمِ﴾ (“and they became like the dry twigs”), and of the people of Lot by the stone-storm, except the family of Lot, whom Allah saved before dawn.[^6]
 
 ---
 [^1]: Editor's documentation: Ghāfir 51; the completion of «ويوم يقوم الأش» is ﴿الْأَشْهَادُ﴾. The story of the believer from the House of Pharaoh is attributed to Ghāfir 28 and what follows.

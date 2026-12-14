@@ -6,10 +6,10 @@ locale: "en"
 slug: "objectives-of-islamic-law-6-protecting-wealth"
 readingMinutes: 9
 ---
-> Occasion: transcript of an Isha khatira delivered on July 29, 2026  
-> Source: transcript of a video khatira by Dr. Ahmed AbouSeif, [watch the original video on YouTube](https://www.youtube.com/watch?v=fNLUqjLfQSA)
+> Occasion: transcript of an Isha khatira delivered by Dr. Ahmed Mohamed Abouseif on July 29, 2026  
+> Source: transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=fNLUqjLfQSA)
 
-This is the sixth session in our series on the objectives of Islamic law, and the time is flying. We have spoken about the introduction and the reasons behind it, and now we come to one of the objectives: the protection of wealth.
+This is the sixth session in our series on the objectives of Islamic law, and time is flying. We have spoken about the introduction and the reasons behind it, and now we come to one of the objectives: the protection of wealth.
 
 ### Wealth is part of life
 
@@ -31,21 +31,21 @@ The companions said that the Prophet ﷺ was at his most generous in Ramadan, mo
 
 The same is true of the companions. They often seemed poor because whatever they had, they gave. They gave and they gave, and at the end of the day nothing was left in their hands. That does not mean they never earned large sums over their days and months. When we describe the Prophet's ﷺ situation, we quote the report that they would go months without lighting a fire, living on dates and milk. Hearing that, people conclude that the Prophet ﷺ had nothing. That makes no sense. He had wealth, and his hand was always giving.
 
-And whenever a need arose, what did he do? He sat and asked the companions who would help. It was a real appeal for giving, ﷺ. He would ask who was going to do such-and-such, and a hand would go up: "I am here for that, do not worry about anything." Abu Bakr used to come with the whole of what he owned. Hearing that, we should learn the importance of money, and then the importance of giving it.
+And whenever a need arose, what did he do? He sat and asked the companions who would help. It was a real call to give, ﷺ. He would ask who was going to do such-and-such, and a hand would go up: "I am here for that, do not worry about anything." Abu Bakr used to come with everything he owned. When we hear that, we should learn how important money is, and then how important it is to give it.
 
 ### Protecting wealth begins with work
 
-When we say that one of the purposes of the Sharia is to protect wealth, part of it is that Allah commands us to work. Why? To earn, and to come home with food to feed our families, so that we are not a burden on others. You are not here to beg people: "Please give me food tonight, I have nothing." Allah has asked us to move. As we mentioned before, Allah tells us in the Quran that you will never find a creature without its provision.[^1] But where does that provision lie? In Allah's hands. You must go out, walk, find it, and return with it.
+When we say that one of the purposes of the Sharia is to protect wealth, part of it is that Allah commands us to work. Why? To earn, and to come home with food to feed our families, so that we are not a burden on others. You are not here to beg people: "Please give me food tonight, I have nothing." Allah has asked us to move. As we mentioned before, Allah tells us in the Qur'an that you will never find a creature without its provision.[^1] But where does that provision lie? In Allah's hands. You must go out, walk, find it, and return with it.
 
-And if I cannot do that, there is another verse I can turn to: Allah is the One who feeds. Someone may say, "What about my retirement? What will I do then? I will not be able to earn. I am scared. I want my 401(k), I want this goal and that goal." Be calm. And tomorrow? Tomorrow is in Allah's hands.
+And if I cannot do that, there is another verse to turn to: Allah is the One who feeds. Someone may say, "What about my retirement? What will I do then? I will not be able to earn. I am scared. I want my 401(k), I want this goal and that goal." Be calm. And tomorrow? Tomorrow is in Allah's hands.
 
 ### A story of tomorrow's provision
 
-I told you a short story before, Subhan Allah. A young couple, newly married, had just come back from their honeymoon and were looking for an apartment. They tried and tried, and in the end someone told them, "I have a place, you can go and ask." They went, signed the contract, and moved in. They were still setting up from scratch, and they needed some small thing, maybe salt, I do not recall exactly. The husband asked his wife, young and fresh as they were, to knock on the neighbour's door and see whether he had some.
+I told you a short story before, Subhan Allah. A young couple, newly married, had just come back from their honeymoon and were looking for an apartment. They tried and tried, and in the end someone told them, "I have a place, you can go and ask." They went, signed the contract, and moved in. They were still setting up from scratch, and they needed some small thing, maybe salt, I do not recall exactly. The husband asked his wife (they were both so young) to knock on the neighbour's door and see whether he had some.
 
 She went and knocked. From somewhere inside she heard a faint, humble voice: "Come in." She opened the door to a room, and there was an old man. "Grandfather, how are you? Why are you here alone?" He told her that his son and daughter had left him and he had been trying to call them, but nobody answered. They had simply vanished. He was alone.
 
-If you had come a month earlier, you would have found his treasure in his son and his daughter. We invest in our children, do we not? I spend everything I have to give my child a chance at this college and that training and that course of study. We invest in our children, and then suddenly we find our treasure gone.
+Had you come a month earlier, you would have found his treasure: his son and his daughter. We invest in our children, do we not? I spend everything I have to give my child a chance at this college and that training and that course of study. We invest in our children, and then suddenly we find our treasure gone.
 
 The young woman called her husband, and he came. Look at the man, they said, what a lovely face, mashallah! They joked with him, they took him in, and they cared for him from that day to the last moment of his life. Where did those two come from? Why did they not find an apartment in some other place? Because Allah made them a provision for this man.
 

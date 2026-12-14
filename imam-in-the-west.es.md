@@ -1,118 +1,118 @@
 # El imam en Occidente
-## De la imamía de la oración a la imamía de la comunidad
-### El primer episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder»
+## De dirigir la oración a dirigir la comunidad
+### Primer episodio de la serie «El imam en Occidente — una escuela para forjar al líder»
 
 ---
 
-*Por el Dr. Ahmed Mohamed Ali Abouseif, presidente de la American Imams Academy (Academia Americana de Imames).*
+*Por el Dr. Ahmed Mohamed Abouseif, presidente de la Academia Americana de Imames (American Imams Academy).*
 
-### Apertura: cuando el imam sale del oratorio
+### Introducción: cuando el imam sale del mihrab
 
-En una pequeña mezquita en las afueras de una ciudad americana, el imam terminó la oración del alba. Y mientras pliega su alfombra, se le acercó un joven de veinte años que pide un encuentro urgente antes de marcharse a su trabajo. Luego lo siguió una madre que pregunta por una escuela islámica para sus hijos a la que no halla alternativa. Luego un policía que indaga sobre los detalles de un funeral musulmán. Luego un anciano que ronda en torno al tema del divorcio de su hija sin atreverse a mencionarlo. Luego una llamada telefónica de un responsable de la escuela pública que pide aclaración sobre el ayuno de unas niñas musulmanas en Ramadán.
+En una pequeña mezquita de las afueras de una ciudad estadounidense, el imam acaba de terminar la oración del alba (*fajr*). Mientras recoge su alfombra de oración, se le acerca un joven de veintitantos años que le pide una reunión urgente antes de irse al trabajo. Después lo alcanza una madre que pregunta por una escuela islámica para sus hijos, porque no encuentra otra opción. Luego, un policía que pregunta por los detalles de un funeral musulmán. Luego, un anciano que da vueltas al tema del divorcio de su hija sin atreverse a mencionarlo. Y luego, una llamada de un responsable de la escuela pública que quiere aclarar el ayuno de unas alumnas musulmanas en Ramadán.
 
-Todo esto antes de que salga el sol del todo. Y todo esto antes de que el imam abra su teléfono y halle tres mensajes de familias en disputa, un dictamen urgente de un médico musulmán sobre una decisión médica difícil, y una invitación a participar en un encuentro interreligioso publicada en el correo hace una semana.
+Todo esto antes de que el sol haya salido del todo. Y antes de que el imam abra su teléfono y encuentre tres mensajes de familias enfrentadas, una consulta urgente (*fatwa*) de un médico musulmán sobre una decisión médica difícil y una invitación, enviada por correo hace una semana, para participar en un encuentro interreligioso.
 
-Esta no es una escena excepcional. **Esta es la cotidianidad del imam en Occidente.** Y plantea una pregunta esencial que los libros de jurisprudencia clásicos solos ya no bastan para responder: **¿qué significa ser un imam en una sociedad que carece de instituciones especializadas, de modo que se dirige a la mezquita con todas sus necesidades religiosas, sociales, psicológicas y legales a la vez?**
-
----
-
-### Primero: el enraizamiento jurídico — la imamía en la balanza
-
-En la lengua, «el imam» es aquel que es seguido, derivado de «umm» (el origen/la matriz), y es lo que se pretende y se sigue. Y en la legislación, la imamía es de dos grandes tipos por consenso de la gente de la jurisprudencia política islámica:
-
-**La imamía mayor** — que es el califato general y el liderazgo de la comunidad en sus asuntos religiosos y mundanos. La definió el imam al-Māwardī como «**establecida para la sucesión de la profecía en la custodia de la religión y la gestión del mundo**»[^1], y sobre ella se edifica toda la jurisprudencia de la política legislada.
-
-**La imamía menor** — que es la imamía de la gente en la oración, sus méritos están establecidos por los textos, y de ellos Su dicho (la paz sea con él): «**Dirige al pueblo el mejor de ellos en la recitación del Libro de Dios**»[^2].
-
-Pero entre la mayor y la menor hay un tercer rango que el patrimonio conoce y apenas nombra; es **«la imamía de la gente en sus asuntos generales»**: en la judicatura, el dictamen, la reconciliación entre la gente, y la gestión del asunto de la comunidad musulmana. La abordó el imam al-Ŷuwaynī en su libro **«El socorro de las naciones en la confusión de las tinieblas»**, cuando concibió la caída de la imamía mayor y el paso de sus cargas a los sabios cualificados que llenan el vacío según la capacidad[^3]. Y el Shayj del Islam Ibn Taymiyya afirmaba que «**la tutela del asunto de la gente es de los más grandes deberes de la religión, más aún, no hay establecimiento para la religión sino con ella**»[^4], y que la imamía considerada en la legislación es la que reúne entre la imamía en la oración y la imamía en el asunto general, no hay separación entre ambas en el origen.
-
-Pues la imamía —en la balanza legislada— es una función mayor que se ordena en un solo tejido: comienza del oratorio, y se extiende a la sociedad entera.
+No es una escena excepcional. **Es el día a día del imam en Occidente.** Y plantea una pregunta de fondo que los libros clásicos de jurisprudencia (*fiqh*) ya no bastan, por sí solos, para responder: **¿qué significa ser imam en una sociedad que carece de instituciones especializadas y que, por eso, acude a la mezquita con todas sus necesidades religiosas, sociales, psicológicas y legales a la vez?**
 
 ---
 
-### Segundo: la transformación histórica — ¿cómo se separaron las dos imamías?
+### Primero: el fundamento jurídico — el imamato en la balanza
 
-La imamía permaneció en el primer islam reuniendo estas dos dimensiones: el califa dirige a la gente en la oración y establece la justicia en los asuntos, el juez predica el viernes y zanja las disputas, y el imam de la mezquita puede ser muftí, educador y reformador entre la gente.
+En la lengua árabe, «imam» es aquel a quien se sigue. La palabra deriva de *amm*: aquello hacia lo que uno se dirige y que sigue. En la sharía, el imamato (el liderazgo) se divide en dos grandes clases, por consenso de los juristas de la política islámica:
 
-Y en las épocas posteriores, con la formación del Estado moderno en el siglo XIX, ocurrió una **separación institucional** entre las dos imamías: el Estado asumió los asuntos de la ley, la judicatura y la administración, y el imam se replegó a la mezquita, y su función se volvió el rito de la oración y lo que le sigue de sermón y recuerdo. Este modelo fue correcto en los países islámicos porque el Estado es el que asume lo que no es la oración.
+**El imamato mayor** es el califato general: la dirección de la comunidad musulmana (*umma*) en sus asuntos religiosos y mundanos. El imam al-Māwardī lo definió como «**instituido para suceder a la profecía en la custodia de la religión y el gobierno de los asuntos del mundo**»[^1]. Sobre él se levanta toda la jurisprudencia de la política conforme a la sharía (*al-siyāsa al-sharʿiyya*).
 
-Luego vino la generación de los emigrantes a Occidente, y he aquí que están en sociedades **en las que el Estado no asume los asuntos religiosos y sociales de los musulmanes**: ninguna judicatura familiar islámica, ninguna administración de legados, ninguna documentación de matrimonio, ningún dictamen oficial. ¿Quién llena, pues, este vacío? Se dirigió la gente a la mezquita, y al imam, **pidiéndole lo que no se le pedía durante los dos siglos pasados**.
+**El imamato menor** es dirigir a la gente en la oración. Sus méritos están probados por los textos, entre ellos este dicho del Profeta ﷺ: «**Que dirija a la gente [en la oración] quien mejor recite el Libro de Dios**»[^2].
 
-Y así impuso la realidad al imam de Occidente **la reunión de nuevo de las dos imamías** como obra, no como teorización. Ya no le es posible contentarse con la imamía de la oración; se volvió obligado —quiera o no— a la imamía de la comunidad.
+Pero entre el mayor y el menor hay un tercer grado que la tradición conoce, aunque casi nunca le da nombre: **«el liderazgo de la gente en sus asuntos públicos»**, es decir, en la judicatura, la emisión de fatwas, la reconciliación entre las personas y la gestión de los asuntos de la comunidad musulmana. De él se ocupó el imam al-Juwaynī en su libro **«El auxilio de las naciones cuando las envuelven las tinieblas»** (*Ghiyāth al-umam fī iltiyāth al-ẓulam*), al imaginar la caída del imamato mayor y el paso de sus cargas a los sabios cualificados, que cubren el vacío en la medida de lo posible[^3]. Y el Shaykh al-Islam Ibn Taymiyya afirmaba que «**gobernar los asuntos de la gente es uno de los mayores deberes de la religión; es más, la religión no puede sostenerse sin ello**»[^4], y que el imamato válido según la sharía es el que une la dirección de la oración y la dirección de los asuntos públicos, sin que en su origen haya separación entre ambas.
+
+Así pues, en la balanza de la sharía, el imamato es una gran función de una sola pieza: empieza en el mihrab (el nicho de la mezquita desde donde se dirige la oración) y se extiende a toda la sociedad.
+
+---
+
+### Segundo: el giro histórico — ¿cómo se separaron los dos imamatos?
+
+En los primeros tiempos del islam, el imamato reunía estas dos dimensiones. El califa dirigía la oración y hacía justicia en los asuntos públicos; el juez pronunciaba el sermón del viernes y resolvía los litigios; y el imam de la mezquita podía ser a la vez muftí, educador y mediador entre la gente.
+
+En épocas posteriores, con la formación del Estado moderno en el siglo XIX, se produjo una **separación institucional** entre los dos imamatos. El Estado asumió la ley, la judicatura y la administración, y el imam se replegó a la mezquita. Su función se redujo al rito de la oración y lo que la acompaña: el sermón y el recuerdo de Dios (*dhikr*). Este modelo funcionó en los países musulmanes porque era el Estado quien se ocupaba de todo lo demás.
+
+Después llegó la generación de los emigrantes a Occidente, que se encontró en sociedades donde **el Estado no se ocupa de los asuntos religiosos y sociales de los musulmanes**: no hay tribunales islámicos de familia, ni administración de fundaciones piadosas (*awqāf*), ni registro de matrimonios, ni una autoridad oficial que emita fatwas. ¿Quién cubre ese vacío? La gente acudió a la mezquita y al imam, **pidiéndole lo que no se le había pedido en los dos últimos siglos**.
+
+De este modo, la realidad obligó al imam en Occidente a **volver a unir los dos imamatos**, en la práctica y no en la teoría. Ya no puede limitarse a dirigir la oración: quiera o no, está obligado a dirigir la comunidad.
 
 ---
 
 ### Tercero: la realidad práctica — siete círculos en un solo día
 
-De una experiencia de campo que se extiende en grandes centros islámicos —de la mezquita de Saʿd en Toledo (2006), al Centro Islámico de Toledo (2011–2016), al Centro Islámico de Mesquite, Texas (2016–2021), a la mezquita de la Academia de los Imanes (desde 2021)— se pueden resumir las funciones reales del imam de Occidente hoy en **siete círculos entrelazados**:
+A partir de una experiencia de campo en grandes centros islámicos —la mezquita Saad de Toledo (2006), el Centro Islámico de Toledo (2011–2016), el Centro Islámico de Mesquite, Texas (2016–2021) y la mezquita de la Academia Americana de Imames (desde 2021)—, las funciones reales del imam en Occidente hoy pueden resumirse en **siete círculos entrelazados**:
 
-**1) El círculo ritual** — la imamía de las cinco oraciones y el viernes, la pronunciación del sermón semanal, la recitación del Corán y su enseñanza, la oración del funeral y la despedida de los muertos.
+**1) El círculo ritual**: dirigir las cinco oraciones y la del viernes, pronunciar el sermón semanal, recitar y enseñar el Corán, y celebrar la oración fúnebre y despedir a los difuntos.
 
-**2) El círculo del dictamen** — la respuesta a las preguntas de las adoraciones diarias y las transacciones modernas (bancos, préstamos, hipoteca, seguros, medicina, trabajo con empresas de actividades mixtas), y el examen de cuestiones jurídicas que no hallan una referencia local.
+**2) El círculo de las fatwas**: responder a preguntas sobre los actos de culto diarios y las transacciones modernas (bancos, préstamos, hipotecas, seguros, medicina, trabajo en empresas con actividades mixtas) y estudiar cuestiones jurídicas para las que no hay una referencia local.
 
-**3) El círculo familiar** — el contrato de matrimonio y su documentación legislada y legal, la consultoría prematrimonial, la reconciliación entre los cónyuges, la mediación en las disputas familiares ampliadas, la realización del divorcio legislado conforme a los procedimientos civiles americanos sincronizados.
+**3) El círculo familiar**: celebrar el contrato de matrimonio y registrarlo conforme a la sharía y a la ley, orientar a las parejas antes de casarse, reconciliar a los cónyuges, mediar en conflictos de la familia extensa y tramitar el divorcio conforme a la sharía en paralelo con los procedimientos civiles estadounidenses.
 
-**4) El círculo educativo** — la supervisión de las escuelas del Corán de verano, la cualificación de los jóvenes para el matrimonio y la vida, el trato con las crisis de identidad en la segunda y tercera generación. **Y este círculo precisamente enfrenta hoy a un adversario que no enfrentó imam alguno en la historia de los musulmanes**: los algoritmos de los teléfonos que reconfiguran la consciencia de nuestros hijos cada noche, y plataformas que nos compiten por la mente del adolescente siete horas al día y más, mientras que el imam no posee de él sino una hora cada viernes. El imam aquí no es un predicador, sino **un rompeolas de una ola cultural**.
+**4) El círculo educativo**: supervisar las escuelas coránicas de verano, preparar a los jóvenes para el matrimonio y para la vida, y atender las crisis de identidad de la segunda y la tercera generación. **Este círculo, en concreto, se enfrenta hoy a un adversario que ningún imam ha tenido delante en toda la historia de los musulmanes**: los algoritmos de los teléfonos, que remodelan cada noche la conciencia de nuestros hijos, y unas plataformas que compiten con nosotros por la mente del adolescente siete horas al día o más, mientras que el imam solo dispone de una hora cada viernes. Aquí el imam no es un simple predicador: es **un rompeolas frente a una marea cultural**.
 
-**5) El círculo institucional** — la gestión de la junta de fideicomisarios, la planificación financiera de la mezquita, la negociación con los contratistas, los contadores y los abogados, la supervisión de los programas de Ramadán y las fiestas. Y aquí reside **la primera crisis silenciosa del imam**: su evaluación a veces por la medida de su armonía con las alas políticas de la junta, no por la medida de su competencia. Y la presión de los grandes financiadores que puede transformarse en un dictado sobre el púlpito. Y los mensajes de algunos miembros a medianoche que piden una «aclaración» sobre un sermón que no les gustó. Quien no vivió esto, no conoce la imamía en Occidente.
+**5) El círculo institucional**: gestionar la junta directiva (consejo de fideicomisarios), planificar las finanzas de la mezquita, negociar con contratistas, contables y abogados, y supervisar los programas de Ramadán y de las fiestas. Aquí está **la primera crisis silenciosa del imam**: a veces se lo evalúa por lo bien que se lleva con las facciones políticas de la junta, no por su competencia. Está también la presión de los grandes donantes, que puede convertirse en imposiciones sobre el púlpito. Y están los mensajes de algunos miembros a medianoche pidiendo «aclaraciones» sobre un sermón que no les gustó. Quien no ha vivido esto no sabe lo que es ser imam en Occidente.
 
-**6) El círculo social amplio** — la negociación con las escuelas públicas respecto de sus estudiantes musulmanes (la oración, el ayuno, el velo, el consumo de comida lícita), la representación en los foros interreligiosos, la presencia mediática en las crisis, las relaciones con los consejos municipales y las oficinas de los miembros del Congreso.
+**6) El círculo social amplio**: negociar con las escuelas públicas sobre sus alumnos musulmanes (la oración, el ayuno, el velo, la comida halal), representar a la comunidad en los foros interreligiosos, dar la cara ante los medios en tiempos de crisis y mantener relaciones con los ayuntamientos y con las oficinas de los congresistas.
 
-**7) El círculo psicológico y espiritual** — el acompañamiento de los enfermos en hospitales sin un capellán musulmán, el consuelo de los enlutados, la contención de los deprimidos, la escucha de quien nadie escucha. Y como las preguntas son muchas y los cualificados pocos, el imam se halla a veces en casos que rebasan su especialidad y no puede desentenderse de ellos.
+**7) El círculo psicológico y espiritual**: acompañar a los enfermos en hospitales sin capellán musulmán, consolar a quienes han perdido a un ser querido, sostener a quienes sufren depresión y escuchar a quien no tiene a nadie que lo escuche. Y como las necesidades son muchas y las personas cualificadas pocas, el imam se encuentra a veces ante casos que superan su campo y de los que, sin embargo, no puede desentenderse.
 
-Siete círculos, un solo día, un solo imam, en una mezquita cuya capacidad administrativa quizá no pase de una persona o dos.
-
----
-
-### El precio que paga el imam en silencio
-
-Y en el fragor de estos círculos, olvidamos —y olvida la sociedad— que el imam es **un ser humano que paga un precio**. La soledad que conoce el imam de Occidente no la conoce el imam de su país de origen: los colegas de especialidad están lejos, los grandes dictámenes los porta solo, las crisis las recibe cada día. El agotamiento psicológico se acumula con lentitud hasta que estalla de repente —un imam que dejó su cargo en el auge de su entrega, otro que cayó en una depresión silenciosa, un tercero que se retiró porque su familia ya no soportaba.
-
-Y la sociedad espera lo imposible: un sabio como el azharí, un orador como ʿAbd al-Bāsiṭ, un administrador como el hombre de negocios, un consejero psicológico como el médico, un negociador como el diplomático, que domine dos lenguas, que asista a toda reunión, y que duerma cuatro horas. Y como es «imam», no le es lícito cansarse, ni diferir, ni descansar.
-
-Esto no es una queja. Esta es **una verdad estructural** que hay que mencionar si queremos una reforma verdadera: no es correcto construir un sistema sobre los hombros de un solo hombre, y luego asombrarnos cuando se derrumba.
+Siete círculos, un solo día, un solo imam, en una mezquita cuyo personal administrativo quizá no pase de una o dos personas.
 
 ---
 
-### Cuarto: el método de cualificación — ¿cómo preparamos al imam de esta generación?
+### El precio que el imam paga en silencio
 
-Se hizo patente que la imamía de Occidente no se edifica sobre la ciencia legislada sola —por más sólida que sea— ni sobre la destreza oratoria sola. El imam contemporáneo necesita **un sistema de cualificación integral**, que reúna entre:
+En medio de todos estos círculos, olvidamos —y olvida la comunidad— que el imam es **un ser humano que paga un precio**. El imam en Occidente conoce una soledad que el imam de su país de origen no conoce: sus colegas de especialidad están lejos, carga solo con las grandes fatwas y recibe crisis todos los días. El agotamiento psicológico se acumula despacio hasta que estalla de golpe: un imam que dejó su puesto en plena madurez, otro que cayó en una depresión silenciosa, un tercero que se retiró porque su familia ya no podía más.
 
-- **Un fundamento legislado firme** en la exégesis, el hadiz, la jurisprudencia y sus fundamentos, conectado a las cadenas de la escuela azharí o sus semejantes.
-- **Una jurisprudencia especializada para las minorías** que abarque los casos de los musulmanes nuevos y las cuestiones de los emigrantes, con un método intermedio entre el encerramiento y la disolución.
-- **Destrezas de comunicación y oratoria en dos lenguas** al menos (el árabe y el inglés), con una consciencia de los patrones de pensamiento en la sociedad a la que se dirige.
-- **Una ciencia psicológica consultiva** que le permita contener los casos de depresión, ansiedad y trauma sin rebasar su especialidad.
-- **Un conocimiento de la ley americana** en lo que se relaciona con el matrimonio, el divorcio, los testamentos, los legados y el derecho a la libertad religiosa.
-- **Una gestión de instituciones** fundada en la gobernanza, la transparencia y la planificación estratégica.
-- **Una consciencia tecnológica crítica** —que comprenda los algoritmos de las redes sociales y su efecto en nuestros hijos, y que pueda hablar de la inteligencia artificial y la ética digital no como una mera amenaza, sino como un campo para el llamado.
-- **Una presencia mediática respetable** a través de los canales tradicionales y digitales.
+Y la comunidad espera lo imposible: un sabio como los de al-Azhar, un orador como ʿAbd al-Bāsiṭ, un administrador como un empresario, un consejero como un médico, un negociador como un diplomático; que domine dos idiomas, que asista a todas las reuniones y que duerma cuatro horas. Y como es «el imam», no tiene derecho a cansarse, ni a discrepar, ni a descansar.
 
-Este es el método que adopta la **Academia Americana de los Imanes** desde su fundación el año 2017 en Plano-Texas: la preparación de una generación de imames y predicadores capaz de cumplir estos siete círculos todos, conforme a un método legislado de origen azharí, americano de campo, que aligera la carga del imam individual, y hace de la imamía un proyecto de comunidad, no una misión de una persona.
+Esto no es una queja. Es **una realidad estructural** que hay que decir si queremos una reforma de verdad: no se puede levantar un sistema entero sobre los hombros de un solo hombre y luego extrañarse de que se derrumbe.
 
 ---
 
-### Conclusión: un mensaje civilizatorio, no una función de subsistencia
+### Cuarto: el método de formación — ¿cómo preparamos al imam de esta generación?
 
-Cuando el musulmán en Occidente pregunta por el imam de su mezquita, en realidad pregunta por **el líder de su pequeña sociedad**. Y cuando el imam renuncia a este liderazgo —o la sociedad lo deja derrumbarse solo— la sociedad musulmana se queda sin cabeza, y la captan otros de los de pasiones o débil ciencia, y se corrompe el sistema del dictamen, se dispersan las familias, y pierde la generación nueva su brújula.
+Ha quedado claro que ser imam en Occidente no se sostiene solo con el saber religioso —por sólido que sea—, ni solo con el talento oratorio. El imam de hoy necesita **un sistema de formación integral** que reúna:
 
-Y el imam que abarca la enormidad de esta responsabilidad, se prepara para ella con un sistema de cualificación completo, **y halla a su alrededor una institución que porta con él la carga**, no hace eso por la puerta de la expansión de la función, sino por la puerta de **la reanudación de la imamía en su rostro auténtico**: una imamía que reúne la oración y la sociedad, como era en el primer islam, y como la impone la realidad de los musulmanes en Occidente hoy.
+- **Una base religiosa firme** en exégesis (*tafsīr*), hadiz, jurisprudencia y fundamentos de la jurisprudencia, enlazada con las cadenas de transmisión (*asānīd*) de la escuela de al-Azhar o de otras equivalentes.
+- **Una jurisprudencia especializada para las minorías** que dé respuesta a las situaciones nuevas de los musulmanes y a las cuestiones de los emigrantes, con un método equilibrado entre el aislamiento y la disolución.
+- **Habilidades de comunicación y oratoria en al menos dos idiomas** (árabe e inglés), con conciencia de los modos de pensar de la sociedad a la que se dirige.
+- **Formación en orientación psicológica** que le permita atender casos de depresión, ansiedad y trauma sin salirse de su campo.
+- **Conocimiento del derecho estadounidense** en lo que toca al matrimonio, el divorcio, los testamentos, las fundaciones piadosas (*awqāf*) y el derecho a la libertad religiosa.
+- **Gestión de instituciones** basada en la buena gobernanza, la transparencia y la planificación estratégica.
+- **Una conciencia tecnológica crítica**: que entienda los algoritmos de las redes sociales y su efecto en nuestros hijos, y que sepa hablar de la inteligencia artificial y de la ética digital no solo como una amenaza, sino también como un campo para la *daʿwa* (la invitación al islam).
+- **Una presencia mediática digna** en los canales tradicionales y digitales.
 
-Es un mensaje civilizatorio, no una mera subsistencia. Y quien la cumple en su rostro debido, **abre una puerta para una generación musulmana arraigada en su religión, capaz en su mundo, fabricante de su civilización, y líder de quien viene tras ella**.
-
----
-
-### Las notas
-
-[^1]: Al-Māwardī, Abū l-Ḥasan ʿAlī ibn Muhammad, *Las normas sultánicas y las tutelas religiosas*, edición de Aḥmad Ŷād, Dār al-Ḥadīṯ, El Cairo, p. 15.
-
-[^2]: Lo transmitió Muslim en su Ṣaḥīḥ, el libro de las mezquitas y los lugares de la oración, el capítulo sobre quién tiene más derecho a la imamía (673), de Abū Masʿūd al-Anṣārī (Dios esté complacido con él).
-
-[^3]: Al-Ŷuwaynī, Abū l-Maʿālī ʿAbd al-Malik ibn ʿAbd Allāh, *El socorro de las naciones en la confusión de las tinieblas*, edición de ʿAbd al-ʿAẓīm al-Dīb, Biblioteca del Imam de los Dos Santuarios, el capítulo que dedicó al paso de la imamía cuando se hace imposible.
-
-[^4]: Ibn Taymiyya, Taqī l-Dīn Aḥmad, *La política legislada en la reforma del pastor y el rebaño*, Dār al-Kitāb al-ʿArabī, la introducción (p. 7–9).
+Este es el método que sigue la **Academia Americana de Imames** desde su fundación en 2017 en Plano, Texas: formar una generación de imames y predicadores capaces de atender estos siete círculos, con un método religioso de raíz azharí y de campo estadounidense, que aligere la carga del imam individual y haga del imamato un proyecto colectivo, no la tarea de una sola persona.
 
 ---
 
-*Lo escribió el imam Dr. Ahmed Muhammad Ali Abouseif — doctor en exégesis y ciencias del Corán por la Universidad de al-Azhar, exdirector de la Administración General de la Orientación Religiosa en el Ministerio de Legados Egipcio, y fundador y presidente de la Academia Americana de los Imanes en Plano-Texas.*
+### Conclusión: una misión de civilización, no un simple medio de vida
 
-*El primer episodio de la serie «El imam en Occidente — una escuela para la fabricación del líder».*
+Cuando el musulmán en Occidente pregunta por el imam de su mezquita, en realidad pregunta por **el líder de su pequeña comunidad**. Y cuando el imam abandona ese liderazgo —o la comunidad lo deja hundirse solo—, la comunidad musulmana se queda sin cabeza. Entonces la acaparan otros, movidos por sus pasiones o de escaso saber; se corrompe el sistema de las fatwas, se dispersan las familias y la nueva generación pierde la brújula.
+
+El imam que comprende la enormidad de esta responsabilidad, que se prepara para ella con un sistema de formación completo **y que encuentra a su alrededor una institución que comparte con él la carga**, no lo hace por ampliar su función, sino para **restablecer el imamato en su forma auténtica**: un imamato que une la oración y la comunidad, como en los primeros tiempos del islam y como lo exige hoy la realidad de los musulmanes en Occidente.
+
+Es una misión de civilización, no un simple medio de vida. Y quien la cumple como se debe **abre la puerta a una generación musulmana arraigada en su religión, capaz en su vida en este mundo, constructora de su civilización y guía de quienes vienen detrás**.
+
+---
+
+### Notas
+
+[^1]: Al-Māwardī, Abū l-Ḥasan ʿAlī ibn Muḥammad, *al-Aḥkām al-sulṭāniyya wa-l-wilāyāt al-dīniyya* (Las normas del gobierno y los cargos religiosos), edición de Aḥmad Jād, Dār al-Ḥadīth, El Cairo, p. 15.
+
+[^2]: Lo transmitió Muslim en su *Ṣaḥīḥ*, libro de las mezquitas y los lugares de oración, capítulo sobre quién tiene más derecho a dirigir la oración (673), por vía de Abū Masʿūd al-Anṣārī (Dios esté complacido con él).
+
+[^3]: Al-Juwaynī, Abū l-Maʿālī ʿAbd al-Malik ibn ʿAbd Allāh, *Ghiyāth al-umam fī iltiyāth al-ẓulam*, edición de ʿAbd al-ʿAẓīm al-Dīb, Maktabat Imām al-Ḥaramayn, en el capítulo que dedica al traspaso del imamato cuando este resulta imposible.
+
+[^4]: Ibn Taymiyya, Taqī l-Dīn Aḥmad, *al-Siyāsa al-sharʿiyya fī iṣlāḥ al-rāʿī wa-l-raʿiyya* (La política conforme a la sharía para reformar al gobernante y a los gobernados), Dār al-Kitāb al-ʿArabī, introducción (pp. 7–9).
+
+---
+
+*Lo escribió el imam Dr. Ahmed Mohamed Abouseif, doctor en Exégesis y Ciencias del Corán por la Universidad de al-Azhar, ex director general de Orientación Religiosa del Ministerio de Awqāf (Asuntos Religiosos) de Egipto, y fundador y presidente de la Academia Americana de Imames en Plano, Texas.*
+
+*Primer episodio de la serie «El imam en Occidente — una escuela para forjar al líder».*

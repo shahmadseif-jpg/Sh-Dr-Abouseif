@@ -12,7 +12,7 @@ export async function generateMetadata({
   return pageMetadata({
     locale,
     path: '/gallery',
-    title: `${t('title')} — ${locale === 'ar' ? 'د. أحمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Abouseif'}`,
+    title: `${t('title')} — ${locale === 'ar' ? 'د. أحمد محمد أبوسيف' : locale === 'ur' ? 'ڈاکٹر احمد ابو سیف' : 'Dr. Ahmed Mohamed Abouseif'}`,
     description: t('subtitle'),
   });
 }

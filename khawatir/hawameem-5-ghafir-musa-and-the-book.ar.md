@@ -7,7 +7,7 @@ slug: "hawameem-5-ghafir-musa-and-the-book"
 readingMinutes: 1
 ---
 > المناسبة: تفريغ خاطرة أُلقيت بتاريخ ٢٦ فبراير ٢٠٢٦م   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=Unp2LWXusTY)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=Unp2LWXusTY)
 
 ### غافر ومؤمن آل فرعون
 

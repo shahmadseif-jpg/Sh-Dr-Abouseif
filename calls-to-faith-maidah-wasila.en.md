@@ -1,19 +1,19 @@
 ---
 title: "Calls to Faith in Surat al-Ma'idah: Seeking the Means and Repentance"
-subtitle: "A pause at the call to seek the means to God, and a caution against treating repentance as a license"
+subtitle: "﴿وابتغوا إليه الوسيلة﴾ (\"and seek the means to Him\"): the calls of al-Ma'idah, and a repentance that is not a license"
 date: "2026-10-06"
 locale: "en"
 slug: "calls-to-faith-maidah-wasila"
 readingMinutes: 6
 ---
 > Occasion: A transcription of an Isha lecture delivered at AIA on October 6, 2026
-> Source: A transcription of a video lecture by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=xCQZJDdiDa8)
+> Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=xCQZJDdiDa8)
 
-Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, with abundant peace. Then he made a supplication: "O Allah, we ask You for Your pleasure and Paradise, and we seek refuge in You from Your wrath and the Fire. O Allah, keep us safe, make us steadfast, guide us, and make us content; mend our hearts, ease our affairs, and decree for us the means of happiness and salvation in this world and the next, through mercy, pleasure, and generosity from You, O Lord of the worlds."
+Praise be to Allah, and peace and blessings upon the servant of Allah, His Prophet and Messenger, our master and our Prophet Muhammad ﷺ, and upon his family and Companions, with abundant peace. Then he made this supplication: "O Allah, we ask You for Your pleasure and Paradise, and we seek refuge in You from Your wrath and the Fire. O Allah, keep us safe, make us steadfast, guide us, and make us content; mend our hearts, ease our affairs, and decree for us the means of happiness and salvation in this world and the next, through mercy, pleasure, and generosity from You, O Lord of the worlds."
 
 ### The Call: Be Mindful of Allah and Seek the Means to Him
 
-Then he came to the verse around which the talk revolves, one of the calls to the believers:
+Then he came to the verse the talk centres on, one of the calls to the believers:
 
 ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ وَجَاهِدُوا فِي سَبِيلِهِ لَعَلَّكُمْ تُفْلِحُونَ﴾ (O you who believe, be mindful of Allah, seek the means to Him, and strive in His cause, so that you may succeed)[^8]
 
@@ -37,15 +37,15 @@ Then he recited:
 
 ﴿وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِّنَ اللَّهِ ۗ وَاللَّهُ عَزِيزٌ حَكِيمٌ﴾ (As for the male thief and the female thief, cut off their hands, as a recompense for what they have earned, a deterrent from Allah; and Allah is Almighty, Wise)
 
-Then he mentioned the saying of the Almighty: ﴿فِي الْأَرْضِ خَلِيفَةً قَالُوا أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا﴾ (…a successor on the earth. They said: Will You place therein one who will spread corruption in it), then His saying: ﴿أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ﴾ (Do you not know that to Allah belongs the dominion of the heavens and the earth).[^2]
+Then he cited the words of Allah the Exalted: ﴿فِي الْأَرْضِ خَلِيفَةً قَالُوا أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا﴾ (…a successor on the earth. They said: Will You place therein one who will spread corruption in it), then His words: ﴿أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ﴾ (Do you not know that to Allah belongs the dominion of the heavens and the earth).[^2]
 
 ### A Report About Intending to Disobey
 
-Then he said: "My dear," and mentioned that a servant wanted to disobey Allah, Blessed and Exalted, and suddenly the Lord of the worlds, glory be to Him, was speaking to him, or "one of the righteous," and then he said: "I mean, very weak." And he related its text: "If you want to disobey Allah, Mighty and Majestic, then look for a land other than His land, and eat from a provision other than His provision…" and so on.[^3]
+Then he said, "My dear," and told of a servant who wanted to disobey Allah, blessed and exalted, when suddenly the Lord of the worlds, glorified is He, spoke to him (or, he said, "one of the righteous"). Then he said: "I mean, very weak." He gave its text as: "If you want to disobey Allah, mighty and majestic, then look for a land other than His land, and eat from a provision other than His provision…" and so on.[^3]
 
 ### With the Mind That Allah Gave
 
-Then he moved into English and said, in meaning: even if you try to use your intelligence and say, "I am a smart person," who gave you this intelligence? Who gave you this mind to think through matters and find solutions? Allah created for me my mind, my tongue, my muscles, my body, and all the organs that we use.
+Then he switched to English and said, in substance: even if you try to use your intelligence and say, "I am a smart person," who gave you this intelligence? Who gave you this mind to think through matters and find solutions? Allah created for me my mind, my tongue, my muscles, my body, and all the organs that we use.
 
 ### Other Calls
 
@@ -65,24 +65,24 @@ He mentioned the sacred hadith (ḥadīth qudsī) in which Allah the Almighty sa
 
 «ما تقرَّب إليَّ عبدي بشيءٍ أحبَّ إليَّ مما افترضتُه عليه... ومن تقرَّب إليَّ شبرًا تقرَّبتُ إليه ذراعًا، ومن تقرَّب إليَّ ذراعًا تقرَّبتُ منه باعًا، ومن أتاني يمشي أتيتُه هرولةً» (My servant draws near to Me with nothing more beloved to Me than what I have made obligatory upon him… Whoever draws near to Me by a hand's span, I draw near to him by an arm's length; whoever draws near to Me by an arm's length, I draw near to him by a fathom; and whoever comes to Me walking, I come to him running).[^5]
 
-Then he said: "Be mindful of Allah and seek the means to Him," and said: "Scholars, a means," and that, it seems, when people try to understand the words of Allah ﴿وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ﴾, they understand them in different ways; and he repeated ﴿وَابْتَغُوا إِلَيْهِ﴾ and "the means" several times, then said: "Parents are a means," and mentioned "means" in the plural.
+Then he said: "Be mindful of Allah and seek the means to Him," and also: "Scholars, a means." He said, it seems, that when people try to understand Allah's words ﴿وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ﴾, they understand them in different ways. He repeated ﴿وَابْتَغُوا إِلَيْهِ﴾ and "the means" several times, then said: "Parents are a means," and mentioned "means" in the plural.
 
 ### "A Righteous Deed"
 
-Then he said: there, in Sūrat al-Furqān, Allah, glory be to Him, says:
+Then he said: there, in Sūrat al-Furqān, Allah, glorified is He, says:
 
 ﴿… وَلَا يَزْنُونَ ۚ وَمَن يَفْعَلْ ذَٰلِكَ يَلْقَ أَثَامًا يُضَاعَفْ لَهُ الْعَذَابُ يَوْمَ الْقِيَامَةِ وَيَخْلُدْ فِيهِ مُهَانًا إِلَّا مَن تَابَ وَآمَنَ وَعَمِلَ عَمَلًا صَالِحًا فَأُولَٰئِكَ يُبَدِّلُ اللَّهُ سَيِّئَاتِهِمْ حَسَنَاتٍ ۗ وَكَانَ اللَّهُ غَفُورًا رَّحِيمًا﴾ (… and who do not commit adultery. Whoever does that will meet a penalty; the punishment will be doubled for him on the Day of Resurrection, and he will abide therein humiliated, except for those who repent, believe, and do righteous work; for those, Allah will replace their evil deeds with good deeds. And Allah is ever Forgiving, Merciful)
 
-And he asked: "Just one deed? Why is that? Except for one who repented, believed, and did a righteous deed." Then he asked, wondering: well, if someone repents and does righteousness, then it seems we no longer need to work, that's it? Then he mentioned that Allah, glory be to Him, said: "Do as you wish, for I have forgiven you."[^6] And he said in colloquial speech, in meaning: you put the two badges on your shoulder and that's it, you've become one of the big men, and never mind, walk down whatever street you like.[^7] Then he said: we ask Allah for safety, O Lord, we ask Allah for safety.
+And he asked: "Just one deed? Why is that? Except for one who repented, believed, and did a righteous deed." Then he asked, as if puzzled: well, if someone repents and does good, does that mean, it seems, that we no longer need to do any deeds, and that's it? Then he mentioned that Allah, glorified is He, said: "Do as you wish, for I have forgiven you."[^6] And he said in colloquial Egyptian Arabic, in substance: you've put the two badges on your shoulder, so that's it, you're one of the big men now; don't worry, walk down any street you like.[^7] Then he said: we ask Allah for safety, O Lord, we ask Allah for safety.
 
 He concluded by repeating the call: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ﴾ (O you who believe, be mindful of Allah and seek the means to Him), and said: "May Allah the Almighty be pleased with you".
 
 ---
-[^1]: Editor's documentation: The wording here is as reported from the lecturer. What is established in Ṣaḥīḥ Muslim is close to it: «قل آمنتُ بالله ثم استقم» ("Say: I believe in Allah, then stay upright"), from the hadith of Sufyān ibn ʿAbdillāh al-Thaqafī (may Allah be pleased with him). The lecturer did not attribute the hadith, so it is not asserted that this is the one.
+[^1]: Editor's documentation: The wording here is as reported from the lecturer. What is established in Ṣaḥīḥ Muslim is close to it: «قل آمنتُ بالله ثم استقم» ("Say: I believe in Allah, then stay upright"), from the hadith of Sufyān ibn ʿAbdillāh al-Thaqafī (may Allah be pleased with him). The lecturer did not give a source for the hadith, so it cannot be said for certain that this is the same one.
 [^2]: Editor's documentation: The verse numbers are the editor's.
 [^3]: Editor's documentation: The text is as the lecturer pronounced it. The judgment «ضعيف جدًّا» ("very weak") is his own, and it came immediately after his words «أو أحد الصالحين» ("or one of the righteous").
 [^4]: Editor's documentation: The verse numbers are the editor's.
 [^5]: Editor's documentation: The first sentence «ما تقرّب إلي عبدي بشيء أحب إلي مما افترضت عليه» is in Ṣaḥīḥ al-Bukhārī, and the second («شبرًا... ذراعًا... باعًا... هرولة») is in the two Ṣaḥīḥs in similar wording; the lecturer combined them in one context.
-[^6]: Editor's documentation: The lecturer attributed the statement to Allah, glory be to Him («الله سبحانه وتعالى قال اعملوا ما شئتم فقد غفرت لكم»), after mention of the Prophet ﷺ. This wording appears in the two Ṣaḥīḥs concerning the people of Badr: «لعل الله اطلع على أهل بدر فقال: اعملوا ما شئتم فقد غفرت لكم» ("Perhaps Allah looked upon the people of Badr and said: Do as you wish, for I have forgiven you"). The lecturer did not relate it in this context.
+[^6]: Editor's documentation: The lecturer attributed the statement to Allah, glorified is He («الله سبحانه وتعالى قال اعملوا ما شئتم فقد غفرت لكم»), after mentioning the Prophet ﷺ. This wording appears in the two Ṣaḥīḥs concerning the people of Badr: «لعل الله اطلع على أهل بدر فقال: اعملوا ما شئتم فقد غفرت لكم» ("Perhaps Allah looked upon the people of Badr and said: Do as you wish, for I have forgiven you"). The lecturer did not cite it with this context.
 [^7]: Editor's documentation: The phrase «حطيت الدبورتين» is Egyptian colloquial, said of military rank (the insignia on the shoulder).
-[^8]: Editor's documentation: The verse numbers and locations are the editor's and were not pronounced by the lecturer; they are: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ …» (al-Ma'idah 35); «إِنَّمَا جَزَاءُ الَّذِينَ يُحَارِبُونَ اللَّهَ وَرَسُولَهُ …» (al-Ma'idah 33); «مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِي …» (al-Ma'idah 32); «إِنَّ الَّذِينَ كَفَرُوا لَوْ أَنَّ لَهُم …» (al-Ma'idah 36-37); «وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا …» (al-Ma'idah 38); «فِي الْأَرْضِ خَلِيفَةً قَالُوا أَتَجْعَلُ فِيهَا …» (al-Baqarah 30); «أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ …» (al-Ma'idah 40); «أَوْفُوا بِالْعُقُودِ» (al-Ma'idah 1); «لَا تُحِلُّوا شَعَائِرَ اللَّهِ وَلَا الشَّهْرَ …» (al-Ma'idah 2); «يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ …» (al-Ma'idah 6); «كُونُوا قَوَّامِينَ لِلَّهِ شُهَدَاءَ بِالْقِسْطِ» (al-Ma'idah 8); «اذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ» (al-Ma'idah 11); «… وَلَا يَزْنُونَ ۚ وَمَن يَفْعَلْ …» (al-Furqān 68-70).
+[^8]: Editor's documentation: The verse numbers and locations are the editor's; the lecturer did not state them. They are: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ …» (al-Ma'idah 35); «إِنَّمَا جَزَاءُ الَّذِينَ يُحَارِبُونَ اللَّهَ وَرَسُولَهُ …» (al-Ma'idah 33); «مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِي …» (al-Ma'idah 32); «إِنَّ الَّذِينَ كَفَرُوا لَوْ أَنَّ لَهُم …» (al-Ma'idah 36-37); «وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا …» (al-Ma'idah 38); «فِي الْأَرْضِ خَلِيفَةً قَالُوا أَتَجْعَلُ فِيهَا …» (al-Baqarah 30); «أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ …» (al-Ma'idah 40); «أَوْفُوا بِالْعُقُودِ» (al-Ma'idah 1); «لَا تُحِلُّوا شَعَائِرَ اللَّهِ وَلَا الشَّهْرَ …» (al-Ma'idah 2); «يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ …» (al-Ma'idah 6); «كُونُوا قَوَّامِينَ لِلَّهِ شُهَدَاءَ بِالْقِسْطِ» (al-Ma'idah 8); «اذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ» (al-Ma'idah 11); «… وَلَا يَزْنُونَ ۚ وَمَن يَفْعَلْ …» (al-Furqān 68-70).

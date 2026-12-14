@@ -7,32 +7,32 @@ slug: "isha-al-balagh-al-mubin"
 readingMinutes: 3
 ---
 > Occasion: Transcription of an Isha khatira delivered on 3 December 2025   
-> Source: A transcription of a video khatira by Dr. Ahmed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3vgRdTpxbjY)
+> Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3vgRdTpxbjY)
 
-We open with a supplication: that Allah bless us in what He has provided us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by His mercy, good pleasure, kindness and generosity. Then the Doctor devoted his talk to "the clear delivery of the message" (al-balāgh al-mubīn).
+We open with a supplication: that Allah bless us in what He has provided for us, protect us from the punishment of the Fire, and turn away from us the causes of punishment in this world and the Hereafter, by His mercy, good pleasure, kindness and generosity. Then Dr. Ahmed devoted his talk to "the clear delivery of the message" (al-balāgh al-mubīn).
 
 ### Prayer as a Training Program
 
-He moved to the Isha prayer as one of the very simple scenes, and called on us to take our time and reflect on it. This training program in prayer is training in order, in cognitive and physical integration, and in the mental formation of this human being in his life of prayer through these five or ten minutes, or however long they are; in it there is soldiery and in it there is leadership.
+He turned to the Isha prayer as one of the very simple scenes of life, and asked us to slow down and reflect on it. Prayer is a training program. It trains us in order, in the working together of mind and body, and it shapes a person's mind in his life of prayer through these five or ten minutes, however long they are. In it there is the soldier's discipline, and there is leadership.
 
 ### The Imam Presents the Model
 
-Then he mentioned that the clear delivery of the message is manifested in his saying ﷺ: «صلّوا كما رأيتموني أُصلّي» (Pray as you have seen me pray). The imam presents the ideal and most complete model, and the follower must follow and has no choice, and the imam must respect the mentality and psychology of those behind him so that he is committed to their content and their level of performance, so that integration is achieved between imam and followers.
+Then he mentioned that the clear delivery of the message is manifested in his saying ﷺ: «صلّوا كما رأيتموني أُصلّي» (Pray as you have seen me pray). The imam presents the ideal and most complete model, and the follower must follow and has no choice. The imam, for his part, must respect the minds and the feelings of those behind him, keeping to what they can take in and to their level of performance, so that imam and followers work together as one.
 
-Among the etiquette of leading prayer is that the imam looks at the faces of those behind him; if he sees a face that is not as usual and knows that the person has a need, he shortens his prayer, and if he knows that one of them needs a reminder, he chooses from his recitation what suits the situation of the listener. He said: this is a system operating at the highest levels of human performance, because its maker is the God of the worlds and their Lord, glory be to Him, the Exalted.
+Part of the etiquette of leading prayer is that the imam looks at the faces of those behind him. If he sees a face that looks unusual and knows that the person has a need, he shortens the prayer. If he knows that one of them needs a reminder, he chooses a passage to recite that suits the listener's situation. He said: this is a system that works at the highest level of human performance, because its Maker is the God of the worlds and their Lord, glory be to Him, the Exalted.
 
 ### Callers and the Varying Levels of Reception
 
-Then he linked that to callers to Islam: when we speak, for example, about taqwā and say: «يا أيها الناس اتقوا ربكم» (O people, have taqwā of your Lord), the listener may ask for more detail. He said: people's understandings are a different matter from what the speaker intends, and what I say may not arrive at the same level because of the differing levels of reception, even among intelligent, specialized people.
+Then he linked that to those who call others to Islam. When we speak, for example, about taqwā (God-consciousness) and say: «يا أيها الناس اتقوا ربكم» (O people, have taqwā of your Lord), the listener may ask for more detail. He said: how people understand is a different matter from what the speaker intends. What I say may not reach everyone in the same way, because people take things in at different levels, even intelligent specialists.
 
-He gave the example of leaving the mosque after the Friday prayer and someone saying to you: "Shaykh, how did you say that this act is permissible when others say it is prohibited?" and you review your words and find that he is telling you something completely different from what you were speaking about. So what comes out of the tongue must match the comprehension of the mind.
+He gave the example of leaving the mosque after the Friday prayer when someone says to you: "Sheikh, how could you say this act is permissible when others say it is prohibited?" You go over your words and find that he is telling you something completely different from what you were speaking about. So what the tongue says must match what the mind can grasp.
 
 ### Why Is the Story of Mūsā Repeated?
 
-That is why you can now understand why a story such as the story of Mūsā, peace be upon him, appears in the Noble Qur'an in all these places: because every mentality needs what is specific to it; this one needs such-and-such a picture, another needs the story of Pharaoh, and so on, and so we understand this distribution and spread in the Noble Qur'an, and likewise the story of Yūsuf, peace be upon him. For every occasion there is a fitting word, and every recipient has his level of comprehension, and that is why there is variety.
+Now you can understand why a story such as that of Mūsā (Moses), peace be upon him, appears in so many places in the Noble Qur'an. Every kind of mind needs something suited to it: one needs a certain picture, another needs the story of Pharaoh, and so on. This is how we understand why the story is spread across the Noble Qur'an, and the same goes for the story of Yūsuf (Joseph), peace be upon him. Every occasion has its fitting word, and every listener has his own level of understanding; that is why there is variety.
 
 ### Delivery in Word and in Deed
 
-So the clear delivery of the message is by word and by deed. If you want to be a conveyor on behalf of the Messenger of Allah ﷺ, then be one who makes things clear and plain.
+So the clear delivery of the message is by word and by deed. If you want to convey the message on behalf of the Messenger of Allah ﷺ, make things clear and plain.
 
-Then he supplicated: We ask Allah, Blessed and Exalted, to accept from us and from you righteous deeds, to take us by our forelocks to what pleases Him, to keep us firm on His straight path in this world, and to mend our hearts in the Hereafter on the Day we meet Him, Mighty and Majestic; we ask that we meet Him with sound hearts, upright consciences, and minds that believe and are certain of what is with Him.
+Then he supplicated: We ask Allah, Blessed and Exalted, to accept from us and from you righteous deeds, to take us by our forelocks to what pleases Him, to keep us firm on His straight path in this world, and to set our hearts right in the Hereafter on the Day we meet Him, Mighty and Majestic. We ask to meet Him with sound hearts, upright consciences, and minds that believe in and are certain of what is with Him.

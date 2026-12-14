@@ -7,7 +7,7 @@ slug: "trials-and-moving-on-safa-marwa"
 readingMinutes: 3
 ---
 > المناسبة: تفريغ خاطرة أُلقيت بتاريخ 2018-08-14   
-> المصدر: تفريغ خاطرة مرئية للدكتور أحمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=UNz1SeSiDio)
+> المصدر: تفريغ خاطرة مرئية للدكتور أحمد محمد أبوسيف، [مشاهدة الفيديو الأصلي على يوتيوب](https://www.youtube.com/watch?v=UNz1SeSiDio)
 
 ### لا وقت لنا نضيّعه
 
