@@ -1,6 +1,6 @@
 ---
 title: "The Supplication for Need and the Supplication of Istikhāra"
-subtitle: "Is istikhāra seeking counsel or seeking permission? Pauses with the words of two prophetic supplications"
+subtitle: "Is istikhāra seeking counsel or seeking permission? Reflections on the wording of two prophetic supplications"
 date: "2025-06-18"
 locale: "en"
 slug: "prophetic-dua-secrets-istikhara"
@@ -9,7 +9,7 @@ readingMinutes: 3
 > Occasion: A Fajr khatira delivered on 18 June 2025  
 > Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=3MuU1l5wY04)
 
-Yesterday we began with the adhkār connected with acts of worship, picking out the opening supplication of the prayer, and today we move on to istikhāra. Here the question arises: is istikhāra consultation or seeking permission?
+Yesterday we began with the adhkār connected with acts of worship, picking out the opening supplication of the prayer, and today we move on to istikhāra. Here the question arises: is istikhāra seeking counsel or seeking permission?
 
 ### The Supplication of One Who Has a Need
 
@@ -21,7 +21,7 @@ It is narrated in the ḥadīth of ʿAbd Allāh ibn Abī Awfā (may Allah be ple
 
 (There is no god but Allah, the Forbearing, the Generous. Glory be to Allah, Lord of the Mighty Throne. All praise is due to Allah, Lord of the worlds. I ask You for what makes Your mercy certain, for the firm resolves of Your forgiveness, for protection from every sin, for the gain of every righteous deed, and for safety from every wrongdoing. Leave me no sin unless You forgive it, no anxiety unless You relieve it, and no need with which You are pleased unless You fulfil it, O Most Merciful of the merciful.)
 
-The speaker would pause at the wording of the supplication and repeat «أسألك موجبات رحمتك» and «عزائم مغفرتك» and «العصمة من كل ذنب» and «الغنيمة من كل بر» and «السلامة من كل إثم», and he supplicates Allah: O Most Merciful of the merciful, O Owner, O Omnipotent, O Magnificent One of the heavens and the earth, O Causer of causes.
+The speaker paused at the words of this supplication, repeating «أسألك موجبات رحمتك», «عزائم مغفرتك», «العصمة من كل ذنب», «الغنيمة من كل بر» and «السلامة من كل إثم», and he called on Allah: O Most Merciful of the merciful, O Owner, O Omnipotent, O Magnificent One of the heavens and the earth, O Causer of causes.
 
 ### The Supplication of Istikhāra
 

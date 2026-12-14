@@ -6,7 +6,7 @@ locale: "en"
 slug: "isra-18-19-seeking-the-hereafter-with-effort"
 readingMinutes: 2
 ---
-> Occasion: Transcript of an Isha khatira delivered at Bayt Al-Karim on August 19, 2026   
+> Occasion: Transcript of an Isha khatira delivered by Dr. Ahmed Mohamed Abouseif at Bayt Al-Karim on August 19, 2026   
 > Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=X2NKnVzjbqc)
 
 We open with a supplication: that God grant us all good, in this life and the next; that He save us from disgrace in this world and from the punishment of the Hereafter; that He not tie our hearts to our worldly life but make us among those who intend the Hereafter; and that He keep our hearts safe from the scheming and whispers of Satan.
@@ -19,13 +19,13 @@ Then Dr. Ahmed turned to his listeners: my dear brothers, in Surah al-Isra', God
 
 He paused at the verb of will, *yurīd*, and at *al-ʿājila*, the hurried one. Then he recalled the saying of the Prophet ﷺ:
 
-«لَوْ كَانَتِ الدُّنْيَا تَعْدِلُ عِنْدَ اللَّهِ جَنَاحَ بَعُوضَةٍ مَا سَقَى الْكَافِرَ مِنْهَا شَرْبَةَ مَاءٍ»
+«لَوْ كَانَتِ الدُّنْيَا تَعْدِلُ عِنْدَ اللَّهِ جَنَاحَ بَعُوضَةٍ مَا سَقَى كَافِرًا مِنْهَا شَرْبَةَ مَاءٍ»
 
 *If this world weighed with God as much as the wing of a mosquito, He would not give a disbeliever a drink of water from it.*[^2]
 
-He explained it with an everyday picture: if I had in my hand something of real value, I would think before giving it to just anybody. So the Prophet ﷺ tells us that this world has no such value with God; but the faith, *al-dīn*, He gives only to those He loves.
+He explained it with an everyday picture: if I held something of real value in my hand, I would think carefully before giving it to just anybody. So the Prophet ﷺ is telling us that this world has no such value with God; but the religion, *al-dīn*, He gives only to those He loves.
 
-Then he turned to the second verse and its verb of will: ﴿وَمَنْ أَرَادَ الْآخِرَةَ وَسَعَىٰ لَهَا سَعْيَهَا﴾, *and whoever wants the Hereafter and strives for it with its due striving.* Here he drew a comparison from business. Look at a man with a business mind: wherever he finds a place to put his money and invest it, he runs there, with a mentality of sacrifice, thinking of what he will earn by that route. The same mind, he said, is what the one who wants the Hereafter should bring to it.
+Then he turned to the second verse and its verb of will: ﴿وَمَنْ أَرَادَ الْآخِرَةَ وَسَعَىٰ لَهَا سَعْيَهَا﴾, *and whoever wants the Hereafter and strives for it with its due striving.* Here he drew a comparison from business. Look at someone with a business mind: wherever he finds a place to put his money and invest it, he hurries there, ready to spend and sacrifice, thinking of what he will gain that way. That same mindset, he said, is what anyone who wants the Hereafter should bring to seeking it.
 
 The verse ends: ﴿فَأُولَٰئِكَ كَانَ سَعْيُهُمْ مَشْكُورًا﴾, *those, their striving is appreciated.*[^3]
 

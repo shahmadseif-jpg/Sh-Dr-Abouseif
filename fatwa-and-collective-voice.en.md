@@ -1,5 +1,5 @@
 # The Imam Between Individual Fatwa and Collective Voice
-## When Issuance of Religious Rulings Loses Its Compass in the Age of Algorithms
+## When Fatwa-Giving Loses Its Compass in the Age of Algorithms
 ### Episode Four (Final) of "The Imam in the West — A School in Crafting the Leader"
 
 ---
@@ -8,110 +8,110 @@
 
 ### Opening: Four Fatwas for a Single Question
 
-On one of the nights of Ramadan, a Muslim brother from Ohio sends a brief question to four different WhatsApp groups: "Is it permissible to take a fixed-rate mortgage loan to buy my first home?"
+One night in Ramadan, a Muslim brother in Ohio sends a short question to four different WhatsApp groups: "Is it permissible to take a fixed-rate mortgage loan to buy my first home?"
 
-By morning, he wakes to four contradictory answers:
+In the morning, he wakes up to four contradictory answers:
 
-- **The first** (a shaykh on YouTube from an Arab country): "Categorically forbidden — usury is usury, and a mortgage is like any other loan."
-- **The second** (a local mosque imam): "Permissible by necessity — you would otherwise rent your whole life, financing someone else's wealth, and being deprived of ownership is itself a harm."
-- **The third** (a popular Instagram preacher): "Do what puts your heart at ease — the matter is contested among scholars."
-- **The fourth** (a famous AI model): "Upon reviewing the various views, some scholars prefer…" — an answer that neither rules nor guides.
+- **The first** (a shaykh on YouTube from an Arab country): "Definitely forbidden. Usury is usury, and a mortgage is like any other loan."
+- **The second** (a local mosque imam): "Permissible out of necessity. You are renting your whole life and financing someone else, and missing out on owning a home is itself a harm."
+- **The third** (a popular Instagram preacher): "Do whatever puts your heart at ease; the matter lies among the various fatwas."
+- **The fourth** (a famous AI model): "After reviewing the various views, some scholars prefer…" — an answer that neither gives a ruling nor points the way.
 
-Which of these four does he act upon? On what authority does he bear the weight of the decision? And why, in 2026, must a Muslim in the West consult four competing sources and find no single answer he can rest upon?
+Which of the four answers should he follow? On what authority can he carry the weight of the decision? And why, in 2026, does a Muslim in the West ask four competing sources and still find no single answer he can rely on?
 
-This scene, reader of this series, **is not the case of one bewildered seeker**. It is the crisis of fatwa in the West in the age of algorithms. This fourth episode of our series confronts it — not merely to diagnose, but to set out the pillars of an alternative.
+This scene, dear reader of this series, **is not the story of one confused questioner**. It is the crisis of fatwa (religious rulings) in the West in the age of algorithms. This fourth episode of our series takes it on, not only to diagnose it, but to lay out the pillars of an alternative.
 
 ---
 
 ### In This Episode — Four Axes
 
-1) **Fatwa in its classical balance**: What were its historical conditions, and who is the genuine mufti?
-2) **The collapse of meaning in the West**: How did issuance of fatwa transform from a disciplined system into digital chaos?
+1) **Fatwa in its classical balance**: What were its historical conditions, and who is the true mufti (the scholar qualified to give fatwas)?
+2) **The collapse of meaning in the West**: How did fatwa-giving turn from a disciplined system into digital chaos?
 3) **The voice of the collective**: Why do Muslims in the West need fiqh councils rather than solitary muftis?
-4) **Artificial intelligence and fatwa**: The boundaries of the tool, and its proper place beside the human mufti.
+4) **Artificial intelligence and fatwa**: The limits of the tool, and where it stands in relation to the human mufti.
 
 ---
 
 ### I. Fatwa in Its Classical Balance
 
-In an immortal work titled **"Iʿlām al-Muwaqqiʿīn ʿan Rabb al-ʿĀlamīn"**[^1] — and the title alone contains rhetorical genius — Ibn al-Qayyim names the mufti "**the one who signs on behalf of the Lord of the Worlds**": the mufti's signature is testimony, his testimony is trust, and if that trust is corrupted, he leads people into ḥarām they take to be ḥalāl, or ḥalāl they take to be ḥarām. He therefore devoted chapters in the book to **the conditions of the mufti**, which we summarize here in three:
+In a timeless book that Ibn Qayyim al-Jawziyya titled **"Iʿlām al-Muwaqqiʿīn ʿan Rabb al-ʿĀlamīn"** (Informing Those Who Sign on Behalf of the Lord of the Worlds)[^1] — and the title alone is a stroke of rhetorical brilliance — the mufti signs on behalf of Allah. His signature is a testimony, his testimony is a trust, and if that trust is betrayed, he leads people into the ḥarām (forbidden) believing it ḥalāl (permitted), or keeps them from the ḥalāl believing it ḥarām. That is why Ibn al-Qayyim devoted chapters of the book to **the conditions of the mufti**, which we sum up here in three:
 
-**The first — Foundational knowledge**: memorization of the foundational fiqh texts, mastery of uṣūl al-fiqh, command of the methodology of deriving rulings from text, awareness of points of consensus and disagreement among the four schools. The one who does not know what the imams agreed upon and where they differed does not issue fatwa.
+**The first — Foundational knowledge**: memorizing the core texts of fiqh (Islamic jurisprudence), understanding uṣūl al-fiqh (the principles of jurisprudence), mastering the method of deriving rulings from the texts, and knowing where the four schools agree and where they differ. Whoever does not know what the imams agreed on and where they differed should not give fatwas.
 
-**The second — Knowledge of context (the fiqh of investigation)**: memorization of the text does not suffice; the mufti must understand **the seeker's question in all its conditions**. Ibn al-Qayyim affirmed in Iʿlām al-Muwaqqiʿīn a precious foundational rule: "**The variation of the fatwa and its difference is in accordance with the variation of times, places, conditions, intentions, and customs**"[^5]. And in the classical fiqh maxim: "**The ruling on a thing is a branch of its conception.**" Whoever does not understand the American mortgage system in its actual details cannot issue fatwa on it — no matter how well he has memorized the classical text.
+**The second — Knowledge of the real situation (the fiqh of investigation)**: memorizing the text is not enough; the mufti must understand **the questioner's issue in all its circumstances**. In Iʿlām al-Muwaqqiʿīn, Ibn al-Qayyim affirmed a precious rule: "**The variation of the fatwa and its difference is in accordance with the variation of times, places, conditions, intentions, and customs**"[^5]. And in the classical fiqh maxim: "**The ruling on a thing is a branch of its conception.**" Whoever does not understand the American mortgage system in its real details cannot give a fatwa on it, however well he has memorized the classical texts.
 
-**The third — Taqwā and scrupulousness (waraʿ)**: the mufti brings to mind, in every question, the gravity of signing on behalf of Allah. He does not rush, does not contrive, does not issue fatwa to gain an audience, nor to please a donor, nor for media presence. It is reported of Imam Mālik — God's mercy upon him — that he said: "**I have not answered a question until I consulted one more knowledgeable than I**," and his most famous saying: "**The fatwa should be heavier upon the mufti than the whip is upon his back**"[^6].
+**The third — Taqwā (God-consciousness) and waraʿ (scrupulous caution)**: with every question, the mufti keeps in mind how weighty it is to sign on behalf of Allah. He does not rush, does not strain for answers, and does not give fatwas to win an audience, please a donor or get media attention. It is reported of Imam Mālik — God's mercy upon him — that he said: "**I have not answered a question until I consulted one more knowledgeable than I**," and his most famous saying: "**The fatwa should be heavier upon the mufti than the whip is upon his back**"[^6].
 
-These three conditions — knowledge, investigation, and scrupulousness — are the classical balance of fatwa. Any imbalance in one creates what jurists called "**speaking for Allah without knowledge**".
+These three conditions — knowledge, investigation and scrupulous caution — make up the classical balance of fatwa. A flaw in any one of them produces what the jurists call "**speaking for Allah without knowledge**".
 
 ---
 
 ### II. The Collapse of Meaning in the West
 
-What changed in the West that caused this system to collapse? Four things changed:
+What changed in the West to make this system collapse? Four things:
 
-**The first — abundance of muftis without qualification**: anyone with a smartphone can launch a YouTube channel, call himself a "shaykh," receive questions, and answer them. No examination is passed, no ijazah is granted, no responsibility attaches if he errs. In my field experience, I have seen in Texas more than once fatwas issued by "shaykhs" who never studied fiqh in their lives — received by new Muslims as though they were inspired revelation.
+**The first — a flood of unqualified muftis**: anyone with a smartphone can start a YouTube channel, call himself a "shaykh," take questions and answer them. There is no exam to pass, no ijāzah (teaching license) to earn, and no accountability if he gets it wrong. In my work on the ground in Texas, I have seen more than once fatwas from "shaykhs" who never studied fiqh in their lives, which new Muslims received as if they were revelation from heaven.
 
-**The second — disconnection of fatwa from context**: the distant mufti issues rulings according to a context he does not know. A brother asks him about "working in a restaurant that sells pork," and he forbids it by analogy with the sale of wine, without realizing that the worker neither cooks nor serves — he is a cashier on the payment machine, performing a transaction unaddressed in classical fiqh texts. Fatwa **outside the context**, even if within the text, violates the golden rule: "the ruling on a thing is a branch of its conception."
+**The second — fatwa cut off from context**: the mufti far away from America gives rulings for a context he does not know. A brother asks him about "working in a restaurant that sells pork," and he forbids it by analogy with selling wine, without realizing that the worker neither cooks nor serves. He is a cashier at the payment machine, and his work involves a transaction the classical fiqh books never mention. Fatwa **outside the context**, even if within the text, violates the golden rule: "the ruling on a thing is a branch of its conception."
 
-**The third — the attention economy**: digital platforms reward sensational content, not balanced content. The fatwa that says "permissible, but…" does not spread; the fatwa that declares "absolutely forbidden!" gathers millions. An implicit competition arises around **excessive strictness** as a form of "intellectual marketing," or around **excessive permissiveness** as a form of "mass appeal." In both cases, **the balanced, investigated fatwa disappears**, because — simply — it gathers no followers. **And the algorithm does not distinguish between the scholar and the influencer**.
+**The third — the attention economy**: digital platforms reward sensational content, not balanced content. A fatwa that says "permissible, but…" does not spread; a fatwa that says "absolutely forbidden!" draws millions. A silent competition grows up around **strictness** as a kind of "intellectual marketing," or around **leniency** as a kind of "mass appeal." Either way, **the balanced, carefully researched fatwa disappears**, simply because it does not attract followers. **And the algorithm does not distinguish between the scholar and the influencer**.
 
-**The fourth — the new Muslim and the bewildered second generation**: in every mosque in America, I find new Muslims and second-generation children receiving their daily questions through TikTok, Reddit, and Discord groups. Fatwa for them is no longer a reference, but **an option in a list**. Each person picks what agrees with his inclination or quiets his conscience, and fatwa no longer occupies its place as a Sharia ruling but as an opinion in a marketplace of views. **The second generation lives not a crisis of information, but a crisis of authority**. This is a structural transformation that deserves pause.
+**The fourth — the new Muslim and the confused second generation**: in every mosque in America, I find new Muslims and second-generation young people getting answers to their daily questions through TikTok, Reddit and Discord groups. For them a fatwa is not an authority but **one option on a list**. Each person picks whatever suits his inclinations or quiets his conscience. The fatwa no longer holds its place as a Sharia ruling; it is just one opinion in a marketplace of views. **The second generation is living not a crisis of information, but a crisis of authority**. This is a structural shift that deserves serious thought.
 
 ---
 
 ### III. Why Muslims in the West Need the Voice of the Collective
 
-The theoretical answer is simple, and the Qur'an stated it fourteen centuries ago: ﴿**Their affair is matter of mutual consultation**﴾[^2], and ﴿**Ask the people of remembrance if you do not know**﴾[^3]. **"People of remembrance"** is plural, not singular. And major fatwa on broad communal matters — the sighting of the new moon for Ramadan, ʿĪd al-Fiṭr, dealings with banks, political participation, new technological developments — these are not individual affairs.
+In theory the answer is simple, and the Qur'an gave it fourteen centuries ago: ﴿**وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ**﴾ (**and their affairs are conducted by consultation among themselves**)[^2], and ﴿**فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ**﴾ (**so ask the people of remembrance if you do not know**)[^3]. **"People of remembrance"** (that is, people of knowledge) is plural, not singular. Major fatwas on public, communal matters — sighting the new moon of Ramadan, ʿĪd al-Fiṭr, dealing with banks, political participation, new technological developments — are not individual affairs.
 
-Practically, the collective voice in the West must manifest at **three interconnected levels**:
+In practice, the collective voice in the West shows itself at **three levels that should work together**:
 
-**The first level — global and regional fiqh councils**: the International Islamic Fiqh Academy in Jeddah, the European Council for Fatwa and Research, the Assembly of Muslim Jurists of America (AMJA), the Council of Islamic Jurists in North America. These bodies gather dozens of scholars from various schools of thought, deliberate on the contemporary issue, and issue a collective ruling. The decisions of these councils are not legally binding in the West, but they are **religiously binding upon the conscientious Muslim**, because they are closer to authoritative proof than the fatwa of an individual.
+**The first level — global and regional fiqh councils**: the International Islamic Fiqh Academy in Jeddah, the European Council for Fatwa and Research, the Assembly of Muslim Jurists of America (AMJA), the Fiqh Council of North America. These bodies bring together dozens of scholars from different schools, discuss the new issue and issue a collective resolution. Their rulings are not legally binding in the West, but they are **religiously binding on the God-fearing Muslim**, because they come closer to sound proof than an individual's fatwa does.
 
-**The second level — local fatwa committees**: in every major city there should be a fatwa committee of three to five qualified scholars meeting monthly to address the major questions of concern to the local community. Not every question deserves a global academy, but it may well deserve a local committee. This is what I advocate in every city with a sufficient Muslim population.
+**The second level — local fatwa committees**: every major city should have a fatwa committee of three to five qualified scholars who meet monthly and look into the major questions that concern the local community. Not every question calls for a global academy, but it may well call for a local committee. This is what I call for in every city with enough Muslims.
 
-**The third level — the individual imam's discipline**: even the qualified individual imam should know **his own limits**. He issues rulings on what he knows, stops at what he does not, and refers what exceeds his expertise to those more knowledgeable. This is a scholarly virtue almost vanishing today: that the imam say to his questioner, "**I do not know — let me inquire**," instead of improvising an answer on no foundation. Imam Mālik said — and it is also reported of the salaf before him — "**'I do not know' is half of knowledge**"[^7] — and this very maxim is what the West's fatwa today is missing.
+**The third level — the individual imam's self-discipline**: even a qualified imam working alone should know **his own limits**. He gives rulings on what he knows, holds back on what he does not, and refers whatever is beyond his expertise to those who know more. This scholarly virtue is almost lost today: the imam saying to the person asking him, "**I do not know — let me inquire**," instead of improvising an answer with no basis. Imam Mālik said, and it is also reported from the salaf (the early generations) before him, "**'I do not know' is half of knowledge**"[^7] — and this very maxim is what fatwa-giving in the West is missing today.
 
 ---
 
 ### IV. Artificial Intelligence and Fatwa — The Boundaries of the Tool
 
-It is by good fortune — and God's wondrous decree — that this episode is being written in an era that has seen the emergence of large language models (ChatGPT, Claude, Gemini, DeepSeek…) as tools to which the Muslim in the West turns for religious guidance. In my paper presented to the Egyptian Dar al-Iftāʾ at the Tenth International Conference, titled **"The Reality of Fatwa in the United States in the Age of Artificial Intelligence"**[^4], I devoted this issue to detailed analysis. I summarize here three core findings:
+By happy coincidence, and by God's wondrous decree, this episode is being written at a time when AI language models (ChatGPT, Claude, Gemini, DeepSeek…) have become tools that Muslims in the West turn to for fatwas. In my paper presented to the Egyptian Dar al-Iftāʾ at its Tenth International Conference, titled **"The Reality of Fatwa in the United States in the Age of Artificial Intelligence"**[^4], I analyzed this issue in detail. Here I sum up three key findings:
 
-**First — AI is a tool, not a mufti**. The language model generates an answer based on **statistical probabilities** of what it saw in training. It does not know the reality the questioner lives, does not bring to mind the mufti's piety, does not fear the reckoning before Allah. It compiles the views, **but it does not bear the responsibility of signing on behalf of Allah**. Jurists — at any level — cannot delegate this responsibility to a probabilistic model.
+**First — AI is a tool, not a mufti**. A language model produces an answer from **statistical probabilities** based on what it saw in training. It does not know the reality the questioner lives in, it has none of the mufti's God-consciousness, and it does not fear Allah's reckoning. It gathers the opinions, **but it does not bear the responsibility of signing on behalf of Allah**. Jurists, whatever their level, cannot hand this responsibility over to a probability model.
 
-**Second — this does not mean rejecting the tool entirely**. Artificial intelligence can be **an effective assistant to the human mufti**: extracting texts, translating terminology, gathering the views of commentators, surfacing matters the mufti may have overlooked. But it **does not substitute** for the mufti in the final decision.
+**Second — this does not mean rejecting the tool entirely**. AI can be **an effective assistant to the human mufti**: it can pull out texts, translate terms, gather the views of the Qur'an commentators, and bring up points the mufti may have missed. But it **does not replace** the mufti in the final decision.
 
-**Third — the future of fatwa will be "hybrid"**. The qualified imam of the twenty-first century will use digital tools as his predecessors used the pen and the inkstand — and then will add to them **lived experience, psychology, scrupulousness, and Sharia authority**. This imam is not made by algorithms but by **a school that combines Al-Azhar and America**, as we have proposed throughout this series.
+**Third — the future of fatwa will be "hybrid"**. The qualified imam of the twenty-first century will use digital tools as his forebears used the pen and the inkstand, and then add to them **lived experience, psychology, scrupulous caution and Sharia authority**. This imam is not made by algorithms but by **a school that brings together Al-Azhar and America**, as we have proposed throughout this series.
 
 ---
 
 ### Conclusion: The Imam Who Knows His Limits Crafts the Ummah's Compass
 
 In Episode One we said: the imam in the West is not an individual but the leader of a community.
-In Episode Two we said: he is not made by knowledge alone, but by knowledge + management + pastoral containment.
-In Episode Three we said: his crafting is not enough; an institution must bear the burden with him.
-In this fourth episode we close with the governing principle: **The imam who knows the limits of his individual fatwa, and who enters into the voice of the scholarly collective, is the only one who serves the ummah**.
+In Episode Two we said: knowledge alone does not make him; it takes knowledge + management + pastoral care.
+In Episode Three we said: training him is not enough; an institution must share the burden with him.
+In this fourth episode we close with the governing principle: **only the imam who knows the limits of his individual fatwa, and who joins the collective voice of scholars, truly serves the ummah**.
 
-For the self-deifying imam — who sees himself as a sole authority, who never refers a question, who never stops at a matter — this imam, however lofty his learning, **is a danger to the community** before being its leader. And the humble imam — who knows what he knows and what he does not, refers, consults, and pauses — this imam, however modest his learning, **is better for his ummah** than the former.
+For the imam who plays god — who sees himself as the one and only authority, never refers a question and never holds back on any issue — this imam, however high his learning, **is a danger to the community** before he is its leader. And the humble imam — who knows what he knows and what he does not, who refers, consults and holds back — this imam, however modest his learning, **is better for his ummah** than the other.
 
-Muslims in the West deserve to find **a single compass** when they ask about a mortgage, the moon-sighting of Ramadan, or rulings on social relationships. This compass comes not from a "YouTube shaykh" however polished, nor from an AI model however sophisticated — but from **collective scholarly bodies** around which gather imams who know their place in the system.
+Muslims in the West deserve to find **a single compass** when they ask about a mortgage, the new moon of Ramadan or the rulings on social relationships. This compass does not come from a "YouTube shaykh," however polished, or from an AI model, however sophisticated. It comes from **collective scholarly bodies**, with imams around them who know their place in the system.
 
-And here our series closes as it began: the imam in the West is not a job, nor a person, nor even a training model alone. The imam in the West is **a position within a system that extends from the mosque to the council, from the individual to the ummah, from the moment of fatwa to the inheritance of civilization**.
+And so our series ends where it began: the imam in the West is not a job, not a person, and not even just a training model. The imam in the West is **a position within a system that extends from the mosque to the council, from the individual to the ummah, from the moment of fatwa to the inheritance of civilization**.
 
-This system — if we master it — is what makes Muslims in the West an ummah that bequeaths, not a community that consumes.
+This system, if we master it, is what will make Muslims in the West an ummah that leaves a legacy, not a community that only consumes.
 
 ---
 
 ### A Practical Step After Reading This Episode
 
-In the coming week, every time a question is put to you — and you are tempted to answer — pause and ask yourself **three questions** before responding:
+Over the coming week, every time a question comes up and you want to give a fatwa on it — for yourself or for someone else — stop and ask yourself **three questions** before you answer:
 
-1) **What is the precise context of this question?** Do I understand the seeker's circumstances, country, applicable laws, life situation?
-2) **Is this individual or collective?** Does a local imam's answer suffice, or does this deserve a fatwa council?
+1) **What is the precise context of this question?** Do I understand the questioner's circumstances, country, the laws that apply and his life situation?
+2) **Is this an individual matter or a collective one?** Is a local imam's answer enough, or does this need a fatwa council?
 3) **Do I have sufficient knowledge, or is "I do not know" the most beneficial answer?**
 
-These three questions — if practiced — transform your relation to fatwa from **an authority looked up to** into **a trust accounted for**. This is the synthesis of these four episodes together.
+If you practice these three questions, they will change your relationship with fatwa from **an authority to aspire to** into **a trust you will answer for**. This is what the four episodes add up to.
 
 ---
 
@@ -128,19 +128,19 @@ These three questions — if practiced — transform your relation to fatwa from
 
 ### Notes
 
-[^1]: Ibn Qayyim al-Jawziyya, Shams al-Dīn Abū ʿAbd Allāh Muḥammad b. Abī Bakr, *Iʿlām al-Muwaqqiʿīn ʿan Rabb al-ʿĀlamīn*, ed. Muḥammad ʿAbd al-Salām Ibrāhīm, Dār al-Kutub al-ʿIlmiyya. The book — in four volumes — is the foremost reference in the fiqh of fatwa, its responsibility, and the conditions of the mufti throughout the Islamic legal heritage.
+[^1]: Ibn Qayyim al-Jawziyya, Shams al-Dīn Abū ʿAbd Allāh Muḥammad b. Abī Bakr, *Iʿlām al-Muwaqqiʿīn ʿan Rabb al-ʿĀlamīn*, ed. Muḥammad ʿAbd al-Salām Ibrāhīm, Dār al-Kutub al-ʿIlmiyya. The book, in four volumes, is the leading reference in the whole Islamic legal heritage on the jurisprudence of fatwa, its responsibility and the conditions of the mufti.
 
 [^2]: Sūrat al-Shūrā, verse 38.
 
 [^3]: Sūrat al-Naḥl, verse 43.
 
-[^4]: Abou Seif, Ahmed Mohamed Ali, *The Reality of Fatwa in the United States in the Age of Artificial Intelligence*, paper presented at the Tenth International Conference of the Egyptian Dar al-Iftāʾ, 2025.
+[^4]: Abouseif, Ahmed Mohamed Ali, *The Reality of Fatwa in the United States in the Age of Artificial Intelligence*, paper presented at the Tenth International Conference of the Egyptian Dar al-Iftāʾ, 2025.
 
-[^5]: Ibn Qayyim al-Jawziyya, *Iʿlām al-Muwaqqiʿīn*, the chapter he devoted to "the variation of fatwa and its difference in accordance with the variation of times, places, conditions, intentions, and customs" — one of the most cited chapters in contemporary fatwa-jurisprudence.
+[^5]: Ibn Qayyim al-Jawziyya, *Iʿlām al-Muwaqqiʿīn*, the chapter he devoted to "the variation of fatwa and its difference in accordance with the variation of times, places, conditions, intentions, and customs" — one of the finest chapters of the book and among the most cited in contemporary fatwa jurisprudence.
 
-[^6]: Reported of Imam Mālik in the books of Sharia comportment. See: al-Qāḍī ʿIyāḍ, *Tartīb al-Madārik wa-Taqrīb al-Masālik li-Maʿrifat Aʿlām Madhhab Mālik*; and Ibn ʿAbd al-Barr, *Jāmiʿ Bayān al-ʿIlm wa-Faḍlih*.
+[^6]: Reported from Imam Mālik in the books on the etiquette of scholarship. See: al-Qāḍī ʿIyāḍ, *Tartīb al-Madārik wa-Taqrīb al-Masālik li-Maʿrifat Aʿlām Madhhab Mālik*; and Ibn ʿAbd al-Barr, *Jāmiʿ Bayān al-ʿIlm wa-Faḍlih*.
 
-[^7]: Reported of Imam Mālik, and also of the salaf before him. See: al-Khaṭīb al-Baghdādī, *al-Faqīh wa-l-Mutafaqqih* (2/163), and Ibn ʿAbd al-Barr, *Jāmiʿ Bayān al-ʿIlm wa-Faḍlih*.
+[^7]: Reported from Imam Mālik, and also from the salaf before him. See: al-Khaṭīb al-Baghdādī, *al-Faqīh wa-l-Mutafaqqih* (2/163), and Ibn ʿAbd al-Barr, *Jāmiʿ Bayān al-ʿIlm wa-Faḍlih*.
 
 ---
 

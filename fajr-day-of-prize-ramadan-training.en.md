@@ -1,6 +1,5 @@
 ---
 title: "The Day of the Prize and Ramadan as Training for the Whole Year"
-subtitle: "The day of the prize, and Ramadan as training for the year"
 date: "2026-03-20"
 locale: "en"
 slug: "fajr-day-of-prize-ramadan-training"
@@ -9,7 +8,7 @@ readingMinutes: 4
 > Occasion: Transcript of a Fajr khatira delivered on March 20, 2026   
 > Source: Transcript of a video khatira by Dr. Ahmed Mohamed Abouseif, [watch the original video on YouTube](https://www.youtube.com/watch?v=CrCGIdghSX0)
 
-Congratulations to you all. Alhamdulillah, Allah has helped us reach this position. It is related that the Prophet ﷺ named this day the day of the prize.[^1]
+Congratulations to you all. Alhamdulillah, Allah has helped us reach this point. It is related that the Prophet ﷺ named this day the day of the prize.[^1]
 
 Think about it: when we hold a celebration, who is celebrating, and who is being celebrated? Here the giver of the prize is Allah, subhanahu wa ta'ala, and we are the recipients, in sha Allah. The One who honours us with this celebration is Allah, because of you. The occasion is made for you, and He makes known your efforts, what you did and what you are doing. Subhan Allah.
 
@@ -31,7 +30,7 @@ Ramadan was the training time. How you fasted during the days and prayed during 
 
 A training period needs no distraction, and during Ramadan we wanted you to focus on the material. After Ramadan you will start facing struggle and distraction and problems. But you have already had the training to know how to fix the problems you will face.
 
-During Ramadan we learned how to control our desires. We learned to see the position of the Quran: we prayed behind the imam who recited for us the whole Book of Allah, subhanahu wa ta'ala, and we saw what the Quran does here and there and where it comes to us from. All of this came to my mind as a way to build the mentality of facing struggle.
+During Ramadan we learned how to control our desires. We learned to see the position of the Qur'an: we prayed behind the imam who recited for us the whole Book of Allah, subhanahu wa ta'ala, and we saw what the Qur'an does here and there and where it comes to us from. All of this came to my mind as a way to build the mentality of facing struggle.
 
 We ask Allah, subhanahu wa ta'ala, to guide all of us, and to accept from all of you.
 
