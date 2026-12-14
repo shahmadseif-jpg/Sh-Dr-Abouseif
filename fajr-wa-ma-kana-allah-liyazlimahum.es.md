@@ -1,0 +1,46 @@
+---
+title: "﴿فَمَا كَانَ اللَّهُ لِيَظْلِمَهُمْ﴾ («Dios no fue injusto con ellos»): las leyes divinas y las leyes del universo, y el ánimo firme del creyente"
+date: "2026-05-16"
+locale: "es"
+slug: "fajr-wa-ma-kana-allah-liyazlimahum"
+readingMinutes: 4
+---
+> Ocasión: transcripción de una reflexión pronunciada tras la oración del alba (Fajr) el 16 de mayo de 2026   
+> Fuente: transcripción de una reflexión en vídeo del Dr. Ahmed Mohamed Abouseif, [ver el vídeo original en YouTube](https://www.youtube.com/watch?v=tcuEHyJZVh4)
+
+Al comienzo de la reflexión, el Dr. Ahmed pidió a su Señor que pusiera en orden nuestra religión, nuestra vida en este mundo y nuestra otra vida; que dispusiera para nosotros el buen camino en nuestros asuntos; que nos bendijera en lo que nos ha dado como sustento; y que nos protegiera del castigo del Fuego y apartara de nosotros las causas del castigo en este mundo y en la otra vida. Después dijo:
+
+### Una frase que se repite en el Corán
+
+﴿فَمَا كَانَ اللَّهُ لِيَظْلِمَهُمْ وَلَٰكِنْ كَانُوا أَنْفُسَهُمْ يَظْلِمُونَ﴾ («Dios no fue injusto con ellos, sino que eran ellos los injustos consigo mismos»)[^1]. Es una frase que se repite mucho en el noble Corán, con formas distintas que cambian en unas pocas letras, pero el sentido es uno: Dios, poderoso y majestuoso, no es injusto con nadie, sino que son las personas las que son injustas consigo mismas. ¿Cómo entender esto, cuando tantas criaturas pasan por situaciones duras y difíciles en distintos ámbitos de su vida?
+
+### Leyes divinas y leyes del universo
+
+La respuesta es que Dios, bendito y exaltado sea, ha puesto en el universo leyes divinas (sunan ilahiyya) y leyes del universo (sunan kawniyya). La diferencia entre ellas es que la ley divina es una norma ligada a la relación entre Dios y las personas. Un ejemplo es lo que dijo el Profeta ﷺ: «Las personas más duramente probadas son los profetas». Y tú preguntas: si los profetas llegaron a un grado de temor de Dios, de guía y de éxito que nadie más alcanzó, ¿cómo pueden ser las personas más duramente probadas? Esta es una ley divina.
+
+En cuanto a la ley del universo, Dios, bendito y exaltado sea, nos ha hecho saber que el cuerpo está formado por elementos, y que si estos elementos se exponen a tal cosa, les ocurre tal otra. Y de pronto alguien dice: «¡Dios, glorificado y exaltado sea, me ha hecho enfermar!». Pero se había dado un baño con agua muy caliente y luego salió de golpe al aire libre; el frío le golpeó el cuerpo, enfermó y estuvo un tiempo en cama, y después le atribuye lo ocurrido a Dios, bendito y exaltado sea.
+
+Y cuando nuestro Señor, glorificado sea, dice que no es injusto con nadie, esto es un remedio contra lo que el demonio quiere sembrar en el alma de la gente: que en la tierra hay personas tratadas con injusticia. No. Sea cual sea nuestra situación, si estamos en los puestos más altos de este mundo, eso es una prueba y un examen, y nuestro Señor no es injusto con nadie; y si estamos en lo más bajo de la vida, eso es un examen del Señor de los mundos, glorificado y exaltado sea. En resumen, las leyes divinas son las obligaciones (taklif): Dios, poderoso y majestuoso, impuso a las personas distintos tipos de obligaciones, y ellas tienen el deber de cumplirlas; si no lo hacen, reciben castigos.
+
+En cuanto a las leyes del universo, pongamos un ejemplo: un hombre cruza la calle y lo atropella un coche. Le dicen: «Hijo mío, ¿por qué no miraste a la derecha y a la izquierda?». Y responde: «Me encomendé a Dios». Eso no es encomendarse a Dios (tawakkul). Encomendarse a Dios es mirar a derecha e izquierda, poner los medios, apresurar el paso y calcular la distancia del coche que viene, los pasos que necesitas para cruzar, el ancho de la calle y todo lo demás. Cuando quieres hacer algo, por tu mente pasan muchísimos cálculos.
+
+### La generosidad de Dios recompensa lo que no se llegó a hacer
+
+Además, Dios, glorificado y exaltado sea, que ha dicho que no es injusto con nadie, tiene una generosidad tan inmensa y tan amplia que a veces recompensa a la gente por lo que no ha hecho. Antes de escuchar la recitación me vino a la mente el hadiz del Profeta ﷺ de cuando volvía una vez de una expedición militar con sus Compañeros. De repente les contó, según se transmite de él ﷺ, que en Medina había gente a la que Dios le escribía la misma recompensa que a los combatientes por cada trayecto que estos recorrían y cada valle que cruzaban[^2]. Es decir, aquellos no se habían puesto en marcha con ellos y, aun así, por cada paso que daban los combatientes, cada gasto que hacían, cada esfuerzo y cada empeño con el que esperaban la recompensa de Dios, Dios escribía para aquellos otros lo mismo. Le dijeron: «¿Cómo es eso, Mensajero de Dios?». Porque según la lógica de la vida, ¿son iguales los que actúan y los que se quedan sentados? ¿Es igual quien actúa y quien no actúa? Y él ﷺ dijo: «Los retuvo una excusa».
+
+Imagina la escena de aquellos de los que trata la recitación que escuchamos: se dieron la vuelta con los ojos desbordados de lágrimas, por la tristeza de no encontrar con qué contribuir. Si hubieran encontrado con qué contribuir, ¿cuál habría sido su lugar? Junto a los que se esfuerzan. Y si hubieran encontrado los medios para hacer la obra, habrían estado entre los que van por delante.
+
+Por eso ves una muestra de la generosidad y del favor de Dios en lo que se transmite del Profeta ﷺ: que un dírham se adelantó a mil dírhams[^3]. El mil se menciona aquí para indicar abundancia, no como una cuenta exacta: puede que un dírham se adelante a un millón de dírhams, o a mil millones de dírhams. ¿Cómo es eso? El hadiz da a entender que una persona dio mil de un total de un millón, es decir, una parte mínima de todo su dinero. Otra persona dio un solo dírham teniendo dos dírhams, es decir, dio la mitad de lo que tenía. Lo que cuenta —o lo que el Señor de los mundos, glorificado y exaltado sea, tiene en cuenta de lo que hacen las personas— no es la abundancia ni la cantidad, sino la firmeza del alma de la que nace esa obra. Así, podemos llegar a tener un ánimo que hable directamente con Dios: «Quiero hacer, y no me retiene de obrar nada más que una excusa».
+
+Siempre citamos este hadiz cuando hablamos con quienes no han podido ir a La Meca para el Hajj (la peregrinación), y les damos la buena noticia de que Dios, bendito y exaltado sea, les ha escrito la misma recompensa que a los peregrinos por su recorrido entre Safa y Marwa (saʿy), sus vueltas alrededor de la Kaaba (tawaf), sus pasos, su ida y su vuelta, su sacrificio y sus animales ofrecidos, porque la dificultad los retuvo y no pudieron hacerlo, y las excusas son muchas, como sabéis. Pedimos a Dios la bendición para los que se quedan y para los que parten, con Su permiso, bendito y exaltado sea.
+
+### El ánimo firme del creyente
+
+Pero lo esencial de todo esto es el ánimo del creyente, un tema sobre el que siempre procuro volver: el ánimo firme del creyente, que resiste ante las desgracias —que para la gente son desgracias, pero para nosotros son dones—; que tiene fuerza para obrar y esforzarse más, sin cansarse ni dejarse llevar por la pereza; que se carga con más logros y, cada vez que consigue algo, siente más vitalidad y más impulso hacia nuevas obras. Que no nos abandone la determinación, porque el Paraíso es la meta, y quien tiene como meta el Paraíso se esfuerza en la medida de lo que quiere conseguir. A las personas se las mide por sus aspiraciones, y quien aspira a lo que hay junto a Dios tiene que llevar su determinación hasta el cielo.
+
+Pido a Dios que os dé solidez y que cobréis fuerzas. Que ninguno de nosotros se sienta débil, porque la debilidad es uno de los medios del demonio para apagar el movimiento del cuerpo. Que Dios dé paz a los corazones, guarde el bienestar, dé seguridad a las almas, consuele los ánimos y acepte las obras.
+
+---
+[^1]: Nota del editor: el orador dijo la frase en su sentido general y no indicó ninguna sura ni lugar. Se repite en varios lugares (entre ellos at-Tawba 9:70, al-ʿAnkabut 29:40 y ar-Rum 30:9), y aquí no se afirma un lugar concreto.
+[^2]: Nota del editor: el hadiz se recoge según su sentido, en palabras del orador y sin indicar la fuente. Su origen está en los dos Sahih (al-Bujari y Muslim), de los hadices de Anas y de Yabir (Dios esté complacido con ellos), con expresiones parecidas (entre ellas «los retuvo una excusa» y «los retuvo la enfermedad»); por eso no se le atribuyen literalmente las palabras del orador.
+[^3]: Nota del editor: el orador lo citó según su sentido y sin indicar la fuente («puede que un dírham se adelante a mil dírhams»). La forma conocida del hadiz (en an-Nasaʾi y Ahmad, del hadiz de Abu Hurayra) es «سبق درهمٌ مائةَ ألف درهم» («un dírham se adelantó a cien mil dírhams»), así que la expresión que aparece en el texto no se da por texto del hadiz. Lo recoge an-Nasaʾi en el Libro del Zakat, capítulo del esfuerzo de quien tiene poco (n.º 2527), y Ahmad en el Musnad (n.º 8929). En él se cuenta que un hombre tenía dos dírhams y dio uno en caridad, y que otro tomó de una parte de su fortuna cien mil y los dio en caridad. Al-Albani lo consideró hasan (bueno) en Sahih Sunan an-Nasaʾi. Así, el sentido que explicó el orador está establecido en el hadiz, y la diferencia está solo en la cifra.
