@@ -3442,4 +3442,14 @@ export const lectureArticlesMeta: ArticleMeta[] = [
     subtitle: { ar: 'حين يُكشَف ضعفُنا الداخلي، وحين يجعل الله من الابتلاء بابًا للخير', en: 'When our inner weakness is exposed, and when Allah makes a trial a door to good', es: 'Cuando queda al descubierto nuestra debilidad interior, y cuando Dios hace de la prueba una puerta al bien', ur: "جب ہماری اندرونی کمزوری عیاں ہو جائے، اور جب اللہ آزمائش کو بھلائی کا دروازہ بنا دے" },
     excerpt: { ar: 'خطبة بعد الاعتداء على المصلين في نيوزيلندا: ﴿لن يضروكم إلا أذى﴾، وبين ضعفنا الداخلي ومنح الله في المحنة، وإعادة صياغة أنفسنا، وسؤال اللسان والعقل والقلب.', en: 'A khutbah after the attack on worshippers in New Zealand: ﴿لَن يَضُرُّوكُمْ إِلَّا أَذًى﴾ ("They will not harm you except for some hurt"), between our inner weakness and Allah\'s gifts within the trial, reshaping ourselves, and the question of the tongue, the mind and the heart.', es: 'Una jutba tras el atentado contra los fieles en Nueva Zelanda: «No os dañarán más que con alguna molestia». Entre nuestra debilidad interior y los dones de Dios en la prueba, la necesidad de volver a darnos forma, y la pregunta por la lengua, la mente y el corazón.', ur: "نیوزی لینڈ میں نمازیوں پر حملے کے بعد ایک خطبہ: ﴿لن يضروكم إلا أذى﴾ (وہ تمہیں معمولی اذیت کے سوا کوئی نقصان نہ پہنچا سکیں گے)؛ ہماری اندرونی کمزوری اور آزمائش میں اللہ کی عطاؤں کے درمیان، اپنی ازسرِنو تشکیل، اور زبان، عقل اور دل کا سوال۔" },
   },
+  {
+    slug: 'al-rawdah-bayna-al-ibtihaj-wal-khajal',
+    category: 'prophetic-light',
+    isoDate: '2026-12-10',
+    date: { ar: '١٠ ديسمبر ٢٠٢٦', en: 'December 10, 2026' },
+    readingMinutes: 10,
+    title: { ar: 'الروضة بين الابتهاج والخجل', en: 'The Rawdah: Between Joy and Shame' },
+    subtitle: { ar: 'حين تقف بين يدي رسول الله ﷺ: ماذا تقول في تقريرك؟', en: 'When you stand before the Messenger of Allah ﷺ: what will your report say?' },
+    excerpt: { ar: 'في الروضة ابتهاجٌ بالمكان، وخجلٌ من التقرير الذي نحمله إلى رسول الله ﷺ. تأملات في التشهد والفاتحة، وحضور القلب، وعطاء إبراهيم عليه السلام، وأمانة الإسلام حيث نعيش.', en: 'In the Rawdah there is joy at the place, and shame at the report we bring to the Messenger of Allah ﷺ. Reflections on the tashahhud and al-Fatihah, presence of the heart, the giving of Ibrahim, and the trust of Islam where we live.' },
+  },
 ];
