@@ -156,6 +156,27 @@ export const qaMeta: QAMeta[] = [
     },
     tags: ['العدة', 'الإحداد', 'المتوفى عنها زوجها', 'مقاصد', 'الغرب', 'فقه الأسرة'],
   },
+  {
+    slug: 'contraceptive-implant-spotting',
+    category: 'worship',
+    isoDate: '2026-12-10',
+    date: { ar: "ديسمبر ٢٠٢٦", en: "December 2026", es: "Diciembre de 2026", ur: "دسمبر ۲۰۲۶ء" },
+    // Draft: hidden everywhere until Dr. Ahmed approves the answer word for word.
+    draft: true,
+    question: {
+      ar: "هل النزيف غير المنتظم بعد تركيب شريحة منع الحمل حيضٌ يمنع الصلاة والصوم أم استحاضة؟",
+      en: "Is irregular bleeding after a contraceptive implant menstruation that stops prayer and fasting, or istiḥāḍah?",
+    },
+    questionFull: {
+      ar: "السلام عليكم. بحال تركيب شريحة منع الحمل، الأصل فيها أنها تمنع الدورة الشهرية، لكن ببعض الحالات يصير في تغيّر بالهرمونات بسببها، مع أخذ حبوب تنظيم هرمونات يوميًّا للسيطرة على التبقيع. والأطباء كلهم بحكوا إنه ممكن تكون دورة شهرية وممكن تكون تغيّر هرمونات، لأنه خصائص النزيف مختلفة جدًّا، أقرب للتنقيط وليس للدورة. ولا يوجد وقت محدد؛ النزيف عشوائي، وعدد الأيام في كل مرة مختلف. الآن ما الأصح: الصلاة والصوم واعتبار أي نزيف استحاضة، أو الانقطاع عن العبادات واعتباره عذرًا شرعيًّا؟ وإذا كان يُعتبر استحاضة والمرأة انقطعت عن الصلاة بظنّها أنه عذر شرعي، تأثم؟ ما الأصح بهذه الحالة، خاصة مع اقتراب شهر رمضان؟",
+      en: "Peace be upon you. With a contraceptive implant, the norm is that it stops the monthly period, but in some cases it causes hormonal changes, along with taking hormone-regulating pills every day to control the spotting. All the doctors say it may be a period or it may be a hormonal change, because the bleeding is very different: closer to spotting than to a period. There is no set time; the bleeding is random, and the number of days differs each time. So what is more correct: to pray and fast and treat any bleeding as istiḥāḍah, or to stop acts of worship and treat it as a valid excuse? And if it counts as istiḥāḍah and the woman stopped praying thinking it was a valid excuse, is she sinful? What is more correct in this case, especially with Ramadan approaching?",
+    },
+    summary: {
+      ar: "تحسب المرأة أيام عادتها من الشهر حيضًا، وما سواها من التبقيع والنزيف العشوائي استحاضةٌ تصلّي معها وتصوم.",
+      en: "[To be written after the answer is approved]",
+    },
+    tags: ['الحيض', 'الاستحاضة', 'التبقيع', 'موانع الحمل', 'الطهارة', 'الصلاة', 'الصيام', 'رمضان'],
+  },
 ];
 
 export function getAllQA(): QAMeta[] {
