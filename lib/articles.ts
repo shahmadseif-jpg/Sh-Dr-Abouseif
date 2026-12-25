@@ -34,6 +34,193 @@ export interface ArticleMeta {
 
 export const articlesMeta: ArticleMeta[] = [
   ...lectureArticlesMeta,
+  // ===== مقالات من المحاضرات — دفعة ديسمبر 2026 =====
+  {
+    slug: "wine-drinker-fairness-in-judgment",
+    category: "prophetic-light",
+    isoDate: "2026-12-23",
+    date: {
+      ar: "٢٣ ديسمبر ٢٠٢٦",
+      en: "December 23, 2026",
+      es: "23 de diciembre de 2026",
+      ur: "23 دسمبر 2026"
+    },
+    readingMinutes: 13,
+    title: {
+      ar: "شارب الخمر والإنصاف في الحكم على الإنسان",
+      en: "The Wine Drinker and Fairness in Judging a Person",
+      es: "El bebedor de vino y la justicia al juzgar a una persona",
+      ur: "شراب پینے والا اور انسان کے بارے میں انصاف"
+    },
+    subtitle: {
+      ar: "كيف نحفظ حق الله وكرامة المخطئ معًا؟",
+      en: "How can we uphold God's rights while preserving the dignity of the person who errs?",
+      es: "¿Cómo preservar el derecho de Dios y la dignidad de quien se equivoca?",
+      ur: "اللہ کے حق اور خطاکار کی عزت دونوں کی حفاظت کیسے کریں؟"
+    },
+    excerpt: {
+      ar: "موقف نبوي يعلّمنا إنكار الذنب دون اختزال الإنسان في عثرته، ويفتح باب الإصلاح والرحمة مع حفظ حدود الله وحقوق الناس.",
+      en: "A Prophetic encounter teaches us to reject wrongdoing without reducing a person to their mistake, opening the door to repair and mercy while upholding rights.",
+      es: "Un encuentro profético enseña a rechazar el mal sin reducir a la persona a su error y a abrir la puerta de la reforma con misericordia y justicia.",
+      ur: "ایک نبوی واقعہ سکھاتا ہے کہ غلطی کی مخالفت کرتے ہوئے انسان کو اس کی لغزش تک محدود نہ کریں، اور حق و رحمت کے ساتھ اصلاح کی راہ کھولیں۔"
+    }
+  },
+  {
+    slug: "qalam-garden-of-trial-to-gardens-of-reward",
+    category: "maqasid-tafsir",
+    isoDate: "2026-12-23",
+    date: {
+      ar: "٢٣ ديسمبر ٢٠٢٦",
+      en: "December 23, 2026",
+      es: "23 de diciembre de 2026",
+      ur: "23 دسمبر 2026"
+    },
+    readingMinutes: 5,
+    title: {
+      ar: "من جنة الابتلاء إلى جنة الجزاء",
+      en: "From the Garden of Trial to the Gardens of Reward",
+      es: "Del jardín de la prueba a los jardines de la recompensa",
+      ur: "آزمائش کے باغ سے جزا کے باغات تک"
+    },
+    subtitle: {
+      ar: "كيف يتحوّل «هذا لي» إلى «لي على الله» في سورة القلم؟",
+      en: "How does 'this is mine' turn into a claim upon God in Surah al-Qalam?",
+      es: "¿Cómo se convierte «esto es mío» en una exigencia a Dios en la sura al-Qalam?",
+      ur: "سورۂ قلم میں «یہ میرا ہے» اللہ پر دعوے میں کیسے بدلتا ہے؟"
+    },
+    excerpt: {
+      ar: "قراءة تربوية في سياق سورة القلم تصل بين يمين أصحاب الجنة والجدال في شأن الآخرة، ومن غرور الملك إلى أدب الرجاء.",
+      en: "An educational reflection on Surah al-Qalam, connecting the garden owners' oath with claims about the Hereafter and contrasting ownership's arrogance with humble hope.",
+      es: "Una reflexión educativa sobre la sura al-Qalam que conecta el juramento de los dueños del jardín con sus pretensiones sobre la otra vida, del orgullo a la esperanza humilde.",
+      ur: "سورۂ قلم میں باغ والوں کی قسم اور آخرت کے بارے میں دعووں کا ربط، ملکیت کے غرور سے عاجزانہ امید تک ایک تربیتی مطالعہ۔"
+    }
+  },
+  {
+    slug: "excuse-before-your-lord-continuing-to-advise",
+    category: "wisdom-insights",
+    isoDate: "2026-12-23",
+    date: {
+      ar: "٢٣ ديسمبر ٢٠٢٦",
+      en: "December 23, 2026",
+      es: "23 de diciembre de 2026",
+      ur: "23 دسمبر 2026"
+    },
+    readingMinutes: 4,
+    title: {
+      ar: "﴿معذرةً إلى ربكم﴾: لماذا ننصح من لا نرجو سماعه؟",
+      en: "An Excuse Before Your Lord: Why Keep Advising When People Do Not Listen?",
+      es: "Una disculpa ante vuestro Señor: ¿por qué seguir aconsejando a quien no escucha?",
+      ur: "اپنے رب کے سامنے عذر: جو نہیں سنتا اسے نصیحت کیوں جاری رکھیں؟"
+    },
+    subtitle: {
+      ar: "وقفة مع الناصحين في قصة أصحاب السبت",
+      en: "A reflection on the advisers in the story of the people of the Sabbath",
+      es: "Una reflexión sobre quienes aconsejaron en la historia de la gente del sábado",
+      ur: "اصحابِ سبت کے واقعے میں نصیحت کرنے والوں پر غور"
+    },
+    excerpt: {
+      ar: "من قصة أصحاب السبت نتعلم كيف يجمع الناصح بين أداء الأمانة ورجاء الهداية، دون قسوة أو إلحاح يفسد المقصود.",
+      en: "The story of the Sabbath teaches the adviser to unite faithful responsibility with hope for guidance, without harshness or counterproductive insistence.",
+      es: "La historia de la gente del sábado enseña a unir el deber de aconsejar con la esperanza de guía, sin dureza ni insistencia contraproducente.",
+      ur: "اصحابِ سبت کا واقعہ سکھاتا ہے کہ نصیحت میں ذمہ داری کی ادائیگی اور ہدایت کی امید ساتھ رہیں، سختی اور بے فائدہ اصرار کے بغیر۔"
+    }
+  },
+  {
+    slug: "test-that-begins-after-hajj",
+    category: "wisdom-insights",
+    isoDate: "2026-12-23",
+    date: {
+      ar: "٢٣ ديسمبر ٢٠٢٦",
+      en: "December 23, 2026",
+      es: "23 de diciembre de 2026",
+      ur: "23 دسمبر 2026"
+    },
+    readingMinutes: 4,
+    title: {
+      ar: "الامتحان الذي يبدأ بعد الحج",
+      en: "The Test That Begins After Hajj",
+      es: "La prueba que comienza después del Hayy",
+      ur: "حج کے بعد شروع ہونے والی آزمائش"
+    },
+    subtitle: {
+      ar: "بين ﴿من يعجبك قوله﴾ و﴿من يشري نفسه﴾",
+      en: "Between the one whose speech impresses you and the one who gives himself to God",
+      es: "Entre quien te impresiona con sus palabras y quien entrega su ser por Dios",
+      ur: "خوش کن گفتگو والے اور اللہ کی رضا کے لیے جان پیش کرنے والے کے درمیان"
+    },
+    excerpt: {
+      ar: "الحج رحلة تدريب على الإخلاص وضبط النفس؛ وفي العودة إلى الحياة اليومية يتبين أثر المناسك، في ضوء آيات البقرة.",
+      en: "Hajj trains sincerity and self-discipline; its effects become visible in everyday life, in light of verses from al-Baqarah.",
+      es: "El Hayy educa en sinceridad y autodisciplina; sus frutos se revelan al regresar a la vida cotidiana, a la luz de la sura al-Baqara.",
+      ur: "حج اخلاص اور ضبطِ نفس کی تربیت ہے؛ سورۂ بقرہ کی آیات کی روشنی میں اس کا اثر روزمرہ زندگی میں واپسی پر ظاہر ہوتا ہے۔"
+    }
+  },
+  {
+    slug: "do-not-pull-yourself-out-of-the-ranks",
+    category: "civilization",
+    isoDate: "2026-12-22",
+    date: {
+      ar: "٢٢ ديسمبر ٢٠٢٦",
+      en: "December 22, 2026",
+      es: "22 de diciembre de 2026",
+      ur: "22 دسمبر 2026"
+    },
+    readingMinutes: 6,
+    series: {
+      ar: "النداءات الإيمانية",
+      en: "The Calls to the Believers",
+      es: "Los llamados a los creyentes",
+      ur: "ایمانی ندائیں"
+    },
+    title: {
+      ar: "لا تنزع نفسك من الصف",
+      en: "Do Not Pull Yourself Out of the Ranks",
+      es: "No te apartes de las filas",
+      ur: "اپنے آپ کو صف سے نہ نکالو"
+    },
+    subtitle: {
+      ar: "كيف نحفظ قوتنا من التنازع؟ في ظلال سورة الأنفال",
+      en: "How can we protect our strength from division? Reflections on Surah al-Anfal",
+      es: "¿Cómo proteger nuestra fuerza de la división? Reflexiones sobre la sura al-Anfal",
+      ur: "اختلاف سے اپنی قوت کیسے بچائیں؟ سورۂ انفال پر تدبر"
+    },
+    excerpt: {
+      ar: "من نداءات سورة الأنفال وتشبيه المؤمنين بالبنيان والجسد: كيف نصون الأخوة ونعالج الخلاف ونثبت على الحق دون تفرّق.",
+      en: "From Surah al-Anfal's calls and the images of believers as a building and a body: preserving brotherhood, resolving disagreement and remaining steadfast without division.",
+      es: "Los llamados de al-Anfal y las imágenes de los creyentes como edificio y cuerpo enseñan a preservar la fraternidad, resolver desacuerdos y mantenerse firmes sin dividirse.",
+      ur: "سورۂ انفال کی نداؤں اور اہل ایمان کی عمارت و جسم کی مثالوں سے: اخوت کی حفاظت، اختلاف کا علاج اور تفرقے کے بغیر ثابت قدمی۔"
+    }
+  },
+  {
+    slug: "not-sent-into-your-day-without-a-mission",
+    category: "wisdom-insights",
+    isoDate: "2026-12-18",
+    date: {
+      ar: "١٨ ديسمبر ٢٠٢٦",
+      en: "December 18, 2026",
+      es: "18 de diciembre de 2026",
+      ur: "18 دسمبر 2026"
+    },
+    readingMinutes: 5,
+    title: {
+      ar: "لا تُرسَل إلى يومك بلا مهمة",
+      en: "You Are Not Sent Into Your Day Without a Mission",
+      es: "No se te envía a tu día sin una misión",
+      ur: "آپ کو اپنے دن میں کسی ذمہ داری کے بغیر نہیں بھیجا گیا"
+    },
+    subtitle: {
+      ar: "كيف يكون اليوم الجديد أمانةً جديدة؟",
+      en: "How can a new day be a new responsibility?",
+      es: "¿Cómo puede un nuevo día ser una nueva responsabilidad?",
+      ur: "نیا دن نئی امانت کیسے بن سکتا ہے؟"
+    },
+    excerpt: {
+      ar: "خاطرة في أمانة العمر والعمل، من دعاء الاستيقاظ إلى آيات الأعلى والليل، ودقيقة محاسبة تجعل اليوم مختلفًا.",
+      en: "A reflection on time and work as a trust, from the waking supplication to Surahs al-A'la and al-Layl, with a daily moment of self-accounting.",
+      es: "Una reflexión sobre el tiempo y el trabajo como responsabilidad, desde la súplica al despertar hasta las suras al-A'la y al-Layl, con un momento diario de autoexamen.",
+      ur: "عمر اور عمل کی امانت پر ایک تدبر، بیداری کی دعا سے سورۂ اعلیٰ اور سورۂ لیل تک، روزانہ لمحۂ محاسبہ کے ساتھ۔"
+    }
+  },
   // ===== مقال: مُعَكِّراتُ النُّفوس (سُجِّل 2026-12-01) =====
   {
     slug: 'muakkirat-al-nufus',
