@@ -50,7 +50,7 @@ export const articlesMeta: ArticleMeta[] = [
       ar: "شارب الخمر والإنصاف في الحكم على الإنسان",
       en: "The Wine Drinker and Fairness in Judging a Person",
       es: "El bebedor de vino y la justicia al juzgar a una persona",
-      ur: "شراب پینے والا اور انسان کے بارے میں انصاف"
+      ur: "شراب پینے والا اور انسان کے بارے میں منصفانہ فیصلہ"
     },
     subtitle: {
       ar: "كيف نحفظ حق الله وكرامة المخطئ معًا؟",
@@ -109,7 +109,7 @@ export const articlesMeta: ArticleMeta[] = [
     title: {
       ar: "﴿معذرةً إلى ربكم﴾: لماذا ننصح من لا نرجو سماعه؟",
       en: "An Excuse Before Your Lord: Why Keep Advising When People Do Not Listen?",
-      es: "Una disculpa ante vuestro Señor: ¿por qué seguir aconsejando a quien no escucha?",
+      es: "Una justificación ante vuestro Señor: ¿por qué seguir aconsejando a quien no escucha?",
       ur: "اپنے رب کے سامنے عذر: جو نہیں سنتا اسے نصیحت کیوں جاری رکھیں؟"
     },
     subtitle: {
@@ -176,7 +176,7 @@ export const articlesMeta: ArticleMeta[] = [
       ar: "لا تنزع نفسك من الصف",
       en: "Do Not Pull Yourself Out of the Ranks",
       es: "No te apartes de las filas",
-      ur: "اپنے آپ کو صف سے نہ نکالو"
+      ur: "اپنے آپ کو صف سے الگ نہ کریں"
     },
     subtitle: {
       ar: "كيف نحفظ قوتنا من التنازع؟ في ظلال سورة الأنفال",
