@@ -11,7 +11,7 @@ readingMinutes: 1
 
 ### Ghāfir and the Believer from the House of Pharaoh
 
-In this khatira Dr. Ahmed continues his reflections on Sūrat Ghāfir and Sūrat Fuṣṣilat. He begins with the story of the believer from the House of Pharaoh in Ghāfir, and with the words of the Exalted: ﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا﴾ (“Indeed, We will surely support Our messengers and those who believe in the worldly life”).[^1]
+In this khatira Dr. Ahmed continues his reflections on Sūrat Ghāfir and Sūrat Fuṣṣilat. He begins with the story of the believer from the House of Pharaoh in Ghāfir, and with the words of the Exalted: ﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا﴾ (“Indeed, in this worldly life, We will surely support Our messengers and those who believe”).[^1]
 
 ### Moses, peace be upon him, the Guidance and the Book
 
@@ -34,7 +34,7 @@ And in Fuṣṣilat he pauses at the words of those who turn away: ﴿وَقَا
 Then he mentions the words of the Glorified One: ﴿أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ كَانُوا أَكْثَرَ مِنْهُمْ وَأَشَدَّ قُوَّةً وَآثَارًا فِي الْأَرْضِ﴾ (“Have they not travelled through the earth and seen how was the end of those before them? They were more numerous than them and greater in strength and in impact on the earth”), and with it he recalls what Sūrat al-Qamar tells of the destruction of ʿĀd by the furious wind, of Thamūd by the blast ﴿فَكَانُوا كَهَشِيمِ﴾ (“and they became like the dry twigs”), and of the people of Lot by the stone-storm, except the family of Lot, whom Allah saved before dawn.[^6]
 
 ---
-[^1]: Editor's documentation: Ghāfir 51; the completion of «ويوم يقوم الأش» is ﴿الْأَشْهَادُ﴾. The story of the believer from the House of Pharaoh is attributed to Ghāfir 28 and what follows.
+[^1]: Editor's documentation: [Ghāfir 40:51](https://quran.com/40/51). The rest of the verse is ﴿وَيَوْمَ يَقُومُ الْأَشْهَادُ﴾ (“and on the Day when the witnesses stand forth”). The story of the believer from the House of Pharaoh is in Ghāfir 28 and what follows.
 [^2]: Editor's documentation: Ghāfir 53–54. The explanation of “guidance” as the Torah and of “al-albāb” as the enlightened minds is the speaker's own.
 [^3]: Editor's documentation: Ghāfir 5. The verse is set down only as far as the speaker pronounced it.
 [^4]: Editor's documentation: Ghāfir 57 and 58.
