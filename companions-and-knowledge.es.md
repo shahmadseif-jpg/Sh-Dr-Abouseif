@@ -18,7 +18,7 @@ Los Compañeros comprendieron desde los primeros instantes que la presencia del 
 
 Para ellos, recibir el saber no era escuchar de paso ni memorizar por cumplir, sino un proyecto completo de comprensión y acción. Por eso se relata que el noble Compañero ʿAbd Allāh b. Masʿūd dijo: «Cuando uno de nosotros aprendía diez versículos, no pasaba de ellos hasta conocer sus significados y obrar conforme a ellos»(1). Este testimonio muestra el método de aprendizaje en el que se formó la primera generación: un método que no separa el saber de la acción, ni el conocimiento de la conducta.
 
-> Nota (1): Lo registró Ibn Ŷarīr al-Ṭabarī en la introducción de su «Ŷāmiʿ al-Bayān», por la vía de Abū ʿAbd al-Raḥmān al-Sulamī, de parte de ʿAbd Allāh b. Masʿūd (que Dios esté complacido con él), como relato mawqūf; su cadena de transmisión es ṣaḥīḥ hasta él.
+> Nota (1): Ibn Ŷarīr al-Ṭabarī lo registró en la [introducción de «Ŷāmiʿ al-Bayān»](https://thahabi.org/book/4783/read/92) (relato 81), por la vía de al-Aʿmaš, de Šaqīq b. Salama (Abū Wāʾil), de ʿAbd Allāh b. Masʿūd (que Dios esté complacido con él). Es un relato mawqūf (atribuido al Compañero), cuya cadena Aḥmad Šākir consideró auténtica. El relato 82 es otro testimonio transmitido por Abū ʿAbd al-Raḥmān al-Sulamī de algunos de los Compañeros que le enseñaron el Corán.
 
 
 ## Un espíritu colectivo en la búsqueda del saber
