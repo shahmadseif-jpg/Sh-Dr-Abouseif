@@ -3925,10 +3925,10 @@ export const articlesMeta: ArticleMeta[] = [
       ur: 'مسافر وہ چیز نہیں اٹھاتا جو اس کے کام کی نہ ہو، اور دنیا ایک درخت کا سایہ ہے جس کے نیچے سے ہم گزر کر آگے چلے جاتے ہیں',
     },
     excerpt: {
-      ar: 'الموت أقرب من شراك النعل، والدنيا ظلّ شجرة يستظل به راكب ثم يمضي؛ وما يبقى من رمضان عبودية لا استغناء عنها، وست من شوال، وميزان البدن والروح.',
-      en: 'Death is nearer than a sandal strap, and this world is the shade of a tree under which a rider rests and moves on; what remains of Ramadan is a servitude we cannot do without, the six days of Shawwāl, and the balance of body and soul.',
-      es: 'La muerte, más cerca que la correa de la sandalia; el mundo, sombra de un árbol. De Ramadán queda servir a Dios, seis días de Shawwal y el equilibrio cuerpo-alma.',
-      ur: 'موت جوتے کے تسمے سے قریب ہے، دنیا ایک درخت کا سایہ ہے جہاں سوار رک کر چل دیتا ہے؛ رمضان سے باقی رہنے والی ضروری بندگی، شوال کے چھ روزے، اور بدن و روح کا توازن۔',
+      ar: 'الآخرة أقرب مما نتصور، والدنيا ظل شجرة يستريح فيه راكب ثم يمضي؛ وما يبقى من رمضان عبودية لا استغناء عنها، وست من شوال، وميزان البدن والروح.',
+      en: 'The Hereafter is closer than we imagine; this life is like a tree’s shade where a traveler pauses before moving on. What remains after Ramadan is worship, the six days of Shawwal, and balance between body and soul.',
+      es: 'La otra vida está más cerca de lo que imaginamos; este mundo es como la sombra de un árbol donde el viajero descansa antes de seguir. Tras Ramadán quedan la adoración, los seis días de Shawwal y el equilibrio entre cuerpo y espíritu.',
+      ur: 'آخرت ہمارے گمان سے زیادہ قریب ہے، دنیا درخت کے سائے میں مسافر کا مختصر پڑاؤ ہے؛ رمضان کے بعد بندگی، شوال کے چھ روزے اور بدن و روح میں توازن کی اہمیت۔',
     },
   },
 ];
