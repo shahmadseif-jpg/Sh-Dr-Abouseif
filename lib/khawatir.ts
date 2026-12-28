@@ -56,24 +56,9 @@ export const khawatirMeta: KhatraMeta[] = [
     isoDate: '2015-04-20',
     date: { ar: '٢٠ أبريل ٢٠١٥', en: 'April 20, 2015', es: '20 de abril de 2015', ur: '۲۰ اپریل ۲۰۱۵ء' },
     readingMinutes: 3,
-    title: {
-      ar: 'ما المُؤمِنُ إِلَّا عَمَلٌ يُثمِر',
-      en: 'The Believer Is Nothing but Fruitful Work',
-      es: 'El creyente no es sino obra que fructifica',
-      ur: 'مومن کچھ نہیں مگر ثمرآور عمل',
-    },
-    subtitle: {
-      ar: 'خاطرة فجر — تأمُّل في حديث «لا يَنظُرُ إلى أَجسامِكُم ولكن إلى قُلوبِكُم وأَعمالِكُم»',
-      en: "A Fajr reflection on the hadith 'Allah does not look at your bodies, but at your hearts and your deeds'",
-      es: 'Una reflexión del Fajr sobre el hadiz «Dios no mira vuestros cuerpos, sino vuestros corazones y vuestras obras»',
-      ur: 'فجر کا ایک مختصر تأمل — حدیث «لا يَنظُرُ إلى أَجسامِكُم ولكن إلى قُلوبِكُم وأَعمالِكُم» پر',
-    },
-    excerpt: {
-      ar: 'في حديث أبي هريرة رضي الله عنه: «إنَّ اللهَ لا يَنظُرُ إلى أَجسامِكُم ولا إلى صُوَرِكُم، ولكِنْ يَنظُرُ إلى قُلوبِكُم وأَعمالِكُم». تأمُّلٌ في الرُّكنَين اللَّذَين لا يَستَغني المُؤمِنُ عن أَحَدِهِما: النِّيَّةِ في القَلب، والعَمَلِ الَّذي يُثمِر في الحياة. فما المُؤمِنُ إلَّا أَداةٌ لفِعلِ الطَّيِّباتِ وإِنجازِ الصَّالِحات.',
-      en: 'In the hadith of Abū Hurayrah, may Allah be pleased with him: \'Indeed, Allah does not look at your bodies or at your forms, but He looks at your hearts and your deeds.\' A reflection on the two pillars the believer cannot do without: the intention in the heart, and the action that bears fruit in life. For the believer is nothing but an instrument for doing good and accomplishing righteous deeds.',
-      es: 'En el hadiz de Abū Hurayra: «En verdad, Dios no mira vuestros cuerpos ni vuestras figuras, sino que mira vuestros corazones y vuestras obras.» Una reflexión sobre los dos pilares de los que el creyente no puede prescindir: la intención en el corazón, y la obra que fructifica en la vida. Pues el creyente no es sino un instrumento para hacer el bien y realizar las buenas obras.',
-      ur: 'ابوہریرہ رضی اللہ عنہ کی حدیث میں: «بے شک اللہ تمہارے جسموں اور صورتوں کو نہیں دیکھتا، بلکہ تمہارے دلوں اور اعمال کو دیکھتا ہے»۔ دو ایسے رکنوں پر تأمل جن میں سے کسی کے بغیر مومن کا چارہ نہیں: دل میں نیت اور زندگی میں ثمرآور عمل۔ پس مومن نیکیاں کرنے اور صالح کام انجام دینے کا محض ایک آلہ ہے۔',
-    },
+    title: { ar: "الإيمان يُثمر العمل الصالح", en: "Faith Bears Fruit Through Good Deeds", es: "La fe da fruto en las buenas obras", ur: "ایمان کا ثمر نیک عمل ہے" },
+    subtitle: { ar: "خاطرة فجر في حديث القلوب والأعمال", en: "A Fajr reflection on the hadith about hearts and deeds", es: "Reflexión del Fajr sobre el hadiz de los corazones y las obras", ur: "فجر کی مختصر نصیحت: دلوں اور اعمال کی حدیث پر غور" },
+    excerpt: { ar: "تأمل في حديث أبي هريرة رضي الله عنه عن القلوب والأعمال، وفي أثر صدق النية في العمل الصالح بحسب الاستطاعة، ودعاء بصلاح النيات والأعمال.", en: "A reflection on Abū Hurayrah’s hadith about hearts and deeds, how sincere intentions bear fruit in good deeds within one’s ability, and a prayer for sound intentions and righteous actions.", es: "Una reflexión sobre el hadiz de Abū Hurayra acerca de los corazones y las obras, el fruto de la intención sincera en las buenas acciones según las posibilidades de cada persona, y una súplica por intenciones y obras rectas.", ur: "ابو ہریرہ رضی اللہ عنہ کی دلوں اور اعمال سے متعلق حدیث پر غور، استطاعت کے مطابق نیک عمل میں سچی نیت کا اثر، اور نیتوں اور اعمال کی اصلاح کی دعا۔" },
     videoUrl: 'https://youtu.be/pnzhOumcc2s',
   },
   {
