@@ -14,4 +14,4 @@ I have often reflected on the words of the Prophet ﷺ: «خيركم من تعل
 And whoever learns the noble Qur'an and acts on it teaches people out of a prompting of the heart and a sincere soul. Through his teaching he tries to rescue those who live far from the Book of our Lord.
 
 ---
-[^1]: Editor's documentation: The ḥadīth is in Ṣaḥīḥ al-Bukhārī (5027), from the report of ʿUthmān ibn ʿAffān (may Allah be pleased with him).
+[^1]: Editor's documentation: The ḥadīth is in [Ṣaḥīḥ al-Bukhārī (5027)](https://sunnah.com/bukhari:5027), from the report of ʿUthmān ibn ʿAffān (may Allah be pleased with him).

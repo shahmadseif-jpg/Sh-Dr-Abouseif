@@ -14,4 +14,4 @@ Muchas veces he pensado en las palabras del Profeta ﷺ: «خيركم من تع�
 Y quien aprende el noble Corán y lo pone en práctica enseña a la gente movido por su corazón y por la sinceridad de su alma, y con ello intenta rescatar a quienes viven lejos del Libro de nuestro Señor.
 
 ---
-[^1]: Documentación del editor: El hadiz está en Ṣaḥīḥ al-Bujārī, del relato de ʿUthmān ibn ʿAffān (que Dios esté complacido con él).
+[^1]: Documentación del editor: El hadiz está en [Ṣaḥīḥ al-Bujārī (5027)](https://sunnah.com/bukhari:5027), del relato de ʿUthmān ibn ʿAffān (que Dios esté complacido con él).

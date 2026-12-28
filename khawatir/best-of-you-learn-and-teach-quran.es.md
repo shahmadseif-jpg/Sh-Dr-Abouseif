@@ -14,4 +14,4 @@ Muchas veces he pensado en las palabras del Profeta ﷺ: «El mejor de vosotros 
 Y quien aprende el noble Corán y lo pone en práctica, lo que le mueve a enseñarlo a la gente es un impulso del corazón y una sinceridad interior, con la que intenta salvar a las personas que viven lejos del Libro de nuestro Señor.
 
 ---
-[^1]: Nota del editor: el hadiz está en el Ṣaḥīḥ de al-Bujārī (5027), del hadiz de ʿUthmān ibn ʿAffān (Dios esté complacido con él).
+[^1]: Nota del editor: el hadiz está en el [Ṣaḥīḥ de al-Bujārī (5027)](https://sunnah.com/bukhari:5027), del hadiz de ʿUthmān ibn ʿAffān (Dios esté complacido con él).
