@@ -11,7 +11,7 @@ readingMinutes: 1
 
 ### Gafir y el creyente de la familia de Faraón
 
-En esta reflexión el Dr. Ahmed continúa deteniéndose en las suras Gafir y Fussilat. Empieza con la historia del creyente de la familia de Faraón en la sura Gafir, y con las palabras de Dios Altísimo: ﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا﴾ («En verdad, auxiliaremos a Nuestros mensajeros y a los que creen en la vida de este mundo»).[^1]
+En esta reflexión el Dr. Ahmed continúa deteniéndose en las suras Gafir y Fussilat. Empieza con la historia del creyente de la familia de Faraón en la sura Gafir, y con las palabras de Dios Altísimo: ﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا﴾ («En esta vida mundana, ciertamente auxiliaremos a Nuestros mensajeros y a los creyentes»).[^1]
 
 ### Moisés (la paz sea con él), la guía y el Libro
 
@@ -34,7 +34,7 @@ Y en la sura Fussilat se detiene en lo que dicen los que se apartan: ﴿وَقَ
 Después menciona Sus palabras —glorificado sea—: ﴿أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ كَانُوا أَكْثَرَ مِنْهُمْ وَأَشَدَّ قُوَّةً وَآثَارًا فِي الْأَرْضِ﴾ («¿Acaso no han recorrido la tierra para ver cuál fue el final de los que les precedieron? Eran más numerosos que ellos, más fuertes y dejaron más huellas en la tierra»), y recuerda junto a ello lo que aparece en la sura al-Qamar sobre la destrucción de ʿAd con el viento helado y furioso, de Zamud con el grito ﴿فَكَانُوا كَهَشِيمِ﴾ («y quedaron como hierba seca…»), y del pueblo de Lot con la lluvia de piedras, salvo la familia de Lot, a la que Dios salvó al amanecer.[^6]
 
 ---
-[^1]: Nota del editor: Gafir 51. La transcripción corta el versículo en «y el día en que se levanten los tes-», por lo que no se ha completado en el texto (su continuación es ﴿الْأَشْهَادُ﴾, «los testigos»). La historia del creyente de la familia de Faraón se sitúa en Gafir 28 y siguientes.
+[^1]: Documentación del editor: [Ghāfir 40:51](https://quran.com/40/51). El resto del versículo es ﴿وَيَوْمَ يَقُومُ الْأَشْهَادُ﴾ («y el día en que se alzarán los testigos»). La historia del creyente de la familia del Faraón se sitúa en Ghāfir 40:28 y siguientes.
 [^2]: Nota del editor: Gafir 53–54. La explicación de la guía como la Torá y de los «dotados de entendimiento» como los de mente iluminada es del orador. En el *Tafsir al-Yalalayn*: la guía es «la Torá y los milagros», y el Libro es «la Torá»; y at-Tabari explicó la guía como «la explicación clara de la verdad con la que lo enviamos», y el Libro como la Torá.
 [^3]: Nota del editor: Gafir 5. El versículo se ha fijado solo hasta donde lo pronunció el orador; la transcripción se volvió confusa al final, por lo que no se ha recogido.
 [^4]: Nota del editor: Gafir 57 y 58.
