@@ -9,7 +9,7 @@ readingMinutes: 3
 > Occasion: A transcription of a lecture delivered on August 8, 2017
 > Source: A transcription of a video lecture by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=mb5ptf7yvF8)
 
-Our Lord says in the ḥadīth qudsī: «الْمُتَحَابُّونَ فِي جَلَالِي لَهُمْ مَنَابِرُ مِنْ نُورٍ يَوْمَ الْقِيَامَةِ» ("Those who love one another for My majesty will have pulpits of light on the Day of Resurrection"). Where, my brothers? In Paradise: «يَغْبِطُهُمُ النَّبِيُّونَ وَالشُّهَدَاءُ» ("the prophets and the martyrs will envy them").[^1]
+Our Lord says in the ḥadīth qudsī: «الْمُتَحَابُّونَ فِي جَلَالِي لَهُمْ مَنَابِرُ مِنْ نُورٍ يَغْبِطُهُمُ النَّبِيُّونَ وَالشُّهَدَاءُ» (“Those who love one another for the sake of My majesty will have pulpits of light; the prophets and the martyrs will admire their blessing”).[^1]
 
 ### Pulpits of Light
 
@@ -32,4 +32,4 @@ Let us go back to our brothers out there in the field when they gather olives or
 I ask Allah, the Most High, the Almighty, to unite us always in what pleases Him, to keep our hearts in harmony, to calm our souls, āmīn, to keep Satan away from us, and to grant us reason, wisdom and good management of our affairs and our lives. I ask Allah the Most High to fill our hearts with certainty in what pleases Him, and to make us happy through good obedience to Him, glory be to Him, exalted in His majesty. May Allah keep your evening safe, bless you, and reward you with good. Peace be upon you, and the mercy of Allah and His blessings.
 
 ---
-[^1]: Editor's documentation: Narrated by al-Tirmidhī from the ḥadīth of Muʿādh ibn Jabal (may Allah be pleased with him) in similar wording: «الْمُتَحَابُّونَ فِي جَلَالِي لَهُمْ مَنَابِرُ مِنْ نُورٍ يَغْبِطُهُمُ النَّبِيُّونَ وَالشُّهَدَاءُ». The speaker's words came in close wording, and what he said has been kept.
+[^1]: Editor's documentation: Narrated by [al-Tirmidhī (2390)](https://sunnah.com/tirmidhi:2390) from Muʿādh ibn Jabal (may Allah be pleased with him); al-Tirmidhī graded it ḥasan ṣaḥīḥ. We have restored the wording of this report. The earlier published text added “on the Day of Resurrection” and specified “in Paradise” in the commentary; neither appears in this report, so this narration alone does not specify the time or place of the pulpits. The original recording remains linked.
