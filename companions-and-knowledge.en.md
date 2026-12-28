@@ -18,7 +18,7 @@ From the very beginning, the Companions understood that having the Messenger of 
 
 For them, receiving knowledge was not a passing act of listening or a formal feat of memorization. It was a complete program of understanding and practice. That is why it is reported that the noble Companion ʿAbd Allāh b. Masʿūd that he said: "When one of us learned ten verses, he would not move beyond them until he knew their meanings and acted upon them" (1). This testimony reveals the nature of the scholarly method in which the first generation was raised: a method that separates neither knowledge from action nor learning from conduct.
 
-> Note (1): Reported by Ibn Jarīr al-Ṭabarī in the introduction to *Jāmiʿ al-Bayān*, by way of Abū ʿAbd al-Raḥmān al-Sulamī from ʿAbd Allāh b. Masʿūd (may God be pleased with him), as a *mawqūf* report; its chain to him is ṣaḥīḥ.
+> Note (1): Ibn Jarīr al-Ṭabarī records this in the [introduction to *Jāmiʿ al-Bayān*](https://thahabi.org/book/4783/read/92) (report 81), through al-Aʿmash, from Shaqīq b. Salamah (Abū Wāʾil), from ʿAbd Allāh b. Masʿūd (may God be pleased with him). It is a *mawqūf* report (ascribed to the Companion), and Aḥmad Shākir judged its chain authentic. Report 82 is a separate account transmitted by Abū ʿAbd al-Raḥmān al-Sulamī from some of the Companions who taught him the Qur’an.
 
 
 ## A Collective Spirit in Seeking Knowledge
