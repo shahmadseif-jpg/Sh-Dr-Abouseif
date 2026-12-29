@@ -148,7 +148,7 @@ Here is Jacob, peace be upon him, saying:
 ﴿إِنِّي لَيَحْزُنُنِي أَنْ تَذْهَبُوا بِهِ وَأَخَافُ أَنْ يَأْكُلَهُ الذِّئْبُ وَأَنتُمْ عَنْهُ غَافِلُونَ﴾ (12:13)
 *"It truly saddens me that you should take him away, and I fear that a wolf may eat him while you are not paying attention to him."*
 
-And when he loses Joseph, he says:
+And when he learned that Joseph's brother had been detained in Egypt, his grief for Joseph was renewed, and he said:
 
 ﴿يَا أَسَفَى عَلَى يُوسُفَ﴾ (12:84)
 *"Oh, my sorrow for Joseph!"*
