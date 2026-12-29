@@ -74,22 +74,22 @@ slug: "hidayah-in-quran-guidance-and-tawfiq"
 
 ### حواشی اور مصادر
 
-[^1]: مدوّنۂ قرآنی لغت (corpus.quran.com)، قاموس القرآن، مادّہ «ہ د ی» (qurandictionary.jsp?q=hdy): مادّہ 316 مرتبہ 12 مشتق صورتوں میں آیا ہے: هَدَى 144، اهْتَدَى 40، أَهْدَى 7، هُدًى 85، هَدْي 7، هَدِيَّة 2، هَاد 7، هَادِي 2 (7:186، 25:31)، هَادِي 1 (27:81؛ مدوّنہ ان دونوں رسم الخط کی صورتوں کو الگ شمار کرتا ہے)، مُهْتَدٍ 3، مُهْتَدُون/مُهْتَدِين 17، مُهْتَدِي 1۔ «الهَدْي» کے مقامات: 2:196 (ایک ہی آیت میں تین مرتبہ)، 5:2، 5:95، 5:97، 48:25؛ ہدیہ کے مقامات: 27:35 اور 27:36۔ <https://corpus.quran.com/qurandictionary.jsp?q=hdy>
-[^2]: راغب اصفہانی، «المفردات في غريب القرآن»، مادّہ «هدى»۔ <https://quranpedia.app/uloom/raghib/w/h0d0y2.html>
-[^3]: ابن فارس، «معجم مقاييس اللغة»، مادّہ «هدى»۔ <https://quranpedia.app/uloom/maqayees/w/h0d0y0.html>
-[^4]: ابن کثیر، «تفسير القرآن العظيم»، تفسیر فاتحہ 1:6۔ <https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya6.html>
-[^5]: زمخشری، «الكشاف»، تفسیر فاتحہ 1:6۔ <https://tafsir.app/kashaf/1/6>
-[^6]: رازی، «مفاتيح الغيب»، تفسیر فاتحہ 1:6۔ <https://quran-tafsir.net/alrazy/sura1-aya6.html>
-[^7]: اسے مسلم (2577) نے ابو ذر رضی اللہ عنہ کی حدیث سے روایت کیا، نبی ﷺ سے، جو آپ اپنے رب تبارک و تعالیٰ سے روایت کرتے ہیں۔ <https://sunnah.com/muslim:2577a>
-[^8]: اسے مسلم (2721) نے عبد اللہ بن مسعود رضی اللہ عنہ کی حدیث سے روایت کیا۔ <https://sunnah.com/muslim:2721a>
-[^9]: اسے مسلم (2725) نے علی رضی اللہ عنہ کی حدیث سے روایت کیا۔ <https://sunnah.com/muslim:2725a>
-[^10]: اسے بخاری (4772) نے سعید بن مسیب کی حدیث سے، ان کے والد رضی اللہ عنہ سے، ابو طالب کی وفات کے بارے میں روایت کیا۔ <https://sunnah.com/bukhari:4772>
-[^11]: ابن کثیر اور طبری، تفسیر قصص 28:56۔ <https://tafsir.app/ibn-katheer/28/56> ؛ <https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya56.html>
-[^12]: طبری، تفسیر شوریٰ 42:52؛ اور ابن کثیر، تفسیر شوریٰ 42:52۔ <https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya52.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya52.html>
-[^13]: راغب اصفہانی، «المفردات في غريب القرآن»، مادّہ «هدى»۔ <https://quranpedia.app/uloom/raghib/w/h0d0y2.html>
-[^14]: مدوّنۂ قرآنی لغت (corpus.quran.com) کی فہرستوں کے مطابق فعل «يهدي» کی منفی صورت میں ظالم، کافر یا فاسق قوم کے ساتھ: 2:258، 2:264، 3:86، 5:51، 5:67، 5:108، 6:144، 9:19، 9:24، 9:37، 9:80، 9:109، 16:107، 28:50، 46:10، 61:5، 61:7، 62:5، 63:6۔ <https://corpus.quran.com/qurandictionary.jsp?q=hdy>
-[^15]: قرطبی، «الجامع لأحكام القرآن»، تفسیر قصص 28:56۔ <https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya56.html>
-[^16]: قرطبی اور ابن کثیر، تفسیر ضحیٰ 93:7 (ابن کثیر نے بغوی سے بچپن میں ظاہری راستہ بھول جانے کا قول نقل کیا ہے)۔ سورۂ انعام کے پہلے واقعے کی تفسیر (6:79) اور انعام (6:161) میں مخاطب کی تعیین کے لیے درج ذیل ذرائع ملاحظہ ہوں۔ <https://quran.ksu.edu.sa/tafseer/qortobi/sura93-aya7.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura93-aya7.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya79.html> ؛ <https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya161.html>
-[^17]: طبری اور ابن کثیر، تفسیر طٰہٰ 20:82۔ <https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya82.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya82.html>
-[^18]: طبری اور ابن کثیر، تفسیر طٰہٰ 20:50۔ <https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya50.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya50.html>
-[^19]: طبری اور زمخشری، تفسیر بقرہ 2:2۔ <https://tafsir.app/tabari/2/2> ؛ <https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=2&MadhabNo=1&SoraNo=2&TafsirNo=2>
+[^1]: مدوّنۂ قرآنی لغت (corpus.quran.com)، قاموس القرآن، مادّہ «ہ د ی» (qurandictionary.jsp?q=hdy): مادّہ 316 مرتبہ 12 مشتق صورتوں میں آیا ہے: هَدَى 144، اهْتَدَى 40، أَهْدَى 7، هُدًى 85، هَدْي 7، هَدِيَّة 2، هَاد 7، هَادِي 2 (7:186، 25:31)، هَادِي 1 (27:81؛ مدوّنہ ان دونوں رسم الخط کی صورتوں کو الگ شمار کرتا ہے)، مُهْتَدٍ 3، مُهْتَدُون/مُهْتَدِين 17، مُهْتَدِي 1۔ «الهَدْي» کے مقامات: 2:196 (ایک ہی آیت میں تین مرتبہ)، 5:2، 5:95، 5:97، 48:25؛ ہدیہ کے مقامات: 27:35 اور 27:36۔ [https://corpus.quran.com/qurandictionary.jsp?q=hdy](https://corpus.quran.com/qurandictionary.jsp?q=hdy)
+[^2]: راغب اصفہانی، «المفردات في غريب القرآن»، مادّہ «هدى»۔ [https://quranpedia.app/uloom/raghib/w/h0d0y2.html](https://quranpedia.app/uloom/raghib/w/h0d0y2.html)
+[^3]: ابن فارس، «معجم مقاييس اللغة»، مادّہ «هدى»۔ [https://quranpedia.app/uloom/maqayees/w/h0d0y0.html](https://quranpedia.app/uloom/maqayees/w/h0d0y0.html)
+[^4]: ابن کثیر، «تفسير القرآن العظيم»، تفسیر فاتحہ 1:6۔ [https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya6.html](https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya6.html)
+[^5]: زمخشری، «الكشاف»، تفسیر فاتحہ 1:6۔ [https://tafsir.app/kashaf/1/6](https://tafsir.app/kashaf/1/6)
+[^6]: رازی، «مفاتيح الغيب»، تفسیر فاتحہ 1:6۔ [https://quran-tafsir.net/alrazy/sura1-aya6.html](https://quran-tafsir.net/alrazy/sura1-aya6.html)
+[^7]: اسے مسلم (2577) نے ابو ذر رضی اللہ عنہ کی حدیث سے روایت کیا، نبی ﷺ سے، جو آپ اپنے رب تبارک و تعالیٰ سے روایت کرتے ہیں۔ [https://sunnah.com/muslim:2577a](https://sunnah.com/muslim:2577a)
+[^8]: اسے مسلم (2721) نے عبد اللہ بن مسعود رضی اللہ عنہ کی حدیث سے روایت کیا۔ [https://sunnah.com/muslim:2721a](https://sunnah.com/muslim:2721a)
+[^9]: اسے مسلم (2725) نے علی رضی اللہ عنہ کی حدیث سے روایت کیا۔ [https://sunnah.com/muslim:2725a](https://sunnah.com/muslim:2725a)
+[^10]: اسے بخاری (4772) نے سعید بن مسیب کی حدیث سے، ان کے والد رضی اللہ عنہ سے، ابو طالب کی وفات کے بارے میں روایت کیا۔ [https://sunnah.com/bukhari:4772](https://sunnah.com/bukhari:4772)
+[^11]: ابن کثیر اور طبری، تفسیر قصص 28:56۔ [https://tafsir.app/ibn-katheer/28/56](https://tafsir.app/ibn-katheer/28/56) ؛ [https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya56.html](https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya56.html)
+[^12]: طبری، تفسیر شوریٰ 42:52؛ اور ابن کثیر، تفسیر شوریٰ 42:52۔ [https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya52.html](https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya52.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya52.html](https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya52.html)
+[^13]: راغب اصفہانی، «المفردات في غريب القرآن»، مادّہ «هدى»۔ [https://quranpedia.app/uloom/raghib/w/h0d0y2.html](https://quranpedia.app/uloom/raghib/w/h0d0y2.html)
+[^14]: مدوّنۂ قرآنی لغت (corpus.quran.com) کی فہرستوں کے مطابق فعل «يهدي» کی منفی صورت میں ظالم، کافر یا فاسق قوم کے ساتھ: 2:258، 2:264، 3:86، 5:51، 5:67، 5:108، 6:144، 9:19، 9:24، 9:37، 9:80، 9:109، 16:107، 28:50، 46:10، 61:5، 61:7، 62:5، 63:6۔ [https://corpus.quran.com/qurandictionary.jsp?q=hdy](https://corpus.quran.com/qurandictionary.jsp?q=hdy)
+[^15]: قرطبی، «الجامع لأحكام القرآن»، تفسیر قصص 28:56۔ [https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya56.html](https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya56.html)
+[^16]: قرطبی اور ابن کثیر، تفسیر ضحیٰ 93:7 (ابن کثیر نے بغوی سے بچپن میں ظاہری راستہ بھول جانے کا قول نقل کیا ہے)۔ سورۂ انعام کے پہلے واقعے کی تفسیر (6:79) اور انعام (6:161) میں مخاطب کی تعیین کے لیے درج ذیل ذرائع ملاحظہ ہوں۔ [https://quran.ksu.edu.sa/tafseer/qortobi/sura93-aya7.html](https://quran.ksu.edu.sa/tafseer/qortobi/sura93-aya7.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura93-aya7.html](https://quran.ksu.edu.sa/tafseer/katheer/sura93-aya7.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya79.html](https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya79.html) ؛ [https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya161.html](https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya161.html)
+[^17]: طبری اور ابن کثیر، تفسیر طٰہٰ 20:82۔ [https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya82.html](https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya82.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya82.html](https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya82.html)
+[^18]: طبری اور ابن کثیر، تفسیر طٰہٰ 20:50۔ [https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya50.html](https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya50.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya50.html](https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya50.html)
+[^19]: طبری اور زمخشری، تفسیر بقرہ 2:2۔ [https://tafsir.app/tabari/2/2](https://tafsir.app/tabari/2/2) ؛ [https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=2&MadhabNo=1&SoraNo=2&TafsirNo=2](https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=2&MadhabNo=1&SoraNo=2&TafsirNo=2)

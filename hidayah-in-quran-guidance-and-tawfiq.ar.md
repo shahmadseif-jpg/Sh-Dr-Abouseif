@@ -74,22 +74,22 @@ slug: "hidayah-in-quran-guidance-and-tawfiq"
 
 ### الحواشي والمصادر
 
-[^1]: مدوّنة القرآن اللغوية (corpus.quran.com)، قاموس القرآن، الجذر «هـ د ي» (qurandictionary.jsp?q=hdy): ورد فيها أن الجذر يتكرر ٣١٦ مرة في ١٢ صيغة مشتقة، وتفصيلها: هَدَى ١٤٤، اهْتَدَى ٤٠، أَهْدَى ٧، هُدًى ٨٥، هَدْي ٧، هَدِيَّة ٢، هَاد ٧، هَادِي ٢ (٧:١٨٦، ٢٥:٣١)، هَادِي ١ (٢٧:٨١؛ تفصل المدوّنة بين الرسمين)، مُهْتَدٍ ٣، مُهْتَدُون/مُهْتَدِين ١٧، مُهْتَدِي ١. مواضع الهَدْي: ٢:١٩٦ (ثلاث مرات في الآية) و٥:٢ و٥:٩٥ و٥:٩٧ و٤٨:٢٥، والهدية: ٢٧:٣٥ و٢٧:٣٦. <https://corpus.quran.com/qurandictionary.jsp?q=hdy>
-[^2]: الراغب الأصفهاني، «المفردات في غريب القرآن»، مادة «هدى». <https://quranpedia.app/uloom/raghib/w/h0d0y2.html>
-[^3]: ابن فارس، «معجم مقاييس اللغة»، مادة «هدى». <https://quranpedia.app/uloom/maqayees/w/h0d0y0.html>
-[^4]: ابن كثير، «تفسير القرآن العظيم»، تفسير الفاتحة ١:٦. <https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya6.html>
-[^5]: الزمخشري، «الكشاف»، تفسير الفاتحة ١:٦. <https://tafsir.app/kashaf/1/6>
-[^6]: الرازي، «مفاتيح الغيب»، تفسير الفاتحة ١:٦. <https://quran-tafsir.net/alrazy/sura1-aya6.html>
-[^7]: رواه مسلم (٢٥٧٧) من حديث أبي ذر رضي الله عنه، عن النبي ﷺ فيما يرويه عن ربه تبارك وتعالى. <https://sunnah.com/muslim:2577a>
-[^8]: رواه مسلم (٢٧٢١) من حديث عبد الله بن مسعود رضي الله عنه. <https://sunnah.com/muslim:2721a>
-[^9]: رواه مسلم (٢٧٢٥) من حديث علي رضي الله عنه. <https://sunnah.com/muslim:2725a>
-[^10]: رواه البخاري (٤٧٧٢) من حديث سعيد بن المسيب عن أبيه رضي الله عنه في وفاة أبي طالب. <https://sunnah.com/bukhari:4772>
-[^11]: ابن كثير والطبري، تفسير القصص ٢٨:٥٦. <https://tafsir.app/ibn-katheer/28/56> ؛ <https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya56.html>
-[^12]: الطبري، تفسير الشورى ٤٢:٥٢؛ وابن كثير، تفسير الشورى ٤٢:٥٢. <https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya52.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya52.html>
-[^13]: الراغب الأصفهاني، «المفردات في غريب القرآن»، مادة «هدى». <https://quranpedia.app/uloom/raghib/w/h0d0y2.html>
-[^14]: بحسب قوائم مدوّنة القرآن اللغوية (corpus.quran.com) للفعل «يهدي» منفيًّا مع القوم الظالمين أو الكافرين أو الفاسقين: ٢:٢٥٨، ٢:٢٦٤، ٣:٨٦، ٥:٥١، ٥:٦٧، ٥:١٠٨، ٦:١٤٤، ٩:١٩، ٩:٢٤، ٩:٣٧، ٩:٨٠، ٩:١٠٩، ١٦:١٠٧، ٢٨:٥٠، ٤٦:١٠، ٦١:٥، ٦١:٧، ٦٢:٥، ٦٣:٦. <https://corpus.quran.com/qurandictionary.jsp?q=hdy>
-[^15]: القرطبي، «الجامع لأحكام القرآن»، تفسير القصص ٢٨:٥٦. <https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya56.html>
-[^16]: القرطبي وابن كثير، تفسير الضحى ٩٣:٧ (وحكى ابن كثير عن البغوي القول بالضلال الحسي في صغره). <https://quran.ksu.edu.sa/tafseer/qortobi/sura93-aya7.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura93-aya7.html> ولتفسير المقام الأول في الأنعام (٦:٧٩): <https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya79.html> وفي تعيين مخاطب الأنعام (٦:١٦١): <https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya161.html>
-[^17]: الطبري وابن كثير، تفسير طه ٢٠:٨٢. <https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya82.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya82.html>
-[^18]: الطبري وابن كثير، تفسير طه ٢٠:٥٠. <https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya50.html> ؛ <https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya50.html>
-[^19]: الطبري والزمخشري، تفسير البقرة ٢:٢. <https://tafsir.app/tabari/2/2> ؛ <https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=2&MadhabNo=1&SoraNo=2&TafsirNo=2>
+[^1]: مدوّنة القرآن اللغوية (corpus.quran.com)، قاموس القرآن، الجذر «هـ د ي» (qurandictionary.jsp?q=hdy): ورد فيها أن الجذر يتكرر ٣١٦ مرة في ١٢ صيغة مشتقة، وتفصيلها: هَدَى ١٤٤، اهْتَدَى ٤٠، أَهْدَى ٧، هُدًى ٨٥، هَدْي ٧، هَدِيَّة ٢، هَاد ٧، هَادِي ٢ (٧:١٨٦، ٢٥:٣١)، هَادِي ١ (٢٧:٨١؛ تفصل المدوّنة بين الرسمين)، مُهْتَدٍ ٣، مُهْتَدُون/مُهْتَدِين ١٧، مُهْتَدِي ١. مواضع الهَدْي: ٢:١٩٦ (ثلاث مرات في الآية) و٥:٢ و٥:٩٥ و٥:٩٧ و٤٨:٢٥، والهدية: ٢٧:٣٥ و٢٧:٣٦. [https://corpus.quran.com/qurandictionary.jsp?q=hdy](https://corpus.quran.com/qurandictionary.jsp?q=hdy)
+[^2]: الراغب الأصفهاني، «المفردات في غريب القرآن»، مادة «هدى». [https://quranpedia.app/uloom/raghib/w/h0d0y2.html](https://quranpedia.app/uloom/raghib/w/h0d0y2.html)
+[^3]: ابن فارس، «معجم مقاييس اللغة»، مادة «هدى». [https://quranpedia.app/uloom/maqayees/w/h0d0y0.html](https://quranpedia.app/uloom/maqayees/w/h0d0y0.html)
+[^4]: ابن كثير، «تفسير القرآن العظيم»، تفسير الفاتحة ١:٦. [https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya6.html](https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya6.html)
+[^5]: الزمخشري، «الكشاف»، تفسير الفاتحة ١:٦. [https://tafsir.app/kashaf/1/6](https://tafsir.app/kashaf/1/6)
+[^6]: الرازي، «مفاتيح الغيب»، تفسير الفاتحة ١:٦. [https://quran-tafsir.net/alrazy/sura1-aya6.html](https://quran-tafsir.net/alrazy/sura1-aya6.html)
+[^7]: رواه مسلم (٢٥٧٧) من حديث أبي ذر رضي الله عنه، عن النبي ﷺ فيما يرويه عن ربه تبارك وتعالى. [https://sunnah.com/muslim:2577a](https://sunnah.com/muslim:2577a)
+[^8]: رواه مسلم (٢٧٢١) من حديث عبد الله بن مسعود رضي الله عنه. [https://sunnah.com/muslim:2721a](https://sunnah.com/muslim:2721a)
+[^9]: رواه مسلم (٢٧٢٥) من حديث علي رضي الله عنه. [https://sunnah.com/muslim:2725a](https://sunnah.com/muslim:2725a)
+[^10]: رواه البخاري (٤٧٧٢) من حديث سعيد بن المسيب عن أبيه رضي الله عنه في وفاة أبي طالب. [https://sunnah.com/bukhari:4772](https://sunnah.com/bukhari:4772)
+[^11]: ابن كثير والطبري، تفسير القصص ٢٨:٥٦. [https://tafsir.app/ibn-katheer/28/56](https://tafsir.app/ibn-katheer/28/56) ؛ [https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya56.html](https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya56.html)
+[^12]: الطبري، تفسير الشورى ٤٢:٥٢؛ وابن كثير، تفسير الشورى ٤٢:٥٢. [https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya52.html](https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya52.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya52.html](https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya52.html)
+[^13]: الراغب الأصفهاني، «المفردات في غريب القرآن»، مادة «هدى». [https://quranpedia.app/uloom/raghib/w/h0d0y2.html](https://quranpedia.app/uloom/raghib/w/h0d0y2.html)
+[^14]: بحسب قوائم مدوّنة القرآن اللغوية (corpus.quran.com) للفعل «يهدي» منفيًّا مع القوم الظالمين أو الكافرين أو الفاسقين: ٢:٢٥٨، ٢:٢٦٤، ٣:٨٦، ٥:٥١، ٥:٦٧، ٥:١٠٨، ٦:١٤٤، ٩:١٩، ٩:٢٤، ٩:٣٧، ٩:٨٠، ٩:١٠٩، ١٦:١٠٧، ٢٨:٥٠، ٤٦:١٠، ٦١:٥، ٦١:٧، ٦٢:٥، ٦٣:٦. [https://corpus.quran.com/qurandictionary.jsp?q=hdy](https://corpus.quran.com/qurandictionary.jsp?q=hdy)
+[^15]: القرطبي، «الجامع لأحكام القرآن»، تفسير القصص ٢٨:٥٦. [https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya56.html](https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya56.html)
+[^16]: القرطبي وابن كثير، تفسير الضحى ٩٣:٧ (وحكى ابن كثير عن البغوي القول بالضلال الحسي في صغره). [https://quran.ksu.edu.sa/tafseer/qortobi/sura93-aya7.html](https://quran.ksu.edu.sa/tafseer/qortobi/sura93-aya7.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura93-aya7.html](https://quran.ksu.edu.sa/tafseer/katheer/sura93-aya7.html) ولتفسير المقام الأول في الأنعام (٦:٧٩): [https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya79.html](https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya79.html) وفي تعيين مخاطب الأنعام (٦:١٦١): [https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya161.html](https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya161.html)
+[^17]: الطبري وابن كثير، تفسير طه ٢٠:٨٢. [https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya82.html](https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya82.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya82.html](https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya82.html)
+[^18]: الطبري وابن كثير، تفسير طه ٢٠:٥٠. [https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya50.html](https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya50.html) ؛ [https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya50.html](https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya50.html)
+[^19]: الطبري والزمخشري، تفسير البقرة ٢:٢. [https://tafsir.app/tabari/2/2](https://tafsir.app/tabari/2/2) ؛ [https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=2&MadhabNo=1&SoraNo=2&TafsirNo=2](https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=2&MadhabNo=1&SoraNo=2&TafsirNo=2)
