@@ -1,165 +1,81 @@
 ---
-title: "El qisṭ y el ʿadl en el Corán: una balanza externa y una balanza interna"
+title: "El qisṭ y el ʿadl en el Corán: rectitud de intención y realización de lo justo"
 locale: "es"
 slug: "qist-and-adl-in-quran-two-scales-of-balance"
 ---
 
-La sura al-Raḥmān tiene unos versículos que dibujan el cosmos antes de dibujar al ser humano; el último de ellos viene en este orden:
+En los versículos de la sura al-Raḥmān que muestran al ser humano el orden del cosmos, Dios dice, en esta secuencia: ﴿وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ ۝ أَلَّا تَطْغَوْا فِي الْمِيزَانِ ۝ وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْمِيزَانَ﴾ (55:7–9). *«Elevó el cielo y estableció la balanza, para que no cometáis excesos en la balanza. Estableced el peso con equidad y no deis de menos al pesar».* Se eleva el cielo, se menciona la balanza en ese contexto y, a continuación, el discurso se dirige a la mano de quien pesa mercancías para su vecino. Una manera de reflexionar sobre estos versículos consiste en relacionar el orden del cosmos con la rectitud humana, sin afirmar que la balanza del versículo sea una balanza física determinada. Aquí se elige el término *qisṭ* en el contexto de pesar correctamente: una equidad cuyos efectos se manifiestan en el trato con los demás.
 
-﴿وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ، أَلَّا تَطْغَوْا فِي الْمِيزَانِ، وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْمِيزَانَ﴾
+Esto nos invita a examinar el uso de *ʿadl* y *qisṭ* en el Corán. Ambos términos comparten gran parte del significado de la equidad y aparecen en contextos diversos. ¿Pueden la balanza exterior y la interior servir de imagen pedagógica de los elementos que deben concurrir en la equidad? Es una lectura reflexiva que contrastamos con los testimonios textuales, no una definición léxica que separe ambos términos en todos sus usos.
 
-*«Y elevó el cielo y estableció la balanza, para que no os excedáis en la balanza. Y estableced el peso con equidad (bi-l-qisṭ) y no hagáis deficiente la balanza.»*
+### Recuento de las apariciones
 
-El cielo se eleva, y la balanza se coloca en el cosmos como las estrellas en sus órbitas. Luego el versículo desciende de repente desde las alturas del firmamento hasta la mano del comerciante que pesa un saco de grano en el mercado. La balanza con la que se pesan las órbitas de las esferas celestes es la misma que el hombre debe mantener recta con su propia mano cuando pesa para su vecino. Este es el versículo que elige la palabra *qisṭ* (equidad), y no *ʿadl* (justicia), para hablar del platillo visible de la balanza: la justicia que se ve con los ojos, se pesa con la mano y se escribe en un documento.
+La raíz q-s-ṭ aparece veinticinco veces en el Corán[^4], distribuidas en cinco formas según la clasificación del Corpus Coránico Árabe: tres apariciones del verbo de la forma IV *aqsaṭa* (imperfectivo en 4:3 y 60:8, e imperativo en 49:9); dos del elativo *aqsaṭ* (2:282, 33:5); quince del sustantivo *qisṭ*; dos del participio activo de la forma I, *al-qāsiṭūn* (72:14–15), y tres del participio activo de la forma IV, *al-muqsiṭīn* (5:42, 49:9, 60:8).
 
-El tema de este artículo es esta cuidadosa distinción entre dos palabras que parecen sinónimas. El Corán no emplea *ʿadl* y *qisṭ* de una misma manera, sino que las reparte entre dos contextos diferentes con una pauta casi invariable. Incluso cuando aparecen juntas en un mismo versículo, como ocurre más de una vez, se complementan, no se repiten.
+La raíz ʿ-d-l aparece veintiocho veces según la clasificación del Corpus, en dos formas: catorce apariciones del verbo de la forma I *ʿadala*, entre ellas formas imperfectivas e imperativas (por ejemplo, 4:3, 4:129, 5:8, 6:152, 42:15), y catorce del sustantivo *ʿadl* (por ejemplo, 2:282, 4:58, 5:95, 6:115, 16:90). Este recuento comprende los distintos significados del verbo y el sustantivo según el contexto.
 
-### Delimitación del término y recuento
+Las dos cifras son próximas e invitan a examinar los distintos contextos, pero su proximidad numérica no demuestra por sí sola una diferencia semántica entre los términos.
 
-La raíz q-s-ṭ aparece en el Corán veinticinco veces,[^4] en cinco formas. El verbo de forma IV *aqsaṭa* aparece tres veces en sus formas verbales (4:3, 49:9, 60:8). El elativo *aqsaṭ*, «más equitativo», aparece dos veces (2:282, 33:5). El nombre *qisṭ* aparece quince veces, casi siempre en la construcción *bi-l-qisṭ*, inseparable de los verbos de juzgar, cumplir y pesar (entre ellas 3:18, 4:135, 5:42, 6:152, 55:9, 21:47). El participio activo del verbo triliteral simple, *al-qāsiṭūn*, aparece dos veces (72:14-15). El participio activo de la forma IV, *muqsiṭīn*, aparece tres veces (5:42, 49:9, 60:8).
+### Las dos raíces léxicas: igualdad y equidad
 
-La raíz ʿ-d-l aparece veintiocho veces, en solo dos formas: catorce veces como verbo pasado y presente del triliteral simple *ʿadala/yaʿdilu*, sobre todo con el sentido de obrar con justicia (entre ellas 4:3, 4:129, 5:8, 6:152, 42:15), y catorce veces como el nombre *ʿadl* (entre ellas 2:282, 4:58, 5:95, 6:115, 16:90).
+Uno de los sentidos básicos de *ʿadl* gira en torno a la igualdad y la uniformidad. Se emplea también para designar la justicia opuesta a la injusticia. Por su parte, *qisṭ* significa justicia o porción; el *muqsiṭ* es quien da a cada persona lo que le corresponde. Al-Rāghib distingue, en la entrada ʿ-d-l, entre *ʿadl*, *ʿidl* y *ʿadīl*: relaciona el primero con lo que se percibe mediante el discernimiento, como los juicios, y los otros dos con lo que se percibe mediante los sentidos; describe la justicia como una distribución por igual.[^1] No se trata de una distinción entre *ʿadl* y *qisṭ*, sino entre usos de términos de la raíz ʿ-d-l.
 
-Las dos cifras, veinticinco y veintiocho, son próximas, y esto por sí solo es un indicio lingüístico de que el Corán no usa una de las dos palabras en lugar de la otra sin distinción. Necesita ambas en medida casi igual para transmitir dos significados complementarios, como se verá.
+Estos sentidos nos sirven de apoyo para construir una imagen pedagógica que reúna la rectitud de intención y la realización de lo justo: su explicación procede de los contextos de uso, no solo de la derivación.
 
-### La raíz lingüística: igualación y porción
+Ibn Fāris señala en *Maqāyīs al-Lughah*, entrada ʿ-d-l, dos sentidos básicos contrapuestos: lo recto y lo torcido. En la entrada q-s-ṭ identifica una raíz con dos sentidos opuestos: *qisṭ*, justicia, y *qasṭ*, injusticia. Del sentido de justicia deriva el de porción. Este contraste léxico nos invita a examinar detenidamente la forma y el contexto de cada aparición.
 
-En el origen de la lengua, *ʿadl* gira en torno al sentido de igualar y nivelar. *Taʿdīl*, «ajuste», es dejar una cosa pareja e igual por ambos lados, y de ahí viene el *ʿidl* de una cosa: su semejante y equivalente, igual a ella en valor. El *qisṭ*, en cambio, gira en torno al sentido de porción. *Al-qisṭ* es la parte justa que corresponde a cada titular de un derecho en una cosa, y de ahí viene *al-muqsiṭ*, quien da a cada titular de un derecho lo que le corresponde sin merma.
+### Estructura central: rectitud de intención y realización de lo justo
 
-En su *al-Mufradāt fī Gharīb al-Qurʾan*, al-Rāghib al-Aṣfahānī señaló una diferencia precisa entre ambas palabras que concuerda con este origen: el *qisṭ* es la justicia externa, percibida por los sentidos y practicada en el trato entre las personas, mientras que el *ʿadl* es más general, pues abarca juntos lo externo y lo interno.[^1]
+El *qisṭ* acompaña a menudo los contextos de pesaje, derechos, reconciliación y juicio: las medidas y la balanza (6:152, 55:9), los derechos de los huérfanos (4:3), la reconciliación entre dos grupos (49:9), y el juicio y el testimonio (5:42, 4:135). Sin embargo, no se limita al reparto material. El Corán describe a Dios como quien sostiene la equidad (3:18), ordena la equidad en el contexto de dirigir el rostro en los lugares de oración (7:29), y presenta la equidad como uno de los fines de los mensajes divinos (57:25).
 
-Esta diferencia lingüística separa una palabra que pesa el reparto externo entre dos o más partes de otra que pesa la rectitud interior del corazón y el equilibrio moral en general. Sobre ella construye el Corán el uso real de ambas palabras, como mostrarán los ejemplos.
+El *ʿadl*, por su parte, aparece en la proporción con la que fue creado el ser humano: ﴿الَّذِي خَلَقَكَ فَسَوَّاكَ فَعَدَلَكَ﴾ (82:7), *«Quien te creó, te dio forma y armonizó tus proporciones»*; en la plenitud de la palabra de Dios en verdad y justicia (6:115); y en el juicio, la escritura y el testimonio (4:58, 2:282, 5:8). El verbo aparece también en contextos de equiparación indebida o de apartarse de lo justo: ﴿ثُمَّ الَّذِينَ كَفَرُوا بِرَبِّهِمْ يَعْدِلُونَ﴾ (6:1), *«Y, sin embargo, quienes no creen equiparan a otros con su Señor»*; ﴿وَهُمْ بِرَبِّهِمْ يَعْدِلُونَ﴾ (6:150), *«Y equiparan a otros con su Señor»*; y ﴿بَلْ هُمْ قَوْمٌ يَعْدِلُونَ﴾ (27:60), *«Antes bien, son gente que equipara a otros con [Dios]».* En el contexto de las inclinaciones personales del versículo sobre el testimonio (4:135), una de las interpretaciones posibles es apartarse de lo justo. La equiparación no constituye una justicia loable salvo cuando se ajusta a la verdad; equiparar a la criatura con el Creador no es la justicia ordenada por Dios.
 
-Lo que dicen los lexicógrafos sobre la derivación de las dos raíces respalda este origen. *ʿAdl*, según Ibn Fāris en *Maqāyīs al-Lugha*, remite a un único origen que indica «igualdad y término medio»; de ahí *iʿtidāl*, el que una cosa quede pareja entre dos lados opuestos, ya sea en la balanza del corazón o en la del cuerpo. El *qisṭ*, por su parte, remite a un origen que indica «una parte de una cosa, una porción», y luego pasó a usarse para la justicia porque el justo da a cada titular de un derecho su porción, sin aumento ni disminución. El *ʿadl*, desde este origen, es un acto de equilibrio y nivelación; el *qisṭ*, un acto de distribución y entrega. Son dos significados vecinos, pero no un solo significado repetido bajo dos nombres.
+Por su parte, las formas morfológicas de q-s-ṭ muestran una distinción clara: la forma IV *aqsaṭa/yuqsiṭu* denota obrar con justicia, mientras que la forma I *qasaṭa* denota injusticia en el uso aquí analizado. Así dice el Corán en boca de los genios: ﴿وَأَنَّا مِنَّا الْمُسْلِمُونَ وَمِنَّا الْقَاسِطُونَ﴾ (72:14), *«Entre nosotros están quienes se someten y entre nosotros están los injustos»*; y luego: ﴿وَأَمَّا الْقَاسِطُونَ فَكَانُوا لِجَهَنَّمَ حَطَبًا﴾ (72:15), *«En cuanto a los injustos, serán leña para el Infierno».*[^5] Esto invita a tener presentes la forma y el contexto: la balanza puede mantenerse con justicia o inclinarse por la injusticia.
 
-### La estructura central: una balanza externa y una balanza interna
+### Otros dos usos: testimonio y compensación
 
-Si se siguen las apariciones de *qisṭ* en el Corán, se comprueba que siempre acompaña a un contexto con más de una parte, en el que hay algo que repartir, pesar o atestiguar: la medida y la balanza en el mercado (6:152, 55:9); los derechos de los huérfanos en el reparto de bienes (4:3); la reconciliación entre dos partes enfrentadas (49:9); el testimonio y el juicio entre los hombres (5:42, 7:29). El *qisṭ*, en este sentido, es una balanza externa puesta entre dos partes, y su efecto se muestra en la propia transacción: una medida no acortada, una herencia no recortada, un juicio que no se inclinó.
+En primer lugar, el testimonio. Cuando el Corán ordena documentar una deuda, dice: ﴿وَلْيَكْتُبْ بَيْنَكُمْ كَاتِبٌ بِالْعَدْلِ﴾ (2:282), *«Que un escribano escriba entre vosotros con justicia».* En el contexto de una sanción, dice: ﴿يَحْكُمُ بِهِ ذَوَا عَدْلٍ مِنْكُمْ﴾ (5:95), *«Que juzguen al respecto dos personas justas de entre vosotros»*; en el divorcio: ﴿وَأَشْهِدُوا ذَوَيْ عَدْلٍ مِنْكُمْ﴾ (65:2), *«Y llamad a testificar a dos personas justas de entre vosotros»*; y en el testimonio sobre un testamento: ﴿اثْنَانِ ذَوَا عَدْلٍ مِنْكُمْ﴾ (5:106), *«Dos personas justas de entre vosotros».* La justicia es un atributo del testigo y también de la consignación escrita de un derecho y del juicio acerca de él; reúne la rectitud de la persona y la equidad de su conducta.
 
-El *ʿadl*, en cambio, se amplía hasta abarcar lo que no cae directamente bajo los sentidos. Alcanza la rectitud del ser en su creación:
+En segundo lugar, la compensación y el rescate. El Corán emplea *ʿadl* en el sentido de un rescate que no será aceptado el Día de la Resurrección: ﴿وَلَا يُقْبَلُ مِنْهَا عَدْلٌ وَلَا تَنْفَعُهَا شَفَاعَةٌ﴾ (2:123), *«No se aceptará de ella rescate alguno ni le aprovechará intercesión alguna»*; y ﴿وَإِنْ تَعْدِلْ كُلَّ عَدْلٍ لَا يُؤْخَذْ مِنْهَا﴾ (6:70), *«Aunque ofreciera todo rescate, no se le aceptaría».* En este contexto, *ʿadl* es rescate o compensación, un uso relacionado con el sentido de equivalencia. Del versículo no se deduce una negación absoluta de la intercesión, pues esta tiene lugar con el permiso de Dios, como en 2:255.
 
-﴿الَّذِي خَلَقَكَ فَسَوَّاكَ فَعَدَلَكَ﴾ (82:7)
+### Cuando los dos términos aparecen en un mismo versículo
 
-*«[Aquel] que te creó, te dio forma armoniosa y te equilibró.»*
+En el versículo sobre la reconciliación entre dos grupos enfrentados, Dios dice: ﴿فَإِنْ فَاءَتْ فَأَصْلِحُوا بَيْنَهُمَا بِالْعَدْلِ وَأَقْسِطُوا إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ﴾ (49:9). *«Si vuelve, reconciliad a ambos con justicia y obrad con equidad. En verdad, Dios ama a quienes obran con equidad».* Aquí el *ʿadl* se relaciona con el juicio de reconciliación y el trato equitativo de las dos partes, mientras que el *iqsāṭ* reafirma la realización de sus derechos. De su concurrencia extraemos una imagen pedagógica: la reconciliación no puede ser recta si el corazón se inclina a favor de una parte, ni completa sin equidad en la decisión y el acto, sin que uno de los términos quede limitado a lo interior y el otro a lo exterior.
 
-Alcanza las palabras de Dios en su plenitud y veracidad:
-
-﴿وَتَمَّتْ كَلِمَتُ رَبِّكَ صِدْقًا وَعَدْلًا﴾ (6:115)
-
-*«Y la palabra de tu Señor se ha cumplido en verdad y justicia.»*
-
-Y, más grave aún, alcanza la falsa equiparación en que cae el idólatra cuando pone a Dios y a lo que no es Dios al mismo nivel. Es el único sentido en que el verbo *yaʿdilūn* se usa en negativo en el Corán:
-
-﴿ثُمَّ الَّذِينَ كَفَرُوا بِرَبِّهِمْ يَعْدِلُونَ﴾ (6:1)
-
-*«Y aun así quienes no creen equiparan [a otros] con su Señor.»*
-
-y
-
-﴿وَهُمْ بِرَبِّهِمْ يَعْدِلُونَ﴾ (6:150; 27:60)
-
-*«y equiparan [a otros] con su Señor.»*
-
-Aquí se revela por qué, en el fondo, *ʿadl* es un verbo que lleva en su raíz la idea misma de igualar. La justicia entre una criatura y otra es una virtud; pero cuando con ella se pretende nivelar a la criatura con el Creador, se convierte en la mayor desviación imaginable, porque equipara lo que nunca puede equipararse.
-
-A la inversa, la raíz *qisṭ* tiene su propia desviación, de índole lingüística y sutil. Mientras que el verbo de forma IV *aqsaṭa/yuqsiṭu* significa establecer la justicia, el triliteral simple *qasaṭa* significa precisamente lo contrario: obrar con injusticia y apartarse del camino recto. De este triliteral procede la descripción coránica de un grupo de genios como *al-qāsiṭūn*:
-
-﴿وَأَنَّا مِنَّا الْمُسْلِمُونَ وَمِنَّا الْقَاسِطُونَ… وَأَمَّا الْقَاسِطُونَ فَكَانُوا لِجَهَنَّمَ حَطَبًا﴾ (72:14-15)
-
-*«Y entre nosotros hay quienes se someten, y entre nosotros hay desviados… En cuanto a los desviados, serán leña para el Infierno.»*[^5]
-
-La letra añadida, la *hamza* de *aqsaṭa*, es la que corrige la desviación latente en el origen de la raíz y la convierte en rectitud, igual que el *ʿadl* se vuelve idolatría cuando se aplica mal su sentido original. Cada una de las dos palabras lleva así, en su propia composición lingüística, la señal de que una balanza, cualquier balanza, puede ponerse recta y puede inclinarse.
-
-### Dos imágenes más: el testimonio y el rescate
-
-La misma distribución aparece en otros dos capítulos del Corán. El primero es el del testimonio. Cuando el Corán ordena que se registren las deudas, dice:
-
-﴿وَلْيَكْتُبْ بَيْنَكُمْ كَاتِبٌ بِالْعَدْلِ﴾ (2:282)
-
-*«Y que un escribano lo escriba entre vosotros con justicia.»*
-
-Más adelante, en el mismo versículo, pide «dos testigos de entre vuestros hombres», y en otro lugar:
-
-﴿ذَوَا عَدْلٍ مِنْكُمْ﴾ (5:95; 65:2)
-
-*«dos hombres justos de entre vosotros.»*
-
-Aquí *ʿadl* describe a la persona del testigo y su fiabilidad interior antes de describir su acto, porque el testimonio se asienta ante todo en la confianza en la integridad del corazón, y no solo en el procedimiento.
-
-El segundo capítulo es el del rescate y la compensación. El Corán expresa repetidamente la imposibilidad de aceptar cualquier sustituto el Día de la Resurrección con la palabra *ʿadl*, y no con *qisṭ*:
-
-﴿وَلَا يُقْبَلُ مِنْهَا عَدْلٌ وَلَا تَنْفَعُهَا شَفَاعَةٌ﴾ (2:123)
-
-*«Y no se aceptará de ella compensación alguna, ni le aprovechará intercesión.»*
-
-﴿وَإِنْ تَعْدِلْ كُلَّ عَدْلٍ لَا يُؤْخَذْ مِنْهَا﴾ (6:70)
-
-*«Y aunque ofreciera todo [posible] rescate, no se le aceptará.»*
-
-El *ʿidl* es aquí el equivalente igual que se presenta como sustituto de la propia persona. Este uso remite directamente al origen lingüístico de la palabra, la igualación y la semejanza, y no al sentido de reparto que lleva el *qisṭ*. La elección de *ʿadl* y no de *qisṭ* es exacta: lo que se pide en ese instante es un equivalente igual en valor a la persona, no una porción repartida entre partes.
-
-### Cuando las dos palabras se encuentran en un mismo versículo
-
-El testimonio más elocuente de que ambas palabras no son sinónimas es que el Corán las reúne en un mismo contexto más de una vez, algo que normalmente no hace con palabras de significado enteramente idéntico. En el versículo sobre la reconciliación de dos grupos de creyentes enfrentados dice:
-
-﴿فَإِنْ فَاءَتْ فَأَصْلِحُوا بَيْنَهُمَا بِالْعَدْلِ وَأَقْسِطُوا إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ﴾ (49:9)
-
-*«Pero, si vuelve, reconciliadlos con justicia y obrad con equidad. En verdad, Dios ama a los que obran con equidad.»*
-
-Reconciliar a dos partes necesita *ʿadl*, es decir, la nivelación del corazón y la eliminación de toda inclinación interior hacia uno de los dos grupos. Necesita luego también *qisṭ*: esa rectitud interior debe traducirse en un acto externo y equitativo en el que el derecho se reparta entre las dos partes de manera visible.
-
-En otro versículo, tras ordenar a los creyentes que sean ﴿قَوَّامِينَ لِلَّهِ شُهَدَاءَ بِالْقِسْطِ﴾, «firmes por Dios, testigos con equidad» (la forma «قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ», «firmes en la equidad, testigos por Dios», es la de 4:135), llega la advertencia de que el odio hacia un pueblo no los aparte de la justicia:
-
-﴿وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ﴾ (5:8)
-
-*«Y que el odio hacia un pueblo no os lleve a ser injustos. Sed justos; eso está más cerca de la piedad.»*
-
-Atestiguar con equidad describe aquí una postura estable, institucional: el testimonio y el juicio deben apoyarse en una estructura justa. El mandato de *ser justos* (*iʿdilū*), en cambio, es un acto interior del momento, que se dirige al instante en que el odio del corazón se agita para apartar al testigo de la verdad. El *qisṭ* es la estructura levantada; el *ʿadl*, mantenerse firme en ella cuando sopla el capricho para derribarla.
+En otro versículo se ordena a los creyentes ser ﴿قَوَّامِينَ لِلَّهِ شُهَدَاءَ بِالْقِسْطِ﴾, *«firmes por Dios, testigos con equidad»*, y se les advierte contra dejar que el odio los desvíe de la justicia: ﴿وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَى أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَى﴾ (5:8), *«Que el odio hacia un pueblo no os lleve a obrar injustamente. Sed justos; eso está más cerca de la conciencia de Dios».* Y en la sura al-Nisāʾ: ﴿قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ﴾ (4:135), *«firmes en la equidad, testigos por Dios».* El testimonio con equidad y la justicia ante una fuerte inclinación personal se complementan en la realización de lo justo. No basta un sentimiento de equidad que el titular del derecho no perciba en el juicio y el testimonio.
 
 ### El testimonio profético
 
-El Profeta ﷺ reúne las dos palabras en un solo hadiz, según el mismo patrón coránico, cuando describe la posición de la gente de la justicia el Día de la Resurrección:
+El Profeta ﷺ reúne ambos términos en un mismo hadiz al describir la posición de las personas justas el Día de la Resurrección: «إِنَّ الْمُقْسِطِينَ عِنْدَ اللَّهِ عَلَى مَنَابِرَ مِنْ نُورٍ، عَنْ يَمِينِ الرَّحْمَنِ عَزَّ وَجَلَّ — وَكِلْتَا يَدَيْهِ يَمِينٌ — الَّذِينَ يَعْدِلُونَ فِي حُكْمِهِمْ وَأَهْلِيهِمْ وَمَا وَلُوا»[^2]. *«Quienes obran con equidad estarán ante Dios sobre púlpitos de luz, a la diestra del Misericordioso, Poderoso y Majestuoso, y ambas manos Suyas son diestras: son quienes obran con justicia en sus juicios, con sus familias y en todo aquello que les ha sido confiado».* Comienza por describirlos como *muqsiṭīn* y luego explica su conducta mediante el *ʿadl* en el juicio, la familia y el ejercicio de la autoridad. Esto atestigua la convergencia de los dos sentidos en la práctica de la equidad y la relación entre la rectitud personal y la rectitud en el cumplimiento de los derechos que se le han confiado.
 
-«إِنَّ الْمُقْسِطِينَ عِنْدَ اللَّهِ عَلَى مَنَابِرَ مِنْ نُورٍ، عَنْ يَمِينِ الرَّحْمَنِ عَزَّ وَجَلَّ، وَكِلْتَا يَدَيْهِ يَمِينٌ، الَّذِينَ يَعْدِلُونَ فِي حُكْمِهِمْ وَأَهْلِيهِمْ وَمَا وَلُوا»
+### Dos lecturas desde los fines de la legislación islámica
 
-*«Quienes obran con equidad estarán ante Dios sobre púlpitos de luz, a la derecha del Misericordioso, Poderoso y Majestuoso (y ambas Sus manos son derechas): los que son justos en su juicio, con sus familias y en aquello de lo que se les ha encargado.»*[^2]
+La justicia es un objetivo general de la legislación islámica, no una mera virtud individual; en el Corán abarca las relaciones entre individuos, entre gobernantes y gobernados, y entre la comunidad musulmana y las demás. Así se desprende del alcance general de las palabras de Dios: ﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾ (16:90), *«En verdad, Dios ordena la justicia y la excelencia en la conducta»*; y ﴿لِيَقُومَ النَّاسُ بِالْقِسْطِ﴾ (57:25), *«para que la gente sostenga la equidad».*[^3]
 
-El hadiz comienza describiéndolos como *al-muqsiṭīn*, los que realizan el acto externo y equitativo. Después explica esa descripción con el verbo *yaʿdilūn*, que abarca a la vez el juicio público, la familia y cualquier responsabilidad encomendada, es decir, lo externo y lo interno, la relación pública y la íntima. Este orden, con el *qisṭ* primero como nombre externo y el *ʿadl* después como explicación que alcanza lo que no se ve, es un eco directo de la diferencia lingüística que fundamentó al-Rāghib.
+Al-Ṭabarī interpreta en su comentario a 49:9 la orden de obrar con justicia en la reconciliación como juzgar y tratar equitativamente a ambos grupos. En cambio, la lectura conjunta de los términos como una imagen que reúne la rectitud de intención y la realización de lo justo mediante el acto es una reflexión pedagógica de este artículo, no una opinión que atribuyamos a la mayoría de los exegetas.
 
-### Dos lecturas desde los objetivos superiores (*maqāṣid*)
+### Aplicación contemporánea
 
-En su *Maqāṣid al-Sharīʿa al-Islāmiyya*, Ibn ʿĀshūr trató la justicia como objetivo universal de la legislación y no como mera virtud individual. Vio en la justicia coránica un principio rector que abarca las relaciones entre los individuos, entre gobernante y gobernados y entre una nación y las demás, y señaló el alcance general del mandato en las palabras de Dios:
+Quien está al frente de una familia, una institución o un pequeño equipo experimenta esta combinación a diario: puede establecer normas de reparto aparentemente equitativas, pero favorecer a una de las partes en la práctica; o desear el bien a todos y descuidar la entrega de lo que les corresponde. En ambos casos la equidad es incompleta: requiere una intención recta y una acción equitativa que pueda ver el titular del derecho.
 
-﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾ (16:90)
+Quizá el ejemplo contemporáneo más claro se dé cuando se redactan reglamentos justos y se publican criterios de ascenso, mientras quien los aplica sigue actuando con parcialidad en la selección de candidatos o en su interpretación. También sucede lo contrario: quien desea tratar con equidad a sus hijos o empleados descuida la documentación del reparto o de la decisión, de modo que se pierde un derecho o surge un conflicto. Los versículos sobre reconciliación y testimonio (49:9, 5:8) recuerdan la necesidad de revisar las inclinaciones internas y establecer un procedimiento justo en el plano externo.
 
-*«En verdad, Dios ordena la justicia y la excelencia.»*
-
-como un versículo que lo abarca todo, no limitado a un solo ámbito del trato humano.[^3]
-
-Por otra parte, la mayoría de los exégetas sostuvieron, al tratar el versículo 49:9, que unir el mandato de reconciliar con justicia a un mandato aparte de obrar con equidad no es una repetición retórica. Indica que la verdadera reconciliación tiene dos etapas: corregir primero la intención interior y traducirla después en un reparto real y equitativo de los derechos. Una sin la otra es una reconciliación incompleta. La justicia sin equidad es un buen sentimiento que nunca se vuelve acción; la equidad sin justicia es un procedimiento frío que puede carecer de sinceridad de intención.
-
-### La aplicación contemporánea
-
-Quien tiene a su cargo una familia, una institución o incluso un pequeño equipo de trabajo vive esta distinción a diario sin ponerle nombre. Puede repartir tareas y recursos de manera formal y visiblemente igual (eso es *qisṭ*), mientras su corazón se inclina, sin que lo note, hacia una de las partes (eso es la ausencia de *ʿadl*). O puede sentir un amor igual por todos (la justicia del corazón) y, sin embargo, no traducir ese sentimiento en una decisión equitativa cuando los recursos se disputan (la ausencia de *qisṭ*). El versículo que unió ambas cosas en el contexto de la reconciliación nos recuerda que la equidad completa necesita las dos a la vez, sin que una sustituya a la otra: una intención nivelada en el corazón y un acto pesado por la mano.
-
-Quizá el ejemplo actual más claro de la separación de ambas palabras sea lo que ocurre en ciertos lugares de trabajo: procedimientos de apariencia justa, como normas escritas de reparto, criterios de ascenso publicados y escalas salariales uniformes, mientras quien los aplica mantiene un sesgo oculto al decidir a quién se propone para esos criterios o al interpretarlos al aplicarlos. Eso es *qisṭ* sin *ʿadl*: una estructura justa a través de la cual se sigue administrando el mismo favoritismo. También ocurre lo contrario. Alguien puede sentir de verdad un amor igual por sus hijos o sus empleados y, sin embargo, no documentar el reparto ni dejar constancia de la decisión, con lo que abre la puerta a la sospecha, y la sospecha arruina el efecto de su buena intención.
-
-Los dos versículos en que aparecen juntas las palabras (49:9 y 5:8) ofrecen un remedio práctico para ambos defectos. Primero, corregir la intención cuando sopla el capricho («Sed justos; eso está más cerca de la piedad»); después, fijar esa justicia en un procedimiento externo que todas las partes puedan ver y verificar.
-
-En una época en que están al alcance las herramientas de medición y transparencia, como los contratos escritos, los registros digitales y los criterios de evaluación publicados, es posible lograr el *qisṭ* con una precisión antes inalcanzable: una medida no acortada, una cuenta sin error. Pero esas mismas herramientas pueden servir de pantalla a la ausencia de *ʿadl*: un procedimiento justo en la forma que se usa para justificar una decisión tomada ya por inclinación interior. Quizá el versículo que une la balanza cósmica con la balanza del mercado («y estableced el peso con equidad») nos recuerde que la precisión del instrumento no nos exime de la rectitud de la mano que lo sostiene. La tecnología puede regular el *qisṭ*, pero no puede producir el *ʿadl*, porque el *ʿadl* es asunto del corazón y ninguna máquina llega hasta allí.
+En una época en que se dispone de herramientas de medición y transparencia, como los contratos escritos, los registros digitales y los criterios de evaluación públicos, cabe lograr mayor precisión en las transacciones. Pero esas herramientas pueden servir de cobertura al favoritismo o al error; la precisión del instrumento no sustituye la rectitud de la mano que lo sostiene. La tecnología contribuye a la equidad, pero esta no se completa sin la responsabilidad humana y el examen de la propia conducta.
 
 ### Conclusión
 
-El Corán pesa la justicia y la equidad con dos balanzas, no con una. Una balanza interna pesa la intención, el corazón y la fe en la unicidad de Dios, con una rectitud que no pone a nadie a Su altura. Una balanza externa pesa los derechos y las porciones entre las personas, en un pesaje al que nada se resta. Cuando las dos balanzas se encuentran, como se encontraron en el versículo de la reconciliación y en el hadiz de quienes obran con equidad, la justicia se completa: una intención nivelada en el pecho y un acto equitativo que el ojo puede ver. Y Dios, el Altísimo, es quien mejor sabe; Él es quien concede el éxito.
+El Corán nos llama a realizar lo justo en lo exterior y lo interior. Quizá la imagen de las dos balanzas nos ayude a recordar que una intención recta no sustituye el cumplimiento de los derechos, del mismo modo que unos procedimientos aparentemente correctos no sustituyen la honestidad al aplicarlos. Cuando ambos elementos concurren, como podemos aprender de la concurrencia del *ʿadl* y el *qisṭ* en el versículo de la reconciliación y en el hadiz sobre los *muqsiṭīn*, la equidad se completa: una intención recta y un acto equitativo. Dios Altísimo es quien mejor sabe y quien concede el acierto.
+
+> **Nota editorial:** El artículo se revisó con la aprobación de su autor para corregir determinadas citas coránicas y referencias, precisar el significado de las dos raíces y aclarar que la imagen de las dos balanzas constituye una reflexión pedagógica, no una definición léxica que distinga entre *qisṭ* y *ʿadl*. Se ha conservado su dirección electrónica original.
 
 ---
 
-[^1]: Al-Rāghib al-Aṣfahānī, *al-Mufradāt fī Gharīb al-Qurʾan*, entrada «ʿ-d-l»: distingue entre el *ʿadl* como lo más general (que abarca lo externo y lo interno) y el *qisṭ* como la justicia externa percibida por los sentidos en el trato entre las personas.
+[^1]: Al-Rāghib al-Aṣfahānī, *al-Mufradāt fī Gharīb al-Qurʾān*, entrada «ʿadl», [texto digital](https://quranpedia.app/uloom/raghib/w/e0d0l0.html). Véase también Ibn Fāris, *Maqāyīs al-Lughah*, entradas [ʿadl](https://quranpedia.app/uloom/maqayees/w/e0d0l0.html) y [qisṭ](https://www.islamweb.net/ar/library/content/124/3603/?idfrom=&idto=&start=).
 
-[^2]: Transmitido por Muslim en su *Ṣaḥīḥ*, el Libro del Gobierno, hadiz n.º 1827, por vía de ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ (que Dios esté complacido con ambos); calificado de auténtico.
+[^2]: Transmitido por Muslim, *Ṣaḥīḥ*, Libro del Gobierno, hadiz de ʿAbd Allāh ibn ʿAmr (que Dios esté complacido con ambos), n.º 1827: [texto del hadiz](https://sunnah.com/muslim:1827).
 
-[^3]: Ibn ʿĀshūr, *Maqāṣid al-Sharīʿa al-Islāmiyya*, en la discusión de la justicia como uno de los objetivos universales de la legislación.
+[^3]: Véase al-Ṭabarī, *Jāmiʿ al-Bayān*, comentario a [al-Ḥujurāt 49:9](https://tafsir.app/tabari/49/9) y [al-Nisāʾ 4:135](https://tafsir.app/tabari/4/135). La inferencia relativa a los fines de la legislación islámica se apoya aquí en el alcance general de al-Naḥl 16:90 y al-Ḥadīd 57:25, no en una cita de un exegeta determinado.
 
-[^4]: Todas las cifras de las apariciones de las dos raíces q-s-ṭ y ʿ-d-l y de sus formas están tomadas del Corpus Coránico Árabe (corpus.quran.com), en el que la forma triliteral simple (*qasaṭa*: desviación) se distingue de la forma IV (*aqsaṭa*: obrar con equidad), una distinción que es morfológica y no solo léxica.
+[^4]: Corpus Coránico Árabe, diccionario del Corán, entradas [q-s-ṭ](https://corpus.quran.com/qurandictionary.jsp?q=qsT) y [ʿ-d-l](https://corpus.quran.com/qurandictionary.jsp?q=Edl). Las cifras se ajustan a la clasificación morfológica del Corpus y no establecen por sí solas una diferencia semántica constante.
 
-[^5]: Los versículos 72:14-15 (*al-qāsiṭūn*), de la sura al-Ŷinn, dichas por los genios sobre sí mismos, son el único uso negativo de la raíz q-s-ṭ en el Corán. Su contrapartida de la raíz ʿ-d-l es igualmente el único uso negativo, en los versículos 6:1, 6:150 y 27:60 («equiparan [a otros] con su Señor»).
+[^5]: Al-Ŷinn 72:14–15: *al-qāsiṭūn* procede de la forma I. Para los sentidos no loables de *ʿadl*, véanse al-Anʿām 6:1, 150, al-Naml 27:60 y al-Nisāʾ 4:135 en sus respectivos contextos; véase también al-Rāghib, entrada «ʿadl».
