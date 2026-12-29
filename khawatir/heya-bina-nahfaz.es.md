@@ -9,7 +9,7 @@ readingMinutes: 3
 > Ocasión: transcripción de una reflexión pronunciada el 15 de mayo de 2021   
 > Fuente: transcripción de una reflexión en vídeo del Dr. Ahmed Mohamed Abouseif, [ver el vídeo original en YouTube](https://www.youtube.com/watch?v=6rnWrir3Vn0)
 
-Ayer estábamos haciendo una pequeña cuenta, uno de los hermanos y yo: calculábamos cuánto tiempo necesitaríamos si intentáramos memorizar el noble Corán. Vimos que cada página del Corán tiene unas quince líneas, y que hay unas seiscientas cuatro páginas; digamos seiscientas. Dividimos el número de líneas entre los días del año, y nos salía una cantidad diaria algo difícil. Al final vimos que, con una media de cinco líneas al día, uno llega a memorizar el noble Corán completo.[^1] Y normalmente el tiempo es menor, porque la habilidad de memorizar, que al principio cuesta, se vuelve más fácil al poco tiempo, y porque la repetición de los significados acerca los versículos a la mente, y así crece el deseo de volver a ellos.
+Ayer estábamos haciendo una pequeña cuenta, uno de los hermanos y yo: calculábamos cuánto tiempo necesitaríamos si intentáramos memorizar el noble Corán. Vimos que cada página del Corán tiene unas quince líneas, y que hay unas seiscientas cuatro páginas; digamos seiscientas. Dividimos el número de líneas entre los días del año, y nos salía una cantidad diaria algo difícil. Al final vimos que, con una media de cinco líneas al día, uno llega a memorizar el noble Corán completo. [Aclaración del editor: según este cálculo, 604 × 15 ÷ 5 = 1812 días, es decir, unos cinco años, sin contar las pausas ni el repaso.][^1] El tiempo necesario puede variar de una persona a otra; la práctica y los significados recurrentes pueden facilitar la memorización.
 
 ### La batalla con uno mismo
 
@@ -27,4 +27,4 @@ Quien quiera vivir esta experiencia, que empiece leyendo dos o tres líneas, que
 
 ---
 [^1]: Nota del editor: aquí el orador mencionó que el plazo se duplicaba a «dos años» y luego a «cuatro años», pero la cuenta no coincide con esas cifras: seiscientas cuatro páginas de quince líneas son unas nueve mil líneas; si se memorizan cinco líneas al día, se tardan unos mil ochocientos días, es decir, casi cinco años. Por eso se han suprimido las dos cifras del texto.
-[^2]: Nota del editor: Yunus: 57. El orador pronunció las palabras «cura para lo que hay en los pechos, y guía y misericordia» sin el resto del versículo.
+[^2]: Nota del editor: [Yunus: 57](https://quran.com/10/57). El orador pronunció las palabras «cura para lo que hay en los pechos, y guía y misericordia» sin el resto del versículo.
