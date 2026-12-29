@@ -9,7 +9,7 @@ readingMinutes: 3
 > Occasion: Transcription of a khatira delivered on May 15, 2021  
 > Source: A transcription of a video khatira by Dr. Ahmed Mohamed Abouseif — [Watch the original video on YouTube](https://www.youtube.com/watch?v=6rnWrir3Vn0)
 
-Yesterday one of the brothers and I did a small calculation: how much time would we need if we tried to memorize the Noble Qur'an? We found that each page of the Qur'an has about fifteen lines, and there are about six hundred and four pages, which we round to six hundred. If we divide the number of lines by the days of the year, the daily amount comes out somewhat hard. In the end we found that by memorizing five lines a day on average, a person can memorize the whole Noble Qur'an.[^1] The time will most likely be shorter than that, because memorizing, which is hard at first, soon becomes easier, and because meanings that come up again and again bring the verses closer to the mind, so one grows more eager for them.
+Yesterday one of the brothers and I did a small calculation: how much time would we need if we tried to memorize the Noble Qur'an? We found that each page of the Qur'an has about fifteen lines, and there are about six hundred and four pages, which we round to six hundred. If we divide the number of lines by the days of the year, the daily amount comes out somewhat hard. In the end we found that by memorizing five lines a day on average, a person can memorize the whole Noble Qur'an. [Editor's clarification: on this calculation, 604 × 15 ÷ 5 = 1,812 days, or about five years, before allowing for breaks and review.][^1] The time required may vary from person to person; practice and recurring themes may make memorization easier.
 
 ### The Battle with the Self
 
@@ -27,4 +27,4 @@ Whoever wants to try this should begin by reading two or three lines, recite the
 
 ---
 [^1]: Editor's documentation: The speaker spoke here of doubling the period to "two years" and then of "four years," but the arithmetic matches neither: six hundred and four pages of fifteen lines come to about nine thousand lines, and at five lines a day that takes about one thousand eight hundred days, nearly five years; both figures have therefore been removed from the text.
-[^2]: Editor's documentation: Yūnus: 57, and the speaker uttered the words «شفاء لما في الصدور وهدى ورحمة» (a healing for what is in the breasts, and guidance and mercy) without the remainder of the verse.
+[^2]: Editor's documentation: [Yūnus: 57](https://quran.com/10/57), and the speaker uttered the words «شفاء لما في الصدور وهدى ورحمة» (a healing for what is in the breasts, and guidance and mercy) without the remainder of the verse.
