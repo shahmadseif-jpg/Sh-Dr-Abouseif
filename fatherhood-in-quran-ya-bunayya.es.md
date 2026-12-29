@@ -121,7 +121,7 @@ Una de las cosas más admirables que muestra el Corán al hablar de los padres e
 
 Ahí está Jacob (la paz sea con él), que dice: ﴿إِنِّي لَيَحْزُنُنِي أَنْ تَذْهَبُوا بِهِ وَأَخَافُ أَنْ يَأْكُلَهُ الذِّئْبُ وَأَنتُمْ عَنْهُ غَافِلُونَ﴾ «Me entristece que os lo llevéis, y temo que se lo coma el lobo mientras os despistáis» (12:13).
 
-Y cuando pierde a José, dice: ﴿يَا أَسَفَى عَلَى يُوسُفَ﴾ «¡Qué pena tan grande por José!» (12:84).
+Y cuando supo que el hermano de José había sido retenido en Egipto, se reavivó su tristeza por José y dijo: ﴿يَا أَسَفَى عَلَى يُوسُفَ﴾ «¡Qué pena tan grande por José!» (12:84).
 
 Y después declara: ﴿إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ﴾ «Solo ante Dios me quejo de mi angustia y de mi tristeza» (12:86).
 
