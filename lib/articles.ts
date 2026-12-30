@@ -34,6 +34,36 @@ export interface ArticleMeta {
 
 export const articlesMeta: ArticleMeta[] = [
   ...lectureArticlesMeta,
+  {
+    slug: "when-we-raised-the-mountain-above-them",
+    category: "wisdom-insights",
+    isoDate: "2026-12-30",
+    date: {
+      ar: "٣٠ ديسمبر ٢٠٢٦",
+      en: "December 30, 2026",
+      es: "30 de diciembre de 2026",
+      ur: "30 دسمبر 2026"
+    },
+    readingMinutes: 5,
+    title: {
+      ar: "وإذ نتقنا الجبل فوقهم",
+      en: "When We Raised the Mountain Above Them",
+      es: "Cuando levantamos el monte sobre ellos",
+      ur: "اور جب ہم نے ان کے اوپر پہاڑ اٹھا دیا"
+    },
+    subtitle: {
+      ar: "من رهبة المشهد إلى صدق العهد",
+      en: "From the awe of the scene to fidelity to our covenant",
+      es: "Del sobrecogimiento ante la escena a la fidelidad al pacto",
+      ur: "منظر کی ہیبت سے عہد کی پاسداری تک"
+    },
+    excerpt: {
+      ar: "وقفة مع مشهد رفع الطور في سورة الأعراف وعلاقة الميثاق بالتقوى: كيف يتحول التأثر بالموعظة إلى عمل ووفاء بعد أن تسكن رهبة المشهد؟",
+      en: "A reflection on the raising of the mountain in Surah Al-A‘raf and the covenant of taqwa: how can the emotion of a reminder become action and lasting fidelity?",
+      es: "Una reflexión sobre la elevación del monte en la sura Al-A‘raf y el pacto de taqwa: ¿cómo convertir la emoción de una exhortación en acción y fidelidad duradera?",
+      ur: "سورۂ اعراف میں پہاڑ بلند کیے جانے کے منظر اور عہد و تقویٰ کے تعلق پر غور: نصیحت کا تأثر عمل اور پائیدار وفاداری میں کیسے بدلتا ہے؟"
+    }
+  },
   // ===== مقالات من المحاضرات — دفعة ديسمبر 2026 =====
   {
     slug: "wine-drinker-fairness-in-judgment",
